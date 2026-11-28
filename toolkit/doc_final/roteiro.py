@@ -2,6 +2,12 @@
 # Cada capítulo: (id, trilha, offset, [(cena, frase, rate)]). Frases curtas, números por extenso.
 # Capítulos 0 (abertura) e 6 (a final) + fechamento dependem do resultado: escritos depois do jogo.
 CAPS = [
+("c0", "Impact_Prelude", 0, [
+ ("o1", "Sete minutos do segundo tempo. A bola sobe na área... e Ramón Sosa chega batendo. Um a zero.", 1.08),
+ ("o2", "Montevidéu. Estádio Centenário. Palmeiras contra Estudiantes. Final da Libertadores.", 1.0),
+ ("o3", "Mas pra entender o que esse gol significa... a gente precisa voltar cinquenta e oito anos. Pro mesmo estádio. Contra o mesmo adversário.", 1.0),
+ ("o4", "Essa é a história da revanche mais longa do futebol brasileiro.", 1.0),
+]),
 ("c1", "Interloper", 0, [
  ("cap1", "Capítulo um. A primeira ferida.", 1.0),
  ("map68", "Maio de mil novecentos e sessenta e oito. O Palmeiras chega pela segunda vez numa final de Libertadores.", 1.08),
@@ -56,5 +62,28 @@ CAPS = [
  ("p5", "Carlos Miguel pega a cobrança do Nonato. Marlon Freitas bate o último. Cinco a três. Final.", 1.08),
  ("p6", "A oitava final da história do Palmeiras. Só Boca e Peñarol têm mais. A quarta do Abel, que já era o técnico mais vencedor da história do clube, com onze títulos.", 1.08),
  ("p7", "Dois times que sobreviveram nos pênaltis. Dois goleiros heróis. Um estádio com memória. Tava tudo pronto.", 1.0),
+]),
+("c6", "Five_Armies", 0, [
+ ("cap6", "Capítulo seis. A final.", 1.0),
+ ("f1", "Vinte e oito de novembro de dois mil e vinte e seis. Cinco da tarde. Centenário lotado, com mais de vinte mil torcedores do Estudiantes que atravessaram o Rio da Prata.", 1.05),
+ ("f2", "O Abel muda o time. Lucas Evangelista no meio, Flaco López e Ramón Sosa na frente. Do outro lado, Muslera no gol, o mesmo dos três pênaltis no Maracanã.", 1.08),
+ ("f3", "E o Estudiantes começa do jeito que sempre começou. Bola parada. Aos nove minutos, escanteio, e o Carrillo sobe sozinho. Por cima do travessão.", 1.08),
+ ("f4", "O Palmeiras responde com a bola no chão. Aos quarenta e quatro, o Lucas Evangelista arrisca de fora... e acerta a trave.", 1.08),
+ ("f5", "E nos acréscimos, o Murilo cabeceia... e o Muslera, de novo ele, defende. Zero a zero no intervalo.", 1.08),
+ ("f6", "No vestiário, cinquenta e oito anos pesando nas costas. E sete minutos depois da volta, tudo muda.", 1.0),
+ ("f7", "Lançamento pra área. O Arias ajeita de cabeça... e o Ramón Sosa aparece sozinho. Chega batendo. Muslera não alcança.", 1.1),
+ ("f8", "Gol do Palmeiras!", 1.0),
+ ("f9", "Só que o Estudiantes não ia entregar. O Carrillo tenta de bicicleta. E aí aparece ele. Carlos Miguel.", 1.08),
+ ("f10", "O mesmo goleiro de dois metros que pegou os pênaltis contra a LDU e o Fluminense. Defende a bicicleta... e logo depois, a cabeçada do Cetré.", 1.08),
+ ("f11", "Os últimos trinta minutos foram de sofrimento. Cruzamento, rebote, bola parada. O Estudiantes de Zubeldía, de Verón, de Bilardo... tentando de todo jeito.", 1.05),
+ ("f12", "Mas dessa vez, o Centenário não tirou nada do Palmeiras.", 1.0),
+ ("f13", "Apito final. Palmeiras, um. Estudiantes, zero.", 0.95),
+]),
+("c7", "Lasting_Hope", 0, [
+ ("z1", "O Palmeiras é tetracampeão da América. Mil novecentos e noventa e nove. Dois mil e vinte. Dois mil e vinte e um. E dois mil e vinte e seis.", 1.0),
+ ("z2", "O Abel Ferreira vira tricampeão da Libertadores. Três títulos com o mesmo clube.", 1.0),
+ ("z3", "E o Centenário, que em sessenta e um e em sessenta e oito foi o estádio da dor... agora tem duas taças do Palmeiras.", 1.0),
+ ("z4", "Cinquenta e oito anos depois, a ferida de La Plata fechou. No mesmo lugar onde ela abriu.", 0.95),
+ ("z5", "E agora eu quero saber de você: quem foi o herói dessa final? O Ramón Sosa, do gol... ou o Carlos Miguel, das defesas? Comenta aí.", 1.0),
 ]),
 ]

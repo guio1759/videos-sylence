@@ -2,6 +2,7 @@
 from __main__ import *  # noqa
 import __main__ as M
 cx, cy = W / 2, H / 2
+def clamp(u, a=0.0, b=1.0): return max(a, min(b, u))
 
 
 def w(word, nth=0, d=0.4): return M.S.wt(M.S.i, word, nth, d)
@@ -375,3 +376,220 @@ def _(img, t, d, T):
     pop(img, tx("DOIS GOLEIROS HERÓIS", 70, WHITE), 600, 300, t, w("goleiros") - 0.3)
     pop(img, tx("UM ESTÁDIO COM MEMÓRIA", 70, AMB), 600, 450, t, w("estádio") - 0.3)
     pop(img, stamp("TAVA TUDO PRONTO", 120, WHITE), 650, 750, t, w("pronto") - 0.4, 0.3, -4)
+
+
+# ============ CAPÍTULO 0 — ABERTURA (final 2026) ============
+GOALPATH = [(0.35, 0.75), (0.7, 0.3), (0.86, 0.42), (0.9, 0.52), (0.995, 0.48)]
+@sc("o1")
+def _(img, t, d, T):
+    bgc(img, "green", T)
+    pop(img, datestamp("FINAL • 28/11/2026 • 52'", 46), cx, 110, t, 0.0)
+    pop(img, pitch(1100, 640, t, GOALPATH, 0.3, 2.6), 640, 560, t, 0.0, 0.3)
+    tg = w("um") - 0.1
+    pop(img, namecard("RAMÓN SOSA", "PALMEIRAS • 52'", 620), 1530, 300, t, w("ramón") - 0.3)
+    pop(img, scorebox("PAL", "EST", 1 if t > tg else 0, 0, 90), 1530 + shake(t, tg, 18), 620, t, 0.2)
+    if tg <= t < tg + 0.15: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(170 * (1 - (t - tg) / 0.15)))))
+    if t > tg: img.alpha_composite(confetti(W, H, t - tg, seed=8))
+
+@sc("o2")
+def _(img, t, d, T):
+    kb(img, "cent", t, d, "color", (1.05, 1.18), dim=130)
+    pop(img, tx("MONTEVIDÉU", 80, AMB), cx, 260, t, 0.0)
+    pop(img, tx("ESTÁDIO CENTENÁRIO", 120, WHITE), cx, 400, t, w("estádio") - 0.2)
+    pop(img, scorebox("PAL", "EST", "", "", 110, sub="FINAL DA LIBERTADORES"), cx, 720, t, w("palmeiras") - 0.2)
+
+@sc("o3")
+def _(img, t, d, T):
+    tv = w("voltar") - 0.2
+    if t < tv: kb(img, "cent", t, d, "color", (1.18, 1.25), dim=150)
+    else:
+        u = clamp((t - tv) / 1.2); kb(img, "cent30", t, d, "sepia", (1.0, 1.12), dim=int(150 - 40 * u))
+        if t - tv < 0.2: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - (t - tv) / 0.2)))))
+        pt = w("cinquenta") - 0.3
+        if t > pt: pop(img, odometer(58, 2, 220, t - pt, 0.9), cx - 130, 420, t, pt)
+        pop(img, tx("ANOS", 130, WHITE), cx + 190, 420, t, pt + 0.2)
+        pop(img, chip("MESMO ESTÁDIO", 54, INK, AMB), cx - 300, 720, t, w("estádio") - 0.2, 0.25, -3)
+        pop(img, chip("MESMO ADVERSÁRIO", 54, WHITE, RED), cx + 300, 720, t, w("adversário") - 0.2, 0.25, 3)
+
+@sc("o4")
+def _(img, t, d, T):
+    kb(img, "cent30", t, d, "sepia", (1.12, 1.2), dim=170, blur=3)
+    pop(img, logo("PAL", 240), cx - 260, 430, t, 0.0, 0.3, -4); pop(img, tx("x", 110, WHITE), cx, 430, t, 0.1); pop(img, logo("EST", 240), cx + 260, 430, t, 0.2, 0.3, 4)
+    pop(img, tx("A REVANCHE DE 58 ANOS", 130, WHITE, "anton", 8), cx, 720, t, w("revanche") - 0.3)
+
+
+# ============ CAPÍTULO 6 — A FINAL ============
+@sc("cap6")
+def _(img, t, d, T): chapter_card(img, t, T, 6, "A FINAL", "cent", "color")
+
+@sc("f1")
+def _(img, t, d, T):
+    kb(img, "cent", t, d, "color", (1.0, 1.12), dim=120)
+    pop(img, datestamp("28/11/2026 • 17H", 54), cx, 160, t, 0.0)
+    tv = w("vinte", 1, 2.5) - 0.3
+    if t > tv: pop(img, odometer(22, 2, 200, t - tv, 0.8), cx - 230, 560, t, tv)
+    pop(img, tx("MIL TORCEDORES DO EST", 70, WHITE), cx + 260, 560, t, tv + 0.2) if False else pop(img, tx("MIL", 120, WHITE), cx + 10, 560, t, tv + 0.2)
+    pop(img, chip("TORCEDORES DO ESTUDIANTES ATRAVESSARAM O RIO DA PRATA", 40, WHITE, RED), cx, 760, t, tv + 0.4)
+
+@sc("f2")
+def _(img, t, d, T):
+    bgc(img, "green", T)
+    pop(img, tx("O ABEL MUDA O TIME", 90, AMB), 560, 150, t, 0.0)
+    for k, (nm, sub, kw) in enumerate((("LUCAS EVANGELISTA", "MEIO-CAMPO", "lucas"), ("FLACO LÓPEZ", "ATACANTE", "flaco"), ("RAMÓN SOSA", "ATACANTE", "ramón"))):
+        slide(img, namecard(nm, sub, 760), 560, 330 + 170 * k, t, w(kw, d=0.6 + 0.6 * k) - 0.2, -700)
+    tm = w("muslera") - 0.3
+    pop(img, polaroid("musuy", 470, "color", 4), 1460, 470, t, tm, 0.35, 4)
+    pop(img, namecard("MUSLERA", "3 PÊNALTIS NO MARACANÃ", 600, (200, 20, 30)), 1460, 850, t, tm + 0.2)
+
+@sc("f3")
+def _(img, t, d, T):
+    bgc(img, "red", T)
+    pop(img, stamp("BOLA PARADA", 110, (240, 230, 220)), 560, 180, t, w("bola") - 0.2, 0.25, -4)
+    pop(img, datestamp("9' • 1º TEMPO", 48), 1500, 180, t, w("nove") - 0.2)
+    pop(img, pitch(1100, 600, t, [(0.99, 0.02), (0.88, 0.45), (0.97, 0.2)], w("escanteio") - 0.1, 1.4), cx, 640, t, 0.1)
+    pop(img, chip("CARRILLO • POR CIMA", 52, WHITE, RED), cx, 300, t, w("travessão") - 0.3)
+
+@sc("f4")
+def _(img, t, d, T):
+    bgc(img, "green", T)
+    pop(img, datestamp("44' • 1º TEMPO", 48), 420, 140, t, 0.0)
+    tt = w("trave") - 0.4
+    pop(img, pitch(1100, 640, t, [(0.45, 0.5), (0.65, 0.48), (0.995, 0.43)], w("arrisca") - 0.2, max(0.6, tt - w("arrisca") + 0.2)), cx, 600, t, 0.1)
+    pop(img, namecard("LUCAS EVANGELISTA", "CHUTE DE FORA", 700), 1450, 160, t, w("lucas") - 0.2)
+    pop(img, stamp("NA TRAVE!", 140, AMB), cx + shake(t, tt + 0.3, 16), 600, t, tt + 0.3, 0.25, -6)
+
+@sc("f5")
+def _(img, t, d, T):
+    tm = w("muslera") - 0.3
+    if t < w("zero") - 0.3:
+        bgc(img, "red", T)
+        pop(img, datestamp("45+2' • 1º TEMPO", 48), cx, 140, t, 0.0)
+        pop(img, namecard("MURILO", "CABECEIO", 560), 520, 460, t, w("murilo") - 0.2)
+        pop(img, polaroid("musgs", 500, "color", 4), 1360, 520, t, tm, 0.35, 4)
+        pop(img, stamp("DEFENDE", 120, RED), 1360, 900, t, w("defende") - 0.2, 0.25, -5)
+    else:
+        bgc(img, "navy", T)
+        pop(img, tx("INTERVALO", 110, AMB), cx, 300, t, w("zero") - 0.3)
+        pop(img, scorebox("PAL", "EST", 0, 0, 130), cx, 600, t, w("zero") - 0.2)
+
+@sc("f6")
+def _(img, t, d, T):
+    kb(img, "cent30", t, d, "sepia", (1.1, 1.2), dim=205, blur=4)
+    pt = w("cinquenta") - 0.3
+    if t > pt: pop(img, odometer(58, 2, 200, t - pt, 0.8), cx - 130, 420, t, pt)
+    pop(img, tx("ANOS", 120, WHITE), cx + 180, 420, t, pt + 0.2)
+    pop(img, tx("PESANDO NAS COSTAS", 90, (220, 210, 190)), cx, 620, t, w("pesando") - 0.2)
+    pop(img, stamp("7 MINUTOS DEPOIS...", 100, AMB), cx, 860, t, w("sete") - 0.2, 0.25, -4)
+
+@sc("f7")
+def _(img, t, d, T):
+    bgc(img, "green", T)
+    pop(img, datestamp("52' • 2º TEMPO", 52), cx, 120, t, 0.0)
+    pop(img, pitch(1100, 620, t, GOALPATH, 0.2, max(1.5, w("muslera") - 0.2)), cx, 600, t, 0.0)
+    pop(img, chip("ARIAS AJEITA DE CABEÇA", 46, INK, AMB), 520, 230, t, w("arias") - 0.2, 0.25, -3)
+    pop(img, chip("SOSA CHEGA BATENDO", 46, WHITE, GREEN), 1400, 230, t, w("ramón") - 0.2, 0.25, 3)
+
+@sc("f8")
+def _(img, t, d, T):
+    kb(img, "torcida", t, d, "color", (1.0, 1.15), dim=100)
+    img.alpha_composite(rays(W, H, cx, 560, T, (150, 255, 170), 16, 60))
+    if t < 0.15: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(230 * (1 - t / 0.15)))))
+    pop(img, tx("GOOOOL!", 260, WHITE, "anton", 12), cx + shake(t, 0.0, 22, 0.5), 330, t, 0.0, 0.25, -4)
+    pop(img, namecard("RAMÓN SOSA", "52' • ASSIST. JHON ARIAS", 760), cx, 620, t, 0.3)
+    pop(img, scorebox("PAL", "EST", 1, 0, 120), cx, 860, t, 0.5)
+    img.alpha_composite(confetti(W, H, t, seed=11))
+
+@sc("f9")
+def _(img, t, d, T):
+    tc = w("carlos") - 0.3
+    if t < tc:
+        bgc(img, "red", T)
+        pop(img, namecard("CARRILLO", "ESTUDIANTES", 560, (200, 20, 30)), 560, 300, t, w("carrillo") - 0.2)
+        pop(img, stamp("BICICLETA!", 150, AMB), cx + shake(t, w("bicicleta"), 14), 640, t, w("bicicleta") - 0.2, 0.25, -6)
+    else:
+        bgc(img, "green", T); img.alpha_composite(rays(W, H, cx, 560, T, (150, 255, 170), 14, 45))
+        pop(img, tx("CARLOS MIGUEL", 200, WHITE, "anton", 10), cx, 520, t, tc, 0.3, -2)
+        pop(img, chip("GOLEIRO • 2 METROS", 60, INK, AMB), cx, 740, t, tc + 0.3)
+
+@sc("f10")
+def _(img, t, d, T):
+    bgc(img, "green", T)
+    pop(img, tx("CARLOS MIGUEL", 90, AMB), cx, 120, t, 0.0)
+    for k, (s, kw) in enumerate((("PÊNALTIS x LDU", "ldu"), ("PÊNALTIS x FLUMINENSE", "fluminense"))):
+        pop(img, chip(s, 52, WHITE, INK), cx + (k * 2 - 1) * 400, 300, t, w(kw, d=1 + k) - 0.2, 0.25, (-3, 3)[k])
+    for k, (s, kw) in enumerate((("DEFENDE A BICICLETA", "bicicleta"), ("DEFENDE O CETRÉ", "cetré"))):
+        pop(img, stamp(s, 90, GREEN), cx, 540 + 220 * k, t, w(kw, d=3 + k) - 0.2, 0.25, (-4, 3)[k])
+
+@sc("f11")
+def _(img, t, d, T):
+    bgc(img, "red", T)
+    pop(img, tx("30 MINUTOS DE SOFRIMENTO", 100, WHITE), cx, 160, t, 0.0)
+    for k, (s, kw) in enumerate((("CRUZAMENTO", "cruzamento"), ("REBOTE", "rebote"), ("BOLA PARADA", "bola"))):
+        pop(img, stamp(s, 66, (240, 230, 220)), cx + (k - 1) * 580, 380, t, w(kw, d=1.5 + 0.5 * k) - 0.15, 0.25, (-5, 4, -3)[k])
+    for k, (s, kw) in enumerate((("ZUBELDÍA", "zubeldía"), ("VERÓN", "verón"), ("BILARDO", "bilardo"))):
+        pop(img, namecard(s, "O ESTUDIANTES DE SEMPRE", 520, (200, 20, 30)), cx + (k - 1) * 560, 700, t, w(kw, d=3.5 + 0.5 * k) - 0.2)
+
+@sc("f12")
+def _(img, t, d, T):
+    kb(img, "cent", t, d, "color", (1.05, 1.15), dim=120)
+    pop(img, tx("DESSA VEZ", 120, AMB), cx, 360, t, 0.1)
+    pop(img, tx("O CENTENÁRIO NÃO TIROU NADA", 110, WHITE, "anton", 8), cx, 560, t, w("centenário") - 0.3)
+
+@sc("f13")
+def _(img, t, d, T):
+    tf = w("apito") - 0.1
+    kb(img, "torcida", t, d, "color", (1.0, 1.15), dim=110)
+    if t > tf:
+        img.alpha_composite(rays(W, H, cx, 520, T, (255, 230, 120), 16, 60))
+        if t - tf < 0.15: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(220 * (1 - (t - tf) / 0.15)))))
+    pop(img, tx("APITO FINAL", 120, AMB), cx, 200, t, tf)
+    pop(img, scorebox("PAL", "EST", 1, 0, 150), cx, 520, t, tf + 0.1)
+    pop(img, taca(330), cx, 860, t, w("zero", d=3) - 0.2, 0.35)
+    if t > tf: img.alpha_composite(confetti(W, H, t - tf, seed=14))
+
+
+# ============ CAPÍTULO 7 — FECHAMENTO ============
+@sc("z1")
+def _(img, t, d, T):
+    bgc(img, "green", T); img.alpha_composite(rays(W, H, cx, 520, T, (255, 230, 120), 16, 50))
+    pop(img, tx("TETRACAMPEÃO DA AMÉRICA", 120, WHITE, "anton", 8), cx, 170, t, 0.0)
+    for k, (y, kw) in enumerate((("1999", "noventa"), ("2020", "vinte"), ("2021", "vinte", ), ("2026", "seis"))):
+        x = cx + (k - 1.5) * 400; t0 = w(kw, nth=(1 if (y == "2021") else 0), d=1.5 + 1.2 * k) - 0.3
+        pop(img, taca(240), x, 560, t, t0, 0.3); pop(img, tx(y, 80, AMB if y == "2026" else WHITE), x, 850, t, t0 + 0.1)
+
+@sc("z2")
+def _(img, t, d, T):
+    kb(img, "abel1", t, d, "color", (1.05, 1.15), dim=130)
+    pop(img, namecard("ABEL FERREIRA", "TRICAMPEÃO DA LIBERTADORES", 820), 560, 260, t, 0.1)
+    for k, y in enumerate(("2020", "2021", "2026")): pop(img, taca(200), 360 + 220 * k, 640, t, w("três", d=2) - 0.2 + 0.15 * k, 0.3); pop(img, tx(y, 60, WHITE), 360 + 220 * k, 860, t, w("três", d=2) + 0.15 * k)
+
+@sc("z3")
+def _(img, t, d, T):
+    ta = w("agora") - 0.3
+    if t < ta:
+        kb(img, "centw", t, d, "gray", (1.0, 1.1), dim=150)
+        pop(img, chip("1961 • PEÑAROL", 56, WHITE, INK), cx - 330, 420, t, w("sessenta") - 0.2, 0.25, -3)
+        pop(img, chip("1968 • ESTUDIANTES", 56, WHITE, RED), cx + 330, 420, t, w("sessenta", 1, 1.5) - 0.2, 0.25, 3)
+        pop(img, tx("O ESTÁDIO DA DOR", 130, (210, 210, 210)), cx, 680, t, w("dor") - 0.3)
+    else:
+        kb(img, "cent", t, d, "color", (1.0, 1.1), dim=110)
+        for k, y in enumerate(("2021", "2026")): pop(img, taca(300), cx + (k * 2 - 1) * 260, 520, t, ta + 0.2 * k, 0.3); pop(img, tx(y, 80, AMB), cx + (k * 2 - 1) * 260, 820, t, ta + 0.2 * k + 0.1)
+
+@sc("z4")
+def _(img, t, d, T):
+    u = clamp(t / max(1.0, d * 0.7))
+    kb(img, "cent30", t, d, "sepia" if u < 0.5 else "color", (1.0, 1.12), dim=150)
+    if 0.48 < u < 0.55: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, 160)))
+    pop(img, tx("1968", 150, (220, 210, 190)), cx - 330, 420, t, 0.1); pop(img, tx("2026", 150, AMB), cx + 330, 420, t, w("fechou") - 0.3)
+    pop(img, tx("A FERIDA FECHOU", 140, WHITE, "anton", 8), cx, 680, t, w("fechou") - 0.2)
+
+@sc("z5")
+def _(img, t, d, T):
+    bgc(img, "navy", T)
+    pop(img, tx("QUEM FOI O HERÓI?", 130, WHITE, "anton", 8), cx, 170, t, 0.0)
+    pop(img, namecard("RAMÓN SOSA", "O GOL DO TÍTULO", 640), cx - 420, 480, t, w("ramón") - 0.2)
+    pop(img, namecard("CARLOS MIGUEL", "AS DEFESAS", 640), cx + 420, 480, t, w("carlos") - 0.2)
+    pop(img, chip("COMENTA AÍ 👇".replace(" 👇", ""), 70, INK, AMB), cx, 720, t, w("comenta") - 0.2, 0.25, -3)
+    if T > M.S.total - 6:
+        cr = ["Músicas: Kevin MacLeod (incompetech.com) — CC BY 4.0", "Fotos: Wikimedia Commons (créditos na descrição) • Imagens de 2021: transmissão SBT"]
+        for k, s in enumerate(cr): paste(img, text_el(s, font("sb", 26), (230, 230, 230), 3), cx, H - 210 + 36 * k, 0.9)

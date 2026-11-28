@@ -19,4 +19,4 @@ def make(word1, word2, col2, out):
     paste(img, text_el(word1, F("anton", 290), AMB, 16), 560, 470, 1, 1.0, -3)
     paste(img, text_el(word2, F("anton", 170), col2, 12), 560, 720, 1, 1.0, -3)
     img.convert("RGB").resize((1280, 720), Image.LANCZOS).save(out, quality=92)
-make("58 ANOS", "A REVANCHE", WHITE, "/home/claude/doc/thumb/neutra.jpg")
+make("58 ANOS", "A VINGANÇA", (90, 230, 130), "/home/claude/doc/thumb/vinganca.jpg")

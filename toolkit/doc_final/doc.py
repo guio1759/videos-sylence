@@ -337,9 +337,11 @@ class Doc:
         wavfile.write(self.d + "/mix.wav", SR, (mix * 32767).astype(np.int16))
 
 
-TITLES = {"c1": "A PRIMEIRA FERIDA", "c2": "O ESTÁDIO MALDITO", "c3": "O HOMEM QUE MUDOU TUDO", "c4": "O FANTASMA DE LA PLATA", "c5": "O CAMINHO MAIS SOFRIDO", "c6": "A FINAL"}
+TITLES = {"c7": "O FIM DA FERIDA", "c1": "A PRIMEIRA FERIDA", "c2": "O ESTÁDIO MALDITO", "c3": "O HOMEM QUE MUDOU TUDO", "c4": "O FANTASMA DE LA PLATA", "c5": "O CAMINHO MAIS SOFRIDO", "c6": "A FINAL"}
 SFX = {}
-GAPS = {"c3": [("t21c", 4.0, 5.4)]}
+SFX["c0"] = [("torcida_grita_gol", lambda D: D.segs[0][0] + D.wt(0, "um", 0, 4.5), 0.4), ("tambor_impacto", lambda D: D.segs[0][0] + D.wt(0, "um", 0, 4.5), 0.3)]
+SFX["c6"] = [("torcida_grita_gol", lambda D: _seg("f8")(D), 0.5), ("torcida_comemora", lambda D: _seg("f8")(D) + 0.8, 0.35), ("tambor_impacto", lambda D: _seg("f8")(D), 0.35), ("apito_juiz", lambda D: _seg("f13")(D) + 0.2, 0.35), ("torcida_comemora", lambda D: _seg("f13")(D) + 0.8, 0.4)]
+GAPS = {"c3": [("t21c", 4.0, 5.4)], "c6": [("f8", 0.6, 3.5), ("f13", 3.0, 3.0)]}
 def _seg(n): return lambda D: D.segs[D.names.index(n)][0]
 SFX["c3"] = [("torcida_grita_gol", lambda D: _seg("t21c")(D) + 9.5, 0.45), ("torcida_comemora", lambda D: _seg("t21c")(D) + 10.1, 0.3), ("tambor_impacto", lambda D: _seg("t21c")(D) + 9.5, 0.3)]
 
