@@ -17,3 +17,11 @@ Encontrados via Openverse (openverse.org), filtro de licença CC0. Arquivos cort
 | camera_click | Freesound 170229 "Camera Shutter" |
 
 - tique.wav, ding.wav, riser.wav, buzzer.wav: sintetizados no próprio pipeline (numpy), domínio público/CC0.
+
+## Baixados pelo toolkit/common/sfx_busca.py (Openverse, CC0)
+| arquivo | fonte original |
+|---|---|
+| glitch_1 | Openverse/freesound "Glitch 01" – JacksonMiller0 – CC0 – https://freesound.org/people/JacksonMiller0/sounds/237607 |
+| pop_1 | Openverse/freesound "UI Button Click" – benzix2 – CC0 – https://freesound.org/people/benzix2/sounds/467951 |
+| digitando | Openverse/freesound "Keyboard Typing 001.wav" – ristooooo1 – CC0 – https://freesound.org/people/ristooooo1/sounds/539146 |
+| swish_1 | Openverse/freesound "Quick Swish" – deleted_user_6479820 – CC0 – https://freesound.org/people/deleted_user_6479820/sounds/388004 |

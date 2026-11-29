@@ -235,7 +235,10 @@ class Short:
         fx = np.zeros(N, np.float32)
         def add(name, t, g):
             s = sfxlib.load(name) * g; k = int(max(0, t) * SR); e = min(N, k + len(s)); fx[k:e] += s[:e - k]
-        for k, (s0, _) in enumerate(self.segs[1:]): add("whoosh_1" if k % 2 else "whoosh_2", s0 - 0.12, 0.08 if self.soft else 0.16)
+        # 29/11: o PICO do whoosh cai no frame do corte (antes era "no chute": início do arquivo 0,12 s antes)
+        sys.path.insert(0, "/home/claude/videos-sylence/toolkit/common"); import sfx_encaixe as SE
+        for k, (s0, _) in enumerate(self.segs[1:]):
+            nm = ("whoosh_1", "whoosh_2", "whoosh_3")[k % 3]; add(nm, SE.snap(s0) - SE.pico(nm), 0.10 if self.soft else 0.20)
         for name, t, g in extra: add(name, t, g)
         mix = vo + m + fx; mix /= max(1.0, np.abs(mix).max() / 0.98)
         wavfile.write(os.path.join(self.d, "mix.wav"), SR, (mix * 32767).astype(np.int16))
