@@ -261,7 +261,7 @@ def s18(img, t, T):
     if T > S.total - 2.5: paste(img, text_el(emoji.CREDIT, font("sb", 24), (235, 235, 235), 3), W / 2, H - 170, 0.85)
 
 
-S = Short("/home/claude/mundo/m", SENTS, [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18], "NESSE MUNDO…", "dark", "Heartbreaking", 0)
+S = Short("/home/claude/mundo/m", SENTS, [s0, s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18], "NESSE MUNDO…", "dark", "Wholesome", 0)
 S.MUSG = 0.04; S.DUCK = 0.35
 S.total = S.total + 2.5
 if __name__ == "__main__":
