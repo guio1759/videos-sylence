@@ -238,8 +238,11 @@ class Doc:
         self.names = [s[0] for s in sents]; self.sents = [s[1] for s in sents]
         self.d = f"/home/claude/doc/{cid}"; j = json.load(open(self.d + "/words.json"))
         self.segs = j["segs"]; self.total = j["total"] + 0.6; ww = j["words"]; self.gaps = []
-        for nm, loc, dur in GAPS.get(cid, []):
-            i = self.names.index(nm); a = self.segs[i][0] + loc; self.gaps.append((a, dur))
+        self.blocks = []
+        for g in GAPS.get(cid, []):
+            nm, loc, dur = g[:3]
+            i = self.names.index(nm); a = self.segs[i][0] + (self.segs[i][1] - self.segs[i][0] + 0.08 if loc == "end" else loc); self.gaps.append((a, dur))
+            if len(g) > 3: self.blocks.append((a, dur, g[3]))
             for x in ww:
                 if x["t0"] >= a: x["t0"] += dur; x["t1"] += dur
             self.segs = [[s0 + (dur if s0 >= a else 0), s1 + (dur if s1 > a else 0)] for s0, s1 in self.segs]; self.total += dur
@@ -291,9 +294,9 @@ class Doc:
     def frame(self, T):
         i = self.seg_at(T); s0 = self.segs[i][0] if i else 0.0
         dur = (self.segs[i + 1][0] if i + 1 < len(self.segs) else self.total) - s0
-        img = Image.new("RGBA", (W, H), (0, 0, 0, 255)); self.cred = None; self.i = i
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 255)); self.cred = None; self.i = i; self.noz = False
         SCN[self.names[i]](img, max(0, T - s0), dur, T)
-        z = 1.0 + 0.035 * min(1, (T - s0) / max(dur, 1)); dx = 10 * math.sin(T * 0.6)
+        z = 1.0 if self.noz else 1.0 + 0.035 * min(1, (T - s0) / max(dur, 1)); dx = 0 if self.noz else 10 * math.sin(T * 0.6)
         cw, chh = W / z, H / z; img = img.crop((int((W - cw) / 2 + dx), int((H - chh) / 2), int((W + cw) / 2 + dx), int((H + chh) / 2))).resize((W, H), Image.BILINEAR)
         if i and T - s0 < 0.1: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(90 * (1 - (T - s0) / 0.1)))))
         if not self.names[i].startswith("cap") and self.num:
@@ -322,11 +325,16 @@ class Doc:
         for a, dur in sorted(self.gaps, reverse=True):
             k = int(a * SR); v = np.concatenate([v[:k], np.zeros(int(dur * SR), np.float32), v[k:]])
         N = int(self.total * SR); vo = np.zeros(N, np.float32); vo[:min(N, len(v))] = v[:N]
+        quiet = []
+        for a, dur, src0 in self.blocks:
+            _, ea = wavfile.read("/home/claude/doc/clips/sosa_edit.wav"); ea = ea.astype(np.float32) / 32768
+            seg = ea[int(src0 * SR):int((src0 + dur) * SR)] * 0.9; k = int(a * SR); e = min(N, k + len(seg)); vo[k:e] += seg[:e - k]; quiet.append((k, e))
         subprocess.run(f"ffmpeg -loglevel error -y -ss {self.moff} -t {self.total + 1} -i /home/claude/ep1/music/{self.music}.mp3 -ac 1 -ar 44100 /tmp/mus_{self.cid}.wav", shell=True, check=True)
         _, m = wavfile.read(f"/tmp/mus_{self.cid}.wav"); m = m.astype(np.float32) / 32768; m = np.pad(m, (0, max(0, N - len(m))))[:N]
         m = m / (np.sqrt((m ** 2).mean()) + 1e-9) * 0.055
         env = np.sqrt(np.convolve(vo ** 2, np.ones(4410) / 4410, "same"))
         duck = np.convolve(np.where(env > 0.02, 0.5, 1.0).astype(np.float32), np.ones(8820) / 8820, "same"); m *= duck
+        for k, e in quiet: m[max(0, k - 8820):e + 8820] *= 0.08
         fi = int(0.8 * SR); m[:fi] *= np.linspace(0, 1, fi); fl = int(1.2 * SR); m[-fl:] *= np.linspace(1, 0, fl)
         fx = np.zeros(N, np.float32)
         def add(name, t, g):
@@ -339,9 +347,8 @@ class Doc:
 
 TITLES = {"c7": "O FIM DA FERIDA", "c1": "A PRIMEIRA FERIDA", "c2": "O ESTÁDIO MALDITO", "c3": "O HOMEM QUE MUDOU TUDO", "c4": "O FANTASMA DE LA PLATA", "c5": "O CAMINHO MAIS SOFRIDO", "c6": "A FINAL"}
 SFX = {}
-SFX["c0"] = [("torcida_grita_gol", lambda D: D.segs[0][0] + D.wt(0, "um", 0, 4.5), 0.4), ("tambor_impacto", lambda D: D.segs[0][0] + D.wt(0, "um", 0, 4.5), 0.3)]
-SFX["c6"] = [("torcida_grita_gol", lambda D: _seg("f8")(D), 0.5), ("torcida_comemora", lambda D: _seg("f8")(D) + 0.8, 0.35), ("tambor_impacto", lambda D: _seg("f8")(D), 0.35), ("apito_juiz", lambda D: _seg("f13")(D) + 0.2, 0.35), ("torcida_comemora", lambda D: _seg("f13")(D) + 0.8, 0.4)]
-GAPS = {"c3": [("t21c", 4.0, 5.4)], "c6": [("f8", 0.6, 3.5), ("f13", 3.0, 3.0)]}
+SFX["c6"] = [("apito_juiz", lambda D: _seg("f13")(D) + 0.2, 0.35), ("torcida_comemora", lambda D: _seg("f13")(D) + 0.8, 0.4)]
+GAPS = {"c3": [("t21c", 4.0, 5.4)], "c0": [("o2", 0.0, 13.95, 0.0)], "c6": [("f6", "end", 15.45, 3.0), ("f13", 3.0, 3.0)]}
 def _seg(n): return lambda D: D.segs[D.names.index(n)][0]
 SFX["c3"] = [("torcida_grita_gol", lambda D: _seg("t21c")(D) + 9.5, 0.45), ("torcida_comemora", lambda D: _seg("t21c")(D) + 10.1, 0.3), ("tambor_impacto", lambda D: _seg("t21c")(D) + 9.5, 0.3)]
 

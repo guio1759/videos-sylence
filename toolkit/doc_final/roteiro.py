@@ -3,7 +3,6 @@
 # Capítulos 0 (abertura) e 6 (a final) + fechamento dependem do resultado: escritos depois do jogo.
 CAPS = [
 ("c0", "Impact_Prelude", 0, [
- ("o1", "Sete minutos do segundo tempo. A bola sobe na área... e Ramón Sosa chega batendo. Um a zero.", 1.08),
  ("o2", "Montevidéu. Estádio Centenário. Palmeiras contra Estudiantes. Final da Libertadores.", 1.0),
  ("o3", "Mas pra entender o que esse gol significa... a gente precisa voltar cinquenta e oito anos. Pro mesmo estádio. Contra o mesmo adversário.", 1.0),
  ("o4", "Essa é a história da revanche mais longa do futebol brasileiro.", 1.0),
@@ -71,8 +70,6 @@ CAPS = [
  ("f4", "O Palmeiras responde com a bola no chão. Aos quarenta e quatro, o Lucas Evangelista arrisca de fora... e acerta a trave.", 1.08),
  ("f5", "E nos acréscimos, o Murilo cabeceia... e o Muslera, de novo ele, defende. Zero a zero no intervalo.", 1.08),
  ("f6", "No vestiário, cinquenta e oito anos pesando nas costas. E sete minutos depois da volta, tudo muda.", 1.0),
- ("f7", "Lançamento pra área. O Arias ajeita de cabeça... e o Ramón Sosa aparece sozinho. Chega batendo. Muslera não alcança.", 1.1),
- ("f8", "Gol do Palmeiras!", 1.0),
  ("f9", "Só que o Estudiantes não ia entregar. O Carrillo tenta de bicicleta. E aí aparece ele. Carlos Miguel.", 1.08),
  ("f10", "O mesmo goleiro de dois metros que pegou os pênaltis contra a LDU e o Fluminense. Defende a bicicleta... e logo depois, a cabeçada do Cetré.", 1.08),
  ("f11", "Os últimos trinta minutos foram de sofrimento. Cruzamento, rebote, bola parada. O Estudiantes de Zubeldía, de Verón, de Bilardo... tentando de todo jeito.", 1.05),
