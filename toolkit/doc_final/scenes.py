@@ -382,14 +382,16 @@ def _(img, t, d, T):
 GOALPATH = [(0.35, 0.75), (0.7, 0.3), (0.86, 0.42), (0.9, 0.52), (0.995, 0.48)]
 @sc("o1")
 def _(img, t, d, T):
-    bgc(img, "green", T)
+    SO = "/home/claude/doc/clips/sosa"; tb = w("batendo", d=3.6)
+    src = min(8.75, 4.0 + t * (4.6 / max(1.0, tb)))
+    clip(img, SO, src, src0=4.0, credit="Imagens: transmissão")
     pop(img, datestamp("FINAL • 28/11/2026 • 52'", 46), cx, 110, t, 0.0)
-    pop(img, pitch(1100, 640, t, GOALPATH, 0.3, 2.6), 640, 560, t, 0.0, 0.3)
     tg = w("um") - 0.1
-    pop(img, namecard("RAMÓN SOSA", "PALMEIRAS • 52'", 620), 1530, 300, t, w("ramón") - 0.3)
-    pop(img, scorebox("PAL", "EST", 1 if t > tg else 0, 0, 90), 1530 + shake(t, tg, 18), 620, t, 0.2)
+    pop(img, scorebox("PAL", "EST", 1 if t > tg else 0, 0, 80), 1600 + shake(t, tg, 18), 960, t, 0.2)
     if tg <= t < tg + 0.15: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(170 * (1 - (t - tg) / 0.15)))))
-    if t > tg: img.alpha_composite(confetti(W, H, t - tg, seed=8))
+    if t > tg:
+        pop(img, namecard("RAMÓN SOSA", "PALMEIRAS • 52'", 620), 420, 960, t, tg)
+        img.alpha_composite(confetti(W, H, t - tg, seed=8))
 
 @sc("o2")
 def _(img, t, d, T):
@@ -483,20 +485,27 @@ def _(img, t, d, T):
 
 @sc("f7")
 def _(img, t, d, T):
-    bgc(img, "green", T)
-    pop(img, datestamp("52' • 2º TEMPO", 52), cx, 120, t, 0.0)
-    pop(img, pitch(1100, 620, t, GOALPATH, 0.2, max(1.5, w("muslera") - 0.2)), cx, 600, t, 0.0)
-    pop(img, chip("ARIAS AJEITA DE CABEÇA", 46, INK, AMB), 520, 230, t, w("arias") - 0.2, 0.25, -3)
-    pop(img, chip("SOSA CHEGA BATENDO", 46, WHITE, GREEN), 1400, 230, t, w("ramón") - 0.2, 0.25, 3)
+    tb = w("batendo", d=4.6)
+    if t < tb + 0.4:
+        src = min(8.75, 4.0 + t * (4.6 / max(1.0, tb)))
+        clip(img, "/home/claude/doc/clips/sosa", src, src0=4.0, credit="Imagens: transmissão")
+        pop(img, datestamp("52' • 2º TEMPO", 46), cx, 100, t, 0.0)
+        pop(img, chip("ARIAS AJEITA DE CABEÇA", 46, INK, AMB), 330, 250, t, w("arias") - 0.2, 0.25, -3)
+        pop(img, chip("SOSA CHEGA BATENDO", 46, WHITE, GREEN), 1590, 250, t, w("ramón") - 0.2, 0.25, 3)
+    else:
+        u = t - tb - 0.4
+        clip(img, "/home/claude/doc/clips/sosar", min(18.1, 15.0 + u * 0.75), src0=15.0, credit="Imagens: transmissão")
+        pop(img, chip("REPLAY", 44, INK, AMB), 140, 100, u, 0.0)
+        pop(img, chip("MULSERA NÃO ALCANÇA".replace("MULSERA", "MUSLERA"), 50, WHITE, RED), cx, 960, t, w("muslera") - 0.2, 0.25, -2)
 
 @sc("f8")
 def _(img, t, d, T):
-    kb(img, "torcida", t, d, "color", (1.0, 1.15), dim=100)
-    img.alpha_composite(rays(W, H, cx, 560, T, (150, 255, 170), 16, 60))
+    clip(img, "/home/claude/doc/clips/sosar", min(18.1, 16.4 + t * 0.4), src0=15.0, dim=90, credit="Imagens: transmissão")
+    img.alpha_composite(rays(W, H, cx, 560, T, (150, 255, 170), 16, 45))
     if t < 0.15: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(230 * (1 - t / 0.15)))))
     pop(img, tx("GOOOOL!", 260, WHITE, "anton", 12), cx + shake(t, 0.0, 22, 0.5), 330, t, 0.0, 0.25, -4)
-    pop(img, namecard("RAMÓN SOSA", "52' • ASSIST. JHON ARIAS", 760), cx, 620, t, 0.3)
-    pop(img, scorebox("PAL", "EST", 1, 0, 120), cx, 860, t, 0.5)
+    pop(img, namecard("RAMÓN SOSA", "52' • JOGADA DE JHON ARIAS", 760), cx, 640, t, 0.3)
+    pop(img, scorebox("PAL", "EST", 1, 0, 110), cx, 860, t, 0.5)
     img.alpha_composite(confetti(W, H, t, seed=11))
 
 @sc("f9")
