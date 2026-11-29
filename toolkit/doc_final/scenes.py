@@ -4,7 +4,7 @@ import __main__ as M
 cx, cy = W / 2, H / 2
 def clamp(u, a=0.0, b=1.0): return max(a, min(b, u))
 def fullclip(img, src):
-    M.S.noz = True; clip(img, "/home/claude/doc/clips/sosafull", src, src0=0.0, credit="Imagens: transmissão")
+    M.S.noz = True; clip(img, "/home/claude/doc/clips/sosaH", src, src0=0.0, credit="Imagens: transmissão")
 
 
 def w(word, nth=0, d=0.4): return M.S.wt(M.S.i, word, nth, d)
@@ -397,7 +397,7 @@ def _(img, t, d, T):
 
 @sc("o2")
 def _(img, t, d, T):
-    CL = 13.95
+    CL = 9.0
     if T < CL: fullclip(img, T); return
     t = T - CL
     kb(img, "cent", t, d, "color", (1.05, 1.18), dim=130)
@@ -481,8 +481,8 @@ def _(img, t, d, T):
 
 @sc("f6")
 def _(img, t, d, T):
-    CL = 15.45
-    if t > d - CL: fullclip(img, 3.0 + (t - (d - CL))); return
+    CL = 16.6
+    if t > d - CL: fullclip(img, t - (d - CL)); return
     kb(img, "cent30", t, d, "sepia", (1.1, 1.2), dim=205, blur=4)
     pt = w("cinquenta") - 0.3
     if t > pt: pop(img, odometer(58, 2, 200, t - pt, 0.8), cx - 130, 420, t, pt)

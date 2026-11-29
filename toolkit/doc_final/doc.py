@@ -299,7 +299,7 @@ class Doc:
         z = 1.0 if self.noz else 1.0 + 0.035 * min(1, (T - s0) / max(dur, 1)); dx = 0 if self.noz else 10 * math.sin(T * 0.6)
         cw, chh = W / z, H / z; img = img.crop((int((W - cw) / 2 + dx), int((H - chh) / 2), int((W + cw) / 2 + dx), int((H + chh) / 2))).resize((W, H), Image.BILINEAR)
         if i and T - s0 < 0.1: img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(90 * (1 - (T - s0) / 0.1)))))
-        if not self.names[i].startswith("cap") and self.num:
+        if not self.names[i].startswith("cap") and self.num and not self.noz:
             paste(img, chip(f"CAP. {self.num}  •  {TITLES.get(self.cid, '')}", 28, WHITE, (12, 14, 20)), 40, 50, 0.9, center=False)
         if self.cred: paste(img, text_el(self.cred, font("sb", 22), (230, 230, 230), 3), 30, H - 36, 0.8, center=False)
         self.caption(img, T)
@@ -327,8 +327,8 @@ class Doc:
         N = int(self.total * SR); vo = np.zeros(N, np.float32); vo[:min(N, len(v))] = v[:N]
         quiet = []
         for a, dur, src0 in self.blocks:
-            _, ea = wavfile.read("/home/claude/doc/clips/sosa_edit.wav"); ea = ea.astype(np.float32) / 32768
-            seg = ea[int(src0 * SR):int((src0 + dur) * SR)] * 0.9; k = int(a * SR); e = min(N, k + len(seg)); vo[k:e] += seg[:e - k]; quiet.append((k, e))
+            _, ea = wavfile.read("/home/claude/doc/clips/sosa_orig.wav"); ea = ea.astype(np.float32) / 32768
+            seg = ea[int(src0 * SR):int((src0 + dur) * SR)] * 1.0; fo = min(len(seg), int(0.6 * SR)); seg[-fo:] *= np.linspace(1, 0, fo); k = int(a * SR); e = min(N, k + len(seg)); vo[k:e] += seg[:e - k]; quiet.append((k, e))
         subprocess.run(f"ffmpeg -loglevel error -y -ss {self.moff} -t {self.total + 1} -i /home/claude/ep1/music/{self.music}.mp3 -ac 1 -ar 44100 /tmp/mus_{self.cid}.wav", shell=True, check=True)
         _, m = wavfile.read(f"/tmp/mus_{self.cid}.wav"); m = m.astype(np.float32) / 32768; m = np.pad(m, (0, max(0, N - len(m))))[:N]
         m = m / (np.sqrt((m ** 2).mean()) + 1e-9) * 0.055
@@ -348,7 +348,7 @@ class Doc:
 TITLES = {"c7": "O FIM DA FERIDA", "c1": "A PRIMEIRA FERIDA", "c2": "O ESTÁDIO MALDITO", "c3": "O HOMEM QUE MUDOU TUDO", "c4": "O FANTASMA DE LA PLATA", "c5": "O CAMINHO MAIS SOFRIDO", "c6": "A FINAL"}
 SFX = {}
 SFX["c6"] = [("apito_juiz", lambda D: _seg("f13")(D) + 0.2, 0.35), ("torcida_comemora", lambda D: _seg("f13")(D) + 0.8, 0.4)]
-GAPS = {"c3": [("t21c", 4.0, 5.4)], "c0": [("o2", 0.0, 13.95, 0.0)], "c6": [("f6", "end", 15.45, 3.0), ("f13", 3.0, 3.0)]}
+GAPS = {"c3": [("t21c", 4.0, 5.4)], "c0": [("o2", 0.0, 9.0, 0.0)], "c6": [("f6", "end", 16.6, 0.0), ("f13", 3.0, 3.0)]}
 def _seg(n): return lambda D: D.segs[D.names.index(n)][0]
 SFX["c3"] = [("torcida_grita_gol", lambda D: _seg("t21c")(D) + 9.5, 0.45), ("torcida_comemora", lambda D: _seg("t21c")(D) + 10.1, 0.3), ("tambor_impacto", lambda D: _seg("t21c")(D) + 9.5, 0.3)]
 
