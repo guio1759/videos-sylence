@@ -36,8 +36,19 @@ Longos qua e sáb 21:00 (America/Sao_Paulo; 19:00 em Nova York). Shorts 14:00 e 
 Metricool, marca "Empire Math" = blogId 8551352 (YouTube UCDooD1RO3JxW3mqsWwpQ4NA). SÓ YOUTUBE (decisão do usuário 03/12: nada de TikTok/Instagram neste canal). Rascunho ("draft": true) e só publica com o "aprovado" do usuário. Longo: só YouTube (type "video", public, EDUCATION, madeForKids false). Shorts: só YouTube (type "short"). Idioma do vídeo e áudio: inglês. Sem Facebook, sem crédito de música no texto.
 Canal do YouTube: o usuário reaproveitou um canal antigo dele (vídeos antigos devem ficar privados).
 
+## Motor próprio do canal (criado em 03/12/2026 na 1ª produção) — toolkit/empire/
+O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto próprio (copiar para /home/claude/em e rodar de lá; caminhos internos apontam para /home/claude/em e /home/claude/vs = clone do repo):
+- `roteiro.py` (CAPS: capítulos com trilha e lista de (cena, frase)) — exemplo: canais/empire/roteiros/2026-12-05_spirit_longo.py.
+- `voz.py` → Google Chirp 3 HD **en-US-Chirp3-HD-Orus**, speakingRate 0.95 no longo e 1.04 nos shorts, uma chamada por frase, silêncios aparados (pausa 0,36 s). VOZ FIXA DO CANAL (diferente do Algenib do Unseen).
+- `engine.py` = cenas em PIL que funcionam em 16:9 e 9:16 (setsize): big (palavra gigante), count (contador de dinheiro), vs (dois cartões), tl (linha do tempo), receipt (recibo de tarifas), chain (cadeia de causa e efeito), bars (gráfico de lucro/prejuízo), stock (ação despencando), fleet (grade de ícones), plane (foto noturna/cinza ou avião desenhado mudando de cor), photo (Ken Burns), quote (citação datilografada), chap (capítulo), end (tela final com crédito da trilha). Fundo grafite com grade, dourado da marca + cor da empresa; cenas big/count podem ter foto desfocada no fundo. Fontes Bebas + Inter (sem glifos ↑ ✓ …: escrever por extenso).
+- `render.py timeline|video A B|audio` (2 processos em paralelo, ~8 min p/ 9 min de vídeo) e mux com ffmpeg; `shorts.py voz|render s1..s8` (legenda 3 palavras por bloco, palavra atual amarela, sem atravessar frases; número do gancho já cheio no 1º frame); `thumb.py`.
+- Fotos: toolkit/common/fotos_cc.py (Openverse/Wikimedia) com crédito na tela; descrição lista as páginas.
+- Trilhas usadas no nº 1: The Complex, Investigations, Darkling, Dark Times, Ossuary 6 - Air (Kevin MacLeod, baixadas de incompetech.com). Variar no próximo.
+- Revisão: sfx_ouvido.py acusa poucos "cortes secos" porque as transições são suaves; aceitável. Loudness ~-14,8 LUFS; shorts com alimiter (pico ≤ -1 dB).
+
 ## Temas já usados
-(nenhum ainda)
+- 05/12/2026 (sáb) · A · **Spirit Airlines** — "The $3.8 Billion Decision That Killed Spirit Airlines" (8:47). Decisão central: aceitar a JetBlue (US$ 33,50/ação, US$ 3,8 bi) em vez da Frontier, contra o aviso do próprio CEO; juiz bloqueou (16/01/2024), 2 falências, fim em 02/05/2026. Thumb "$3.8B MISTAKE". 8 shorts (sáb 22:00 → qua 14:00).
+- Próximo (qua 09/12) deve ser formato **B** (como o dinheiro funciona).
 
 ## O que funciona
 (o relatório semanal preenche)
