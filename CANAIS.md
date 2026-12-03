@@ -15,6 +15,7 @@ Decisão do usuário (03/12/2026): organizar tudo num chat central, onde ele fal
 | The Unseen Story (histórias reais, INGLÊS) | 8152680 | 2/dia 13:00 e 21:00, **cortados do longo** | ter 20:00 e sex 20:00 |
 | Contos Sombrosos (terror/folclore pt-BR) | 8387429 | 2/dia 12:00 e 19:00, **cortados do longo** | seg 21:00 e qui 21:00 |
 | Rankeado BR (rankings pt-BR) | 8387550 (+ Buffer) | 1/dia 18:00, do jeito que está | sáb 15:00 e dom 18:00 |
+| Empire Math (negócios + economia, INGLÊS; canal criado em 03/12) | ainda não conectado (marca "Empire Math") | 2/dia 14:00 e 22:00, cortados do longo (qua → 6, sáb → 8) | qua e sáb 21:00 |
 
 Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:30 em dias alternados (o usuário posta pelo app).
 
@@ -35,6 +36,7 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 | Relatório semanal dos 4 canais | seg 08:47 | números da semana de cada canal; grava o que funciona em cada manual |
 
 ## MANUAIS POR CANAL
+- Empire Math: canais/empire/MANUAL.md (formatos A ascensão e queda / B como o dinheiro funciona, alternados; foto de perfil e banner em canais/empire/marca/). Tarefa automática ainda NÃO criada (pendente).
 - Sylence FC: PLAYBOOK.md (raiz deste branch).
 - The Unseen Story: canais/unseen/MANUAL.md — referências: unseen/TheUnseenStory_Yamaguchi.mp4 (longo 16:9, ~8 min, cartelas cinematográficas pretas, título branco condensado + subtítulo vermelho espaçado) e unseen/v_y_short*.mp4 (shorts 9:16, ~37 s). Já publicados: D.B. Cooper e Tsutomu Yamaguchi (não repetir).
 - Contos Sombrosos: canais/contos/MANUAL.md — referências no branch `contos-sombrosos`, pasta cs/: séries O Gato Preto, Me Dá a Minha Perna, A Pata do Macaco, Loira do Banheiro, Pisadeira, Matinta Perera (não repetir), O Chamado/"O Áudio das 3:17" (não repetir). **Padrão novo desde 03/12 (pedido do usuário): lenda ligada a algo real do dia a dia (celular, golpe, app…), interface de celular na tela, vozes de personagens, ilustrações FLUX — detalhes no manual.** Estilo: ilustração 2D chapada escura, título em 2 linhas (branco + faixa vermelha), legenda vermelha, aviso "história fictícia baseada no folclore · narração IA"; capítulos 9:16 de ~110 s e LONGO 16:9 de ~8 min com thumb.
