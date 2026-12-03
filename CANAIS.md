@@ -32,11 +32,12 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 | Unseen Story longos | seg e qui 01:13 | longo de ter / sex + shorts cortados |
 | Contos Sombrosos longos | dom e qua 22:07 | longo de seg / qui + shorts (capítulos) |
 | Rankeado longos | qui e sex 23:29 | longo de sáb / dom |
+| Empire Math longos | ter e qui 19:13 | longo de qua / sáb + shorts do YouTube cortados dele |
 | Central dos canais | todo dia 15:37 | confere a agenda dos 4 canais, rascunhos esperando aprovação e tarefas que falharam; só notifica se precisar do usuário |
 | Relatório semanal dos 4 canais | seg 08:47 | números da semana de cada canal; grava o que funciona em cada manual |
 
 ## MANUAIS POR CANAL
-- Empire Math: canais/empire/MANUAL.md (formatos A ascensão e queda / B como o dinheiro funciona, alternados; foto de perfil e banner em canais/empire/marca/). Tarefa automática ainda NÃO criada (pendente).
+- Empire Math: canais/empire/MANUAL.md (formatos A ascensão e queda / B como o dinheiro funciona, alternados; foto de perfil e banner em canais/empire/marca/).
 - Sylence FC: PLAYBOOK.md (raiz deste branch).
 - The Unseen Story: canais/unseen/MANUAL.md — referências: unseen/TheUnseenStory_Yamaguchi.mp4 (longo 16:9, ~8 min, cartelas cinematográficas pretas, título branco condensado + subtítulo vermelho espaçado) e unseen/v_y_short*.mp4 (shorts 9:16, ~37 s). Já publicados: D.B. Cooper e Tsutomu Yamaguchi (não repetir).
 - Contos Sombrosos: canais/contos/MANUAL.md — referências no branch `contos-sombrosos`, pasta cs/: séries O Gato Preto, Me Dá a Minha Perna, A Pata do Macaco, Loira do Banheiro, Pisadeira, Matinta Perera (não repetir), O Chamado/"O Áudio das 3:17" (não repetir). **Padrão novo desde 03/12 (pedido do usuário): lenda ligada a algo real do dia a dia (celular, golpe, app…), interface de celular na tela, vozes de personagens, ilustrações FLUX — detalhes no manual.** Estilo: ilustração 2D chapada escura, título em 2 linhas (branco + faixa vermelha), legenda vermelha, aviso "história fictícia baseada no folclore · narração IA"; capítulos 9:16 de ~110 s e LONGO 16:9 de ~8 min com thumb.
