@@ -1,0 +1,188 @@
+{
+ "face": {
+  "file": "Shroud_of_Turin_001.jpg",
+  "license": "Public domain",
+  "author": "Unknown",
+  "credit": "Public domain / Wikimedia Commons"
+ },
+ "facepn": {
+  "file": "Turin_shroud_positive_and_negative_displaying_original_color_information_708_x_465_pixels_94_KB.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Dianelos Georgoudis",
+  "credit": "Dianelos Georgoudis / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "full": {
+  "file": "Shroudofturin.jpg",
+  "license": "Public domain",
+  "author": "Giuseppe Enrie, 1931",
+  "credit": "Giuseppe Enrie, 1931 / Wikimedia Commons, Public domain"
+ },
+ "fullneg": {
+  "file": "Full_length_negatives_of_the_shroud_of_Turin.jpg",
+  "license": "Public domain",
+  "author": "Unknown",
+  "credit": "Public domain / Wikimedia Commons"
+ },
+ "pia1898": {
+  "file": "Secundo_Pia_Turinske_platno_1898.jpg",
+  "license": "Public domain",
+  "author": "Secondo Pia, 1898",
+  "credit": "Secondo Pia, 1898 / Wikimedia Commons, Public domain"
+ },
+ "pia": {
+  "file": "Secondo-Pia.jpg",
+  "license": "Public domain",
+  "author": "Unknown",
+  "credit": "Public domain / Wikimedia Commons"
+ },
+ "poster": {
+  "file": "Shroud_of_Turin_1898_poster.jpg",
+  "license": "Public domain",
+  "author": "Catholic Church",
+  "credit": "Catholic Church / Wikimedia Commons, Public domain"
+ },
+ "badge": {
+  "file": "Shroud_of_Lirey_Pilgrim_Badge.jpg",
+  "license": "Public domain",
+  "author": "Arthur Forgeais (1822-1878)",
+  "credit": "Arthur Forgeais (1822-1878) / Wikimedia Commons, Public domain"
+ },
+ "badge2": {
+  "file": "Shroud_Pilgim_Badge_discovered_19th_Century_.png",
+  "license": "CC BY-SA 4.0",
+  "author": "MLK Halifax",
+  "credit": "MLK Halifax / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "clement": {
+  "file": "GiacMaster_Clement_VII.jpg",
+  "license": "Public domain",
+  "author": "Giac Master",
+  "credit": "Giac Master / Wikimedia Commons, Public domain"
+ },
+ "chambery": {
+  "file": "Château_de_Chambéry_(2014).JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Florian Pépellin",
+  "credit": "Florian Pépellin / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "cupola": {
+  "file": "Chapel_of_Holy_Shroud_Cupola.jpg",
+  "license": "GFDL",
+  "author": "Trappy",
+  "credit": "Trappy / Wikimedia Commons, GFDL"
+ },
+ "cappella": {
+  "file": "Cappella_della_Sindone_(dicembre_2018).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Pequod76",
+  "credit": "Pequod76 / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "duomo": {
+  "file": "DuomoTorino.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Eccekevin",
+  "credit": "Eccekevin / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "duomo2": {
+  "file": "Duomo_di_Torino_2.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Livioandronico2013",
+  "credit": "Livioandronico2013 / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "plasch": {
+  "file": "Turin_plasch.jpg",
+  "license": "Public domain",
+  "author": "Unknown",
+  "credit": "Public domain / Wikimedia Commons"
+ },
+ "chretien": {
+  "file": "Un_chrétien_devant_le_saint_suaire.jpg",
+  "license": "GFDL",
+  "author": "Paul Munhoven",
+  "credit": "Paul Munhoven / Wikimedia Commons, GFDL"
+ },
+ "ams": {
+  "file": "1_MV_accelerator_mass_spectrometer.jpg",
+  "license": "Public domain",
+  "author": "Unknown",
+  "credit": "Public domain / Wikimedia Commons"
+ },
+ "seq": {
+  "file": "Illumina_HiSeq_2500.jpg",
+  "license": "CC0",
+  "author": "Konrad Förstner",
+  "credit": "Konrad Förstner / Wikimedia Commons, CC0"
+ },
+ "flow": {
+  "file": "Illumina_NovaSeq_6000_flow_cell.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Cirosantilli2",
+  "credit": "Cirosantilli2 / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "columbus": {
+  "file": "Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg",
+  "license": "Public domain",
+  "author": "Sebastiano del Piombo",
+  "credit": "Sebastiano del Piombo / Wikimedia Commons, Public domain"
+ },
+ "coral": {
+  "file": "Corallium_rubrum_(Linnaeus,_1758)_11.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Géry PARENT",
+  "credit": "Géry PARENT / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "coral2": {
+  "file": "Red_coral_gemstone.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "rasmita nayak",
+  "credit": "rasmita nayak / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "peanut": {
+  "file": "Peanuts_(Arachis_hypogaea)_-_in_shell,_shell_cracked_open,_shelled,_peeled.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Ivar Leidus",
+  "credit": "Ivar Leidus / Wikimedia Commons, CC BY-SA 4.0"
+ },
+ "maize": {
+  "file": "GreenCorn.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Jonathunder",
+  "credit": "Jonathunder / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "carrot": {
+  "file": "Vegetable-Carrot-Bundle-wStalks.jpg",
+  "license": "Public domain",
+  "author": "Evan-Amos",
+  "credit": "Evan-Amos / Wikimedia Commons, Public domain"
+ },
+ "potato": {
+  "file": "Patates.jpg",
+  "license": "Public domain",
+  "author": "Scott Bauer, USDA ARS",
+  "credit": "Scott Bauer, USDA ARS / Wikimedia Commons, Public domain"
+ },
+ "tomato": {
+  "file": "Tomato_je.jpg",
+  "license": "GFDL",
+  "author": "Softeis",
+  "credit": "Softeis / Wikimedia Commons, GFDL"
+ },
+ "cat": {
+  "file": "Cat_August_2010-4.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Alvesgaspar",
+  "credit": "Alvesgaspar / Wikimedia Commons, CC BY-SA 3.0"
+ },
+ "mtdna": {
+  "file": "Mitochondrial_DNA_lg.jpg",
+  "license": "Public domain",
+  "author": "National Human Genome Research Institute",
+  "credit": "National Human Genome Research Institute / Wikimedia Commons, Public domain"
+ },
+ "linen": {
+  "file": "Linen_cloth.jpg",
+  "license": "Public domain",
+  "author": "Unknown",
+  "credit": "Public domain / Wikimedia Commons"
+ }
+}
