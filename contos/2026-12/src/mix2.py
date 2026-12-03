@@ -30,6 +30,10 @@ def crickets(n):
     return M1.lp(out, 7000)
 
 
+def ma(x, k):
+    k = max(1, int(k)); c = np.cumsum(np.r_[np.zeros(k // 2 + 1), x, np.zeros(k)]); return ((c[k:k + len(x)] - c[:len(x)]) / k).astype(np.float32)
+
+
 def loop(x, n):
     if x is None: return np.zeros(n, np.float32)
     r = np.tile(x, n // len(x) + 2)[:n]; return r
@@ -39,8 +43,7 @@ def env_from(spans, n, fade=1.8):
     e = np.zeros(n, np.float32)
     for a, b in spans:
         i, j = int(a * SR), min(n, int(b * SR)); e[i:j] = 1
-    k = int(fade * SR); w = np.ones(k) / k
-    return np.clip(np.convolve(e, w, "same"), 0, 1)
+    return np.clip(ma(e, fade * SR), 0, 1)
 
 
 def main(tlp, out, long=False):
@@ -81,8 +84,8 @@ def main(tlp, out, long=False):
         seg = m[int(20 * SR): int(20 * SR) + int((b - a + 1) * SR)]
         f = int(1.0 * SR); seg[:f] *= np.linspace(0, 1, f); seg[-f:] *= np.linspace(1, 0, f)
         i = int(a * SR); j = min(n, i + len(seg)); mus[i:j] += seg[:j - i]
-    ve = np.convolve(vz, np.ones(int(0.2 * SR)) / int(0.2 * SR), "same")
-    duck = np.convolve(np.where(ve > 0.01, 0.55, 1.0), np.ones(int(0.25 * SR)) / int(0.25 * SR), "same")
+    ve = ma(vz, 0.2 * SR)
+    duck = ma(np.where(ve > 0.01, 0.55, 1.0), 0.25 * SR)
     mus = mus * menv * duck * 0.30
     L += mus; R += mus
     # ambiente de noite (quase sempre)
@@ -92,7 +95,7 @@ def main(tlp, out, long=False):
     for s in segs:  # amanhecer/cidade: tira grilos
         if s["kind"] == "beat" and s["img"] in ("amanhecer", "pegadas", "janela_vidro", "cidade"):
             day[int(s["start"] * SR): int((s["start"] + s["dur"]) * SR)] = 0.3
-    day = np.convolve(day, np.ones(SR) / SR, "same")
+    day = ma(day, SR)
     amb *= day * (1 - 0.6 * menv)
     L += amb; R += np.roll(amb, 300)
     # efeitos
