@@ -11,4 +11,9 @@ Regra (decisão do usuário em 03/12/2026): o usuário decide os vídeos no chat
 Formato: `- [PENDENTE] <canal> · <data hora> · <tipo> — <o que foi decidido>`
 
 ## Itens
-(nenhum ainda)
+- [PENDENTE] Sylence FC · dom 06/12/2026 12:00 · LONGO (YouTube) — "Como foi o Brasileirão 2026", pedido do usuário em 03/12:
+  - Fio condutor = a TABELA ANIMADA passando rodada a rodada (1ª → 38ª): posições subindo/descendo com escudos reais, contador "RODADA X/38" e data, zona do G-4/G-7, Z-4 em vermelho; pausar a tabela nos momentos que mudaram o campeonato.
+  - Contar a temporada inteira bem detalhada: a corrida do título (Flamengo campeão antecipado), o Palmeiras (que priorizou a Libertadores e foi tetra), e principalmente a TRAJETÓRIA DOS REBAIXADOS: Botafogo (campeão da América 2024, caiu na última rodada com 4x0 do Santos, 4ª queda), Internacional (caiu com gol do Cruzeiro aos 47 do 2º tempo, 3x2, 2ª queda, 10 anos depois de 2016), Remo e Chapecoense (já rebaixados antes da última rodada); e quem escapou no fim (Grêmio 1x0 Mirassol, Corinthians com 9 vitórias seguidas, Mirassol).
+  - MUITAS curiosidades com número (artilheiro, maior goleada, sequências, viradas, recordes, quem liderou mais rodadas, a rodada mais louca), cada uma ligada a um momento da tabela.
+  - Retenção: cold open com o momento mais dramático (o gol aos 47 que derrubou o Inter / o Botafogo caindo) e a promessa "como um campeão da América caiu"; capítulos por fase do campeonato (1º turno, meio, reta final, última rodada), cada um terminando num re-gancho; visual mudando a cada 3–5 s com a tabela sempre voltando como âncora.
+  - Dados: reconstruir a tabela rodada a rodada pelos resultados reais (toolkit/common/futdata.py com FOOTBALL_KEY, competição BSA, temporada 2026; conferir com valorfinal.com.br / CBF), nada inventado; todo número conferido em 2 fontes.
