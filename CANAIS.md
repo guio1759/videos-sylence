@@ -31,9 +31,8 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 | Unseen Story longos | seg e qui 01:13 | longo de ter / sex + shorts cortados |
 | Contos Sombrosos longos | dom e qua 22:07 | longo de seg / qui + shorts (capítulos) |
 | Rankeado longos | qui e sex 23:29 | longo de sáb / dom |
-| Rankeado BR: aviso de dia sem vídeo | DESLIGADA em 03/12 (a Central cobre) | — |
 | Central dos canais | todo dia 15:37 | confere a agenda dos 4 canais, rascunhos esperando aprovação e tarefas que falharam; só notifica se precisar do usuário |
-| Relatório semanal de desempenho | seg 10:17 | números do Sylence |
+| Relatório semanal dos 4 canais | seg 08:47 | números da semana de cada canal; grava o que funciona em cada manual |
 
 ## MANUAIS POR CANAL
 - Sylence FC: PLAYBOOK.md (raiz deste branch).
