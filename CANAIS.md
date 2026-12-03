@@ -2,6 +2,7 @@
 
 Decisão do usuário (03/12/2026): organizar tudo num chat central, onde ele fala de todos os canais e decide tudo.
 - **Chat central**: https://claude.ai/code/session_016hpmpa3go4C3BTUMYT9EH2 — é lá que o usuário aprova rascunhos ("aprovado") e muda regras.
+- **PAUTA (03/12/2026)**: antes de escolher qualquer tema, leia PAUTA.md. Item pendente para o canal/data = siga; sem item = escolha sozinho. Depois marque FEITO.
 - **Regra de ouro**: toda decisão nova do usuário vai para ESTE arquivo (grade/regras gerais) ou para o manual do canal (canais/<canal>/MANUAL.md). As tarefas automáticas leem os dois antes de produzir.
 - **Aprovação**: toda tarefa cria os posts no Metricool como RASCUNHO (`"draft": true`). Só publica depois do "aprovado" do usuário (no chat central ou na própria sessão da tarefa) com `updateScheduledPost` `"draft": false`, mantendo o resto.
 - **Nunca**: vidIQ para nada; Facebook; crédito de música na legenda; auto top-up do Speko; chaves secretas no repo (o repo é PÚBLICO).

@@ -3,6 +3,8 @@
 Tudo o que uma sessão nova precisa para criar, renderizar e agendar vídeos sem perguntar nada ao usuário.
 O usuário (pt-BR, palmeirense) quer: vídeos que gerem views e comentários, 3 por dia, sem ele salvar ou subir nada.
 
+**PAUTA (03/12/2026): antes de escolher o tema de QUALQUER vídeo, leia PAUTA.md (raiz do repo). Item PENDENTE para o Sylence nessa data/horário = siga; sem item = escolha sozinho como sempre. Depois marque FEITO.**
+
 ## 0. Preparar o ambiente
 ```
 cd /home/claude && git clone -b videos https://github.com/guio1759/videos-sylence.git || (cd videos-sylence && git pull)
