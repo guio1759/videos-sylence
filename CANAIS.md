@@ -35,6 +35,7 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 | Rankeado longos | qui e sex 23:29 | longo de sáb / dom |
 | Empire Math longos | ter e qui 19:13 | longo de qua / sáb + shorts do YouTube cortados dele |
 | Comentários dos canais | todo dia 20:47 | lê comentários do YouTube dos 5 canais sem resposta (API própria, toolkit/common/yt_comments.py; credenciais só no prompt da tarefa), sugere respostas e publica após o "aprovado". TikTok/Instagram: manual pela Caixa de entrada do Metricool. vidIQ não é mais usado. |
+| Rankeado shorts | todo dia 21:53 | short do Rankeado de amanhã 18:00 (antes era feito à mão em lote; automatizado em 03/12) |
 | Central dos canais | todo dia 15:37 | confere a agenda dos 4 canais, rascunhos esperando aprovação e tarefas que falharam; só notifica se precisar do usuário |
 | Relatório semanal dos 4 canais | seg 08:47 | números da semana de cada canal; grava o que funciona em cada manual |
 
