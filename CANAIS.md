@@ -1,0 +1,46 @@
+# CENTRAL DOS CANAIS — leia isto antes de produzir para QUALQUER canal
+
+Decisão do usuário (03/12/2026): organizar tudo num chat central, onde ele fala de todos os canais e decide tudo.
+- **Chat central**: https://claude.ai/code/session_016hpmpa3go4C3BTUMYT9EH2 — é lá que o usuário aprova rascunhos ("aprovado") e muda regras.
+- **Regra de ouro**: toda decisão nova do usuário vai para ESTE arquivo (grade/regras gerais) ou para o manual do canal (canais/<canal>/MANUAL.md). As tarefas automáticas leem os dois antes de produzir.
+- **Aprovação**: toda tarefa cria os posts no Metricool como RASCUNHO (`"draft": true`). Só publica depois do "aprovado" do usuário (no chat central ou na própria sessão da tarefa) com `updateScheduledPost` `"draft": false`, mantendo o resto.
+- **Nunca**: vidIQ para nada; Facebook; crédito de música na legenda; auto top-up do Speko; chaves secretas no repo (o repo é PÚBLICO).
+- **Voz padrão**: Google Chirp 3 HD (grátis). Speko/ElevenLabs só onde o manual do canal mandar (Sylence: sábado e Modo Carreira).
+
+## GRADE SEMANAL (America/Sao_Paulo) — decidida em 03/12/2026
+
+| Canal | Marca Metricool | Shorts | Longos (só YouTube) |
+|---|---|---|---|
+| Sylence FC (futebol pt-BR) | 8387173 | 2/dia 12:30 e 19:30, **independentes dos longos** (quadros da seção 0.3 do PLAYBOOK) | qua 19:00 e dom 12:00 |
+| The Unseen Story (histórias reais, INGLÊS) | 8152680 | 2/dia 13:00 e 21:00, **cortados do longo** | ter 20:00 e sex 20:00 |
+| Contos Sombrosos (terror/folclore pt-BR) | 8387429 | 2/dia 12:00 e 19:00, **cortados do longo** | seg 21:00 e qui 21:00 |
+| Rankeado BR (rankings pt-BR) | 8387550 (+ Buffer) | 1/dia 18:00, do jeito que está | sáb 15:00 e dom 18:00 |
+
+Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:30 em dias alternados (o usuário posta pelo app).
+
+**Shorts cortados do longo (Unseen e Contos)**: cada longo rende os shorts dos slots seguintes até o próximo longo.
+- Unseen: longo de ter → 6 shorts (ter 21:00, qua 13:00/21:00, qui 13:00/21:00, sex 13:00); longo de sex → 8 shorts (sex 21:00 … ter 13:00).
+- Contos: longo de seg → 6 shorts (ter 12:00 … qui 19:00); longo de qui → 8 shorts (sex 12:00 … seg 19:00). Shorts do Contos = capítulos da história (Parte 1, 2, 3…), como já era feito.
+- Short cortado NÃO é recorte bruto do 16:9: é refeito em 9:16 nativo, com gancho próprio no 1º segundo e CTA "história completa no canal".
+
+## TAREFAS AUTOMÁTICAS (nomes no app)
+| Tarefa | Quando roda | O que faz |
+|---|---|---|
+| Sylence FC | todo dia 06:43 | 2 shorts de amanhã (+ hoje se faltar) |
+| Sylence longos | seg e sex 10:23 | longo de qua / dom |
+| Unseen Story longos | seg e qui 01:13 | longo de ter / sex + shorts cortados |
+| Contos Sombrosos longos | dom e qua 22:07 | longo de seg / qui + shorts (capítulos) |
+| Rankeado longos | qui e sex 23:29 | longo de sáb / dom |
+| Rankeado BR: aviso de dia sem vídeo | 10:41 e 15:41 | avisa se falta o short das 18:00 (produção no chat do Rankeado) |
+| Central dos canais | todo dia 15:37 | confere a agenda dos 4 canais, rascunhos esperando aprovação e tarefas que falharam; só notifica se precisar do usuário |
+| Relatório semanal de desempenho | seg 10:17 | números do Sylence |
+
+## MANUAIS POR CANAL
+- Sylence FC: PLAYBOOK.md (raiz deste branch).
+- The Unseen Story: canais/unseen/MANUAL.md — referências: unseen/TheUnseenStory_Yamaguchi.mp4 (longo 16:9, ~8 min, cartelas cinematográficas pretas, título branco condensado + subtítulo vermelho espaçado) e unseen/v_y_short*.mp4 (shorts 9:16, ~37 s). Já publicados: D.B. Cooper e Tsutomu Yamaguchi (não repetir).
+- Contos Sombrosos: canais/contos/MANUAL.md — referências no branch `contos-sombrosos`, pasta cs/: séries O Gato Preto, Me Dá a Minha Perna, A Pata do Macaco, Loira do Banheiro, Pisadeira, Matinta Perera (não repetir). Estilo: ilustração 2D chapada escura, título em 2 linhas (branco + faixa vermelha), legenda vermelha, aviso "história fictícia baseada no folclore · narração IA"; capítulos 9:16 de ~110 s e LONGO 16:9 de ~8 min com thumb.
+- Rankeado BR: canais/rankeado/MANUAL.md — código em rankeado/toolkit (render_leilao.py, render_velocimetro.py, render_passaporte.py…), vídeos em rankeado/videos. Padrão aprovado: fotos reais dos itens, legenda palavra por palavra, som de passagem entre itens, estilo diferente por tema (o de carros em formato de leilão foi o favorito). Calendário: planilha "Calendário Rankeado BR" (https://claude.ai/artifact/2nuZxnXTinTYFqUxPs5N9x).
+- Se o MANUAL.md do canal não existir, a tarefa cria na 1ª execução a partir das referências acima e anota ali tudo o que decidir (voz, trilha, fontes, o que funcionou).
+
+## LIMITE DE USO
+Em 30/11–02/12 quatro execuções falharam por limite de uso da conta. Por isso as tarefas pesadas ficam espalhadas pelo dia e pela madrugada. Se uma tarefa falhar, a "Central dos canais" avisa e o vídeo pode ser feito no chat central.
