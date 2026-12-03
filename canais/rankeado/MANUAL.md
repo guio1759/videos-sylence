@@ -19,3 +19,13 @@ prédios, animais, carros, países, coisas mais rápidas, estádios, comidas mai
 
 ## O que funciona
 (o relatório semanal preenche)
+
+
+## LONGOS (decisão do usuário 03/12/2026): dois formatos diferentes por semana
+### SÁBADO 15:00 = QUIZ "jogue com um amigo" (~8 min)
+- Abertura: "Chama um amigo, cada um anota a resposta, quem acertar mais ganha." Placar JOGADOR 1 × JOGADOR 2 na tela.
+- Cada pergunta: 3–4 alternativas com FOTO real, timer de 5 s com tique, revelação com ding + 1 curiosidade curta.
+- 3 fases de dificuldade crescente (Fácil / Médio / "Só gênio acerta"), ~10 perguntas cada (~30 no total) + RODADA BÔNUS valendo dobro no fim.
+- CTA final: "Quantas você acertou? Comenta seu placar."
+- Banco de temas (um por semana, nesta ordem, marcar quando usar): 1) Qual é o MAIOR? (rio, país, animal, prédio, estádio…) 2) Adivinhe o PAÍS em 3 dicas (bandeira, comida, monumento; pontos caem a cada dica) 3) Mais caro ou mais barato? 4) Verdade ou mentira: recordes do mundo 5) Qual veio PRIMEIRO? 6) Adivinhe o LOGO cortado 7) Quiz do BRASIL (estado pelo formato, capital, prato, cidade pela foto).
+### DOMINGO 18:00 = formato grande "que prende" (definido no chat central; ver PAUTA.md). O usuário NÃO quer top 10 esticado.
