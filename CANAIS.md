@@ -5,7 +5,7 @@ Decisão do usuário (03/12/2026): organizar tudo num chat central, onde ele fal
 - **Regra de ouro**: toda decisão nova do usuário vai para ESTE arquivo (grade/regras gerais) ou para o manual do canal (canais/<canal>/MANUAL.md). As tarefas automáticas leem os dois antes de produzir.
 - **Aprovação**: toda tarefa cria os posts no Metricool como RASCUNHO (`"draft": true`). Só publica depois do "aprovado" do usuário (no chat central ou na própria sessão da tarefa) com `updateScheduledPost` `"draft": false`, mantendo o resto.
 - **Nunca**: vidIQ para nada; Facebook; crédito de música na legenda; auto top-up do Speko; chaves secretas no repo (o repo é PÚBLICO).
-- **Voz padrão**: Google Chirp 3 HD (grátis). Speko/ElevenLabs só onde o manual do canal mandar (Sylence: sábado e Modo Carreira).
+- **Voz padrão**: Google Chirp 3 HD (grátis). Speko/ElevenLabs só onde o manual do canal mandar (Sylence: sábado e Modo Carreira; **Contos Sombrosos: SEMPRE ElevenLabs v3 com emoção desde 03/12** — o usuário odiou o Google lá).
 
 ## GRADE SEMANAL (America/Sao_Paulo) — decidida em 03/12/2026
 

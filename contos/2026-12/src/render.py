@@ -6,7 +6,8 @@ import sys, os, re, math, json, subprocess, functools, random
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.io import wavfile
-sys.path.insert(0, "/home/claude/cs"); import story
+sys.path.insert(0, "/home/claude/cs"); import story, tags
+CLEAN = lambda t: re.sub(r"\s+", " ", re.sub(r"\[[^\]]*\]", " ", t)).strip()
 
 FPS = 30; SR = 44100
 FD = "/home/claude/videos-sylence-v/assets/fonts/"
@@ -63,19 +64,25 @@ def build(caps, mode):
             if sp == "TXT":
                 d = float(txt); v = None
             else:
-                v = f"/home/claude/cs/vox/c{ci}_{bi}.wav"; d = dur(v)
-            gap = 0.32
-            if sp != "N" or ui.get("susto"): gap = 0.55
-            if bi + 1 < len(beats) and beats[bi + 1][1] != "N": gap = 0.45
+                v = f"/home/claude/cs/vox2/c{ci}_{bi}.wav"; d = dur(v)
+            gap = 0.12
+            if sp != "N": gap = 0.25
+            if ui.get("susto") or ui.get("knock"): gap = 0.6
+            if bi + 1 < len(beats) and beats[bi + 1][1] != "N": gap = 0.22
             lead = 0.0
             if ui.get("knock"): pass
-            segs.append(dict(kind="beat", start=t, dur=d + gap, img=img, sp=sp, text=txt if sp != "TXT" else "", ui=ui, voice=v, vdur=d, ci=ci, bi=bi))
+            segs.append(dict(kind="beat", start=t, dur=d + gap, img=img, sp=sp, text=CLEAN(tags.T[(ci, bi)]) if sp != "TXT" else "", ui=ui, voice=v, vdur=d, ci=ci, bi=bi))
             t += d + gap
         if mode == "short":
             segs.append(dict(kind="end", start=t, dur=3.2, ci=ci, img=beats[-1][0])); t += 3.2
     if mode == "long":
         segs.append(dict(kind="final", start=t, dur=8.0, img="notif", ci=caps[-1])); t += 8.0
     return segs, t
+
+
+@functools.lru_cache(None)
+def WT(voice):
+    return [tuple(x) for x in json.load(open(voice.replace(".wav", ".json")))]
 
 
 # ---------------- imagens ----------------
@@ -467,7 +474,7 @@ def draw_beat(fr, s, lt, t, W, H, mode):
         paste(fr, g2, 0, H * 0.33 if not big else H * 0.3)
     # legenda
     if s["text"]:
-        wt = words_timing(s["text"], s["vdur"]); ch = chunks(wt, 3 if not big else 5)
+        wt = WT(s["voice"]); ch = chunks(wt, 3 if not big else 5)
         cur = None
         for c in ch:
             if lt >= c[0][1] - 0.02: cur = c

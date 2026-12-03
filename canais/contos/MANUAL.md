@@ -46,19 +46,34 @@ Regra que sai disso, para TODA história nova:
 - Capítulos 9:16 de 55–75 s (antes ~110 s; com 8 shorts por longo ficou mais curto e com mais gancho).
 - Longo 16:9 de ~8–9 min.
 
-## Voz (Google Chirp 3 HD, grátis — toolkit/common/gvoz.py)
-- Narrador: **pt-BR-Chirp3-HD-Algenib**, velocidade 0.97 (foi a voz mais parecida com a das séries antigas numa comparação espectral).
-- Personagens (O Áudio das 3:17): avó = Gacrux 0.88–0.92; moça jovem = Leda 1.0; mãe = Aoede 0.95. Áudio de celular =
-  highpass 320 / lowpass 3300 + compressor; ligação = 400–3000; "a coisa lá fora" = asetrate 0.93 + lowpass 1800 + aecho.
-- Uma chamada de API por fala (cs/voices.py) — assim o tempo de cada fala é exato e a legenda sincroniza por proporção de letras.
+## Voz — ElevenLabs v3 via Speko (decisão do usuário em 03/12/2026)
+O usuário ODIOU a voz do Google Chirp ("lerda, sem emoção, horrível"). Desde 03/12 a narração é **ElevenLabs eleven_v3 pelo Speko**
+(`mcp__Speko__audio_synthesize`, constraints.allowedProviders.tts = ["elevenlabs:eleven_v3"], intent pt-BR accuracy). Custo ≈ US$0,04 por 1.000
+caracteres (história inteira ≈ US$0,40). NUNCA ativar auto top-up. Se o saldo acabar, avisar o usuário antes de cair para o Google.
+- Narrador: **Brian** `V4EwucLeOdud0GK978gm` (pt-BR, expressivo, do sussurro ao grito).
+- Avó/velha: **Buzunga** `jZ1uFUCh5oVe0vvJzEif`. Moça jovem: **Aline** `gPDzY9mO7rESvQGDzE5Y`. Mãe/adulta: **Karine** `JGtej6zmb7gr7TwbIdRU`.
+- Escrever com tags de emoção em TODA frase: [whispers] [scared] [terrified whisper] [tense] [nervous, fast] [crying] [slowly] [pause]…
+  Texto falado coloquial ("tava", "pra"), frases curtas. Alvo ~185 palavras/min.
+- Uma chamada por capítulo para o narrador e uma por personagem (falas separadas por "[long pause]"); cortar por fala com faster-whisper
+  (`pip install faster-whisper`, modelo small, passar numpy em vez de arquivo) — contos/2026-12/src/align.py. Conferir falas com poucas
+  palavras alinhadas: o v3 às vezes engole o começo (aconteceu com a primeira fala da avó; refazer só ela).
+- Depois: corta silêncio > 0,38 s, narrador atempo 1.07; áudio de celular = bandpass 300–3400 + compressor; "voz de fora" = pitch -6%,
+  lowpass 2600, eco curto e **panorâmica pra um lado** (efeito fone).
 
-## Trilha e som
-- Kevin MacLeod (incompetech.com, baixa direto), uma faixa por capítulo, -10 dB com ducking sob a voz + drone grave sintetizado.
-  Crédito SÓ na tela final, nunca no texto do post.
-- Faixas usadas em O Áudio das 3:17: Ossuary 6 - Air, Unseen Horrors, Lightless Dawn, Oppressive Gloom, Dark Fog,
-  Gathering Darkness, Penumbra, Anguish. Outras baixadas e livres: Static Motion, Spider Eyes, Ghost Story, Long Note Four.
-- Efeitos: whoosh em todo corte (assets/sfx), whoosh_boom + tambor + glitch nos sustos, batida de porta / vibração de celular /
-  queda de energia / coração sintetizados em numpy (cs/mix.py). Loudness -14 LUFS. Conferir com toolkit/common/sfx_ouvido.py.
+## Trilha e som (v2, 03/12 — "música tensa só quando necessário, nada de música ruim/genérica")
+- Base quase o tempo todo SEM música: grilos reais, vento, drone grave baixo (some no amanhecer/cidade).
+- Música Kevin MacLeod (compositor real, não IA) só nas janelas de tensão: 2,5 s antes de susto/batida/voz do Chamado/apagão até 1 s
+  depois, e no fim de cada capítulo; fade de ~2 s e ducking sob a voz. Crédito só na tela final.
+- Efeitos reais CC0 (Openverse, contos/2026-12/sfx + CREDITOS.md): vibração de celular, batidas na porta, rangido, passos, respiração,
+  coração, sussurro, galo, cachorros, relógio. Whoosh em todo corte, boom+tambor+glitch nos sustos, riser antes do "continua".
+  O Openverse dá erro 429: baixar devagar (70 s entre buscas). Mix em contos/2026-12/src/mix2.py.
+
+## Animação — PRÓXIMOS vídeos (pedido do usuário em 03/12)
+"Nos próximos faça uma animação mais interessante e foda." O Áudio das 3:17 ficou com Ken Burns em ilustração parada; da próxima
+história em diante, subir o nível: personagens/objetos em camadas com parallax (recortar o fundo das imagens FLUX e animar em 2,5D),
+mais cortes por cena (2–3 imagens por fala longa), close-ups e zoom rápido nos sustos, partículas (poeira, chuva, névoa), luz piscando
+de verdade (lamparina, tela do celular), tremor de câmera de mão, transições criativas (glitch, apagão, tela de celular virando a cena).
+Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 
 ## Lendas já usadas (NÃO repetir)
 - O Gato Preto · Me Dá a Minha Perna · A Pata do Macaco · Loira do Banheiro · Pisadeira · Matinta Perera
