@@ -34,5 +34,8 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 - Só Wikimedia Commons (domínio público, CC0, CC BY, CC BY-SA), crédito pequeno na tela (img/creditos.json). Evitar GFDL-only.
 - A API do Commons/Openverse dá 429 no proxy: baixar direto de upload.wikimedia.org pelo caminho md5 (cget.py) e pegar autor/licença na página en.wikipedia.org/wiki/File:… (dl.py). Lista de arquivos: ler os links /wiki/File: dos artigos da Wikipédia em inglês.
 
+## STATUS
+- 03/12/2026: usuário APROVOU o longo do Sudário (sex 04/12 20:00) e os 3 shorts. Decisão dele: "vamos ver se esse vídeo vai dar bom; se flopar de novo, vamos buscar novas ideias" → antes do próximo longo, olhar views/retenção do Sudário (Metricool/Windsor) e, se flopou, propor formatos/temas novos ao usuário em vez de repetir o estilo.
+
 ## O QUE FICOU DE FORA / A MELHORAR
 - Ver métricas do Sudário (retenção do cold open, CTR da thumb "DNA TEST") antes do próximo longo.
