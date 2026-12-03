@@ -42,9 +42,12 @@ Regra que sai disso, para TODA história nova:
 - Thumb 1280x720: rosto assustador gerado (FLUX, mais realista) à direita, texto gigante à esquerda (branco + vermelho), elemento do
   cotidiano (notificação) embaixo.
 
-## Duração
-- Capítulos 9:16 de 55–75 s (antes ~110 s; com 8 shorts por longo ficou mais curto e com mais gancho).
-- Longo 16:9 de ~8–9 min.
+## Duração (regra do usuário em 03/12/2026)
+- **LONGO: NO MÍNIMO 8:00** (alvo 8:00–9:00). O Áudio das 3:17 saiu com 7:34 depois da voz mais rápida e o usuário pediu 8 min nos
+  próximos. Como a voz ElevenLabs fala ~185 palavras/min, escrever ~1.500–1.650 palavras de fala no total (somando todos os
+  capítulos) e conferir a duração com `render.build(...)` ANTES de renderizar; se faltar, acrescentar cena/capítulo (não esticar
+  pausas nem desacelerar a voz).
+- Capítulos 9:16 de 55–75 s (8 capítulos ≈ 8 shorts). Cada capítulo ~190–210 palavras.
 
 ## Voz — ElevenLabs v3 via Speko (decisão do usuário em 03/12/2026)
 O usuário ODIOU a voz do Google Chirp ("lerda, sem emoção, horrível"). Desde 03/12 a narração é **ElevenLabs eleven_v3 pelo Speko**
@@ -78,7 +81,7 @@ Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 ## Lendas já usadas (NÃO repetir)
 - O Gato Preto · Me Dá a Minha Perna · A Pata do Macaco · Loira do Banheiro · Pisadeira · Matinta Perera
 - **O Chamado** ("não responda quem te chama pelo nome de madrugada") + golpe da voz clonada por IA — série "O ÁUDIO DAS 3:17",
-  8 capítulos, longo de qui 03/12/2026 21:00, capítulos sex 04/12 12:00 → seg 07/12 19:00. Arquivos em contos/2026-12/.
+  8 capítulos, longo de qui 03/12/2026 21:00 (7:34), capítulos sex 04/12 12:00 → seg 07/12 19:00. APROVADO e agendado em 03/12 (versão v2, voz ElevenLabs). Arquivos em contos/2026-12/.
   Personagens: Júlia (19) e Vó Cida, sítio no interior de Minas; palavra-código "jabuticaba".
 
 ## Ideias na fila (mesmo padrão "lenda + cotidiano")
