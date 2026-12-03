@@ -15,7 +15,7 @@ Decisão do usuário (03/12/2026): organizar tudo num chat central, onde ele fal
 | The Unseen Story (histórias reais, INGLÊS) | 8152680 | 2/dia 13:00 e 21:00, **cortados do longo** | ter 20:00 e sex 20:00 |
 | Contos Sombrosos (terror/folclore pt-BR) | 8387429 | 2/dia 12:00 e 19:00, **cortados do longo** | seg 21:00 e qui 21:00 |
 | Rankeado BR (rankings pt-BR) | 8387550 (+ Buffer) | 1/dia 18:00, do jeito que está | sáb 15:00 e dom 18:00 |
-| Empire Math (negócios + economia, INGLÊS; canal criado em 03/12) | ainda não conectado (marca "Empire Math") | 2/dia 14:00 e 22:00, cortados do longo (qua → 6, sáb → 8) | qua e sáb 21:00 |
+| Empire Math (negócios + economia, INGLÊS; canal criado em 03/12) | 8551352 (SÓ YouTube) | 2/dia 14:00 e 22:00 no YouTube, cortados do longo (qua → 6, sáb → 8) | qua e sáb 21:00 |
 
 Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:30 em dias alternados (o usuário posta pelo app).
 

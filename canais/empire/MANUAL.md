@@ -33,7 +33,7 @@ Longos qua e sáb 21:00 (America/Sao_Paulo; 19:00 em Nova York). Shorts 14:00 e 
 9:16 nativo (nunca 16:9 com faixa), 30–50 s, o número mais chocante ou a virada do longo, gancho próprio no 1º segundo, CTA "full breakdown on the channel". Legendas em inglês.
 
 ## Publicação
-Metricool, marca "Empire Math" (achar o blogId com getBrandSettings). Rascunho ("draft": true) e só publica com o "aprovado" do usuário. Longo: só YouTube (type "video", public, EDUCATION, madeForKids false). Shorts: YouTube short + TikTok + Instagram Reel (se a marca tiver essas redes). Idioma do vídeo e áudio: inglês. Sem Facebook, sem crédito de música no texto.
+Metricool, marca "Empire Math" = blogId 8551352 (YouTube UCDooD1RO3JxW3mqsWwpQ4NA). SÓ YOUTUBE (decisão do usuário 03/12: nada de TikTok/Instagram neste canal). Rascunho ("draft": true) e só publica com o "aprovado" do usuário. Longo: só YouTube (type "video", public, EDUCATION, madeForKids false). Shorts: só YouTube (type "short"). Idioma do vídeo e áudio: inglês. Sem Facebook, sem crédito de música no texto.
 Canal do YouTube: o usuário reaproveitou um canal antigo dele (vídeos antigos devem ficar privados).
 
 ## Temas já usados
