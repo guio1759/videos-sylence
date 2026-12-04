@@ -23,6 +23,46 @@ Regra que sai disso, para TODA história nova:
    tem filtro abafado + eco + glitch, e legenda em ciano com etiqueta ("LÁ FORA", "VOZ DA JÚLIA?").
 5. Título/thumb em forma de ordem ou aviso: "NÃO RESPONDA ESSE ÁUDIO", com o elemento do cotidiano (a notificação) na thumb.
 
+
+## ⚠️ PADRÃO NOVO 04/12/2026 — "REGRAS DA MADRUGADA" (vale acima das seções de estilo/estrutura abaixo)
+O usuário achou O Áudio das 3:17 "ruim demais" e pediu pra copiar o que está dando certo. Pesquisa de 04/12 (busca do YouTube, últimos 30 dias, pt-BR):
+- O formato que está explodindo é **regra + impostor da família**: "Se a sua MÃE/VÓ/PAI fizer X às 3 da manhã… NÃO FAÇA Y".
+  Canais pequenos e novos com 100–480 mil views em dias: Regra Quebrada (5 mil inscritos; "Se Sua Mãe Disser SIM de Primeira… NÃO É ELA" 484 mil,
+  "Se a Sua VÓ Disser NÃO… NÃO É ELA" 226 mil em 2 dias — os vídeos "E se…" do MESMO canal fizeram 8–15 mil), As Regras da Vó (2,3 mil inscritos;
+  "NÃO LEVANTA se Sua Mãe Te Acordar às 3 da Manhã" 166 mil, "NÃO DIZ BOM DIA se o Galo da Vó Cantar às 3 da Manhã" 153 mil), Não Acenda a Luz
+  (15 mil; "Se o seu pai passar direto pela rua de casa… NÃO DIGA NADA" 334 mil), Souzeira ("Regras da Madrugada — Série Completa" 43 min, 218 mil),
+  Registro Noturno ("Minha vó tinha 4 regras no sítio, eu QUEBREI a primeira…" 199 mil), Madrugada Proibida ("O Bilhete da Vó Dizia: Nunca Responda
+  na Segunda Vez" 352 mil). Também fortes: "POV: São 3 da manhã no Interior Brasileiro" (RuanCast, 737 mil) e compilados "relatos do interior
+  pra dormir" 30–70 min (E Se For Real?, Jornal das 3:00: 25–146 mil).
+- O que o nosso tinha de errado comparado a eles: título sem pessoa da família; ilustração escura e "fofa" (rosto de desenho Disney, não dá medo
+  nem graça); tudo escuro e de baixo contraste; ritmo lento com Ken Burns; lenda explicada em vez de vivida; thumb escura.
+
+**Regras do formato (toda história nova):**
+1. **Título = regra + pessoa da família + horário + ordem em CAIXA ALTA**: "Se a Sua Vó Te Chamar Pra Rezar às 3 da Manhã… NÃO REZE JUNTO".
+   Sempre "você/sua" (2ª pessoa). Detalhe brasileiro bem concreto: galo da vó, caminhão do gás, panela de pressão, churrasco, chinelo, caramelo,
+   grupo da família, culto, novela, sítio.
+2. **A NOSSA DIFERENÇA = o impostor é uma criatura do folclore** (Corpo-seco, Bradador, Saci, Cuca, Pisadeira, Mula, Lobisomem, Boitatá…) revelada
+   no fim, com 1 fato real curto do folclore (não aula). Mantém a identidade "lendas do Brasil".
+3. **Estrutura de 8–11 min**: frio no 1º frame (o "familiar" fazendo a coisa errada) → a regra aparece escrita (bilhete da vó/caderno/mensagem)
+   → vida normal com HUMOR de família brasileira (mãe com chinelo, vó mandando comer) → 1ª quebra de padrão → regras 2, 3, 4 surgindo (cartela
+   "REGRA Nº 2" com som) a cada 60–90 s → teste "qual dos dois é a sua mãe?" → virada final (quem era o impostor / você quebrou a regra sem saber)
+   → última linha seca + pergunta nos comentários ("você abriria a porta?").
+4. **Visual**: desenho 2D de cartum com contorno preto grosso e cores CHAPADAS e claras (casa iluminada, cozinha, quarto), rostos exagerados;
+   o terror vem da DISTORÇÃO do familiar (sorriso largo demais, olhos vermelhos, alto demais) e do contraste claro→escuro. NADA de cena
+   inteira escura. FLUX funciona nesse estilo (teste em canais/contos/teste_estilo_regras.jpg). Prefixo: "simple 2D cartoon illustration,
+   thick clean black outlines, flat bold colors, webcomic style, expressive exaggerated faces, Brazilian lower middle class house, no text".
+   Protagonista com descrição FIXA e bem simples (consistência). Versão normal e versão monstro do mesmo familiar.
+5. **Thumb**: 2–3 palavras gigantes à esquerda ("NÃO / ABRA", branco + vermelho), à direita o familiar-monstro sorrindo de olho vermelho e o
+   protagonista assustado (ou tela dividida "SUA MÃE | AQUILO"); fundo CLARO/saturado, alto contraste.
+6. Voz: continua ElevenLabs v3 (Brian), mas falando com "você"; a voz do impostor = a da personagem com pitch levemente errado.
+7. Duração: longo 8–11 min (uma história). A cada 4–5 histórias, um "Série completa" juntando tudo (30–45 min).
+8. Shorts (PROPOSTA, aguardando OK do usuário): em vez de "Parte 1…8", cada short = UMA regra completa de 40–60 s (cortada do longo) com
+   a virada no fim + "a história completa tá no canal".
+Ideias de títulos: "Se a Sua Vó Te Chamar Pra Rezar às 3 da Manhã… NÃO REZE JUNTO" (Corpo-seco) · "Se o Seu Pai Assobiar Chamando o Cachorro de
+Madrugada… NÃO ASSOBIE DE VOLTA" (Saci) · "Se a Sua Mãe Cantar Nana Neném Pro Seu Irmão de 15 Anos… NÃO DEIXE ELA ENTRAR" (Cuca) ·
+"Se o Seu Tio Chegar no Churrasco de Lua Cheia… NÃO DEIXE ELE COMER A CARNE CRUA" (Lobisomem) · "Se Alguém Gritar o Seu Nome da Estrada às
+3 da Manhã… NÃO RESPONDA NEM DE DENTRO DE CASA" (Bradador).
+
 ## Estilo visual
 - Antes (até Matinta Perera): ilustração 2D chapada desenhada em PIL (toolkit/mundo/art.py), bem simples.
 - **Agora (desde O Áudio das 3:17)**: ilustrações 2D escuras estilo graphic novel geradas no Cloudflare Workers AI (FLUX schnell,
