@@ -55,14 +55,24 @@ O usuário achou O Áudio das 3:17 "ruim demais" e pediu pra copiar o que está 
 5. **Thumb**: 2–3 palavras gigantes à esquerda ("NÃO / ABRA", branco + vermelho), à direita o familiar-monstro sorrindo de olho vermelho e o
    protagonista assustado (ou tela dividida "SUA MÃE | AQUILO"); fundo CLARO/saturado, alto contraste.
 6. Voz: continua ElevenLabs v3 (Brian), mas falando com "você"; a voz do impostor = a da personagem com pitch levemente errado.
-7. Duração: longo 8–11 min (uma história). A cada 4–5 histórias, um "Série completa" juntando tudo (30–45 min).
+7. **LONGO = UMA HISTÓRIA COMPLETA de terror/suspense (decisão do usuário 04/12: "nada de várias historinhas no mesmo vídeo longo")**:
+   10–15 min, 3 atos (normalidade → as coisas pioram por dias, investigação com o caderno/celular/vizinhos → clímax de madrugada →
+   resolução + virada final), personagens fixos, 2–3 rodadas do jogo "qual é a sua mãe?" DENTRO da história. NUNCA compilado de relatos.
 8. Shorts: APROVADO em 04/12 — ver "NOSSO FORMATO" abaixo (cada short = uma regra completa, sem "Parte N").
 Ideias de títulos: "Se a Sua Vó Te Chamar Pra Rezar às 3 da Manhã… NÃO REZE JUNTO" (Corpo-seco) · "Se o Seu Pai Assobiar Chamando o Cachorro de
 Madrugada… NÃO ASSOBIE DE VOLTA" (Saci) · "Se a Sua Mãe Cantar Nana Neném Pro Seu Irmão de 15 Anos… NÃO DEIXE ELA ENTRAR" (Cuca) ·
 "Se o Seu Tio Chegar no Churrasco de Lua Cheia… NÃO DEIXE ELE COMER A CARNE CRUA" (Lobisomem) · "Se Alguém Gritar o Seu Nome da Estrada às
 3 da Manhã… NÃO RESPONDA NEM DE DENTRO DE CASA" (Bradador).
 
-### ✅ NOSSO FORMATO (decisão do usuário 04/12: "pegar essas ideias e criar algo inovador, não fazer igual") — "O CADERNO DA VÓ"
+### 🎬 ANIMAÇÃO (decisão do usuário 04/12: "animação horrorosa… faz um vídeo ANIMADO sem mudar os personagens, não fique só colocando fotos")
+- PROIBIDO slideshow de imagens geradas (FLUX) para o Contos. Agora é ANIMAÇÃO 2D de bonecos vetoriais desenhados em código (pycairo):
+  canais/contos/caderno/pagina1/pup.py (personagens fixos: VOCÊ, Dona Rose com pinta no rosto e versão monstro por parâmetro, Vó Cida,
+  Caramelo, chinelo que vira) + anim.py (cenários desenhados: quarto vertical, cozinha dia/noite, porta, corredor, câmera com zoom/tremor,
+  piscada, respiração, boca sincronizada com Rhubarb (lips.json), porta abrindo, chinelo virando sozinho, transformação em monstro).
+  Os personagens são SEMPRE os mesmos (código), nunca regenerados. Novo personagem/cenário = nova função em pup.py/anim.py.
+- Versão animada do piloto: contos/2026-12/Caderno_da_Vo_Pagina1_animado.mp4 (70 s, mesmo áudio).
+
+## ✅ NOSSO FORMATO (decisão do usuário 04/12: "pegar essas ideias e criar algo inovador, não fazer igual") — "O CADERNO DA VÓ"
 O que pegamos dos outros: título-regra com família + 3 da manhã + ordem em CAIXA ALTA, cartum claro com o familiar distorcido, humor de família.
 O que é NOSSO (ninguém faz junto):
 1. **As regras são CRENDICES REAIS de vó brasileira** (chinelo virado, não assobiar à noite, não varrer a casa depois que escurece, não apontar
