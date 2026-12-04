@@ -5,7 +5,7 @@ Leia também CANAIS.md (grade, aprovação, regras gerais).
 
 ## Grade (decidida em 03/12/2026)
 - Longos 16:9 (só YouTube): **seg e qui 21:00**.
-- Shorts 9:16 (Instagram REEL + TikTok + YouTube short): **12:00 e 19:00 todo dia**, e são os CAPÍTULOS da história do longo.
+- Shorts 9:16 (Instagram REEL + TikTok + YouTube short): **12:00 e 19:00 todo dia**, feitos do longo, mas cada um COMPLETO (uma regra, desde 04/12; não mais capítulos).
   - Longo de seg → 6 capítulos (ter 12:00 … qui 19:00). Longo de qui → 8 capítulos (sex 12:00 … seg 19:00).
 - Tudo entra no Metricool como rascunho (`"draft": true`) e só publica depois do "aprovado".
 
@@ -56,8 +56,7 @@ O usuário achou O Áudio das 3:17 "ruim demais" e pediu pra copiar o que está 
    protagonista assustado (ou tela dividida "SUA MÃE | AQUILO"); fundo CLARO/saturado, alto contraste.
 6. Voz: continua ElevenLabs v3 (Brian), mas falando com "você"; a voz do impostor = a da personagem com pitch levemente errado.
 7. Duração: longo 8–11 min (uma história). A cada 4–5 histórias, um "Série completa" juntando tudo (30–45 min).
-8. Shorts (PROPOSTA, aguardando OK do usuário): em vez de "Parte 1…8", cada short = UMA regra completa de 40–60 s (cortada do longo) com
-   a virada no fim + "a história completa tá no canal".
+8. Shorts: APROVADO em 04/12 — ver "NOSSO FORMATO" abaixo (cada short = uma regra completa, sem "Parte N").
 Ideias de títulos: "Se a Sua Vó Te Chamar Pra Rezar às 3 da Manhã… NÃO REZE JUNTO" (Corpo-seco) · "Se o Seu Pai Assobiar Chamando o Cachorro de
 Madrugada… NÃO ASSOBIE DE VOLTA" (Saci) · "Se a Sua Mãe Cantar Nana Neném Pro Seu Irmão de 15 Anos… NÃO DEIXE ELA ENTRAR" (Cuca) ·
 "Se o Seu Tio Chegar no Churrasco de Lua Cheia… NÃO DEIXE ELE COMER A CARNE CRUA" (Lobisomem) · "Se Alguém Gritar o Seu Nome da Estrada às
@@ -80,7 +79,11 @@ O que é NOSSO (ninguém faz junto):
 4. **Celular continua** (nossa marca do Áudio das 3:17): regras chegando como áudio da vó no "grupo da família", localização da mãe no app
    mostrando que ela está no trabalho enquanto "ela" chama da cozinha.
 5. **Final duplo de vez em quando**: no clímax "VOCÊ ABRIRIA?" com 2 botões; mostra primeiro o final ruim e depois o certo.
-- Shorts: cada short = uma página/regra completa de 40–60 s, com o jogo "qual é a sua mãe?" e a virada (proposta ainda aguardando OK do usuário).
+- **SHORTS (APROVADO pelo usuário 04/12; acabou o "Parte 1…8")**: cada short é COMPLETO e independente, 40–60 s, 9:16 nativo, feito com o
+  material do longo: 1º frame = o familiar fazendo a coisa errada + a regra escrita na tela → mini-história (cenas do longo refeitas em 9:16)
+  → 1 rodada do jogo "QUAL É A SUA MÃE?" (timer 5 s) → virada seca no fim → "a página completa tá no canal". Cada um dos 6/8 shorts usa uma
+  regra/momento DIFERENTE do episódio (ex.: regra 1, regra 2, o teste do Caramelo, o áudio da vó, o final duplo, "a crendice é real").
+  Título do short também no formato regra: "Se a Sua Mãe Bater na Porta Com o Chinelo Virado… NÃO ABRA".
 - Piloto sugerido: "PÁGINA 1 — Se o Chinelo da Sua Mãe Amanhecer Virado… NÃO DEIXE ELA ENTRAR" (crendice do chinelo virado + criatura revelada no fim).
 - Antes de renderizar o piloto: mandar ao usuário 3 frames (página do caderno, cena normal com humor, tela do jogo "qual é a sua mãe?").
 

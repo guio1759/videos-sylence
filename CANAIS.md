@@ -22,7 +22,7 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 
 **Shorts cortados do longo (Unseen e Contos)**: cada longo rende os shorts dos slots seguintes até o próximo longo.
 - Unseen: longo de ter → 6 shorts (ter 21:00, qua 13:00/21:00, qui 13:00/21:00, sex 13:00); longo de sex → 8 shorts (sex 21:00 … ter 13:00).
-- Contos: longo de seg → 6 shorts (ter 12:00 … qui 19:00); longo de qui → 8 shorts (sex 12:00 … seg 19:00). Shorts do Contos = capítulos da história (Parte 1, 2, 3…), como já era feito.
+- Contos: longo de seg → 6 shorts (ter 12:00 … qui 19:00); longo de qui → 8 shorts (sex 12:00 … seg 19:00). **Desde 04/12 os shorts do Contos NÃO são mais capítulos (Parte 1, 2…): cada um é uma regra/história COMPLETA de 40–60 s do formato "O Caderno da Vó" (canais/contos/MANUAL.md).**
 - Short cortado NÃO é recorte bruto do 16:9: é refeito em 9:16 nativo, com gancho próprio no 1º segundo e CTA "história completa no canal".
 
 ## TAREFAS AUTOMÁTICAS (nomes no app)
