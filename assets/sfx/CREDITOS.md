@@ -25,3 +25,8 @@ Encontrados via Openverse (openverse.org), filtro de licença CC0. Arquivos cort
 | pop_1 | Openverse/freesound "UI Button Click" – benzix2 – CC0 – https://freesound.org/people/benzix2/sounds/467951 |
 | digitando | Openverse/freesound "Keyboard Typing 001.wav" – ristooooo1 – CC0 – https://freesound.org/people/ristooooo1/sounds/539146 |
 | swish_1 | Openverse/freesound "Quick Swish" – deleted_user_6479820 – CC0 – https://freesound.org/people/deleted_user_6479820/sounds/388004 |
+| grito | Openverse/freesound "Scream" – DigitalDominic – CC0 – https://freesound.org/people/DigitalDominic/sounds/175385 |
+| porta_chute | Openverse/freesound "Đạp Cửa" – SieuAmThanh – CC0 – https://freesound.org/people/SieuAmThanh/sounds/530627 |
+| coracao_rapido | Openverse/freesound "Fast Heartbeat" – DenzelDev657 – CC0 – https://freesound.org/people/DenzelDev657/sounds/693935 |
+| stinger_3 | Openverse/freesound "Stinger 3.wav" – AudioPapkin – CC0 – https://freesound.org/people/AudioPapkin/sounds/441342 |
+| sussurros | Openverse/freesound "Creepy Whispering" – RaspberryTickle – CC0 – https://freesound.org/people/RaspberryTickle/sounds/234044 |

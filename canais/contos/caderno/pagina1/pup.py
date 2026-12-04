@@ -37,7 +37,7 @@ MOUTH = {"A": (0.0, 0.55), "B": (0.25, 0.6), "C": (0.5, 0.6), "D": (0.8, 0.75), 
 def mouth(ctx, x, y, R, shape="X", smile=0.6, fear=0.0, grin=0.0, lip=(0.75, 0.2, 0.25)):
     op, wd = MOUTH.get(shape, (0, 0.5))
     if grin > 0.05:  # sorriso monstro: largo, cheio de dente
-        w = R * (0.55 + 0.75 * grin); h = R * (0.22 + 0.28 * grin + 0.2 * op)
+        w = R * (0.5 + 0.42 * grin); h = R * (0.22 + 0.3 * grin + 0.2 * op)
         ctx.move_to(x - w, y - h * 0.15); ctx.curve_to(x - w * 0.6, y + h * 1.2, x + w * 0.6, y + h * 1.2, x + w, y - h * 0.15)
         ctx.curve_to(x + w * 0.5, y + h * 0.1, x - w * 0.5, y + h * 0.1, x - w, y - h * 0.15); ctx.close_path(); fs(ctx, (0.12, 0.0, 0.02), 6)
         n = int(9 + 6 * grin)
@@ -70,10 +70,10 @@ def eyes(ctx, x, y, R, look=(0, 0), blink=0.0, fear=0.0, monster=0.0, gap=0.42, 
         pr = ew * (0.48 - 0.25 * fear) * (1 - 0.45 * monster)
         px = ex + look[0] * ew * 0.4; py = y + look[1] * eh * 0.4
         if monster > 0.3:
-            ctx.save(); grad = cairo.RadialGradient(px, py, 0, px, py, pr * 3.2)
+            ctx.save(); grad = cairo.RadialGradient(px, py, 0, px, py, pr * 4.5)
             grad.add_color_stop_rgba(0, 1, 0.1, 0.05, 0.9 * monster); grad.add_color_stop_rgba(1, 1, 0, 0, 0)
-            ctx.set_source(grad); ell(ctx, px, py, pr * 3.2, pr * 3.2); ctx.fill(); ctx.restore()
-            ell(ctx, px, py, pr, pr); fs(ctx, (1, 0.12, 0.08), 0)
+            ctx.set_source(grad); ell(ctx, px, py, pr * 4.5, pr * 4.5); ctx.fill(); ctx.restore()
+            ell(ctx, px, py, pr * 0.7, pr * 0.7); fs(ctx, (1, 0.85, 0.75), 0)
         else:
             ell(ctx, px, py, pr, pr); fs(ctx, INK, 0)
             ell(ctx, px - pr * 0.35, py - pr * 0.35, pr * 0.3, pr * 0.3); fs(ctx, (1, 1, 1), 0)
@@ -105,7 +105,7 @@ def chinelo(ctx, x, y, L, rot=0.0, flip=0.0, col=(40, 110, 220)):
 # ---------------- MÃE (Dona Rose) ----------------
 SKIN = (238, 186, 145); DRESS = (128, 52, 140); HAIR = (88, 52, 32)
 def mae(ctx, x, y, s=1.0, t=0.0, mouth_shape="X", monster=0.0, look=(0, 0), blink=0.0, brow=0.0, arm_up=0.0, hold_chinelo=False,
-        mirror=False, chinelo_virado=False, pajama=False, glass=False, body=True, smile=0.6, fear=0.0, stretch=0.0):
+        mirror=False, chinelo_virado=False, pajama=False, glass=False, body=True, smile=0.6, fear=0.0, stretch=0.0, tilt=0.0, mole=9, tears=0.0, kiss=False):
     """(x, y) = pés. s=1 → ~700 px de altura."""
     ctx.save(); ctx.translate(x, y); ctx.scale(-s if mirror else s, s)
     br = math.sin(t * 2.2) * 4
@@ -152,6 +152,7 @@ def mae(ctx, x, y, s=1.0, t=0.0, mouth_shape="X", monster=0.0, look=(0, 0), blin
         limb(ctx, [(0, -450 + br), (0, -500 - neck + br)], skin, 46)
     # cabeça
     hy = -560 - neck + br; R = 95
+    ctx.save(); ctx.translate(0, hy + 60); ctx.rotate(tilt); ctx.translate(0, -hy - 60)
     for (cx_, cy_, r_) in ((0, hy - 118, 62), (-45, hy - 98, 36), (45, hy - 98, 36)):  # coque
         ell(ctx, cx_, cy_, r_, r_); fs(ctx, rgb(HAIR), 6)
     for sx in (-1, 1):  # brincos
@@ -161,15 +162,27 @@ def mae(ctx, x, y, s=1.0, t=0.0, mouth_shape="X", monster=0.0, look=(0, 0), blin
         a = math.pi + 0.25 + k * (math.pi - 0.5) / 8; ell(ctx, math.cos(a) * R * 0.98, hy + math.sin(a) * R * 1.0 - 6, 19, 17); fs(ctx, rgb(HAIR), 5)
     ell(ctx, -R * 0.55, hy + R * 0.3, 20, 13); fs(ctx, (0.95, 0.5, 0.5), 0, alpha=0.55 * (1 - monster))
     ell(ctx, R * 0.55, hy + R * 0.3, 20, 13); fs(ctx, (0.95, 0.5, 0.5), 0, alpha=0.55 * (1 - monster))
-    ell(ctx, R * 0.44, hy + R * 0.12, 6, 6); fs(ctx, (0.35, 0.18, 0.1), 0)  # PINTA (lado direito de quem olha; espelhada na impostora)
+    ell(ctx, R * 0.52, hy + R * 0.42, mole, mole); fs(ctx, (0.3, 0.14, 0.08), 3)  # PINTA (lado direito de quem olha; espelhada na impostora)
+    if monster > 0.3:
+        for sx in (-1, 1):
+            ell(ctx, sx * R * 0.42, hy + R * 0.16, R * 0.3, R * 0.14); fs(ctx, (0.15, 0.1, 0.12), 0, alpha=0.6 * monster)
+        if monster > 0.6:
+            for sx in (-1, 1):
+                line(ctx, [(sx * R * 0.6, hy + R * 0.3), (sx * R * 0.75, hy + R * 0.55), (sx * R * 0.68, hy + R * 0.75)], (0.35, 0.1, 0.2), 3)
     eyes(ctx, 0, hy - R * 0.08, R, look, blink, fear, monster, brow=brow, lashes=True)
+    if tears > 0:
+        for sx in (-1, 1):
+            yy = hy + R * 0.12 + (tears * 60 % 50)
+            ell(ctx, sx * R * 0.42, yy, 8, 12); fs(ctx, (0.6, 0.85, 1), 3)
     ctx.move_to(-8, hy + R * 0.15); ctx.curve_to(0, hy + R * 0.28, 8, hy + R * 0.28, 12, hy + R * 0.2); fs(ctx, None, 5)
-    mouth(ctx, 0, hy + R * 0.5, R, mouth_shape, smile, fear, grin=monster)
+    if kiss: ell(ctx, 0, hy + R * 0.5, R * 0.12, R * 0.1); fs(ctx, (0.75, 0.2, 0.25), 5)
+    else: mouth(ctx, 0, hy + R * 0.5, R, mouth_shape, smile, fear, grin=monster)
+    ctx.restore()
     ctx.restore()
 
 # ---------------- VOCÊ (protagonista) ----------------
 KSKIN = (250, 232, 214); HOOD = (245, 130, 40)
-def kid(ctx, x, y, s=1.0, t=0.0, look=(0, 0), fear=0.0, blink=0.0, mouth_shape="X", sweat=0.0, arms="down", shake=0.0, body=True, smile=0.3, older=False):
+def kid(ctx, x, y, s=1.0, t=0.0, look=(0, 0), fear=0.0, blink=0.0, mouth_shape="X", sweat=0.0, arms="down", shake=0.0, body=True, smile=0.3, older=False, tears=0.0):
     """(x, y) = centro da cabeça."""
     ctx.save(); ctx.translate(x + math.sin(t * 70) * shake, y); ctx.scale(s, s)
     R = 80
@@ -197,6 +210,8 @@ def kid(ctx, x, y, s=1.0, t=0.0, look=(0, 0), fear=0.0, blink=0.0, mouth_shape="
     poly(ctx, pts); fs(ctx, (0.1, 0.1, 0.12), 5)
     eyes(ctx, 0, R * 0.08, R, look, blink, fear, 0, gap=0.38, size=0.3, brow=-0.6 * fear)
     mouth(ctx, 0, R * 0.55, R * 0.9, mouth_shape, smile, fear)
+    if tears > 0:
+        for sx in (-1, 1): ell(ctx, sx * R * 0.38, R * 0.35 + (t * 50 % 40), 7, 11); fs(ctx, (0.6, 0.85, 1), 3)
     if sweat > 0:
         for k, (sx, sy) in enumerate(((R * 1.05, -R * 0.3), (R * 1.15, R * 0.15))):
             yy = sy + ((t * 60 + k * 30) % 40) * sweat
