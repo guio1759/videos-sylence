@@ -201,3 +201,4 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - CANTIGA: "Nana neném" tem que ser CANTADA na melodia (sol mi fá sol / sol lá sol fá mi ré), não falada. `sing.py` impõe notas e ritmo na voz
   com pyworld (WORLD); `patch.py` re-renderiza só o trecho no longo. Longo novo = `Caderno_da_Vo_Pagina1_LONGO_v2.mp4` (trocar no Metricool só após o ok do usuário).
 - SEMPRE montar folha de contato densa (1 quadro a cada ~2 s) e olhar antes de enviar qualquer vídeo.
+- APROVADO pelo usuário (04/12 noite): longo trocado pelo `LONGO_v2` (cantiga cantada) e os 6 shorts v2 agendados (draft:false), mesmos uuids.
