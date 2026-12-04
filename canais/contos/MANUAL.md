@@ -85,6 +85,9 @@ O que é NOSSO (ninguém faz junto):
   regra/momento DIFERENTE do episódio (ex.: regra 1, regra 2, o teste do Caramelo, o áudio da vó, o final duplo, "a crendice é real").
   Título do short também no formato regra: "Se a Sua Mãe Bater na Porta Com o Chinelo Virado… NÃO ABRA".
 - Piloto sugerido: "PÁGINA 1 — Se o Chinelo da Sua Mãe Amanhecer Virado… NÃO DEIXE ELA ENTRAR" (crendice do chinelo virado + criatura revelada no fim).
+- **PILOTO FEITO em 04/12** (short de 70 s, aguardando opinião do usuário): contos/2026-12/Caderno_da_Vo_Pagina1_piloto.mp4, código em
+  canais/contos/caderno/pagina1/ (gen.py imagens FLUX cartum; vox.py vozes ElevenLabs Brian/Karine/Buzunga + whisper; render.py cenas, caderno,
+  jogo A/B com pinta espelhada + chinelo virado no pé da impostora; mix.py sons + Ghost Story só nas janelas de tensão). Criatura = Cuca.
 - Antes de renderizar o piloto: mandar ao usuário 3 frames (página do caderno, cena normal com humor, tela do jogo "qual é a sua mãe?").
 
 ## Estilo visual
