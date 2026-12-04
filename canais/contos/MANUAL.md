@@ -72,6 +72,14 @@ Madrugada… NÃO ASSOBIE DE VOLTA" (Saci) · "Se a Sua Mãe Cantar Nana Neném 
   Os personagens são SEMPRE os mesmos (código), nunca regenerados. Novo personagem/cenário = nova função em pup.py/anim.py.
 - Versão animada do piloto: contos/2026-12/Caderno_da_Vo_Pagina1_animado.mp4 (70 s, mesmo áudio).
 
+## 🎨 FICHAS DE PERSONAGEM DO USUÁRIO (04/12)
+O usuário gerou fichas (canais/contos/personagens_ref/: protagonista adulto de bigode e cabelo cacheado, Dona Rose normal/monstro com lenço
+vermelho e avental, Vó Cida normal/monstro, Caramelo normal/possuído). Estilo graphic novel realista, muito melhor que o vetor.
+Limite: as fichas vêm em 1536x1024 e cada parte fica pequena (olhos/bocas ~60 px, corpos ~120 px). Só as imagens soltas de 1024x1536
+(corpo inteiro) e os bustos grandes servem direto. Pedido feito ao usuário: cada pose/expressão em arquivo separado, alta resolução,
+fundo liso, sem texto. A Dona Rose dessas fichas NÃO tem pinta: pintar a pinta no rosto (lado direito de quem olha) ao recortar.
+Longo "O Caderno da Vó — Página 1": vozes prontas em longo1/ (canais/contos/caderno/longo1), timeline 7:39; visual aguardando as artes.
+
 ## ✅ NOSSO FORMATO (decisão do usuário 04/12: "pegar essas ideias e criar algo inovador, não fazer igual") — "O CADERNO DA VÓ"
 O que pegamos dos outros: título-regra com família + 3 da manhã + ordem em CAIXA ALTA, cartum claro com o familiar distorcido, humor de família.
 O que é NOSSO (ninguém faz junto):
