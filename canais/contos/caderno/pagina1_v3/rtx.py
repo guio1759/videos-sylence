@@ -48,7 +48,7 @@ def paste(img, el, x, y, a=1.0, sc=1.0, rot=0):
 
 def caption(img, T):
     ch = None
-    if T >= SEG['N18'][0] - 0.1: return
+    pass
     for c in CHUNKS:
         if CAPS[c[0]]["t0"] - 0.05 <= T < CAPS[c[-1]]["t1"] + 0.2: ch = c
     if not ch: return

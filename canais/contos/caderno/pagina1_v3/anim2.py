@@ -61,9 +61,8 @@ def s_N1(ctx, T):
     P.mae(ctx, 790, 1560, 1.15, T, "X", look=(-0.8, 0.3), blink=blink(T, 1.2), smile=0.9, tilt=-0.12)
     ctx.restore(); glow(ctx, 900, 900, 900, (1.0, 0.75, 0.35), 0.22); dark(ctx, 600, 950, 1150, 0.55, (0.05, 0.02, 0.0))
 def s_N2(ctx, T):
-    a, b = SEG["N2"]; t = T - a; tp = wt("N2", "pintinha", 3.5)
-    if T < tp - 0.2: z, fx, fy = 1.0 + 0.1 * ease(t / 3), 540, 960
-    else: z, fx, fy = 1.0 + 0.6 * ease((T - tp + 0.2) / 0.7), 540 + (95 * 0.52 * 2.6) * ease((T - tp + 0.2) / 0.7), 960 + (95 * 0.42 * 2.6) * ease((T - tp + 0.2) / 0.7)
+    a, b = SEG["N2"]; t = T - a
+    z, fx, fy = 1.0 + 0.12 * ease(t / (b - a)), 540, 980
     ctx.save(); cam(ctx, fx, fy, z, 0, T)
     ctx.set_source_rgb(0.35, 0.25, 0.3); ctx.paint()
     face(ctx, 540, 960, 2.6, T, look=(0, 0.15), blink=blink(T, 0.8), smile=0.95, mole=11)
@@ -199,7 +198,7 @@ def s_M17(ctx, T):
     face(ctx, 420, 900, 1.9, T, mouth_shape=lip("M17", T), mirror=True, look=(0.0, 0.0), blink=0, smile=1.0, monster=0.35 + 0.35 * ease(t / 3), tilt=0.2 + 0.1 * ease(t / 3), mole=12)
     ctx.restore(); glow(ctx, 540, 1200, 700, (1, 0.05, 0.05), 0.3); dark(ctx, 540, 900, 900 - 200 * ease(t / 3), 0.92)
 def s_N18(ctx, T):
-    two_faces(ctx, T, 0, red=True)
+    s_M17(ctx, T)
 
 SC = {"N0": s_N0, "N1": s_N1, "N2": s_N2, "M3": s_M3, "N4": s_N4, "N6": s_N6, "N7": s_N7, "M8": s_M8, "N9": s_N9, "M10": s_M10,
       "M11": s_M11, "N12": s_GAME, "GAME": s_GAME, "N13": s_GAME, "JUMP": s_JUMP, "N14": s_N14, "M15": s_M15, "N16": s_N16, "M17": s_M17, "N18": s_N18}
@@ -233,16 +232,13 @@ def frame(T):
         if b - 0.22 <= T < b:  # susto subliminar
             img = Image.new("RGBA", (W, H), (0, 0, 0, 255)); s2 = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c2 = cairo.Context(s2)
             c2.set_source_rgb(0.3, 0, 0); c2.paint(); face(c2, 540, 900, 4.2, T, monster=1.0, mirror=True, tilt=0.2); img = to_pil(s2)
-    if k == "N2" and T > wt("N2", "pintinha", 3.5) + 0.4:
-        d = ImageDraw.Draw(img); d.ellipse((540 - 80, 960 - 80, 540 + 80, 960 + 80), outline=R.YEL, width=12)
-        R.paste(img, T_("PINTA: LADO DIREITO", 84, R.YEL), W / 2, 1180, 1, R.back((T - wt("N2", "pintinha", 3.5) - 0.4) / 0.25))
     if k == "N7" and t >= 0.55: pass
     if k == "M8":
         for j in range(3):
             if t > j * 0.3: R.paste(img, T_("TOC", 120), 540 + (j - 1) * 230, 560 - j * 30, 1, 1.0, (-8, 6, -4)[j])
     if k == "M11":
         for j in range(min(5, int(t / 0.42) + 1)): R.paste(img, T_("BAM!", 130, R.RED), (300, 780, 420, 700, 540)[j], (500, 650, 1250, 1100, 820)[j], 1, 1.0, (-10, 8, -5, 12, 0)[j])
-    if k in ("N12", "GAME", "N13", "N18"):
+    if k in ("N12", "GAME", "N13"):
         R.paste(img, T_("QUAL É A", 100), W / 2, 230, 1, R.back((T - SEG["N12"][0]) / 0.3) if k != "N18" else 1)
         R.paste(img, T_("SUA MÃE?", 160, R.RED, 12), W / 2, 380, 1, R.back((T - SEG["N12"][0] - 0.15) / 0.3) if k != "N18" else 1)
         for x, lab in ((280, "A · PORTA"), (800, "B · COZINHA")): R.paste(img, T_(lab, 64, R.YEL, 8), x, 1490, 1)
@@ -263,14 +259,17 @@ def frame(T):
         d = ImageDraw.Draw(img); d.ellipse((540 - 110, 960 - 110, 540 + 110, 960 + 110), outline=R.RED, width=14)
         R.paste(img, T_("LADO ESQUERDO", 96, R.RED, 12), W / 2, 1230, 1, R.back((T - wt("N16", "esquerdo", 2.6)) / 0.2))
     if k == "N18":
-        R.paste(img, T_("QUAL ERA A VERDADEIRA?", 74, (255, 255, 255), 10), W / 2, 1600, 1, R.back(t / 0.3))
-        R.paste(img, T_("COMENTA  A  OU  B", 90, R.YEL, 10), W / 2, 1730, 1, R.back((t - 0.3) / 0.3))
+        pg = Image.new("RGBA", (W, H)); pg.alpha_composite(R.paper()); dd = ImageDraw.Draw(pg)
+        dd.text((190, 300), "Página 2", font=R.F("caveat", 130), fill=(30, 40, 110)); dd.text((190, 600), "...", font=R.F("caveat", 160), fill=(110, 10, 10))
+        u = min(1, max(0, (t - 1.2) / 0.5)); pg.putalpha(pg.getchannel("A").point(lambda v: int(v * u))); img.alpha_composite(pg)
+        R.paste(img, T_("VOCÊ ACERTOU DE PRIMEIRA?", 70, (255, 255, 255), 10), W / 2, 1560, 1, R.back(t / 0.3))
+        R.paste(img, T_("COMENTA AÍ", 100, R.YEL, 10), W / 2, 1700, 1, R.back((t - 0.3) / 0.3))
     for kk in ("N1", "N4", "V5", "N6", "N7", "M8", "N9", "M10", "N12", "N14", "M15", "M17", "N18"):
         R.flash(img, T, SEG[kk][0], (255, 255, 255) if kk in ("N1", "M15") else (0, 0, 0), 0.12, 150 if kk in ("N1", "M15") else 255)
     if k == "M11": R.flash(img, T, a, R.RED, 0.15, 200)
     img.alpha_composite(R.vignette())
     R.paste(img, T_("O CADERNO DA VÓ · PÁGINA 1", 40, (255, 255, 255), 5, "bebas"), W / 2, 115, 0.85)
-    if k not in ("N0", "JUMP", "N18"): R.caption(img, T)
+    if k not in ("N0", "JUMP"): R.caption(img, T)
     R.paste(img, R.text_el("história fictícia baseada no folclore · narração IA", R.fI(26), (230, 230, 230), 3), W / 2, H - 90, 0.8)
     if T > TOTAL - 2.6: R.paste(img, R.text_el("Música: Kevin MacLeod (incompetech.com) CC BY 4.0", R.fI(24), (230, 230, 230), 3), W / 2, H - 140, 0.8)
     return img.convert("RGB")
