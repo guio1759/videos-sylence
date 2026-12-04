@@ -187,3 +187,10 @@ Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 Pipeline completo do O Áudio das 3:17 em contos/2026-12/src/ (story.py = roteiro e prompts; gen.py = imagens; voices.py = vozes;
 render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Para a próxima história, copie, troque story.py e rode
 `./mk.sh short N` e `./mk.sh long`.
+
+## Página 1 — status (04/12/2026)
+- LONGO agendado no Metricool (marca 8387429): seg 07/12 21:00, YouTube, uuid 8890253670411227020.
+- 6 shorts (motor `canais/contos/caderno/longo1/shorts.py`, recorte vertical do longo) em RASCUNHO, ter–qui 08–10/12 às 12:00 e 19:00
+  (IG Reel + TikTok + YT Short). uuids: 1395291844262576652, 1697853176510172764, 8110675823745187975, 8074614468197958872,
+  5300354682973998844, 3007714262491219772. Só passam a draft:false depois do "aprovado" do usuário.
+- TikTok exige `tiktokData.title` no createScheduledPost.
