@@ -78,6 +78,7 @@ vermelho e avental, Vó Cida normal/monstro, Caramelo normal/possuído). Estilo 
 Limite: as fichas vêm em 1536x1024 e cada parte fica pequena (olhos/bocas ~60 px, corpos ~120 px). Só as imagens soltas de 1024x1536
 (corpo inteiro) e os bustos grandes servem direto. Pedido feito ao usuário: cada pose/expressão em arquivo separado, alta resolução,
 fundo liso, sem texto. A Dona Rose dessas fichas NÃO tem pinta: pintar a pinta no rosto (lado direito de quem olha) ao recortar.
+Protagonista ("você") = o MENINO DE ÓCULOS (moletom CHICAGO), decisão do usuário 04/12 (é ele). Usuário vai mandar cenários e expressões: ESPERAR antes de montar o visual.
 Longo "O Caderno da Vó — Página 1": vozes prontas em longo1/ (canais/contos/caderno/longo1), timeline 7:39; visual aguardando as artes.
 
 ## ✅ NOSSO FORMATO (decisão do usuário 04/12: "pegar essas ideias e criar algo inovador, não fazer igual") — "O CADERNO DA VÓ"
