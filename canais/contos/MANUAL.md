@@ -194,3 +194,10 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   (IG Reel + TikTok + YT Short). uuids: 1395291844262576652, 1697853176510172764, 8110675823745187975, 8074614468197958872,
   5300354682973998844, 3007714262491219772. Só passam a draft:false depois do "aprovado" do usuário.
 - TikTok exige `tiktokData.title` no createScheduledPost.
+
+## Ajustes pedidos pelo usuário (04/12/2026, noite)
+- SHORTS: o usuário odiou título fixo/faixas pretas/etiquetas por cima. Padrão agora = TELA CHEIA (cena ampliada + fundo desfocado do próprio quadro),
+  só a legenda palavra-a-palavra e a cartela final. Sem título fixo, sem etiqueta de falante, sem aviso queimado no vídeo. Arquivos `Caderno_P1_v2_short*.mp4`.
+- CANTIGA: "Nana neném" tem que ser CANTADA na melodia (sol mi fá sol / sol lá sol fá mi ré), não falada. `sing.py` impõe notas e ritmo na voz
+  com pyworld (WORLD); `patch.py` re-renderiza só o trecho no longo. Longo novo = `Caderno_da_Vo_Pagina1_LONGO_v2.mp4` (trocar no Metricool só após o ok do usuário).
+- SEMPRE montar folha de contato densa (1 quadro a cada ~2 s) e olhar antes de enviar qualquer vídeo.
