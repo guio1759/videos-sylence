@@ -63,6 +63,27 @@ Madrugada… NÃO ASSOBIE DE VOLTA" (Saci) · "Se a Sua Mãe Cantar Nana Neném 
 "Se o Seu Tio Chegar no Churrasco de Lua Cheia… NÃO DEIXE ELE COMER A CARNE CRUA" (Lobisomem) · "Se Alguém Gritar o Seu Nome da Estrada às
 3 da Manhã… NÃO RESPONDA NEM DE DENTRO DE CASA" (Bradador).
 
+### ✅ NOSSO FORMATO (decisão do usuário 04/12: "pegar essas ideias e criar algo inovador, não fazer igual") — "O CADERNO DA VÓ"
+O que pegamos dos outros: título-regra com família + 3 da manhã + ordem em CAIXA ALTA, cartum claro com o familiar distorcido, humor de família.
+O que é NOSSO (ninguém faz junto):
+1. **As regras são CRENDICES REAIS de vó brasileira** (chinelo virado, não assobiar à noite, não varrer a casa depois que escurece, não apontar
+   pra estrela, cobrir o espelho na tempestade, não responder chamado da mata, não dormir de barriga cheia…). A história revela POR QUE a vó
+   dizia aquilo: atrás de cada crendice existe uma criatura do folclore. No fim, 10 s de "a crendice é real" (origem verdadeira, 1 fonte).
+   Gancho de comentário garantido: "minha vó falava isso!".
+2. **Jogo no meio do terror — "QUAL É A SUA MÃE?"**: 2–3 vezes por história a tela congela com a mãe verdadeira e a impostora lado a lado,
+   timer de 5 s (tique), e UM detalhe diferente (chinelo no pé trocado, aliança na mão errada, sombra que não acompanha, pinta que sumiu,
+   o Caramelo rosnando pra uma só). Revela com som. CTA: "comenta quantas você acertou". (Mesma mecânica dos quizzes do Sylence.)
+3. **Universo fixo**: sempre a mesma família e a mesma casa: VOCÊ (protagonista em 2ª pessoa), a mãe (Dona Rose, chinelo na mão), a Vó Cida
+   (dona do caderno), o irmão caçula e o **Caramelo**, o vira-lata que late pra impostor (mecânica recorrente que vira bordão). Cada episódio é
+   uma "PÁGINA" do caderno (Página 1, 2, 3…): cartela de abertura = página manuscrita da vó (fonte Caveat, papel amarelado, mancha de café).
+   O público pede nos comentários a próxima crendice → a mais curtida vira a próxima página.
+4. **Celular continua** (nossa marca do Áudio das 3:17): regras chegando como áudio da vó no "grupo da família", localização da mãe no app
+   mostrando que ela está no trabalho enquanto "ela" chama da cozinha.
+5. **Final duplo de vez em quando**: no clímax "VOCÊ ABRIRIA?" com 2 botões; mostra primeiro o final ruim e depois o certo.
+- Shorts: cada short = uma página/regra completa de 40–60 s, com o jogo "qual é a sua mãe?" e a virada (proposta ainda aguardando OK do usuário).
+- Piloto sugerido: "PÁGINA 1 — Se o Chinelo da Sua Mãe Amanhecer Virado… NÃO DEIXE ELA ENTRAR" (crendice do chinelo virado + criatura revelada no fim).
+- Antes de renderizar o piloto: mandar ao usuário 3 frames (página do caderno, cena normal com humor, tela do jogo "qual é a sua mãe?").
+
 ## Estilo visual
 - Antes (até Matinta Perera): ilustração 2D chapada desenhada em PIL (toolkit/mundo/art.py), bem simples.
 - **Agora (desde O Áudio das 3:17)**: ilustrações 2D escuras estilo graphic novel geradas no Cloudflare Workers AI (FLUX schnell,
