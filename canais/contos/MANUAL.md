@@ -81,6 +81,12 @@ fundo liso, sem texto. A Dona Rose dessas fichas NÃO tem pinta: pintar a pinta 
 Protagonista ("você") = o MENINO DE ÓCULOS (moletom CHICAGO), decisão do usuário 04/12 (é ele). Usuário vai mandar cenários e expressões: ESPERAR antes de montar o visual.
 Longo "O Caderno da Vó — Página 1": vozes prontas em longo1/ (canais/contos/caderno/longo1), timeline 7:39; visual aguardando as artes.
 
+## LONGO PÁGINA 1 — PRONTO (04/12, aguardando opinião do usuário; NÃO agendado)
+canais/contos/caderno/longo1: chars.py (elenco vetorial: rose/kid/zefa/vo, 17 expressões interpoláveis), film.py (64 falas + cartelas, 16:9, cenários do
+usuário em bgu/ — ficam FORA do repo público; estão só na sessão/uploads), mix.py. 7:39, 132 MB (recodificar < 100 MB antes de subir no GitHub).
+Zip de artes do usuário (04/12): só 01_corpos_originais (8 corpos 1024x1536) e 09_variacoes têm resolução; as "peças" são recortes de 40–180 px (inúteis).
+Prévia com as artes dele (corpo inteiro recortado + piscada/boca pintadas + respiração) agradou visualmente; decisão de estilo pendente.
+
 ## ✅ NOSSO FORMATO (decisão do usuário 04/12: "pegar essas ideias e criar algo inovador, não fazer igual") — "O CADERNO DA VÓ"
 O que pegamos dos outros: título-regra com família + 3 da manhã + ordem em CAIXA ALTA, cartum claro com o familiar distorcido, humor de família.
 O que é NOSSO (ninguém faz junto):
