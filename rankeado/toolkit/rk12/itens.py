@@ -1,0 +1,1 @@
+IT={"p01":("Everest","Mount Everest"),"p02":("K2","K2"),"p03":("Kangchenjunga","Kangchenjunga"),"p04":("Lhotse","Lhotse"),"p05":("Makalu","Makalu"),"p06":("Cho Oyu","Cho Oyu"),"p07":("Dhaulagiri","Dhaulagiri"),"p08":("Manaslu","Manaslu"),"p09":("Nanga Parbat","Nanga Parbat"),"p10":("Annapurna","Annapurna"),"mk":("Mauna Kea","Mauna Kea"),"pn":("Pico da Neblina","Pico da Neblina")}
