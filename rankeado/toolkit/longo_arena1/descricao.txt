@@ -1,0 +1,30 @@
+100 animais entram numa arena... e só 1 sai. Seis provas com dados reais: velocidade, peso, quem vive mais, repescagem pela mordida mais forte, tamanho, mergulho e uma prova final surpresa. Pausa no começo, escolhe o seu animal e vê até onde ele chega.
+
+Qual você escolheu e em que prova ele caiu? Comenta aí!
+
+CAPÍTULOS
+0:00 100 animais entram na arena
+0:43 Prova 1: velocidade
+3:05 Prova 2: peso
+4:24 Prova 3: quem vive mais
+5:48 Repescagem: a mordida mais forte
+6:37 Prova 4: tamanho
+7:49 Prova 5: mergulho
+8:41 Prova final surpresa: quem caça quem
+9:31 A campeã
+
+DADOS E FONTES
+- Velocidade e peso: valores máximos mais citados (Wikipedia, Britannica, National Geographic). Falcão-peregrino em mergulho; morcego-de-cauda-livre: McCracken et al. 2016.
+- Recorde de idade: banco de dados AnAge (genomics.senescence.info).
+- Mordida: crocodilo-de-água-salgada 3.700 psi (Erickson et al. 2012, PLoS ONE / National Geographic); hipopótamo, onça e gorila: valores aproximados mais citados.
+- Tamanho: crocodilo Lolong 6,17 m (Filipinas, 2011); orca até 9,8 m.
+- Mergulho: orca 1.087 m (Towers et al. 2019, ICES J. Mar. Sci.); tubarão-branco 1.128 m (Skomal et al. 2017).
+- Orcas caçando tubarões-brancos: Towner et al. 2022, Ecology (África do Sul).
+- Orcas caçando baleias-azuis: Totterdell et al. 2022, Marine Mammal Science (Bremer Bay, Austrália, março de 2019).
+
+FOTOS: Wikimedia Commons (99 fotos, licenças CC BY, CC BY-SA e domínio público). Lista completa com autor, licença e link de cada uma:
+https://github.com/guio1759/videos-sylence/blob/videos/rankeado/longos/2026-12-06_creditos_fotos.txt
+Destaques: Orca: Robert Pittman (Public domain) · Baleia-azul: NOAA Photo Library (Public domain) · Tubarão-branco: Pterantula (Terry Goss) at en.wikipedia (CC BY 2.5) · Crocodilo-de-água-salgada: Obtained from Molly Ebersold of the St… (Public domain) · Hipopótamo: Muhammad Mahdi Karim (CC BY-SA 4.0) · Girafa: Muhammad Mahdi Karim Facebook The maki… (GFDL 1.2) · Onça-pintada: USFWS (Public domain) · Falcão-peregrino: Mykola Swarnyk (CC BY-SA 3.0) · Guepardo: AfricanConservation (CC BY-SA 4.0) · Elefante-africano: Giles Laurent (CC BY-SA 4.0) · Gato: Karin Langner-Bahmann, upload von Mart… (CC BY-SA 3.0) · Cavalo-marinho-anão: Will Thomas (CC BY 2.0) · Canguru-vermelho: fir0002 flagstaffotos [at] gmail.com C… (GFDL 1.2) · Puma: National Park Service (Public domain) · Bisão-americano: Jack Dykinga (Public domain) · Búfalo-africano: Charles J. Sharp (CC BY-SA 4.0)
+Ser humano: ilustração própria.
+
+#animais #ranking #100entram #rankeadobr #curiosidades

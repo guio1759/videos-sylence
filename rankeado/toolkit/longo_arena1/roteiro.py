@@ -1,0 +1,97 @@
+# Roteiro "100 ANIMAIS ENTRAM, SÓ 1 SAI" — (tipo, params, texto falado)
+# tipos: abre, flash, regras, escolha, titulo, card, duo, onda, rank, vivo, final, fim
+S = [
+ ("abre", {}, "Cem animais entraram nesta arena. Só um vai sair vivo."),
+ ("flash", {"ks": ["falcao", "baleia_azul", "guepardo", "crocodilo", "humano", "leao"]},
+  "Tem o mais rápido do planeta, o maior animal que já existiu, os predadores mais temidos... e até um ser humano."),
+ ("regras", {}, "São seis provas, todas com dados reais. A cada prova, metade cai. Cem, cinquenta, vinte e cinco, doze, seis, três... e um."),
+ ("escolha", {}, "Então pausa o vídeo agora e escolhe o seu. Só um. Guarda esse nome."),
+ ("tease", {"ks": ["falcao", "guepardo"]}, "Porque o animal mais rápido do mundo não passa da segunda prova. E o campeão... quase ninguém escolhe."),
+
+ # ---------- PROVA 1 ----------
+ ("titulo", {"n": 1}, "Prova um: velocidade. Vale a velocidade máxima de cada um, correndo, voando ou nadando. Os cinquenta mais lentos estão fora."),
+ ("card", {"k": "cavalo_marinho", "st": "x"}, "Lá no fundo da tabela, o cavalo-marinho-anão: um metro e meio... por hora. É o peixe mais lento do mundo."),
+ ("duo", {"ks": ["caracol", "preguica"], "st": "xx"}, "O caracol e o bicho-preguiça? Nem saíram do lugar. Fora."),
+ ("card", {"k": "tartaruga", "st": "x"}, "A tartaruga-gigante de Galápagos, que pode passar dos cento e setenta anos, dura dez segundos aqui dentro."),
+ ("card", {"k": "basilisco", "st": "x"}, "O basilisco consegue correr em cima da água, mas a onze quilômetros por hora. Fora."),
+ ("onda", {"r": 1, "de": 3, "ate": 24},
+  "E caem de uma vez: as cobras, os insetos, o tubarão-da-groenlândia, o pinguim-imperador, o dragão-de-komodo e o porco. Até o mosquito, que voa a menos de dois quilômetros por hora, está fora."),
+ ("card", {"k": "tubarao_baleia", "st": "x"}, "O tubarão-baleia, o maior peixe do planeta, nada a uns cinco quilômetros por hora. Grande demais pra ser rápido."),
+ ("card", {"k": "elefante_af", "st": "x"}, "Primeira grande surpresa: o elefante-africano. Quarenta quilômetros por hora não bastam. O maior animal terrestre cai logo na primeira prova."),
+ ("duo", {"ks": ["crocodilo", "hipopotamo"], "st": "xx"}, "O crocodilo e o hipopótamo, dois dos animais mais perigosos da Terra, também estão fora. Mas guarda esses dois nomes."),
+ ("onda", {"r": 1, "de": 24, "ate": 50},
+  "Cai o cachalote, cai o golfinho, cai o gorila, o urso-polar, a vaca, a capivara... e cai o babuíno, a quarenta e cinco. Agora, a última vaga. E ela foi decidida no detalhe."),
+ ("duo", {"ks": ["gato", "humano"], "st": "vx", "corte": 1},
+  "Quatro empatados a quarenta e oito quilômetros por hora pegam as últimas vagas, e um deles é o gato doméstico. Logo abaixo da linha, o ser humano, com o recorde de Usain Bolt: quarenta e quatro vírgula sete. A humanidade está fora... e perdeu até pro gato e pro babuíno."),
+ ("card", {"k": "falcao", "st": "v"}, "E lá no topo, o falcão-peregrino: trezentos e oitenta e nove quilômetros por hora em mergulho. O animal mais rápido do mundo."),
+ ("duo", {"ks": ["guepardo", "morcego"], "st": "vv"}, "Também passam com folga o guepardo, a uns cem quilômetros por hora, e o morcego-de-cauda-livre, o voo horizontal mais rápido já medido: cento e sessenta."),
+ ("vivo", {"r": 1}, "Sobraram cinquenta. O seu ainda tá vivo? Porque agora a coisa vira. Metade desses aqui vai cair por um motivo que eles não conseguem mudar."),
+
+ # ---------- PROVA 2 ----------
+ ("titulo", {"n": 2}, "Prova dois: peso. Agora velocidade não serve pra nada. Os vinte e cinco mais leves saem."),
+ ("card", {"k": "falcao", "st": "x"}, "E lá se vai o falcão-peregrino. Um quilo e meio. O mais rápido do planeta não passou da segunda prova. Eu avisei."),
+ ("card", {"k": "morcego", "st": "x"}, "O morcego-de-cauda-livre, que voa a cento e sessenta quilômetros por hora, pesa doze gramas. Fora."),
+ ("card", {"k": "guepardo", "st": "x"}, "O guepardo, o rei da corrida, com uns cinquenta quilos: fora também."),
+ ("onda", {"r": 2, "de": 0, "ate": 24},
+  "Lebre, coelho, galgo, gazela, coiote, lobo, hiena, leopardo... todo mundo que era leve e rápido some de uma vez."),
+ ("duo", {"ks": ["canguru", "puma"], "st": "vx", "corte": 1},
+  "Na beirada, o canguru-vermelho, com oitenta e cinco quilos, segura a última vaga. O puma fica de fora por quinze quilos."),
+ ("card", {"k": "avestruz", "st": "v"}, "A avestruz, a maior ave viva, passa com cento e trinta quilos."),
+ ("duo", {"ks": ["orca", "girafa"], "st": "vv"}, "A orca passa com seis toneladas. A girafa, com mais de uma."),
+ ("card", {"k": "baleia_azul", "st": "v"}, "E no topo, sem nenhuma concorrência: a baleia-azul. Cento e cinquenta toneladas. Mais pesada que trinta elefantes."),
+ ("vivo", {"r": 2}, "Vinte e cinco. Se o seu era pequeno, já era. Se ainda tá vivo, segura, porque a próxima prova é traiçoeira: força e tamanho não ajudam nada."),
+
+ # ---------- PROVA 3 ----------
+ ("titulo", {"n": 3}, "Prova três: quem vive mais. Vale o recorde de idade de cada espécie, segundo o banco de dados AnAge. Só os doze mais velhos ficam."),
+ ("rank", {"r": 3}, "Olha como a tabela muda. Quem era forte vai lá pra baixo."),
+ ("card", {"k": "tigre", "st": "x"}, "O tigre: vinte e seis anos. Fora."),
+ ("duo", {"ks": ["leao", "onca"], "st": "xx"}, "O leão e a onça-pintada: vinte e oito anos cada. Fora os dois. Nenhum grande felino sobrou na arena."),
+ ("card", {"k": "atum", "st": "x"}, "O atum-azul, que nada a setenta quilômetros por hora, tem recorde de só quinze anos."),
+ ("duo", {"ks": ["tubarao_branco", "avestruz"], "st": "vv"}, "O tubarão-branco e a avestruz passam empatados: cinquenta anos de recorde."),
+ ("card", {"k": "rinoceronte_n", "st": "v"}, "O rinoceronte-negro surpreende: cinquenta e sete anos, uma fêmea nascida na natureza."),
+ ("duo", {"ks": ["bisao", "bufalo"], "st": "vx", "corte": 1},
+  "A última vaga foi decidida por menos de um ano. O bisão-americano, trinta e três anos e meio, passa. O búfalo-africano, trinta e dois vírgula oito, cai."),
+ ("card", {"k": "cavalo", "st": "v"}, "O cavalo passa com sobra: cinquenta e sete anos. Mais que o tubarão-branco."),
+ ("duo", {"ks": ["baleia_azul", "orca"], "st": "vv"}, "E no topo, a baleia-azul, com estimativa de cento e dez anos, e a orca, com noventa."),
+ ("vivo", {"r": 3}, "Doze na arena. Mas calma, que agora vem a parte que ninguém espera."),
+
+ # ---------- REPESCAGEM ----------
+ ("titulo", {"n": "R"}, "Repescagem. Lembra dos eliminados? Três deles vão voltar. O critério: a mordida mais forte de todos os que caíram."),
+ ("card", {"k": "onca", "st": "r"}, "Volta a onça-pintada. Cerca de mil e quinhentas libras por polegada quadrada: a mordida mais forte dos grandes felinos, proporcionalmente."),
+ ("card", {"k": "hipopotamo", "st": "r"}, "Volta o hipopótamo: mil e oitocentas."),
+ ("card", {"k": "crocodilo", "st": "r"}, "E volta ele: o crocodilo-de-água-salgada. Três mil e setecentas. A mordida mais forte já medida num animal vivo."),
+ ("card", {"k": "gorila", "st": "x2"}, "E quem ficou de fora por pouco? O gorila, com cerca de mil e trezentas. Continua eliminado."),
+ ("vivo", {"r": "R"}, "Quinze na arena. Se o seu era um desses três, ele ressuscitou. E falei pra guardar os nomes."),
+
+ # ---------- PROVA 4 ----------
+ ("titulo", {"n": 4}, "Prova quatro: tamanho. Vale a maior medida do corpo, comprimento ou altura. Só seis passam."),
+ ("rank", {"r": 4}, "Aqui não tem pra onde fugir."),
+ ("card", {"k": "baleia_azul", "st": "v"}, "A baleia-azul passa fácil: trinta metros. É o comprimento de três ônibus enfileirados."),
+ ("card", {"k": "orca", "st": "v"}, "A orca, com quase dez metros no maior macho já medido, passa também."),
+ ("duo", {"ks": ["onca", "urso_pardo"], "st": "xx"}, "A onça volta e cai na hora. O urso-pardo também."),
+ ("card", {"k": "rinoceronte", "st": "x"}, "O rinoceronte-branco, uns quatro metros, fica de fora por pouco."),
+ ("card", {"k": "hipopotamo", "st": "v"}, "E o hipopótamo, com até cinco metros, pega a última vaga. Voltou da morte e continua vivo."),
+ ("card", {"k": "girafa", "st": "v"}, "A girafa passa pela altura: quase seis metros."),
+ ("duo", {"ks": ["crocodilo", "tubarao_branco"], "st": "vv"},
+  "Crocodilo, seis metros e dezessete, recorde do Lolong, capturado nas Filipinas. E tubarão-branco, uns seis metros. Passam colados."),
+ ("vivo", {"r": 4}, "Seis. Orca, baleia-azul, tubarão-branco, crocodilo, girafa e hipopótamo. Qual é o seu?"),
+
+ # ---------- PROVA 5 ----------
+ ("titulo", {"n": 5}, "Prova cinco: mergulho. Quem desce mais fundo no oceano. Só três ficam."),
+ ("duo", {"ks": ["girafa", "hipopotamo"], "st": "xx"}, "A girafa e o hipopótamo não sabem nadar. O hipopótamo anda no fundo do rio, mas não flutua. Fora."),
+ ("card", {"k": "crocodilo", "st": "x"}, "O crocodilo vive na água, mas mergulha raso. Desta vez não tem repescagem."),
+ ("card", {"k": "baleia_azul", "st": "v"}, "A baleia-azul passa: chega a centenas de metros de profundidade."),
+ ("card", {"k": "orca", "st": "v"}, "A orca: mil e oitenta e sete metros. Recorde medido em dois mil e quinze, perto da Geórgia do Sul."),
+ ("card", {"k": "tubarao_branco", "st": "v"}, "E o tubarão-branco: mais de mil e cem metros. O mais fundo de todos."),
+ ("vivo", {"r": 5}, "Três finalistas. A baleia-azul, a maior. O tubarão-branco, com mordida estimada em quatro mil psi. E a orca. E a prova final... ninguém sabia qual seria."),
+
+ # ---------- FINAL ----------
+ ("titulo", {"n": 6}, "Prova final surpresa: quem caça quem. Não é estimativa, não é simulação. É o que os cientistas já registraram na natureza."),
+ ("duo", {"ks": ["tubarao_branco", "orca"], "st": "xv", "fato": "tub"},
+  "Tubarão-branco contra orca. Em dois mil e vinte e dois, na África do Sul, pesquisadores filmaram um grupo de cinco orcas caçando tubarões-brancos. O maior tubarão predador do mar virou presa. Fora."),
+ ("duo", {"ks": ["baleia_azul", "orca"], "st": "xv", "fato": "bal"},
+  "Sobrou a maior contra a orca. E em março de dois mil e dezenove, na Austrália, cientistas registraram pela primeira vez: dezenas de orcas, caçando em grupo, derrubaram uma baleia-azul."),
+ ("card", {"k": "orca", "st": "v", "fato": "grupo"}, "Uma orca pesa umas seis toneladas. A baleia-azul, mais de cem. Mas a orca não caça sozinha: caça em família, com estratégia, como uma matilha de lobos do mar."),
+ ("final", {"k": "orca"}, "Cem animais entraram. Só um saiu. A campeã é a orca."),
+ ("fim", {}, "Ela não era a mais rápida, nem a maior, nem a mais pesada. Mas passou em todas. Agora me conta: qual animal você escolheu, e em que prova ele caiu? Comenta aqui embaixo."),
+]
