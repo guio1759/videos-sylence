@@ -7,7 +7,7 @@ const srv = http.createServer((q, r) => { const f = path.join(__dirname, decodeU
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
   p.on('console', m => console.log('PAGE', m.text())); p.on('pageerror', e => console.log('ERR', e.message));
-  await p.goto('http://localhost:8765/' + pg); await p.waitForFunction('window.ready === true', null, { timeout: 60000 });
+  await p.goto("http://localhost:8765/" + pg); await p.waitForFunction('window.ready === true', null, { timeout: 60000 });
   await p.evaluate(() => document.fonts.ready);
   if (only) { for (const t of only.split(',')) { await p.evaluate(t => window.renderAt(t), +t); await p.screenshot({ path: `${out}_${t}.jpg`, type: 'jpeg', quality: 85 }); } await b.close(); srv.close(); return; }
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', out]);

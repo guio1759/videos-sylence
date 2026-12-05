@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url('/fonts/Anton-Regular.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#1a0f14;font-family:Anton}
+.l{position:absolute;color:#fff;text-align:center;-webkit-text-stroke:1px #000;text-shadow:0 2px 6px #000}
+</style></head><body><canvas id="c" width="1920" height="1080" style="position:absolute"></canvas><div id="labs"></div>
+<script type="module">
+import * as THREE from './node_modules/three/build/three.module.js';
+import { build } from './animais.js';
+const q = new URLSearchParams(location.search); const modo = q.get('m') || 'all', pagina = +(q.get('p') || 0);
+const E = await (await fetch('especies.json')).json();
+let L = modo === 'pick' ? E.filter(e => e.pick) : E.slice(pagina * 50, pagina * 50 + 50);
+const cols = modo === 'pick' ? 5 : 10, rows = Math.ceil(L.length / cols);
+const R = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+R.setSize(1920, 1080, false); R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.setScissorTest(true);
+const cw = 1920 / cols, ch = 1080 / rows; let html = '';
+L.forEach((e, i) => {
+  const S = new THREE.Scene(); S.background = new THREE.Color(i % 2 ? '#2a1a20' : '#24161b');
+  S.add(new THREE.HemisphereLight('#fff1dc', '#3a2028', 1.4)); const d = new THREE.DirectionalLight('#ffffff', 2); d.position.set(3, 5, 4); S.add(d);
+  const g = build(e); g.rotation.y = -0.6; S.add(g);
+  const bb = new THREE.Box3().setFromObject(g), c = bb.getCenter(new THREE.Vector3()), sz = bb.getSize(new THREE.Vector3());
+  const r = Math.max(sz.x, sz.y * 1.4, sz.z) * 0.85 + 0.05;
+  const cam = new THREE.PerspectiveCamera(35, cw / ch, 0.01, 100); cam.position.set(c.x + r * 0.9, c.y + r * 0.5, c.z + r * 2.0); cam.lookAt(c);
+  const x = (i % cols) * cw, y = Math.floor(i / cols) * ch;
+  R.setViewport(x, 1080 - y - ch, cw, ch); R.setScissor(x, 1080 - y - ch, cw, ch); R.render(S, cam);
+  html += `<div class="l" style="left:${x}px;top:${y + ch - (modo === 'pick' ? 58 : 30)}px;width:${cw}px;font-size:${modo === 'pick' ? 40 : 20}px">${e.nome.toUpperCase()}</div>`;
+});
+document.getElementById('labs').innerHTML = html; window.renderAt = () => true; window.ready = true;
+</script></body></html>
