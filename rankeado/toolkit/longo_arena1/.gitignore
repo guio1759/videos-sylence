@@ -1,0 +1,20 @@
+# arquivos de trabalho (gerados na produção; não versionar)
+fotos/
+v/
+vb/
+seg/
+rev/
+anage/
+*.wav
+*.mp4
+*.log
+still_*.jpg
+contato*.jpg
+c2.jpg
+c3.jpg
+sheet*.jpg
+thumb.jpg
+creditos_fotos.txt
+ouvido.txt
+vdur.json
+__pycache__/
