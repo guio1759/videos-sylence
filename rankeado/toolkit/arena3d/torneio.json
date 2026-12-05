@@ -1,0 +1,864 @@
+{
+ "seed": 153,
+ "rodadas": [
+  {
+   "n": 100,
+   "duelos": [
+    {
+     "a": "cavalo",
+     "b": "tamandua",
+     "w": "cavalo",
+     "l": "tamandua",
+     "p": 0.877
+    },
+    {
+     "a": "lobo_guara",
+     "b": "besouro",
+     "w": "lobo_guara",
+     "l": "besouro",
+     "p": 0.75
+    },
+    {
+     "a": "porco",
+     "b": "formiga",
+     "w": "porco",
+     "l": "formiga",
+     "p": 0.75
+    },
+    {
+     "a": "suricato",
+     "b": "veado",
+     "w": "veado",
+     "l": "suricato",
+     "p": 0.75
+    },
+    {
+     "a": "camelo",
+     "b": "rena",
+     "w": "camelo",
+     "l": "rena",
+     "p": 0.675
+    },
+    {
+     "a": "tarantula",
+     "b": "leao_marinho",
+     "w": "leao_marinho",
+     "l": "tarantula",
+     "p": 0.75
+    },
+    {
+     "a": "gato",
+     "b": "anta",
+     "w": "anta",
+     "l": "gato",
+     "p": 0.922
+    },
+    {
+     "a": "gnu",
+     "b": "orangotango",
+     "w": "orangotango",
+     "l": "gnu",
+     "p": 0.224
+    },
+    {
+     "a": "panda",
+     "b": "peru",
+     "w": "panda",
+     "l": "peru",
+     "p": 0.952
+    },
+    {
+     "a": "casuar",
+     "b": "mangusto",
+     "w": "casuar",
+     "l": "mangusto",
+     "p": 0.907
+    },
+    {
+     "a": "porco_espinho",
+     "b": "rinoceronte_n",
+     "w": "rinoceronte_n",
+     "l": "porco_espinho",
+     "p": 0.967
+    },
+    {
+     "a": "preguica",
+     "b": "urso_pardo",
+     "w": "urso_pardo",
+     "l": "preguica",
+     "p": 0.997
+    },
+    {
+     "a": "galinha",
+     "b": "tartaruga",
+     "w": "tartaruga",
+     "l": "galinha",
+     "p": 0.993
+    },
+    {
+     "a": "jacare",
+     "b": "elefante_marinho",
+     "w": "elefante_marinho",
+     "l": "jacare",
+     "p": 0.69
+    },
+    {
+     "a": "raposa",
+     "b": "girafa",
+     "w": "girafa",
+     "l": "raposa",
+     "p": 0.972
+    },
+    {
+     "a": "gazela",
+     "b": "touro",
+     "w": "touro",
+     "l": "gazela",
+     "p": 0.962
+    },
+    {
+     "a": "tatu",
+     "b": "gorila",
+     "w": "gorila",
+     "l": "tatu",
+     "p": 0.968
+    },
+    {
+     "a": "lobo",
+     "b": "coruja",
+     "w": "lobo",
+     "l": "coruja",
+     "p": 0.943
+    },
+    {
+     "a": "piton",
+     "b": "avestruz",
+     "w": "avestruz",
+     "l": "piton",
+     "p": 0.629
+    },
+    {
+     "a": "flamingo",
+     "b": "carneiro",
+     "w": "carneiro",
+     "l": "flamingo",
+     "p": 0.982
+    },
+    {
+     "a": "canguru",
+     "b": "crocodilo",
+     "w": "crocodilo",
+     "l": "canguru",
+     "p": 0.9
+    },
+    {
+     "a": "komodo",
+     "b": "lhama",
+     "w": "lhama",
+     "l": "komodo",
+     "p": 0.459
+    },
+    {
+     "a": "coala",
+     "b": "iguana",
+     "w": "iguana",
+     "l": "coala",
+     "p": 0.388
+    },
+    {
+     "a": "cabra",
+     "b": "lince",
+     "w": "cabra",
+     "l": "lince",
+     "p": 0.507
+    },
+    {
+     "a": "ornitorrinco",
+     "b": "rinoceronte",
+     "w": "rinoceronte",
+     "l": "ornitorrinco",
+     "p": 0.998
+    },
+    {
+     "a": "leopardo",
+     "b": "barata",
+     "w": "barata",
+     "l": "leopardo",
+     "p": 0.25
+    },
+    {
+     "a": "jiboia",
+     "b": "galo",
+     "w": "galo",
+     "l": "jiboia",
+     "p": 0.103
+    },
+    {
+     "a": "coiote",
+     "b": "foca",
+     "w": "coiote",
+     "l": "foca",
+     "p": 0.43
+    },
+    {
+     "a": "jabuti",
+     "b": "puma",
+     "w": "puma",
+     "l": "jabuti",
+     "p": 0.958
+    },
+    {
+     "a": "javali",
+     "b": "babuino",
+     "w": "javali",
+     "l": "babuino",
+     "p": 0.708
+    },
+    {
+     "a": "alce",
+     "b": "pantera",
+     "w": "alce",
+     "l": "pantera",
+     "p": 0.768
+    },
+    {
+     "a": "hiena",
+     "b": "tigre",
+     "w": "tigre",
+     "l": "hiena",
+     "p": 0.762
+    },
+    {
+     "a": "humano",
+     "b": "guepardo",
+     "w": "guepardo",
+     "l": "humano",
+     "p": 0.704
+    },
+    {
+     "a": "onca",
+     "b": "zebra",
+     "w": "onca",
+     "l": "zebra",
+     "p": 0.519
+    },
+    {
+     "a": "pato",
+     "b": "ganso",
+     "w": "ganso",
+     "l": "pato",
+     "p": 0.878
+    },
+    {
+     "a": "bufalo",
+     "b": "capivara",
+     "w": "bufalo",
+     "l": "capivara",
+     "p": 0.965
+    },
+    {
+     "a": "lontra",
+     "b": "bisao",
+     "w": "lontra",
+     "l": "bisao",
+     "p": 0.051
+    },
+    {
+     "a": "pinguim",
+     "b": "texugo",
+     "w": "texugo",
+     "l": "pinguim",
+     "p": 0.868
+    },
+    {
+     "a": "sucuri",
+     "b": "macaco",
+     "w": "macaco",
+     "l": "sucuri",
+     "p": 0.286
+    },
+    {
+     "a": "elefante",
+     "b": "rato",
+     "w": "elefante",
+     "l": "rato",
+     "p": 0.75
+    },
+    {
+     "a": "vaca",
+     "b": "aguia",
+     "w": "vaca",
+     "l": "aguia",
+     "p": 0.934
+    },
+    {
+     "a": "cascavel",
+     "b": "coelho",
+     "w": "cascavel",
+     "l": "coelho",
+     "p": 0.967
+    },
+    {
+     "a": "mamba",
+     "b": "ovelha",
+     "w": "ovelha",
+     "l": "mamba",
+     "p": 0.646
+    },
+    {
+     "a": "urso_polar",
+     "b": "leao",
+     "w": "leao",
+     "l": "urso_polar",
+     "p": 0.41
+    },
+    {
+     "a": "esquilo",
+     "b": "morsa",
+     "w": "morsa",
+     "l": "esquilo",
+     "p": 0.75
+    },
+    {
+     "a": "hipopotamo",
+     "b": "pitbull",
+     "w": "hipopotamo",
+     "l": "pitbull",
+     "p": 0.946
+    },
+    {
+     "a": "ema",
+     "b": "cachorro",
+     "w": "ema",
+     "l": "cachorro",
+     "p": 0.522
+    },
+    {
+     "a": "lemure",
+     "b": "urso_negro",
+     "w": "urso_negro",
+     "l": "lemure",
+     "p": 0.991
+    },
+    {
+     "a": "emu",
+     "b": "escorpiao",
+     "w": "escorpiao",
+     "l": "emu",
+     "p": 0.25
+    },
+    {
+     "a": "castor",
+     "b": "naja",
+     "w": "castor",
+     "l": "naja",
+     "p": 0.281
+    }
+   ],
+   "trios": [],
+   "vivos": [
+    "cabra",
+    "macaco",
+    "lontra",
+    "carneiro",
+    "elefante",
+    "vaca",
+    "lobo_guara",
+    "morsa",
+    "rinoceronte",
+    "javali",
+    "texugo",
+    "avestruz",
+    "urso_negro",
+    "ema",
+    "tigre",
+    "tartaruga",
+    "bufalo",
+    "hipopotamo",
+    "crocodilo",
+    "ganso",
+    "guepardo",
+    "panda",
+    "leao_marinho",
+    "onca",
+    "casuar",
+    "alce",
+    "elefante_marinho",
+    "cavalo",
+    "porco",
+    "ovelha",
+    "castor",
+    "puma",
+    "orangotango",
+    "touro",
+    "gorila",
+    "camelo",
+    "anta",
+    "rinoceronte_n",
+    "veado",
+    "leao",
+    "coiote",
+    "cascavel",
+    "iguana",
+    "lobo",
+    "escorpiao",
+    "barata",
+    "galo",
+    "lhama",
+    "urso_pardo",
+    "girafa"
+   ]
+  },
+  {
+   "n": 50,
+   "duelos": [
+    {
+     "a": "cabra",
+     "b": "macaco",
+     "w": "macaco",
+     "l": "cabra",
+     "p": 0.575
+    },
+    {
+     "a": "lontra",
+     "b": "carneiro",
+     "w": "lontra",
+     "l": "carneiro",
+     "p": 0.288
+    },
+    {
+     "a": "elefante",
+     "b": "vaca",
+     "w": "elefante",
+     "l": "vaca",
+     "p": 0.905
+    },
+    {
+     "a": "lobo_guara",
+     "b": "morsa",
+     "w": "morsa",
+     "l": "lobo_guara",
+     "p": 0.953
+    },
+    {
+     "a": "rinoceronte",
+     "b": "javali",
+     "w": "rinoceronte",
+     "l": "javali",
+     "p": 0.932
+    },
+    {
+     "a": "texugo",
+     "b": "avestruz",
+     "w": "avestruz",
+     "l": "texugo",
+     "p": 0.69
+    },
+    {
+     "a": "urso_negro",
+     "b": "ema",
+     "w": "ema",
+     "l": "urso_negro",
+     "p": 0.145
+    },
+    {
+     "a": "tigre",
+     "b": "tartaruga",
+     "w": "tigre",
+     "l": "tartaruga",
+     "p": 0.708
+    },
+    {
+     "a": "bufalo",
+     "b": "hipopotamo",
+     "w": "bufalo",
+     "l": "hipopotamo",
+     "p": 0.359
+    },
+    {
+     "a": "crocodilo",
+     "b": "ganso",
+     "w": "crocodilo",
+     "l": "ganso",
+     "p": 0.996
+    },
+    {
+     "a": "guepardo",
+     "b": "panda",
+     "w": "panda",
+     "l": "guepardo",
+     "p": 0.485
+    },
+    {
+     "a": "leao_marinho",
+     "b": "onca",
+     "w": "onca",
+     "l": "leao_marinho",
+     "p": 0.575
+    },
+    {
+     "a": "casuar",
+     "b": "alce",
+     "w": "alce",
+     "l": "casuar",
+     "p": 0.834
+    },
+    {
+     "a": "elefante_marinho",
+     "b": "cavalo",
+     "w": "elefante_marinho",
+     "l": "cavalo",
+     "p": 0.716
+    },
+    {
+     "a": "porco",
+     "b": "ovelha",
+     "w": "porco",
+     "l": "ovelha",
+     "p": 0.657
+    },
+    {
+     "a": "castor",
+     "b": "puma",
+     "w": "puma",
+     "l": "castor",
+     "p": 0.885
+    },
+    {
+     "a": "orangotango",
+     "b": "touro",
+     "w": "touro",
+     "l": "orangotango",
+     "p": 0.903
+    },
+    {
+     "a": "gorila",
+     "b": "camelo",
+     "w": "gorila",
+     "l": "camelo",
+     "p": 0.391
+    },
+    {
+     "a": "anta",
+     "b": "rinoceronte_n",
+     "w": "rinoceronte_n",
+     "l": "anta",
+     "p": 0.861
+    },
+    {
+     "a": "veado",
+     "b": "leao",
+     "w": "leao",
+     "l": "veado",
+     "p": 0.825
+    },
+    {
+     "a": "coiote",
+     "b": "cascavel",
+     "w": "coiote",
+     "l": "cascavel",
+     "p": 0.544
+    },
+    {
+     "a": "iguana",
+     "b": "lobo",
+     "w": "lobo",
+     "l": "iguana",
+     "p": 0.959
+    },
+    {
+     "a": "escorpiao",
+     "b": "barata",
+     "w": "barata",
+     "l": "escorpiao",
+     "p": 0.25
+    },
+    {
+     "a": "galo",
+     "b": "lhama",
+     "w": "lhama",
+     "l": "galo",
+     "p": 0.976
+    },
+    {
+     "a": "urso_pardo",
+     "b": "girafa",
+     "w": "urso_pardo",
+     "l": "girafa",
+     "p": 0.432
+    }
+   ],
+   "trios": [],
+   "vivos": [
+    "lontra",
+    "crocodilo",
+    "elefante_marinho",
+    "elefante",
+    "alce",
+    "macaco",
+    "rinoceronte",
+    "porco",
+    "onca",
+    "lhama",
+    "gorila",
+    "coiote",
+    "lobo",
+    "bufalo",
+    "rinoceronte_n",
+    "morsa",
+    "puma",
+    "leao",
+    "ema",
+    "urso_pardo",
+    "barata",
+    "touro",
+    "avestruz",
+    "tigre",
+    "panda"
+   ]
+  },
+  {
+   "n": 25,
+   "duelos": [
+    {
+     "a": "lontra",
+     "b": "crocodilo",
+     "w": "crocodilo",
+     "l": "lontra",
+     "p": 0.966
+    },
+    {
+     "a": "elefante_marinho",
+     "b": "elefante",
+     "w": "elefante",
+     "l": "elefante_marinho",
+     "p": 0.778
+    },
+    {
+     "a": "alce",
+     "b": "macaco",
+     "w": "alce",
+     "l": "macaco",
+     "p": 0.886
+    },
+    {
+     "a": "rinoceronte",
+     "b": "porco",
+     "w": "rinoceronte",
+     "l": "porco",
+     "p": 0.96
+    },
+    {
+     "a": "onca",
+     "b": "lhama",
+     "w": "onca",
+     "l": "lhama",
+     "p": 0.73
+    },
+    {
+     "a": "gorila",
+     "b": "coiote",
+     "w": "gorila",
+     "l": "coiote",
+     "p": 0.856
+    },
+    {
+     "a": "lobo",
+     "b": "bufalo",
+     "w": "bufalo",
+     "l": "lobo",
+     "p": 0.88
+    },
+    {
+     "a": "rinoceronte_n",
+     "b": "morsa",
+     "w": "rinoceronte_n",
+     "l": "morsa",
+     "p": 0.595
+    },
+    {
+     "a": "puma",
+     "b": "leao",
+     "w": "puma",
+     "l": "leao",
+     "p": 0.262
+    },
+    {
+     "a": "ema",
+     "b": "urso_pardo",
+     "w": "urso_pardo",
+     "l": "ema",
+     "p": 0.937
+    },
+    {
+     "a": "barata",
+     "b": "touro",
+     "w": "barata",
+     "l": "touro",
+     "p": 0.25
+    }
+   ],
+   "trios": [
+    {
+     "trio": [
+      "avestruz",
+      "tigre",
+      "panda"
+     ],
+     "lutas": [
+      {
+       "a": "panda",
+       "b": "avestruz",
+       "w": "panda",
+       "l": "avestruz",
+       "p": 0.411
+      },
+      {
+       "a": "panda",
+       "b": "tigre",
+       "w": "tigre",
+       "l": "panda",
+       "p": 0.787
+      }
+     ],
+     "w": "tigre"
+    }
+   ],
+   "vivos": [
+    "gorila",
+    "bufalo",
+    "crocodilo",
+    "urso_pardo",
+    "alce",
+    "barata",
+    "tigre",
+    "rinoceronte",
+    "onca",
+    "puma",
+    "elefante",
+    "rinoceronte_n"
+   ]
+  },
+  {
+   "n": 12,
+   "duelos": [
+    {
+     "a": "gorila",
+     "b": "bufalo",
+     "w": "bufalo",
+     "l": "gorila",
+     "p": 0.763
+    },
+    {
+     "a": "crocodilo",
+     "b": "urso_pardo",
+     "w": "urso_pardo",
+     "l": "crocodilo",
+     "p": 0.301
+    },
+    {
+     "a": "alce",
+     "b": "barata",
+     "w": "barata",
+     "l": "alce",
+     "p": 0.25
+    },
+    {
+     "a": "tigre",
+     "b": "rinoceronte",
+     "w": "tigre",
+     "l": "rinoceronte",
+     "p": 0.193
+    },
+    {
+     "a": "onca",
+     "b": "puma",
+     "w": "puma",
+     "l": "onca",
+     "p": 0.34
+    },
+    {
+     "a": "elefante",
+     "b": "rinoceronte_n",
+     "w": "elefante",
+     "l": "rinoceronte_n",
+     "p": 0.76
+    }
+   ],
+   "trios": [],
+   "vivos": [
+    "urso_pardo",
+    "barata",
+    "elefante",
+    "bufalo",
+    "tigre",
+    "puma"
+   ]
+  },
+  {
+   "n": 6,
+   "duelos": [
+    {
+     "a": "urso_pardo",
+     "b": "barata",
+     "w": "urso_pardo",
+     "l": "barata",
+     "p": 0.75
+    },
+    {
+     "a": "elefante",
+     "b": "bufalo",
+     "w": "bufalo",
+     "l": "elefante",
+     "p": 0.173
+    },
+    {
+     "a": "tigre",
+     "b": "puma",
+     "w": "tigre",
+     "l": "puma",
+     "p": 0.746
+    }
+   ],
+   "trios": [],
+   "vivos": [
+    "tigre",
+    "bufalo",
+    "urso_pardo"
+   ]
+  },
+  {
+   "n": 3,
+   "duelos": [],
+   "trios": [
+    {
+     "trio": [
+      "tigre",
+      "bufalo",
+      "urso_pardo"
+     ],
+     "lutas": [
+      {
+       "a": "urso_pardo",
+       "b": "tigre",
+       "w": "tigre",
+       "l": "urso_pardo",
+       "p": 0.458
+      },
+      {
+       "a": "tigre",
+       "b": "bufalo",
+       "w": "tigre",
+       "l": "bufalo",
+       "p": 0.384
+      }
+     ],
+     "w": "tigre"
+    }
+   ],
+   "vivos": [
+    "tigre"
+   ]
+  }
+ ]
+}

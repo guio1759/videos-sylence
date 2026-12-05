@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url('/fonts/Anton-Regular.ttf')}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Anton}
+.t{position:absolute;color:#fff;-webkit-text-stroke:10px #000;paint-order:stroke fill;text-shadow:0 10px 30px #000}
+</style></head><body><canvas id="c" width="1920" height="1080" style="position:absolute"></canvas>
+<div class="t" style="left:60px;top:40px;font-size:210px;line-height:1">100 ENTRAM</div>
+<div class="t" style="left:60px;top:250px;font-size:300px;line-height:1;color:#ffc83c">SÓ 1 SAI</div>
+<script type="module">
+import * as THREE from './node_modules/three/build/three.module.js';
+import { build, mat } from './animais.js';
+const ES = await (await fetch('especies.json')).json(); const EK = {}; ES.forEach(e => EK[e.k] = e);
+const R = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
+R.setSize(1920, 1080, false); R.toneMapping = THREE.ACESFilmicToneMapping; R.outputColorSpace = THREE.SRGBColorSpace; R.shadowMap.enabled = true;
+const S = new THREE.Scene(); S.background = new THREE.Color('#2a0c10');
+S.add(new THREE.HemisphereLight('#ffe9c9', '#40202a', 1.2)); const d = new THREE.DirectionalLight('#ffe2b0', 2.6); d.position.set(6, 10, 8); d.castShadow = true; S.add(d);
+const rim = new THREE.DirectionalLight('#ff3a2a', 2.0); rim.position.set(-8, 5, -6); S.add(rim);
+const sand = new THREE.Mesh(new THREE.CircleGeometry(30, 48), mat('#c79a5b')); sand.rotation.x = -Math.PI / 2; sand.receiveShadow = true; S.add(sand);
+const put = (k, x, z, yaw, s = 1, jaw = 0) => { const g = build(EK[k]); g.position.set(x, 0, z); g.rotation.y = yaw; g.scale.setScalar(s); g.traverse(m => { if (m.isMesh) m.castShadow = true; });
+  if (g.userData.rig.jaw) g.userData.rig.jaw.rotation.z = -jaw; S.add(g); return g; };
+put('elefante', 3.5, -4, -2.3, 1, 0.3); put('leao', 4.6, 1.2, -2.6, 1.4, 0.8); put('crocodilo', 1.5, 2.6, -1.4, 1.3, 0.7); put('barata', 0.6, 4.8, -2.4, 2.6);
+const cam = new THREE.PerspectiveCamera(38, 16 / 9, 0.1, 100); cam.position.set(-3.2, 2.2, 9.5); cam.lookAt(2.2, 1.3, 0);
+R.render(S, cam); window.renderAt = () => true; window.ready = true;
+</script></body></html>

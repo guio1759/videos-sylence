@@ -1,3 +1,7 @@
 node_modules/
 package-lock.json
 fonts/
+voz/
+mix.wav
+mixn.wav
+vdur.json
