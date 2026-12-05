@@ -48,3 +48,9 @@ FATOS = {"tub": ["ÁFRICA DO SUL · 2022", "5 orcas filmadas caçando tubarões-
          "bal": ["AUSTRÁLIA · MARÇO DE 2019", "orcas caçando em grupo derrubam uma baleia-azul"],
          "grupo": ["CAÇA EM GRUPO", "orca: ~6 toneladas", "baleia-azul: +100 toneladas", "estratégia em família"]}
 CENTER = {}
+# fotos largas/compridas que ficam cortadas no recorte quadrado da grade
+CONTAIN = {"aguia", "atum", "mako", "jubarte", "cachalote", "tubarao_groen", "tubarao_baleia", "tubarao_branco", "beija_flor",
+           "andorinhao", "barata", "crocodilo", "golfinho", "orca", "baleia_azul", "leao_marinho", "tartaruga_couro", "morsa",
+           "peixe_boi", "boto", "sucuri", "komodo", "basilisco", "libelula", "mosquito", "mosca", "morcego", "falcao", "pombo",
+           "rinoceronte", "rinoceronte_n", "hipopotamo", "elefante_af", "elefante_as", "tamandua", "texugo", "capivara", "lebre",
+           "raposa", "puma", "onca", "leopardo", "tigre", "javali", "porco", "galinha", "cavalo", "lhama", "suricato", "ovelha", "girafa", "guepardo", "gato", "cavalo_marinho", "preguica"}

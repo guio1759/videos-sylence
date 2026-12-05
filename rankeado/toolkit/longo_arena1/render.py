@@ -66,8 +66,16 @@ def photo(k, w, h, gray=False, sil=False):
     if key in _ph: return _ph[key]
     if k == "humano": im = humano_img(w, h)
     else:
-        im = Image.open(f"fotos/{k}.jpg").convert("RGB")
-        im = ImageOps.fit(im, (w, h), Image.LANCZOS, centering=CENTER.get(k, (0.5, 0.45)))
+        src = Image.open(f"fotos/{k}.jpg").convert("RGB")
+        ar_i = src.width / src.height; ar_b = w / h
+        if k in CONTAIN and max(ar_i / ar_b, ar_b / ar_i) > 1.2:
+            # foto inteira (sem cortar o bicho) sobre fundo desfocado da própria foto
+            bgim = ImageOps.fit(src, (w, h), Image.LANCZOS).filter(ImageFilter.GaussianBlur(max(2, w // 18)))
+            bgim = ImageEnhance.Brightness(bgim).enhance(0.55)
+            fg = src.copy(); fg.thumbnail((w, h), Image.LANCZOS)
+            bgim.paste(fg, ((w - fg.width) // 2, (h - fg.height) // 2)); im = bgim
+        else:
+            im = ImageOps.fit(src, (w, h), Image.LANCZOS, centering=CENTER.get(k, (0.5, 0.45)))
     if gray: im = ImageEnhance.Brightness(ImageOps.grayscale(im).convert("RGB")).enhance(0.42)
     if sil: im = ImageEnhance.Brightness(im).enhance(0.0)
     if len(_ph) > 900: _ph.clear()
