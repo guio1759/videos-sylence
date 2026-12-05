@@ -33,14 +33,18 @@ for c in C:
     if c["i"] > 0: add("swish_1", s - 0.03, 0.45)
     if tp == "abre": add("tambor_impacto", s + 0.05, 0.7); add("whoosh_boom", s + 1.6, 0.6); add("stinger_3", s + D * 0.58, 0.45)
     if tp == "escolha":
+        add("whoosh_boom", s + 0.1, 0.4); [add("pop_1", s + 2.5 + 2.2 * j, 0.25) for j in range(int((D - 7) // 2.2))]
         for j in range(5): add("tique", s + D - 5.0 + j, 0.9)
         for j in range(20): add("pop_1", s + 0.05 * j, 0.12)
     if tp == "entrada":
-        for j in range(0, int(D * 0.55 * 4)): add("chute_bola_1" if j % 2 else "chute_bola_2", s + j * 0.25, 0.08)
+        for j in range(0, int(D * 0.55 * 4)): add("chute_bola_1" if j % 2 else "chute_bola_2", s + j * 0.25, 0.2)
         add("torcida_grita_gol", s + 1.0, 0.25)
-    if tp == "titulo": add("riser", s - 1.3, 0.3); add("tambor_impacto", s + 0.03, 0.8); add("whoosh_boom", s + 0.1, 0.5); add("torcida_grito_homens", s + 0.2, 0.25)
+    if tp == "titulo": add("whoosh_2", s + 2.6, 0.3); add("pop_1", s + 4.2, 0.35); add("riser", s - 1.3, 0.3); add("tambor_impacto", s + 0.03, 0.8); add("whoosh_boom", s + 0.1, 0.5); add("torcida_grito_homens", s + 0.2, 0.25)
     if tp == "duelo":
-        add("whoosh_2", s + D * 0.22, 0.4)
+        add("whoosh_2", s + D * 0.22, 0.4); add("pop_1", s + 0.3, 0.45); add("pop_1", s + 0.6, 0.45); add("ding", s + 1.0, 0.3)
+        add("torcida_grito_homens", s + D * 0.05, 0.18); add("coracao_rapido", s + D * 0.12, 0.22)
+        for j in range(4): add("chute_bola_1" if j % 2 else "chute_bola_2", s + D * 0.22 + j * 0.3, 0.3)
+        add("torcida_aww", s + D * 0.62, 0.3); add("whoosh_1", s + c["ko"] + 2.6, 0.45); add("pop_1", s + c["ko"] + 3.8, 0.45)
         for tg, _ in c["golpes"]: add("tambor_impacto", s + tg + 0.25, 0.45); add("swish_1", s + tg, 0.5)
         add("riser", s + c["slow"][0] - 1.0, 0.35); add("whoosh_grave", s + c["decisivo"] - 0.3, 0.6); add("tambor_impacto", s + c["decisivo"], 1.0); add("whoosh_boom", s + c["decisivo"], 0.5)
         add("buzzer", s + c["ko"] + 0.05, 0.12); add("torcida_reacao_gol", s + c["ko"] + 0.1, 0.45); add("ding", s + c["ko"] + 1.2, 0.5)
@@ -48,14 +52,22 @@ for c in C:
         for x in c["lista"]: add("whoosh_1", s + x["t0"], 0.35); add("tambor_impacto", s + x["ko"], 0.7); add("torcida_reacao_gol", s + x["ko"], 0.25); add("ding", s + x["ko"] + 0.15, 0.35)
         for x in c.get("outros", []): add("pop_1", s + x["ko"], 0.22)
     if tp == "trio":
+        add("torcida_grito_homens", s + 0.3, 0.25); [add("swish_1", s + 1.5 + 2.0 * j, 0.25) for j in range(int(D // 2))]
         for x in c["lutas"]: add("swish_1", s + x["t0"], 0.5); add("tambor_impacto", s + x["ko"] - 0.3, 0.6); add("tambor_impacto", s + x["ko"], 1.0); add("torcida_reacao_gol", s + x["ko"], 0.5); add("buzzer", s + x["ko"], 0.1)
     if tp == "pancadaria":
-        for j in range(int(D / 0.33)): add(["tambor_impacto", "swish_1", "chute_bola_1"][j % 3], s + 0.5 + j * 0.33 + (j * 0.13) % 0.2, 0.18)
+        for j in range(int(D / 0.33)): add(["tambor_impacto", "swish_1", "chute_bola_1"][j % 3], s + 0.5 + j * 0.33 + (j * 0.13) % 0.2, 0.34)
         for te, k in c["ev"]: add("pop_1", s + te, 0.25)
         add("torcida_grita_gol", s + 0.4, 0.35)
-    if tp == "placar20": add("whoosh_boom", s + 0.1, 0.4); add("coracao_rapido", s + 1.0, 0.3)
-    if tp == "campeao": add("riser", s - 1.5, 0.45); add("tambor_impacto", s + 0.8, 1.0); add("torcida_comemora", s + 0.8, 0.7); add("torcida_grita_gol", s + 1.2, 0.5)
-    if tp == "fim": add("pop_1", s + 2.0, 0.5); add("pop_1", s + 4.0, 0.5); add("swish_1", s + D - 6.5, 0.8)
+    if tp == "placar20":
+        add("whoosh_boom", s + 0.1, 0.4); add("coracao_rapido", s + 1.0, 0.3)
+        for j in range(20): add("pop_1", s + 0.05 * j, 0.1)
+        for j in range(int(D // 2.4)): add("pop_1" if j % 2 else "swish_1", s + 2.4 + 2.4 * j, 0.3)
+    if tp == "campeao":
+        for j in range(int(D // 2.2)): add("torcida_reacao_gol", s + 3 + 2.2 * j, 0.2)
+        add("riser", s - 1.5, 0.45); add("tambor_impacto", s + 0.8, 1.0); add("torcida_comemora", s + 0.8, 0.7); add("torcida_grita_gol", s + 1.2, 0.5)
+    if tp == "fim":
+        for j in range(int((D - 6.5) // 2.5)): add("pop_1", s + 6 + 2.5 * j, 0.3)
+        add("pop_1", s + 2.0, 0.5); add("pop_1", s + 4.0, 0.5); add("swish_1", s + D - 6.5, 0.8)
 mix = voz + m + fx + amb; mix /= max(1.0, np.abs(mix).max() / 0.98)
 wavfile.write("mix.wav", SR, (mix * 32767).astype(np.int16))
 subprocess.run("ffmpeg -loglevel error -y -i mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 44100 mixn.wav", shell=True, check=True)
