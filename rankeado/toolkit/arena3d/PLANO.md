@@ -26,3 +26,4 @@ Decisões do usuário (05/12): 3D estilo game (low-poly), animais BRIGANDO; 100 
   (regra da arena: o atacante tem 30 s pra derrubar o rival; se não achar, perde), fôlego de 40 min, etc. NUNCA "barata vence tigre na porrada".
 - Rodada 1 pode ser pancadaria geral (barata foge pra uma fresta: reflexo de fuga real ~0,05 s).
 - Lista cortada na tela é proibida: placares sempre com os 20 inteiros.
+- [x] V3 FEITA (05/12): v3/ (dados.py, sim3.py semente 39260, roteiro3.py, voz3.py, plan3.py, v3.html, render3.py, mix3.py, thumb3.py, desc3.py). 10:20, campeão rinoceronte, barata top 12. Aguardando aprovação.

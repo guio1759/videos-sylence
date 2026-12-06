@@ -1,0 +1,90 @@
+# Roteiro V3 "100 ANIMAIS ENTRAM, SÓ 1 SAI" — semente 39260 do sim3.py (campeão RINOCERONTE; barata cai no top 12)
+# Cada cena: (tipo, params, [falas]). Duelos têm 2 falas: antes da revelação / depois (a revelação acontece entre elas).
+S = [
+ # ---------- GANCHO ----------
+ ("gancho", {"v": "parede"}, ["Cem animais entram nesta arena. Só um sai."]),
+ ("gancho", {"v": "provas"}, ["Mas aqui, tamanho não é tudo: cada duelo sorteia a prova. Luta, corrida, fôlego ou força."]),
+ ("teaser", {"alvo": "fuga", "a": "guepardo", "b": "barata"}, ["O animal mais rápido da Terra vai ser eliminado... por uma barata."]),
+ ("gancho", {"v": "elefante"}, ["O maior de todos vai cair numa prova que ninguém esperava. E o campeão... só no final."]),
+ ("regras", {}, ["Funciona assim. Na luta, a chance vem dos dados reais: peso, arma e velocidade, com um pouco de sorte. E o atacante tem trinta segundos pra derrubar o rival.",
+                 "Na corrida, vence quem é mais rápido de verdade.",
+                 "No fôlego, quem aguenta mais tempo sem respirar.",
+                 "E na força, é cabo de guerra: vence quem puxa mais."]),
+ ("escolha", {}, ["Agora escolhe o seu. São vinte opções, do leão à barata. Pausa o vídeo, escolhe um e guarda o nome. Valendo!"]),
+
+ # ---------- RODADA 1 ----------
+ ("titulo", {"r": 1}, ["Rodada um: pancadaria geral. Cem animais, cinquenta brigas ao mesmo tempo. Metade sai."]),
+ ("pancadaria", {"r": 1, "parte": 0}, ["Começou o caos! Aqui é tudo na porrada, e quem é grande vai abrindo caminho."]),
+ ("fuga", {"r": 1, "a": "guepardo", "b": "barata"}, ["E olha quem caiu do lado da barata: o guepardo, o animal mais rápido da Terra.",
+                 "Só que a barata reage em cinco centésimos de segundo. Some numa fresta da parede... e a regra é clara: trinta segundos pra derrubar o rival. Acabou o tempo. O guepardo está fora!"]),
+ ("luta", {"r": 1, "a": "tigre", "b": "camelo"}, ["Tigre contra camelo. O tigre é favorito, cinquenta e oito por cento. Mas o camelo pesa seiscentos quilos, e o coice dele é perigoso.",
+                 "O tigre pula... e leva o coice em cheio! O tigre cai na primeira rodada!"]),
+ ("quedas", {"r": 1, "ks": [["alce", "urso_pardo"], ["rinoceronte_n", "urso_polar"], ["gnu", "gorila"], ["naja", "capivara"], ["foca", "texugo"], ["porco", "hiena"]]},
+  ["Na confusão, mais gente grande cai. O alce derruba o urso-pardo, o rinoceronte-negro passa pelo urso-polar, o gnu vence o gorila, a naja pica a capivara, e o texugo e a hiena também já eram."]),
+ ("resultados", {"r": 1}, ["Todos os resultados da rodada um."]),
+ ("placar20", {"r": 1}, ["Cinquenta vivos. Dos seus vinte, sobraram doze. O seu ainda tá vivo?"]),
+
+ # ---------- RODADA 2 ----------
+ ("titulo", {"r": 2}, ["Rodada dois. Agora é duelo, um contra um, e a prova é sorteada na hora."]),
+ ("folego", {"r": 2, "a": "barata", "b": "porco"}, ["Barata contra porco. E a prova é... fôlego! Quem ficar mais tempo sem respirar vence.",
+                 "O porco aguenta mais ou menos um minuto. A barata segura a respiração por quarenta minutos! Ela fecha os buraquinhos por onde respira e espera. Passa a barata!"]),
+ ("corrida", {"r": 2, "a": "elefante", "b": "gnu"}, ["Agora o maior animal da arena: o elefante, seis toneladas, contra um gnu. Na porrada, o elefante teria noventa e seis por cento. Mas o sorteio deu... corrida!",
+                 "O elefante chega a quarenta quilômetros por hora. O gnu, a oitenta. O dobro! O gigante está fora!"]),
+ ("luta", {"r": 2, "a": "leao", "b": "girafa"}, ["Leão contra girafa. A girafa tem mais de uma tonelada e um coice que mata leão de verdade. Pelos dados, a favorita é a girafa: sessenta e cinco por cento!",
+                 "Mas o leão espera o coice passar... e pula no pescoço. Zebra! O leão segue vivo!"]),
+ ("forca", {"r": 2, "a": "macaco", "b": "leopardo"}, ["Macaco contra leopardo, no cabo de guerra. O leopardo pesa setenta quilos. O macaco, um chimpanzé, só cinquenta e cinco.",
+                 "Só que o chimpanzé é forte demais pro tamanho: na nossa conta, puxa uns oitenta quilos, contra setenta do leopardo. Passa o macaco!"]),
+ ("forca", {"r": 2, "a": "onca", "b": "elefante_marinho", "rapido": True}, ["Onça-pintada contra elefante-marinho, cabo de guerra.",
+                 "Três toneladas contra cem quilos. A onça está fora."]),
+ ("luta", {"r": 2, "a": "camelo", "b": "sucuri", "rapido": True}, ["Sucuri contra camelo, o carrasco do tigre. A cobra aperta, mas são seiscentos quilos. Setenta por cento pro camelo.",
+                 "O camelo pisa e se solta. A sucuri está fora."]),
+ ("forca", {"r": 2, "a": "lobo", "b": "pantera", "rapido": True}, ["Lobo contra pantera-negra, cabo de guerra.", "Setenta contra cinquenta quilos. O lobo está fora."]),
+ ("resultados", {"r": 2}, ["Nos outros duelos, o crocodilo, o búfalo, o hipopótamo e o rinoceronte passam fácil."]),
+ ("placar20", {"r": 2}, ["Vinte e cinco vivos. Dos seus vinte, só sete. Se o seu era o elefante... eu sinto muito."]),
+
+ # ---------- RODADA 3 ----------
+ ("titulo", {"r": 3}, ["Rodada três: onze duelos e um trio. E vem aí a prova mais perigosa da barata."]),
+ ("luta", {"r": 3, "a": "camelo", "b": "barata"}, ["Barata contra o camelo, o mesmo que derrubou o tigre. A prova é luta, e na porrada a barata não tem nem um por cento.",
+                 "Mas ela não precisa brigar. A barata passa por uma fresta de três milímetros. O camelo procura, cheira, pisa... e acabam os trinta segundos. A barata está no top doze!"]),
+ ("corrida", {"r": 3, "a": "crocodilo", "b": "pantera"}, ["Crocodilo contra pantera-negra. Na luta, o crocodilo teria noventa e dois por cento. Mas saiu... corrida!",
+                 "Em terra, o crocodilo arranca a uns dezessete quilômetros por hora. A pantera, a cinquenta e oito. O crocodilo está fora!"]),
+ ("luta", {"r": 3, "a": "leao", "b": "jacare"}, ["E o duelo mais equilibrado do torneio: leão contra jacaré-açu. Cinquenta e três contra quarenta e sete pro leão. É quase cara ou coroa.",
+                 "O jacaré morde a pata... o leão gira e vai por cima! O rei passa por um triz!"]),
+ ("trio", {"r": 3}, ["No trio, o rinoceronte pega dois cabos de guerra seguidos: alce e foca.",
+                 "Três toneladas e meia de tração. Passa pelos dois sem suar."]),
+ ("forca", {"r": 3, "a": "macaco", "b": "naja", "rapido": True}, ["Macaco contra naja, cabo de guerra.", "Seis quilos contra oitenta. O macaco está no top doze!"]),
+ ("corrida", {"r": 3, "a": "hipopotamo", "b": "elefante_marinho", "rapido": True}, ["Hipopótamo contra elefante-marinho, corrida.", "Trinta contra oito quilômetros por hora. Passa o hipopótamo."]),
+ ("resultados", {"r": 3}, ["E o resto da rodada três."]),
+ ("placar20", {"r": 3}, ["Doze vivos. Dos seus vinte, seis. E a barata continua aí, entre os doze melhores de cem."]),
+
+ # ---------- RODADA 4 ----------
+ ("titulo", {"r": 4}, ["Rodada quatro. Doze animais, seis vagas. Até aqui a barata fugiu do guepardo, prendeu o fôlego e se escondeu do camelo. Será que ela tem mais um truque?"]),
+ ("forca", {"r": 4, "a": "barata", "b": "macaco"}, ["Barata contra macaco. E dessa vez o sorteio não ajuda: cabo de guerra.",
+                 "Uma barata puxa umas cinquenta vezes o próprio peso. Parece muito, mas são cinquenta gramas, contra uns oitenta quilos do macaco. Não tem fresta que salve. A barata cai, entre os doze melhores de cem!"]),
+ ("forca", {"r": 4, "a": "rinoceronte", "b": "bufalo"}, ["Búfalo contra rinoceronte, cabo de guerra.", "Mil e cinquenta quilos de tração contra quase três mil e quinhentos. O búfalo está fora."]),
+ ("luta", {"r": 4, "a": "morsa", "b": "gnu"}, ["Gnu contra morsa. O gnu que tirou o elefante agora pega uma tonelada e duzentos de morsa, com presas. Setenta e sete por cento pra morsa.",
+                 "A morsa usa o peso e as presas. Fim da linha pro gnu."]),
+ ("forca", {"r": 4, "a": "leao", "b": "pantera", "rapido": True}, ["Leão contra pantera-negra, cabo de guerra.", "Cento e noventa quilos contra setenta. O leão passa."]),
+ ("folego", {"r": 4, "a": "hipopotamo", "b": "rena", "rapido": True}, ["Hipopótamo contra rena: fôlego.", "A rena aguenta mais ou menos um minuto. O hipopótamo, cinco. Passa o hipopótamo."]),
+ ("forca", {"r": 4, "a": "panda", "b": "carneiro", "rapido": True}, ["E o panda, que ninguém viu chegar, contra o carneiro.", "Cento e vinte contra cem quilos. O panda está no top seis!"]),
+ ("placar20", {"r": 4}, ["Seis vivos. Dos seus vinte, quatro: leão, macaco, hipopótamo e rinoceronte."]),
+
+ # ---------- RODADA 5 ----------
+ ("titulo", {"r": 5}, ["Rodada cinco: seis animais, três vagas na final."]),
+ ("corrida", {"r": 5, "a": "hipopotamo", "b": "macaco"}, ["Macaco contra hipopótamo. Na luta, noventa e oito por cento pro hipopótamo. E o sorteio dá... corrida!",
+                 "O hipopótamo chega a trinta quilômetros por hora. O macaco, a quarenta. O macaco está na final!"]),
+ ("forca", {"r": 5, "a": "leao", "b": "panda", "rapido": True}, ["Leão contra panda, no cabo de guerra.", "Cento e noventa contra cento e vinte. O leão vai pra final."]),
+ ("luta", {"r": 5, "a": "rinoceronte", "b": "morsa"}, ["Rinoceronte contra morsa. Duas toneladas e trezentos contra uma tonelada e duzentos. Setenta e seis por cento pro rinoceronte.",
+                 "Ele baixa o chifre e vai com tudo. O rinoceronte está na final!"]),
+ ("placar20", {"r": 5}, ["Três na final, e os três estavam na sua lista: macaco, leão e rinoceronte. Se você escolheu um deles, segura o coração."]),
+
+ # ---------- FINAL ----------
+ ("titulo", {"r": 6}, ["A final. Três animais, dois duelos. O sorteio deixa o leão esperando."]),
+ ("corrida", {"r": 6, "a": "macaco", "b": "rinoceronte"}, ["Semifinal: macaco contra rinoceronte. A prova é corrida.",
+                 "O macaco chega a quarenta. Mas o rinoceronte, com mais de duas toneladas, corre a cinquenta quilômetros por hora! O macaco termina em terceiro. Que campanha!"]),
+ ("luta", {"r": 6, "a": "rinoceronte", "b": "leao", "final": True}, ["A grande final é na porrada: rinoceronte contra leão. O rei da selva contra um tanque de duas toneladas. Pelos dados, oitenta e seis por cento pro rinoceronte. Mas o leão chegou até aqui.",
+                 "O leão pula no lombo... só que o couro do rinoceronte chega a cinco centímetros. Ele sacode, gira... e acerta o chifre!"]),
+ ("campeao", {"k": "rinoceronte"}, ["O rinoceronte é o campeão! Passou na porrada, na força e na corrida. Cem entraram, e só ele saiu."]),
+ ("cta", {}, ["Agora me conta aqui nos comentários: qual você escolheu, e em que rodada ele caiu? Se foi a barata, ela chegou mais longe que o tigre."]),
+ ("fim", {}, ["Inscreva-se pro próximo domingo."]),
+]

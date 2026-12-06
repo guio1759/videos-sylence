@@ -5,3 +5,11 @@ voz/
 mix.wav
 mixn.wav
 vdur.json
+v3/fotos/*.jpg
+v3/img/
+v3/voz/
+v3/rev/
+v3/mix3.wav
+v3/mix3n.wav
+v3/baixa.log
+v3/voz.log
