@@ -1,0 +1,10 @@
+QUIZ=[('Esses quatro vestiram a camisa do Grêmio E do Palmeiras. Duvido você acertar o último!', 1.12, 0.05),
+      ('Número um. Esse tá no Grêmio agora.', 1.1, 3.3),
+      ('Marcos Rocha!', 1.08, 0.25),
+      ('Número dois. Jogou até os quarenta e três anos.', 1.1, 3.3),
+      ('Zé Roberto!', 1.08, 0.25),
+      ('Número três. A dica é: pitbull.', 1.08, 3.3),
+      ('Felipe Melo!', 1.08, 0.25),
+      ('O último... só raiz acerta. Jogou a Copa do Mundo pelo Paraguai.', 1.08, 3.3),
+      ('Lucas Barrios!', 1.05, 0.3),
+      ('Quantos você acertou? Comenta de zero a quatro e marca um gremista!', 1.1, 0.1)]
