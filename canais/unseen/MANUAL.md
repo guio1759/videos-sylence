@@ -48,5 +48,7 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 ## STATUS
 - 03/12/2026: usuário APROVOU o longo do Sudário (sex 04/12 20:00) e os 3 shorts. Decisão dele: "vamos ver se esse vídeo vai dar bom; se flopar de novo, vamos buscar novas ideias" → antes do próximo longo, olhar views/retenção do Sudário (Metricool/Windsor) e, se flopou, propor formatos/temas novos ao usuário em vez de repetir o estilo.
 
+- 07/12/2026 (madrugada): Espiões em Maine em RASCUNHO no Metricool, aguardando "aprovado": longo ter 08/12 20:00 (id 457233872, 8:33) + shorts 457234165 (ter 21h pegadas), 457234205 (qua 13h naufrágio), 457234239 (qua 21h o americano), 457234280 (qui 13h banca de jornal), 457234319 (qui 21h execução), 457234339 (sex 13h diamantes).
+
 ## O QUE FICOU DE FORA / A MELHORAR
 - Ver métricas do Sudário (retenção do cold open, CTR da thumb "DNA TEST") antes do próximo longo.
