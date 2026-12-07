@@ -1,0 +1,10 @@
+QUIZ=[('Um desses craques NUNCA jogou no PSG!', 1.12, 0.05),
+      ('O PSG pode pegar o Palmeiras na final, lá no Catar. Valendo!', 1.12, 0.1),
+      ('Rodada um. Três desses jogaram no PSG.', 1.1, 2.7),
+      ('Kaká! Nunca vestiu a camisa do PSG.', 1.08, 0.2),
+      ('Rodada dois. Agora complicou.', 1.1, 2.7),
+      ('Roberto Carlos! Nunca jogou em Paris.', 1.1, 0.2),
+      ('Agora só palmeirense raiz.', 1.05, 2.7),
+      ('Rivaldo! O craque do Palmeiras de noventa e seis nunca foi pro PSG.', 1.1, 0.15),
+      ('E presta atenção: o Vampeta, ídolo do Corinthians, jogou lá em dois mil e um!', 1.1, 0.2),
+      ('Quantos você acertou? Comenta de zero a três e marca um corintiano!', 1.12, 0.1)]
