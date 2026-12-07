@@ -8,6 +8,7 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 - D.B. Cooper (longo + 5 shorts, nov/2026)
 - Tsutomu Yamaguchi, sobreviveu às duas bombas (longo + 7 shorts, nov/2026)
 - **Sudário de Turim + o teste de DNA de 2026** (longo sex 04/12/2026 + 3 shorts seg 07/12 13:00 e 21:00, ter 08/12 13:00)
+- **Operation Magpie / espiões nazistas em Maine (U-1230, Colepaugh e Gimpel, 1944) + naufrágio do SS Cornwallis achado em 2026** (longo ter 08/12/2026 20:00 + 6 shorts ter 21:00 → sex 11/12 13:00). Gancho atual: Nomad Exploration Team achou o Cornwallis (11/07/2026, anunciado out–nov/2026).
 
 ## DECISÃO DO USUÁRIO (03/12/2026, durante a produção do longo de 04/12)
 "Os outros vídeos longos floparam, vamos fazer um diferenciado e foda, muito mais chamativo" + "vamos pegar algum assunto atual".
@@ -33,6 +34,16 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 ## FOTOS
 - Só Wikimedia Commons (domínio público, CC0, CC BY, CC BY-SA), crédito pequeno na tela (img/creditos.json). Evitar GFDL-only.
 - A API do Commons/Openverse dá 429 no proxy: baixar direto de upload.wikimedia.org pelo caminho md5 (cget.py) e pegar autor/licença na página en.wikipedia.org/wiki/File:… (dl.py). Lista de arquivos: ler os links /wiki/File: dos artigos da Wikipédia em inglês.
+
+## ESPIÕES EM MAINE (execução seg 07/12/2026) — decisões
+- Motor generalizado: engine.py agora lê `CFG` do roteiro (title_bg, meter_bg, quote_bg, cta_bg, rótulos do medidor, marcos da régua `years`, tela final `end` com 3 palavras + créditos). Roteiros antigos sem CFG precisam ganhar um (o `end` é obrigatório).
+- Cenas novas: `date:MM-DD-AAAA|linha` (calendário de mesa virando a folha — ótimo p/ histórias dia a dia), `dossier:foto|NOME|linhas|!CARIMBO` (ficha do FBI com foto presa; no 9:16 o texto vai embaixo da foto e o carimbo em cima dela), `snow:TEXTO|SUB` (noite, neve, pegadas aparecendo), `sonar:TEXTO|SUB` (sonar de varredura com "CONTACT"), `zoom:foto|fx|fy` (zoom até um ponto do mapa), `grid` aceita `chave=RÓTULO`, `stamp:dark|TXT` (carimbo em fundo vermelho), `bigtext` conta $ e números com vírgula.
+- Frame 0: o 1º segmento é renderizado já adiantado (texto do gancho visível no frame 0, inclusive quote/bigtext/dossier).
+- Medidor desta história: "WILL THEY GET AWAY?" THEY ESCAPE ↔ CAUGHT (0.5 → 0.2 → 0.75 → 1.0). Final: "TRAITOR OR HERO?".
+- Trilha (uma por capítulo): Darkest Child (cold open), Spy Glass, Interloper, Dark Fog, Night on the Docks – Sax (capítulo da festa em NY), Crypto, Lightless Dawn. Shorts: Darkest Child / Interloper / Spy Glass / Crypto / Lightless Dawn / Night on the Docks. Baixadas direto de incompetech.com/music/royalty-free/mp3-royaltyfree/<Nome>.mp3 (funciona pelo proxy).
+- Fotos: a API do Commons funciona com User-Agent SEM "python-urllib" (csearch.py busca + licença; dl2.py baixa). Download só por miniatura em largura padrão (250/330/500/960/1280) no caminho /thumb/ do upload.wikimedia.org — tamanho fora do padrão ou original dá 429 "robot policy". Cuidado: "TIMES SQUARE - NARA - 554298" é dos anos 70 (Documerica), não usar como 1944.
+- Render: 2 núcleos → longo 8:33 leva ~20 min (8 partes, 2 em paralelo). Arquivo final do longo re-encodado em 2 passes a 1300k para ficar < 95 MB (limite do GitHub 100 MB).
+- Métricas do Sudário: o relatório semanal roda seg 08:47 — esta execução (madrugada de seg) ainda não tinha números para comparar; formato mantido.
 
 ## STATUS
 - 03/12/2026: usuário APROVOU o longo do Sudário (sex 04/12 20:00) e os 3 shorts. Decisão dele: "vamos ver se esse vídeo vai dar bom; se flopar de novo, vamos buscar novas ideias" → antes do próximo longo, olhar views/retenção do Sudário (Metricool/Windsor) e, se flopou, propor formatos/temas novos ao usuário em vez de repetir o estilo.

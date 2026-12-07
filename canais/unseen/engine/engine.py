@@ -12,9 +12,11 @@ W, H, FPS = int(os.environ.get("W", 1920)), int(os.environ.get("H", 1080)), 25
 VERT = H > W
 SC = min(W, H) / 1080  # escala de fontes
 INK = (8, 8, 10); BONE = (238, 228, 208); RED = (214, 32, 40); AMB = (255, 196, 70); GREEN = (90, 255, 150)
-FD = "/home/claude/vs2/assets/fonts/"
+FD = "/home/claude/videos-sylence/assets/fonts/"
 IMG = BASE + "/img/"
 CRED = json.load(open(IMG + "creditos.json"))
+import importlib
+CFG = getattr(importlib.import_module(os.environ.get("SCR", "script")), "CFG", {})
 
 
 @functools.lru_cache(64)
@@ -187,8 +189,12 @@ def s_photo(img, t, dur, a):
 @sc("zoom")
 def s_zoom(img, t, dur, a):
     kb(img, a[0], t, dur, z=(1.0, 1.0)); key = a[0]
-    im = photo(key); u = eout(t / max(dur, .1)); zz = 1.0 + 1.6 * u
-    fr = cover(im, zz, 0.5, 0.42); img.paste(fr.convert("RGBA"), (0, 0)); img.alpha_composite(vig(120)); credit(key)
+    im = photo(key); u = eout(t / max(dur, .1)); zz = 1.0 + 1.5 * u; u = 0.6 + 0.4 * u
+    fx = float(a[1]) if len(a) > 1 else 0.5; fy = float(a[2]) if len(a) > 2 else 0.42
+    iw, ih = im.size; r = W / H
+    cw = iw / zz if iw / ih <= r else ih * r / zz; chh = cw / r
+    def pos(c, full, win): return min(1, max(0, (c * full - win / 2) / max(1, full - win)))
+    fr = cover(im, zz, pos(0.5 + (fx - 0.5) * u, iw, cw), pos(0.5 + (fy - 0.5) * u, ih, chh)); img.paste(fr.convert("RGBA"), (0, 0)); img.alpha_composite(vig(120)); credit(key)
 
 
 @sc("neg")
@@ -254,11 +260,10 @@ def s_dark(img, t, dur, a):
 
 @sc("grid")
 def s_grid(img, t, dur, a):
-    img.alpha_composite(darkbg("dark")); keys = a[0].split(","); n = len(keys)
+    img.alpha_composite(darkbg("dark")); items = [x.split("=") for x in a[0].split(",")]; keys = [x[0] for x in items]; lab = {x[0]: (x[1] if len(x) > 1 else x[0].upper()) for x in items}; n = len(keys)
     cols = 4 if (n == 4 and not VERT) else 2; rows = math.ceil(n / cols)
     cw = (W * (0.9 if not VERT else 0.9)) / cols - 24; chh = cw * 1.05
     x0 = W / 2 - (cols * (cw + 24) - 24) / 2; y0 = H / 2 - (rows * (chh + 60)) / 2
-    lab = {"cat": "CATS", "carrot": "CARROTS", "peanut": "PEANUTS", "maize": "MAIZE", "potato": "POTATOES", "tomato": "TOMATOES"}
     step = (dur * 0.8) / n
     for k, key in enumerate(keys):
         tk = 0.05 + k * step
@@ -275,11 +280,14 @@ def s_grid(img, t, dur, a):
 
 @sc("stamp")
 def s_stamp(img, t, dur, a):
-    key, txt = a[0], a[1]; kb(img, key, t, dur, z=(1.02, 1.1)); u = (t - 0.6) / 0.25
+    key, txt = a[0], a[1]
+    if key == "dark": img.alpha_composite(darkbg("red"))
+    else: kb(img, key, t, dur, z=(1.02, 1.1))
+    u = (t - 0.6) / 0.25
     if u > 0:
         el = Image.new("RGBA", (int(780 * SC), int(200 * SC)), (0, 0, 0, 0)); d = ImageDraw.Draw(el)
         d.rounded_rectangle((6, 6, el.width - 6, el.height - 6), 18, outline=RED, width=int(14 * SC))
-        d.text((el.width / 2, el.height / 2), txt, font=F("anton", 120 * SC), fill=RED, anchor="mm")
+        fs = 120 * SC if len(txt) <= 11 else 120 * SC * 11 / len(txt); d.text((el.width / 2, el.height / 2), txt, font=F("anton", fs), fill=RED, anchor="mm")
         paste(img, el, W / 2, H * 0.5, 0.92, 1 + 1.2 * (1 - eout(u)), -8)
         if u < 1.4: S.shake = max(S.shake, 1 - (u - 1) / 0.4 if u > 1 else 0)
 
@@ -287,9 +295,9 @@ def s_stamp(img, t, dur, a):
 @sc("bigtext")
 def s_big(img, t, dur, a):
     img.alpha_composite(darkbg("red" if "%" in a[0] else "dark"))
-    big = a[0]; m = re.match(r"(\d+)%", big)
+    big = a[0]; m = re.match(r"^([$]?)([\d,]+)([%+]?)$", big)
     if m:
-        v = int(int(m.group(1)) * eout(t / 0.9)); big = f"{v}%"
+        num = int(m.group(2).replace(",", "")); v = int(num * eout(t / 0.9)); big = m.group(1) + (f"{v:,}" if "," in m.group(2) else str(v)) + m.group(3)
     bs = (320 if len(a[0]) <= 4 else 230) * SC
     if VERT: bs *= 0.95
     paste(img, text_el(big, "anton", bs, BONE, 0), W / 2, H * (0.42 if not VERT else 0.36), 1, back(t / 0.35))
@@ -303,7 +311,7 @@ def s_big(img, t, dur, a):
 
 @sc("title")
 def s_title(img, t, dur, a):
-    pan(img, "full", t * 0.3, dur, "gray"); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 200)))
+    kb(img, CFG.get("title_bg", "uboat"), t, dur, "gray", z=(1.05, 1.15), dim=0); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 190)))
     paste(img, text_el(a[0], "anton", 130 * SC, BONE, 0, track=int(10 * (1 - eout(t / 1.5)) * SC)), W / 2, H * 0.44, eout(t / 0.4))
     redbar(img, W / 2 - 300 * SC, H * 0.54, 600 * SC, 8, (t - 0.3) / 0.5)
     paste(img, text_el(a[1], "bebas", 70 * SC, BONE, 0, track=6), W / 2, H * 0.62, eout((t - 0.5) / 0.4))
@@ -338,7 +346,7 @@ def s_year(img, t, dur, a):
         if 0 <= x <= W:
             big = yr % 50 == 0; d.line((x, cy - (26 if big else 12), x, cy + (26 if big else 12)), fill=(160, 150, 140), width=3 if big else 2)
             if yr % 100 == 0: d.text((x, cy + 54), str(yr), font=F("bebas", 40 * SC), fill=(140, 130, 120), anchor="mm")
-    for ev, lab in ((1354, "LIREY"), (1532, "FIRE"), (1578, "TURIN"), (1898, "PHOTO"), (1988, "CARBON"), (1997, "FIRE"), (2026, "DNA")):
+    for ev, lab in CFG.get("years", []):
         x = W / 2 + (ev - cur) * ppy
         if ev <= y and 0 <= x <= W:
             d.ellipse((x - 9, cy - 9, x + 9, cy + 9), fill=RED); d.text((x, cy - 46), lab, font=F("bebas", 32 * SC), fill=RED, anchor="mm")
@@ -352,7 +360,7 @@ METER = {}
 def s_meter(img, t, dur, a):
     v = float(a[0]); prev = METER.get(S.i, 0.5)
     pan(img, "fullneg", 0, 1, "gray") if False else None
-    img.alpha_composite(blurbg("face", "neg")); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)))
+    img.alpha_composite(blurbg(CFG.get("meter_bg", "uboat"), "gray")); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)))
     R = int(min(W, H) * 0.36); cx, cy = W / 2, H * (0.68 if not VERT else 0.55); d = ImageDraw.Draw(img)
     for k in range(60):
         a0 = 180 + k * 3; col = (int(214 - 120 * k / 60), int(32 + 150 * k / 60), int(40 + 40 * k / 60))
@@ -362,19 +370,20 @@ def s_meter(img, t, dur, a):
     u = t / 1.2; uu = 1 - math.exp(-5 * u) * math.cos(9 * u) if u < 3 else 1
     val = prev + (v - prev) * uu; ang = math.radians(180 + 180 * val)
     d.line((cx, cy, cx + (R - 50) * math.cos(ang), cy + (R - 50) * math.sin(ang)), fill=BONE, width=int(12 * SC)); d.ellipse((cx - 26, cy - 26, cx + 26, cy + 26), fill=BONE)
-    paste(img, text_el("FORGERY", "anton", 70 * SC, RED, 5), cx - R * 0.95, cy + 70 * SC)
-    paste(img, text_el("REAL", "anton", 70 * SC, (120, 220, 140), 5), cx + R * 0.95, cy + 70 * SC)
-    paste(img, text_el("THE VERDICT", "bebas", 60 * SC, BONE, 0, track=10), W / 2, H * (0.14 if not VERT else 0.3))
+    ml = CFG.get("meter", ("FORGERY", "REAL", "THE VERDICT"))
+    paste(img, text_el(ml[0], "anton", 70 * SC, RED, 5), cx - R * 0.95 + (60 if VERT else 0), cy + 70 * SC)
+    paste(img, text_el(ml[1], "anton", 70 * SC, (120, 220, 140), 5), cx + R * 0.95 - (60 if VERT else 0), cy + 70 * SC)
+    paste(img, text_el(ml[2], "bebas", 60 * SC if not VERT else 90, BONE, 0, track=10), W / 2, H * (0.14 if not VERT else 0.3))
     S.cred = None
 
 
 @sc("quote")
 def s_quote(img, t, dur, a):
-    img.alpha_composite(blurbg("clement")); pw, ph = (int(W * .7), int(H * .55)) if not VERT else (int(W * .9), int(H * .36))
+    img.alpha_composite(blurbg(CFG.get("quote_bg", "uboat"), "gray")); pw, ph = (int(W * .7), int(H * .55)) if not VERT else (int(W * .9), int(H * .36))
     p = Image.new("RGBA", (pw, ph), BONE + (255,)); d = ImageDraw.Draw(p)
     for y in range(0, ph, 6): d.line((0, y, pw, y), fill=(220, 208, 186), width=1)
     d.text((40, 0), "“", font=F("serif", 220 * SC), fill=RED)
-    txt = " ".join(a); n = int(len(txt) * min(1, t / max(1.6, dur * 0.5)))
+    txt = " ".join(a); n = int(len(txt) * min(1, t / max(0.8, min(1.4, dur * 0.3))))
     shown = txt[:n]; l1 = a[0][:min(n, len(a[0]))]; l2 = shown[len(a[0]) + 1:] if n > len(a[0]) else ""
     fs = 76 * SC if not VERT else 58
     d.text((pw / 2, ph * 0.45), l1, font=F("mono", fs * 0.8), fill=INK, anchor="mm"); d.text((pw / 2, ph * 0.66), l2, font=F("mono", fs * 0.8), fill=RED, anchor="mm")
@@ -470,30 +479,158 @@ def s_dna(img, t, dur, a):
 
 @sc("end")
 def s_end(img, t, dur, a):
-    kb(img, "face", t, dur, "neg", z=(1.2, 1.3), dim=170); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 140)))
-    paste(img, text_el("REAL", "anton", 200 * SC, (120, 220, 140), 0), W / 2 - 430 * SC, H * 0.38, 1, back(t / 0.4))
-    paste(img, text_el("OR", "bebas", 110 * SC, BONE, 0), W / 2 - 175 * SC, H * 0.39, eout((t - 0.3) / 0.3))
-    paste(img, text_el("FORGERY?", "anton", 200 * SC, RED, 0), W / 2 + 250 * SC, H * 0.38, 1, back((t - 0.5) / 0.4) if t > 0.5 else 0)
+    e = CFG["end"]; kb(img, e["bg"], t, dur, "gray", z=(1.1, 1.2), dim=170); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 150)))
+    w1, w2, w3 = e["words"]
+    paste(img, text_el(w1, "anton", 190 * SC, RED, 0), W / 2 - 430 * SC, H * 0.38, 1, back(t / 0.4))
+    paste(img, text_el(w2, "bebas", 110 * SC, BONE, 0), W / 2 - 90 * SC, H * 0.39, eout((t - 0.3) / 0.3))
+    paste(img, text_el(w3, "anton", 190 * SC, (120, 220, 140), 0), W / 2 + 300 * SC, H * 0.38, 1, back((t - 0.5) / 0.4) if t > 0.5 else 0)
     if t > 1.5:
         b = Image.new("RGBA", (int(560 * SC), int(110 * SC)), (0, 0, 0, 0)); ImageDraw.Draw(b).rounded_rectangle((0, 0, b.width - 1, b.height - 1), 20, fill=RED)
         ImageDraw.Draw(b).text((b.width / 2, b.height / 2), "SUBSCRIBE", font=F("anton", 70 * SC), fill=BONE, anchor="mm")
         paste(img, b, W / 2, H * 0.6, 1, back((t - 1.5) / 0.4))
-    if t > max(2.0, dur - 7):
-        lines = ['Music: "Darkest Child", "Echoes of Time", "Dark Fog", "Ghost Story", "Lightless Dawn", "Unseen Horrors", "Clean Soul" — Kevin MacLeod (incompetech.com), CC BY 4.0',
-                 "Photos: Wikimedia Commons (public domain, CC BY-SA, CC0) — authors credited on screen. Narration: AI voice.",
-                 "Sources: Scientific Reports (2026), Live Science, Smithsonian, Nature (1989)."]
-        for k, l in enumerate(lines): paste(img, text_el(l, "semi", 22 * SC, (210, 210, 210)), W / 2, H * (0.82 + 0.04 * k), 0.9)
+    if t > max(2.0, dur - 8):
+        for k, l in enumerate(e["credits"]): paste(img, text_el(l, "semi", 22 * SC, (210, 210, 210)), W / 2, H * (0.78 + 0.04 * k), 0.9)
     S.cred = None
 
 
 @sc("cta")
 def s_cta(img, t, dur, a):
-    kb(img, a[0] if a else "face", t, dur, "neg" if not a or a[0] == "face" else "color", z=(1.15, 1.3), dim=170); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)))
+    kb(img, a[0] if a else CFG.get("cta_bg", "uboat"), t, dur, "gray", z=(1.15, 1.3), dim=170); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 120)))
     paste(img, text_el("FULL STORY", "anton", 150, BONE, 0), W / 2, H * 0.36, 1, back(t / 0.35))
     e = text_el("ON THE CHANNEL", "anton", 110, BONE, 0); bg = Image.new("RGBA", (e.width + 40, e.height), RED + (255,)); bg.alpha_composite(e, (20, 0))
     paste(img, bg, W / 2, H * 0.45, 1, back((t - 0.25) / 0.35) if t > 0.25 else 0, -3)
     paste(img, text_el("THE UNSEEN STORY", "bebas", 70, BONE, 0, track=10), W / 2, H * 0.56, eout((t - 0.5) / 0.4))
     paste(img, text_el(os.environ.get("MUSCRED", ""), "semi", 26, (210, 210, 210)), W / 2, H * 0.9, 0.9)
+    S.cred = None
+
+
+MONTHS = ["JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]
+@sc("date")
+def s_date(img, t, dur, a):
+    """date:MM-DD-YYYY|linha extra (hora/lugar). Calendário de mesa que vira a folha."""
+    img.alpha_composite(darkbg("dark")); mo, dd, yy = [int(x) for x in a[0].split("-")]
+    cw, chh = (int(560 * SC), int(640 * SC)) if not VERT else (700, 800)
+    cx, cy = W / 2, H * (0.47 if not VERT else 0.4)
+    def page(m, d_, y_):
+        p = Image.new("RGBA", (cw, chh), BONE + (255,)); dr = ImageDraw.Draw(p)
+        dr.rectangle((0, 0, cw, chh * 0.24), fill=RED)
+        dr.text((cw / 2, chh * 0.12), MONTHS[m - 1], font=F("anton", chh * 0.13), fill=BONE, anchor="mm")
+        dr.text((cw / 2, chh * 0.6), str(d_), font=F("anton", chh * 0.5), fill=INK, anchor="mm")
+        dr.text((cw / 2, chh * 0.92), str(y_), font=F("bebas", chh * 0.09), fill=(90, 80, 70), anchor="mm")
+        for k in range(6): dr.ellipse((cw * (0.15 + k * 0.14) - 8, 10, cw * (0.15 + k * 0.14) + 8, 26), fill=INK)
+        return p
+    sh = Image.new("RGBA", (cw + 80, chh + 80), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((40, 54, cw + 40, chh + 54), fill=(0, 0, 0, 200)); sh = sh.filter(ImageFilter.GaussianBlur(16))
+    paste(img, sh, cx, cy + 10)
+    pg = page(mo, dd, yy); u = eout(t / 0.45)
+    paste(img, pg, cx, cy, 1, 1.0 + 0.25 * (1 - u), -2 * (1 - u) + 1.5)
+    if t < 0.45:  # folha anterior voando
+        old = page(mo, max(1, dd - 1), yy); paste(img, old, cx + W * 0.6 * u, cy - H * 0.5 * u, 1 - u, 1, 25 * u)
+    if len(a) > 1 and t > 0.5:
+        paste(img, text_el(a[1], "bebas", 64 * SC if not VERT else 80, AMB, 0, track=5), W / 2, cy + chh / 2 + (70 * SC if not VERT else 90), eout((t - 0.5) / 0.4))
+    if t < 0.08: S.glitch = 0.5
+    S.cred = None
+
+
+@sc("dossier")
+def s_dossier(img, t, dur, a):
+    """dossier:key|NOME|linha1|linha2|...|!CARIMBO  — ficha do FBI com foto presa no clipe."""
+    img.alpha_composite(darkbg("dark")); key = a[0]; name = a[1]; lines = [x for x in a[2:] if not x.startswith("!")]; st = [x[1:] for x in a[2:] if x.startswith("!")]
+    fw, fh = (int(W * 0.66), int(H * 0.78)) if not VERT else (int(W * 0.92), int(H * 0.6))
+    f = Image.new("RGBA", (fw, fh), (214, 186, 132, 255)); d = ImageDraw.Draw(f)
+    d.rectangle((0, 0, fw - 1, fh - 1), outline=(150, 120, 70), width=6); d.rectangle((fw * 0.62, -2, fw * 0.95, fh * 0.07), fill=(196, 166, 112))
+    d.text((fw * 0.05, fh * 0.07), "FEDERAL BUREAU OF INVESTIGATION", font=F("mono", fh * 0.035), fill=(70, 50, 30))
+    d.line((fw * 0.05, fh * 0.13, fw * 0.95, fh * 0.13), fill=(110, 80, 50), width=3)
+    pw = int(fw * (0.36 if not VERT else 0.62)); im = photo(key, "gray"); ph = int(pw * im.height / im.width)
+    if ph > fh * 0.62: ph = int(fh * 0.62); pw = int(ph * im.width / im.height)
+    pic = im.resize((pw, ph), Image.BILINEAR).convert("RGBA"); fr = Image.new("RGBA", (pw + 24, ph + 24), (245, 240, 230, 255)); fr.alpha_composite(pic, (12, 12))
+    f.alpha_composite(fr.rotate(-3, expand=True, resample=Image.BILINEAR), (int(fw * 0.05), int(fh * 0.18)))
+    d = ImageDraw.Draw(f); tx = fw * 0.05 + pw + 70
+    if VERT: tx = fw * 0.06
+    ty = fh * 0.2 if not VERT else fh * 0.18 + ph + 70
+    nf = fh * 0.055
+    while F("mono", nf).getlength(name) > fw - tx - 30: nf *= 0.92
+    n = len(name) * min(1, t / 0.6)
+    d.text((tx, ty), name[:int(n)], font=F("mono", nf), fill=INK)
+    for k, ln in enumerate(lines):
+        tk = 0.5 + k * 0.45
+        if t < tk: continue
+        nn = int(len(ln) * min(1, (t - tk) / 0.4)); d.text((tx, ty + fh * (0.1 + 0.075 * k)), ln[:nn], font=F("mono", fh * 0.038), fill=(40, 30, 20))
+    paste(img, f, W / 2, H / 2 + (0 if not VERT else -H * 0.04), 1, 0.92 + 0.08 * eout(t / 0.35), 1.2)
+    if st:
+        tk = min(dur - 0.6, 0.6 + len(lines) * 0.45); u = (t - tk) / 0.25
+        if u > 0:
+            txt = st[0]; el = Image.new("RGBA", (int(720 * SC), int(180 * SC)), (0, 0, 0, 0)); dd = ImageDraw.Draw(el)
+            dd.rounded_rectangle((6, 6, el.width - 6, el.height - 6), 18, outline=RED, width=int(13 * SC))
+            fs = 110 * SC if len(txt) <= 11 else 110 * SC * 11 / len(txt); dd.text((el.width / 2, el.height / 2), txt, font=F("anton", fs), fill=RED, anchor="mm")
+            paste(img, el, W * (0.62 if not VERT else 0.5), H * (0.7 if not VERT else 0.36), 0.93, 1 + 1.2 * (1 - eout(u)), -10)
+            if u < 1.4: S.shake = max(S.shake, 1 - (u - 1) / 0.4 if u > 1 else 0)
+    S.cred = CRED.get(key, {}).get("credit")
+
+
+@sc("snow")
+def s_snow(img, t, dur, a):
+    """snow:TEXTO|SUB — noite azul, neve caindo, pegadas aparecendo uma a uma vindo do mar."""
+    arr = np.linspace(0, 1, H)[:, None, None]; bg = (np.array((12, 20, 38)) * (1 - arr) + np.array((40, 52, 70)) * arr).repeat(W, 1)
+    img.paste(Image.fromarray(bg.astype(np.uint8), "RGB").convert("RGBA"), (0, 0))
+    d = ImageDraw.Draw(img); hz = H * (0.42 if not VERT else 0.5)
+    d.rectangle((0, hz, W, H), fill=(200, 210, 225))
+    for k in range(40): d.line((0, hz + k * 3, W, hz + k * 3), fill=(150, 165, 190, 120 - 3 * k))
+    d.rectangle((0, hz - 18, W, hz), fill=(20, 30, 50))  # linha do mar
+    rt = random.Random(9)
+    for k in range(70):
+        x = rt.random() * W; hh = (30 + rt.random() * 90) * SC
+        if abs(x - W / 2) < W * 0.12: continue
+        d.polygon([(x, hz - 18 - hh), (x - hh * 0.28, hz - 18), (x + hh * 0.28, hz - 18)], fill=(8, 14, 26))
+    # pegadas: do horizonte (mar) até perto da câmera, em perspectiva
+    u = t / max(dur, .1); nsteps = 18
+    for k in range(nsteps):
+        if k / nsteps > 0.25 + u * 1.2: break
+        z = k / nsteps; y = hz + 30 + (H - hz - 60) * (z ** 1.6); sc_ = 0.25 + 1.6 * z ** 1.4
+        side = 1 if k % 2 else -1; x = W / 2 + side * 26 * sc_ + 40 * math.sin(z * 3)
+        r1, r2 = 16 * sc_ * SC * (1.4 if VERT else 1), 34 * sc_ * SC * (1.4 if VERT else 1)
+        d.ellipse((x - r1, y - r2, x + r1, y + r2), fill=(85, 98, 128))
+        d.ellipse((x - r1 * 0.8, y - r2 * 0.75, x + r1 * 0.8, y + r2 * 0.55), fill=(55, 66, 92))
+    rng = random.Random(5)
+    for k in range(260):
+        x0 = rng.random() * W; sp = 40 + rng.random() * 120; ph = rng.random() * 50; s_ = 1 + rng.random() * 4 * SC
+        y = (t * sp + ph * 40) % (H + 20) - 10; x = x0 + 20 * math.sin(t * 1.5 + k)
+        d.ellipse((x - s_, y - s_, x + s_, y + s_), fill=(240, 245, 255, 200))
+    img.alpha_composite(vig(130))
+    if a and a[0]:
+        paste(img, text_el(a[0], "anton", 120 * SC if not VERT else 110, BONE, 6), W / 2, H * (0.2 if not VERT else 0.24), eout(t / 0.4))
+        if len(a) > 1:
+            e = text_el(a[1], "anton", 90 * SC if not VERT else 90, BONE, 0); bg2 = Image.new("RGBA", (e.width + 40, e.height), RED + (255,)); bg2.alpha_composite(e, (20, 0))
+            paste(img, bg2, W / 2, H * (0.31 if not VERT else 0.31), 1, back((t - 0.3) / 0.35) if t > 0.3 else 0, -2)
+    S.cred = None
+
+
+@sc("sonar")
+def s_sonar(img, t, dur, a):
+    """sonar:TEXTO|SUB — tela de sonar de varredura lateral; o casco aparece no meio do ruído."""
+    rng = np.random.default_rng(int(t * 8) % 5)
+    w2, h2 = W // 4, H // 4; base = rng.random((h2, w2)) * 0.35
+    yy = np.linspace(0, 1, h2)[:, None]; xx = np.linspace(0, 1, w2)[None, :]
+    base += 0.25 * np.exp(-((xx - 0.5) ** 2) / 0.002)  # trilha central
+    reveal = min(1, 0.35 + t / max(1.2, dur * 0.5))
+    ship = np.exp(-(((xx - 0.62) / 0.16) ** 2 + ((yy - 0.5) / 0.05) ** 2) * 3) * 1.1
+    shadow = np.exp(-(((xx - 0.82) / 0.12) ** 2 + ((yy - 0.52) / 0.05) ** 2) * 3)
+    base = base + ship * reveal - shadow * 0.3 * reveal
+    scan = (yy < (0.55 + t * 0.35) % 1.4) if t * 0.35 < 0.85 else (yy < 2)
+    v = np.clip(base * scan, 0, 1); col = np.stack([v * 255, v * 190, v * 70], -1).astype(np.uint8)
+    im = Image.fromarray(col, "RGB").resize((W, H), Image.BILINEAR).convert("RGBA"); img.paste(im, (0, 0))
+    d = ImageDraw.Draw(img)
+    for k in range(1, 6): d.line((0, H * k / 6, W, H * k / 6), fill=(255, 196, 70, 40))
+    d.text((W * 0.04, H * 0.07), f"SIDE-SCAN SONAR · GULF OF MAINE · DEPTH {int(380 + 20 * min(1, t / 1.5))} FT", font=F("mono", 30 * SC if not VERT else 30), fill=AMB)
+    if reveal > 0.8:
+        bx, by = W * 0.62, H * 0.5; r = 1 + 0.08 * math.sin(t * 8)
+        d.rectangle((bx - W * 0.16 * r, by - H * 0.1 * r, bx + W * 0.16 * r, by + H * 0.1 * r), outline=RED, width=5)
+        d.text((bx, by - H * 0.13), "CONTACT", font=F("bebas", 50 * SC if not VERT else 50), fill=RED, anchor="mm")
+    img.alpha_composite(vig(120))
+    if a and a[0]:
+        paste(img, text_el(a[0], "anton", 120 * SC if not VERT else 110, BONE, 6), W / 2, H * (0.25 if not VERT else 0.28), 1 if S.i == 0 else eout(t / 0.4))
+        if len(a) > 1:
+            e = text_el(a[1], "anton", 90 * SC if not VERT else 90, BONE, 0); bg2 = Image.new("RGBA", (e.width + 40, e.height), RED + (255,)); bg2.alpha_composite(e, (20, 0))
+            paste(img, bg2, W / 2, H * (0.36 if not VERT else 0.36), 1, 1 if S.i == 0 else (back((t - 0.3) / 0.35) if t > 0.3 else 0), -2)
     S.cred = None
 
 
@@ -531,6 +668,7 @@ class Story:
 
     def frame(self, T):
         i = self.seg_at(T); s = self.segs[i]; t = max(0.0, T - s["start"]); dur = s["end"] - s["start"]
+        if i == 0: off = 1.6 if s["kind"] in ("quote", "bigtext", "dossier", "list") else 0.6; t += off; dur += off  # frame 0 já com o texto do gancho na tela
         img = Image.new("RGBA", (W, H), (0, 0, 0, 255)); self.cred = None; self.i = i; self.glitch = 0; self.shake = 0
         SCN[s["kind"]](img, t, dur, s["args"])
         if t < 0.12 and i: self.glitch = max(self.glitch, 0.6 * (1 - t / 0.12))
