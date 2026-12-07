@@ -31,7 +31,7 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 | Sylence FC | todo dia 06:43 | 2 shorts de amanhã (+ hoje se faltar) |
 | Sylence longos | seg e sex 16:23 (mudado em 03/12 para não bater com o relatório de seg 10:17) | longo de qua / dom |
 | Unseen Story longos | seg e qui 01:13 | longo de ter / sex + shorts cortados |
-| Contos Sombrosos longos | dom e qua 22:07 | longo de seg / qui + shorts (capítulos) |
+| Contos Sombrosos longos | dom e qua 22:07 | longo de seg / qui (próxima Página do "Caderno da Vó") + shorts completos de 40–60 s (prompt da tarefa alinhado ao manual em 07/12) |
 | Rankeado longos | qui e sex 23:29 | longo de sáb / dom |
 | Empire Math longos | ter e qui 19:13 | longo de qua / sáb + shorts do YouTube cortados dele |
 | Comentários dos canais | todo dia 20:47 | lê comentários do YouTube dos 5 canais sem resposta (API própria, toolkit/common/yt_comments.py; credenciais só no prompt da tarefa), sugere respostas e publica após o "aprovado". TikTok/Instagram: manual pela Caixa de entrada do Metricool. vidIQ não é mais usado. |
