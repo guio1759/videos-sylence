@@ -170,6 +170,15 @@ mais cortes por cena (2–3 imagens por fala longa), close-ups e zoom rápido no
 de verdade (lamparina, tela do celular), tremor de câmera de mão, transições criativas (glitch, apagão, tela de celular virando a cena).
 Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 
+## O que funciona (relatório semanal — atualizado 07/12/2026, dados 30/11–06/12 vs 23–29/11)
+- Semana: 12 shorts. TikTok 2.868 views (média 239 vs 332), Instagram 6.561 (média 547 vs 598), YouTube shorts 6.356 em 8 até 04/12 (vs 7.974 em 10). Inscritos YT 103→136 (+33, maior crescimento dos canais); IG +8, TikTok +6.
+- TOP: Matinta Cap.1 "Nunca assobie de volta" (30/11 12h) 3.804 somando redes (TikTok 499, IG 2.039 com 26 s médios, YT 1.266 com 876 min); Cap.2 3.415 (IG 1.773); Cap.3 1.979. Folclore clássico + escolha A/B na legenda = 22–49 curtidas por TikTok.
+- O padrão "lenda + celular" (O Chamado / Áudio das 3:17, 04–06/12) rendeu ~1/3: TikTok 95–154 (média 130 vs 442 nos caps 1–4 da Matinta), IG 44–199 (média 125 vs 1.228), YT 30–178. Legendas do Chamado não tinham pergunta → 0 comentários no TikTok nos 6. Amostra pequena, mas é queda forte.
+- Fato REAL dentro da lenda segura atenção: Matinta Cap.5 "o pássaro é real" IG 734, YT 1.012 (394 min).
+- O Cap.1 é sempre o mais visto e os seguintes caem (Chamado Cap.1 YT 178 → Cap.2 30) — reforça os shorts independentes do "Caderno da Vó" (desde 04/12). Cada short precisa de gancho de 1º segundo próprio.
+- Longos: Chamado (03/12) 12 views, 251 s médios; Matinta (29/11) 121; Pisadeira (25/11) 322. Longo vive dos shorts: CTA "história completa no canal" em todo short.
+- Toda legenda termina com pergunta A/B ("Você obedeceria a regra? A sim / B não 👇").
+
 ## Lendas já usadas (NÃO repetir)
 - O Gato Preto · Me Dá a Minha Perna · A Pata do Macaco · Loira do Banheiro · Pisadeira · Matinta Perera
 - **O Chamado** ("não responda quem te chama pelo nome de madrugada") + golpe da voz clonada por IA — série "O ÁUDIO DAS 3:17",

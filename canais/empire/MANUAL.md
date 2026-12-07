@@ -51,4 +51,5 @@ O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto pr�
 - Próximo (qua 09/12) deve ser formato **B** (como o dinheiro funciona).
 
 ## O que funciona
-(o relatório semanal preenche)
+- 07/12/2026: 1º longo (Spirit Airlines, 05/12) e 2 shorts publicados; a API do YouTube ainda não trouxe views (atraso de 2–3 dias). Inscritos 18→19. Comparar no relatório de 14/12.
+

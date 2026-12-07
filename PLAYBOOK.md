@@ -74,7 +74,16 @@ O usuário gostou porque é "bem fluido e prende". Manter NOSSO formato (gráfic
 8. Final com reviravolta + gancho para a próxima parte.
 O vídeo de referência NÃO vai para o repositório (é de outro criador e o repo é público); só estas notas.
 
-## 1. Escolher o tema (o que funciona) — atualizado 23/11/2026 (relatório semanal, dados 10–22/11)
+## 1. Escolher o tema (o que funciona) — atualizado 07/12/2026 (relatório semanal, dados 30/11–06/12 vs 23–29/11)
+**Semana 30/11–06/12 (12 shorts publicados; YouTube com dados só até 04/12 por atraso da API):**
+- TikTok 2.682 views (−62% vs 7.113, mas com 12 posts contra 30); média por vídeo estável (223 vs 237). Instagram 10.827 views em 12 Reels, média 902 (vs 870). YouTube shorts média 1.041 (8 shorts até 04/12; 1.189 sem o do Sinho). Seguidores: YT +11 (vs +40), IG +13 (vs +60), TikTok +1 (vs +10) — a semana da final da Libertadores puxava muito mais.
+- TOP: (1) "Do TÍTULO à SÉRIE B: Botafogo" (Top 5, 03/12 12:30) 3.534 somando redes, YT 1.916 (618 min, melhor da semana) e 24 curtidas/5 coment. no TikTok; (2) ICEBERG Grêmio x Palmeiras (04/12 12:30) 3.176, IG 1.919, YT 1.107 (292 min); (3) Inter na Série B aos 47' (03/12 19:30) 2.789. **Quadros da 0.3 (Top 5, Iceberg) ligados a fato quente > notícia simples.**
+- "Nesse mundo… você perde as cores" (história emocional, 97 s): IG 1.879 e tempo médio 45,5 s (4x a média de ~11 s do canal) — o melhor engajamento por pessoa. Formato a repetir 1x/semana.
+- Dia de final dobra o TikTok: Penta (06/12 19:30) 469 e Prass (06/12 12:30) 444, contra média 223. Em dia de jogo grande, os 2 shorts falam do jogo (pré às 12:30, resultado às 19:30).
+- PIOR: humor fora do nicho "Áudio do Sinho / asilo" (04/12) — TikTok 120, IG 144, YT 3. **Não misturar humor genérico no canal de futebol.** Quizzes "adivinhe o jogador" fracos fora do YouTube (IG 166–171, TikTok 118–157) mas ~1.000 no YT: no quiz, gancho com fato do momento já no 1º segundo.
+- Instagram é bimodal: 7 de 12 Reels passaram de 1.300 views, os outros 5 ficaram em 144–284 (Barboza/processo, quizzes, Prass). Polêmica jurídica/bastidor (Barboza x Mauro Cezar) = IG 161.
+
+
 **Números da semana 16–22/11 (TikTok + Instagram + YouTube):**
 - Top: lance Kerwin Vargas (21 s) 5.044 views no YT com 80% assistido; tabu "9 anos sem vencer o Flamengo em casa" (28 s) 3.311 somando redes (IG 2.059 e 28 shares, TikTok 12% até o fim); "Abel tri?" (25 s) IG 2.651 e 17 comentários, TikTok 16% até o fim (melhor conclusão de vídeo).
 - FOTO/CARROSSEL de simulação no TikTok é o melhor formato da conta: 124k views (52% até o fim) e, no 19/11, 439 views (38%) contra média de ~170 dos vídeos do dia. **Postar 1 carrossel de simulação/tabela por semana no TikTok** (o usuário posta foto pelo app; entregar as imagens prontas).

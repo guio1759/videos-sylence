@@ -21,7 +21,13 @@ Atenção (03/12): Openverse/Commons/Wikipedia deram erro 429 na nuvem; o Pixaba
 prédios, animais, carros, países, coisas mais rápidas, estádios, comidas mais caras, planetas, cidades mais populosas, rios mais longos (03/12), maiores desertos (short de 04/12: nº 1 Antártida, estilo AMPULHETA + barra "tamanho do Brasil", código rk11). montanhas mais altas (short de 05/12: nº 1 Everest + reviravolta Mauna Kea do pé ao topo, estilo ALTÍMETRO/EXPEDIÇÃO com faixa "zona da morte", barra de oxigênio e "em Picos da Neblina", código rk12, trilha Ascending the Vale). maiores ilhas (short de 06/12: nº 1 Groenlândia + virada "o mapa mente" — na projeção de Mercator parece do tamanho da África, mas cabem 14 Groenlândias na África; estilo CARTA NÁUTICA: papel de mapa antigo, cartão-postal com fita, mapa-múndi real (Strebe/Commons) com navio navegando até a ilha e X vermelho, km² subindo, carimbos com estado do Brasil (Madagascar = Minas Gerais, Baffin ≈ Bahia, Ellesmere ≈ Paraná) sincronizados com a palavra falada (WD.time_of); CTA SIM/NÃO; código rk13, trilha Call to Adventure, 61 s). maiores lagos (short de 07/12: nº 1 Mar Cáspio — "chamam de mar, mas é lago", água salgada, > Mato Grosso do Sul — + virada "Huron e Michigan são um lago só" (117.370 km², maior que o Superior); estilo VISTO DO ESPAÇO / SCANNER DE SATÉLITE: céu estrelado, visor com cantoneiras, retícula 'ALVO TRAVADO', linha de varredura, fotos de satélite NASA/ESA (todas domínio público exceto ESA CC BY-SA 3.0 IGO), barras ÁREA vs Cáspio e PROFUNDIDADE vs Baikal; CTA LAGO ou MAR; código rk14, trilha Impact Prelude, 62 s). Dica: a foto principal da Wikipedia de lagos costuma ser de satélite — combina com esse estilo.
 
 ## O que funciona
-(o relatório semanal preenche)
+**Relatório 07/12/2026 (dados 30/11–06/12 vs 24–29/11):**
+- Semana: 7 shorts. TikTok 2.561 views (+73%; média 366 vs 247), Instagram 6.066 (+53%; média 867 vs 659), YouTube shorts 3.029 em 5 até 04/12 (vs 4.932 em 6). Seguidores: YT 15→18, IG 5→13, TikTok 5→14. Longo quiz de 05/12 ainda sem dados.
+- TOP: (1) Montanhas/zona da morte + virada Mauna Kea (05/12) 2.402+ (IG 1.962 com 29,5 s médios, TikTok 440; YT pendente); (2) Sistema solar (01/12) 2.205 (YT 1.192, 473 min); (3) Cidades mais populosas "a nº 1 nem é Tóquio" (02/12) 2.055 (TikTok 460, IG 1.320). Geografia/espaço com VIRADA ("o nº 1 não é o que você pensa") é o filão.
+- CTA binário "X ou Y?" (Nilo ou Amazonas, Everest ou Mauna Kea) = 396–440 no TikTok e 19–20 curtidas.
+- PIOR: Comidas mais caras (30/11) 808 somando redes — YT 3 views, IG 262. Fotos "ilustrativas" (não do item real) + tema de luxo não pegaram. Usar sempre foto real do item rankeado.
+- Instagram oscila (5 de 7 acima de 800; Desertos 205 e Ilhas 257): não mudar formato por 1 flop no IG.
+
 
 
 ## LONGOS (decisão do usuário 03/12/2026): dois formatos diferentes por semana

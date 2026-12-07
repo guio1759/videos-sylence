@@ -52,3 +52,9 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 
 ## O QUE FICOU DE FORA / A MELHORAR
 - Ver métricas do Sudário (retenção do cold open, CTR da thumb "DNA TEST") antes do próximo longo.
+
+## O que funciona (relatório semanal — atualizado 07/12/2026, dados 30/11–06/12)
+- Semana: 10 shorts. TikTok 1.174 views (média 117; semana anterior 1 short, 62), Instagram 1.074 (média 107), YouTube shorts 457 (5 até 04/12). Longo Hiroshima (02/12) 4 views no YT (média 176 s assistidos); Sudário (04/12) ainda sem dados. Seguidores: YT 1→4, IG ~6, TikTok sem dado.
+- TOP: (1) "August 6, 1945. 8:15 AM" (03/12 21h) 441 somando redes — YT 162 com 18 s médios e 51 min (melhor), IG 12,7 s médios; (2) "He forgot one small thing" (03/12 13h) 374, YT 175; (3) "She thought it was his phone number" (D.B. Cooper, 30/11 21h) 339, IG 218 (melhor IG). **Gancho com hora/data exata ou mistério sem revelar a virada > título que entrega o fato.**
+- PIOR: "He survived Hiroshima… then took a train home to Nagasaki" (02/12 13h): IG 18 views (2,5 s médios), YT 32 — o gancho entrega a virada inteira. Também o longo do dia (4 views): canal com 4 inscritos ainda não tem quem veja longo; os shorts são a porta.
+- Shorts sem pergunta na legenda tiveram 0 comentários em todas as redes. Fechar toda legenda com pergunta de lado ("Luckiest or unluckiest? 👇").
