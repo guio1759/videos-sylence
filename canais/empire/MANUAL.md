@@ -43,12 +43,22 @@ O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto pr�
 - `engine.py` = cenas em PIL que funcionam em 16:9 e 9:16 (setsize): big (palavra gigante), count (contador de dinheiro), vs (dois cartões), tl (linha do tempo), receipt (recibo de tarifas), chain (cadeia de causa e efeito), bars (gráfico de lucro/prejuízo), stock (ação despencando), fleet (grade de ícones), plane (foto noturna/cinza ou avião desenhado mudando de cor), photo (Ken Burns), quote (citação datilografada), chap (capítulo), end (tela final com crédito da trilha). Fundo grafite com grade, dourado da marca + cor da empresa; cenas big/count podem ter foto desfocada no fundo. Fontes Bebas + Inter (sem glifos ↑ ✓ …: escrever por extenso).
 - `render.py timeline|video A B|audio` (2 processos em paralelo, ~8 min p/ 9 min de vídeo) e mux com ffmpeg; `shorts.py voz|render s1..s8` (legenda 3 palavras por bloco, palavra atual amarela, sem atravessar frases; número do gancho já cheio no 1º frame); `thumb.py`.
 - Fotos: toolkit/common/fotos_cc.py (Openverse/Wikimedia) com crédito na tela; descrição lista as páginas.
+- Trilhas usadas no nº 2 (gift cards): Hidden Agenda, Lightless Dawn, Spy Glass, Cool Vibes (Cipher não baixou do incompetech). Próximo: variar de novo.
 - Trilhas usadas no nº 1: The Complex, Investigations, Darkling, Dark Times, Ossuary 6 - Air (Kevin MacLeod, baixadas de incompetech.com). Variar no próximo.
 - Revisão: sfx_ouvido.py acusa poucos "cortes secos" porque as transições são suaves; aceitável. Loudness ~-14,8 LUFS; shorts com alimiter (pico ≤ -1 dB).
 
+## Motor — atualização 09/12/2026 (ep. 2)
+- engine.py ganhou cenas GENÉRICAS (use no lugar das que têm dados da Spirit embutidos): gcard (cartão-presente com saldo contando e carimbo opcional), people (grade 10x10 de pessoas com %), bars2 (barras com dados e unidade "$#M"), receipt2 (recibo com itens/valores e rodapé), ledger (dois cartões "WE OWE YOU"/"REVENUE" com moeda passando = contabilidade), dollar (barra de 1 dólar dividida em centavos). Cor do episódio: EMER (verde).
+- O roteiro.py agora define CHNAME, BGPH, MUSIC, PHOTOS, END_Q e NEG (render.py lê de lá); shorts_rot.py define HEADER, TRACKS e TNAME. bars/receipt/stock/fleet antigos continuam presos à Spirit.
+- Clone: o branch é grande; usar `git clone --depth 1 --filter=blob:limit=5m --no-checkout` + `git sparse-checkout set --no-cone '/*' '!*.mp4'` (o clone completo estourou 2 min) e `git add --sparse` para os mp4 novos. Os .wav de assets/sfx são necessários.
+- Shorts: o gancho com contador começa em t+2,0 s para o número já estar cheio no 1º frame; em 9:16 o texto de apoio do ledger e o % do people ficam acima da legenda (corrigido).
+- Duração: 1.470 palavras deram 8:00 com Orus 0,95. Para 9–10 min, mirar ~1.700 palavras.
+
 ## Temas já usados
 - 05/12/2026 (sáb) · A · **Spirit Airlines** — "The $3.8 Billion Decision That Killed Spirit Airlines" (8:47). Decisão central: aceitar a JetBlue (US$ 33,50/ação, US$ 3,8 bi) em vez da Frontier, contra o aviso do próprio CEO; juiz bloqueou (16/01/2024), 2 falências, fim em 02/05/2026. Thumb "$3.8B MISTAKE". 8 shorts (sáb 22:00 → qua 14:00).
-- Próximo (qua 09/12) deve ser formato **B** (como o dinheiro funciona).
+- 09/12/2026 (qua) · B · **Gift cards / breakage** — "Starbucks Makes $200 Million a Year From Coffee Nobody Drinks" (8:00). Três jeitos de a loja ganhar com um vale-presente: float (Starbucks: US$ 15,2 bi carregados no FY2025, US$ 1,75 bi parados em 28/09/2025), breakage (US$ 222,4 mi no FY2025 = ~1,5 centavo por dólar carregado, ~US$ 609 mil/dia — cálculo nosso) e upsell (First Data 2018: US$ 59 acima do valor). Bankrate 2024: 43% com cartão não usado, média US$ 244; estimativa própria US$ 11–27 bi parados. CARD Act 2009 (5 anos; taxa só após 1 ano). Thumb "$222M FOR NOTHING". 6 shorts (qua 22:00 → sáb 14:00). Fontes: Starbucks 10-K FY2025, Bankrate/YouGov 2024 e 2020, NRF, Fed (Reg. E 2010), First Data/PYMNTS.
+- Próximo (sáb 12/12) deve ser formato **A** (ascensão e queda).
+- Ideias B ainda não usadas: "How airlines make money from credit cards", "Where your Netflix money goes", "Why your grocery bill went up", "How BNPL (Klarna/Affirm) makes money".
 
 ## O que funciona
 - 07/12/2026: 1º longo (Spirit Airlines, 05/12) e 2 shorts publicados; a API do YouTube ainda não trouxe views (atraso de 2–3 dias). Inscritos 18→19. Comparar no relatório de 14/12.

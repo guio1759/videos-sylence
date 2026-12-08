@@ -4,9 +4,11 @@ sys.path.insert(0, "/home/claude/em")
 import numpy as np, soundfile as sf
 import voz, render as R
 from shorts_rot import SHORTS
+import shorts_rot as SR_
+import roteiro as RT
 OUT = "/home/claude/em/shorts"; FPS = 30
-TRACKS = [("Investigations", 20), ("Darkling", 40), ("The_Complex", 30), ("Dark_Times", 15), ("Investigations", 70), ("Darkling", 100), ("The_Complex", 80), ("Ossuary_6_-_Air", 10)]
-TNAME = {"Investigations": "Investigations", "Darkling": "Darkling", "The_Complex": "The Complex", "Dark_Times": "Dark Times", "Ossuary_6_-_Air": "Ossuary 6 - Air"}
+TRACKS = SR_.TRACKS
+TNAME = SR_.TNAME
 ENDSPEC = ("big", "FULL STORY", "full breakdown on the channel")
 
 
@@ -38,7 +40,7 @@ def caption(img, E, words, tt):
 def render(sid):
     import engine as E
     from PIL import Image, ImageDraw
-    E.setsize(1080, 1920)
+    E.setsize(1080, 1920); E.PH.update(RT.PHOTOS)
     rec = [s for s in SHORTS if s[0] == sid][0]; _, when, title, ph, sents = rec
     sj = json.load(open(f"{OUT}/{sid}/segs.json")); segs = sj["segs"]; tot = sj["total"] + 0.8
     sc = []
@@ -60,7 +62,7 @@ def render(sid):
         tt = f / FPS
         while j < len(sc) - 1 and tt >= sc[j][2]: j += 1
         spec, a, b = sc[j]; t = tt - a
-        if j == 0 and spec[0] == "count": t += 1.5  # gancho: número já cheio no 1º frame
+        if j == 0 and spec[0] == "count": t += 2.0  # gancho: número já cheio no 1º frame
         elif j == 0: t += 0.6
         bgp = ph if spec[0] in ("big", "count", "chain", "quote") else None
         img = E.frame(tuple(spec), t, b - a, tt + 3 * k, "", bgp)
@@ -68,7 +70,7 @@ def render(sid):
             z = 1 + 0.05 * min(1, t / max(b - a, 1)); w2, h2 = 1080 / z, 1920 / z
             img = img.crop((int((1080 - w2) / 2), int((1920 - h2) / 2), int((1080 + w2) / 2), int((1920 + h2) / 2))).resize((1080, 1920), Image.BILINEAR)
         dr = ImageDraw.Draw(img)
-        dr.text((540, 110), "EMPIRE MATH · SPIRIT AIRLINES", font=E.fb(56), fill=E.GOLD, anchor="mm")
+        dr.text((540, 110), SR_.HEADER, font=E.fb(56), fill=E.GOLD, anchor="mm")
         caption(img, E, words, tt)
         if tt > tot - 2.6: dr.text((540, 1880), E.MUSIC_CREDIT + " — " + TNAME[track], font=E.fi(22), fill=(170, 170, 170), anchor="mm")
         p.stdin.write(img.tobytes())
@@ -91,6 +93,13 @@ def render(sid):
         if i: put(rot[i % 4], a + 0.05, -16)
         if spec[0] == "count": put("tambor_impacto", a + min(1.8, (b - a) * 0.6), -14)
         if spec[0] == "stock": put("glitch_1", a + 1.45, -15)
+        if spec[0] == "gcard" and spec[2] != spec[3]: put("tambor_impacto", a + min(1.8, (b - a) * 0.6), -15)
+        if spec[0] == "gcard" and len(spec) > 5: put("whoosh_boom", a + (b - a) * 0.45 + 0.3, -15)
+        if spec[0] == "people": put("pop_1", a + 2.0, -15)
+        if spec[0] == "receipt2":
+            n = len(spec[2]); per = max(0.5, (b - a - 1.6) / n)
+            for q in range(n): put("pop_1", a + 0.65 + q * per, -15)
+        if spec[0] == "dollar": put("glitch_1", a + 1.35, -17)
         if spec[0] == "receipt":
             per = max(0.5, (b - a - 1.2) / 5)
             for q in range(4): put("pop_1", a + 0.65 + q * per, -15)

@@ -4,10 +4,11 @@ import sys, os, json, subprocess, math
 sys.path.insert(0, "/home/claude/em")
 import numpy as np, soundfile as sf
 from roteiro import CAPS
+import roteiro as RT
 OUT = "/home/claude/em/out"; FPS = 30
-CHNAME = {"c0": "", "c1": "THE YELLOW MACHINE", "c2": "THE CRACK", "c3": "THE DECISION", "c4": "THE COLLAPSE", "c5": "WHAT'S LEFT"}
-BGPH = ["p5", "p4", "p1", "p3"]
-MUSIC = {"The_Complex": "The Complex", "Investigations": "Investigations", "Darkling": "Darkling", "Dark_Times": "Dark Times", "Ossuary_6_-_Air": "Ossuary 6 - Air"}
+CHNAME = RT.CHNAME
+BGPH = RT.BGPH
+MUSIC = RT.MUSIC
 
 
 def timeline():
@@ -35,6 +36,7 @@ def timeline():
 def video(fa, fb_, outp):
     import engine as E
     from PIL import Image
+    E.PH.update(RT.PHOTOS); E.END_Q = getattr(RT, "END_Q", E.END_Q)
     T = json.load(open(f"{OUT}/timeline.json")); tl = T["tl"]
     titles = ", ".join(dict.fromkeys(MUSIC[c["music"]] for c in T["chaps"]))
     p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{E.W}x{E.H}", "-r", str(FPS), "-i", "-",
@@ -93,7 +95,7 @@ def audio(prefix=OUT):
         sp = sc["spec"]; t0 = sc["t0"]; kind = sp[0]
         if i > 0:
             if kind == "chap": put("whoosh_grave", t0 + 0.05, -14)
-            elif kind == "big" and (str(sp[1]).startswith("-") or sp[1] in ("NO", "BUT", "BUT...", "CHAPTER 11", "FOR SALE")): put("whoosh_boom", t0 + 0.1, -13)
+            elif kind == "big" and (str(sp[1]).startswith("-") or sp[1] in getattr(RT, "NEG", ("NO", "BUT"))): put("whoosh_boom", t0 + 0.1, -13)
             else: put(rot[k % 4], t0 + 0.05, -17); k += 1
         if kind == "count": put("tambor_impacto", t0 + min(1.8, (sc["t1"] - t0) * 0.6), -15)
         if kind == "stock": put("glitch_1", t0 + 1.45, -16)
@@ -102,6 +104,18 @@ def audio(prefix=OUT):
             for j in range(4): put("pop_1", t0 + 0.6 + j * per + 0.05, -16)
         if kind == "fleet": put("riser", t0 + 2.6, -20)
         if kind == "end": put("ding", t0 + 0.3, -16)
+        if kind == "gcard":
+            if sp[2] != sp[3]: put("tambor_impacto", t0 + min(1.8, (sc["t1"] - t0) * 0.6), -16)
+            if len(sp) > 5 and sp[5]: put("whoosh_boom", t0 + (sc["t1"] - t0) * 0.45 + 0.3, -15)
+        if kind == "people": put("riser", t0 + 0.6, -21); put("pop_1", t0 + 2.0, -15)
+        if kind == "receipt2":
+            n = len(sp[2]); per = max(0.5, (sc["t1"] - t0 - 1.6) / n)
+            for j in range(n): put("pop_1", t0 + 0.6 + j * per + 0.05, -16)
+        if kind == "bars2":
+            n = len(sp[2]); per = max(0.35, ((sc["t1"] - t0) * 0.7) / n)
+            for j in range(n): put("swish_1", t0 + j * per + 0.1, -22)
+        if kind == "ledger" and sp[4]: put("swish_1", t0 + 0.9, -17); put("ding", t0 + 0.8 + max(0.8, (sc["t1"] - t0) * 0.45), -19)
+        if kind == "dollar": put("glitch_1", t0 + 1.35, -18)
         if kind == "quote": put("digitando", t0 + 0.4, -26)
     mix = voice * 0.95 + mus * 0.55 + fx
     mix /= max(1.0, np.abs(mix).max() / 0.95)

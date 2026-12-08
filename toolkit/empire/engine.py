@@ -123,7 +123,9 @@ def wrap(s, font, maxw):
 
 
 def fmtnum(v, b, pre, suf):
-    if suf.startswith("B"): x = f"{v:.1f}"
+    if suf.startswith("B") and round(b, 1) != b: x = f"{v:.2f}"
+    elif suf.startswith("B") and b == int(b) and abs(b) >= 10: x = f"{v:.0f}"
+    elif suf.startswith("B") or (suf.startswith("M") and b != int(b)): x = f"{v:.1f}"
     elif b != int(b): x = f"{v:.2f}"
     else: x = f"{v:,.0f}"
     return pre + x + suf
@@ -383,7 +385,7 @@ def sc_end(img, t, dur, music_titles=""):
     d = ImageDraw.Draw(img); e = emblem(int(S(300))); a = ease(t / 0.6)
     img.paste(e, (int(W / 2 - e.width / 2), int(H * 0.16)), e)
     text_c(d, (W / 2, H * 0.53), "EMPIRE MATH", fb(S(170)), mix(BG, CREAM, a))
-    text_c(d, (W / 2, H * 0.65), "Which company should we break down next?", fi(S(46)), mix(BG, GOLD, ease((t - 0.5) / 0.6)))
+    text_c(d, (W / 2, H * 0.65), END_Q, fi(S(46)), mix(BG, GOLD, ease((t - 0.5) / 0.6)))
     d.text((W / 2, H * 0.9), MUSIC_CREDIT + ((" — " + music_titles) if music_titles else ""), font=fi(S(24)), fill=GREY, anchor="mm")
     d.text((W / 2, H * 0.94), "Photos: Wikimedia Commons (CC BY / CC BY-SA, authors credited on screen) · Sources in the description", font=fi(S(22)), fill=GREY, anchor="mm")
 
@@ -425,3 +427,150 @@ def frame(spec, t, dur, T, chap_label="", bgphoto=None, extra=None):
     # fade de entrada curto (corte com respiro)
     if t < 0.12: img = Image.blend(Image.new("RGB", (W, H), BG), img, t / 0.12)
     return img
+
+
+# =================== cenas genéricas (adicionadas em 08/12/2026, ep. 2 Gift Cards) ===================
+EMER = (46, 196, 140)
+COLS = {"gold": GOLD, "red": RED, "emer": EMER, "cream": CREAM, "grey": GREY}
+END_Q = "Which company should we break down next?"
+
+
+def _card_img(w, col, label, val, stamp_u=0, stamp="", sub_top="GIFT CARD"):
+    h = int(w / 1.586); im = Image.new("RGBA", (int(w) + 40, h + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    # sombra
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((24, 28, w + 24, h + 28), radius=int(w * 0.06), fill=(0, 0, 0, 150))
+    im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14)))
+    g = np.linspace(0, 1, int(w))[None, :, None]; c0 = np.array(col); c1 = np.array(mix(col, (0, 0, 0), 0.55))
+    grad = (c0 * (1 - g) + c1 * g).repeat(h, 0).astype(np.uint8)
+    gi = Image.fromarray(grad, "RGB"); m = Image.new("L", (int(w), h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), radius=int(w * 0.06), fill=255)
+    im.paste(gi, (10, 10), m); d = ImageDraw.Draw(im)
+    # faixas decorativas
+    for k in range(3): d.line((10 + w * (0.55 + k * 0.08), 10, 10 + w * (0.95 + k * 0.08), 10 + h), fill=(*mix(col, (255, 255, 255), 0.12), 255), width=int(w * 0.02))
+    im2 = Image.new("RGBA", im.size, (0, 0, 0, 0)); im2.paste(im, (0, 0), Image.composite(im.split()[3], Image.new("L", im.size, 0), Image.new("L", im.size, 255)))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((10 + w * 0.08, 10 + h * 0.30, 10 + w * 0.22, 10 + h * 0.50), radius=int(w * 0.015), fill=GOLD)
+    d.text((10 + w * 0.08, 10 + h * 0.08), sub_top, font=fb(w * 0.09), fill=(255, 255, 255))
+    if label: d.text((10 + w * 0.08, 10 + h * 0.62), label, font=fi(w * 0.035, True), fill=(235, 245, 240))
+    if val: d.text((10 + w * 0.08, 10 + h * 0.70), val, font=fb(w * 0.18), fill=(255, 255, 255))
+    if stamp and stamp_u > 0:
+        st = Image.new("RGBA", (int(w * 0.9), int(w * 0.22)), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+        sd.rectangle((4, 4, st.width - 4, st.height - 4), outline=RED, width=int(w * 0.014))
+        sd.text((st.width / 2, st.height / 2), stamp, font=fit_font(stamp, st.width * 0.86, int(w * 0.16)), fill=RED, anchor="mm")
+        z = 1 + 1.2 * (1 - eob(stamp_u)); st = st.resize((max(1, int(st.width * z)), max(1, int(st.height * z)))).rotate(14, expand=True)
+        im.alpha_composite(st, (int(im.width / 2 - st.width / 2), int(im.height / 2 - st.height / 2)))
+    return im
+
+
+def sc_gcard(img, t, dur, label, a, b, sub, stamp=""):
+    d = ImageDraw.Draw(img); vert = H > W; w = W * (0.82 if vert else 0.5)
+    u = ease(t / min(1.8, dur * 0.6)); v = lerp(a, b, u)
+    val = f"${v:,.2f}" if (b != int(b) or a != int(a)) else f"${v:,.0f}"
+    su = (t - dur * 0.45) / 0.35 if stamp else 0
+    cimg = _card_img(w, EMER, label, val, su, stamp)
+    yb = math.sin(t * 1.6) * S(8); y = H * (0.42 if vert else 0.44) - cimg.height / 2 + yb + (1 - ease(t / 0.5)) * S(160)
+    img.paste(cimg, (int(W / 2 - cimg.width / 2), int(y)), cimg)
+    if sub:
+        n = int(len(sub) * ease((t - 0.4) / 0.9)); fs = fi(S(46))
+        for i, ln in enumerate(wrap(sub[:n], fs, W * 0.85)): text_c(d, (W / 2, y + cimg.height + S(60) + i * S(60)), ln, fs, CREAM)
+
+
+def _person(d, x, y, s, col):
+    d.ellipse((x - s * 0.22, y - s * 0.5, x + s * 0.22, y - s * 0.06), fill=col)
+    d.rounded_rectangle((x - s * 0.36, y, x + s * 0.36, y + s * 0.55), radius=int(s * 0.2), fill=col)
+
+
+def sc_people(img, t, dur, k, label, sub):
+    d = ImageDraw.Draw(img); vert = H > W; cols = 10; rows = 10
+    size = (W * 0.066) if vert else (H * 0.058); gx = size * 1.05; gy = size * 1.12
+    x0 = W / 2 - gx * (cols - 1) / 2 - (0 if vert else W * 0.16); y0 = H * (0.25 if vert else 0.2)
+    shown = int(100 * ease(t / 0.9)); on = int(k * ease((t - 0.8) / 1.2))
+    for i in range(shown):
+        r, c = divmod(i, cols); col = EMER if i < on else (58, 60, 68)
+        _person(d, x0 + c * gx, y0 + r * gy + size * 0.5, size, col)
+    text_c(d, (W / 2, H * (0.19 if vert else 0.11)), label, fit_font(label, W * 0.9, int(S(56)), lambda s: fi(s, True)), CREAM)
+    big = f"{on}%"; fbg = fb(S(330))
+    if vert: text_c(d, (W / 2, y0 + rows * gy + S(170)), big, fbg, EMER)
+    else:
+        text_c(d, (W * 0.8, H * 0.47), big, fbg, EMER)
+        if sub: text_c(d, (W * 0.8, H * 0.66), sub, fit_font(sub, W * 0.3, int(S(44)), lambda s: fi(s)), CREAM)
+
+
+def sc_bars2(img, t, dur, title, items, unit, hi):
+    d = ImageDraw.Draw(img); vert = H > W; n = len(items)
+    L, R = W * (0.08 if vert else 0.16), W * (0.92 if vert else 0.84); top, bot = H * (0.3 if vert else 0.24), H * (0.72 if vert else 0.8)
+    vmax = max(v for _, v in items) * 1.15
+    text_c(d, (W / 2, top - S(90)), title, fit_font(title, W * 0.9, int(S(44)), lambda s: fi(s, True)), CREAM)
+    d.line((L, bot, R, bot), fill=GREY, width=2); bw = (R - L) / n * 0.62; per = max(0.35, (dur * 0.7) / n)
+    for i, (lab, v) in enumerate(items):
+        u = ease((t - i * per) / 0.6)
+        if u <= 0: continue
+        x = L + (R - L) * (i + 0.5) / n; h = (bot - top) * v / vmax * u
+        c = GOLD if i == hi else mix(EMER, BG, 0.25)
+        d.rectangle((x - bw / 2, bot - h, x + bw / 2, bot), fill=c)
+        s = unit.replace("#", f"{v * u:,.0f}")
+        text_c(d, (x, bot - h - S(50)), s, fb(S(80 if i == hi else 64)), c if i == hi else CREAM)
+        text_c(d, (x, bot + S(45)), lab, fi(S(38), True), CREAM)
+
+
+def sc_receipt2(img, t, dur, title, items, footer):
+    d = ImageDraw.Draw(img); n = len(items)
+    pw = S(900) if W > H else W * 0.86; ph = S(250) + n * S(115) + S(150)
+    x0 = W / 2 - pw / 2; y0 = H / 2 - ph / 2 + (1 - ease(t / 0.5)) * H * 0.6
+    d.rectangle((x0, y0, x0 + pw, y0 + ph), fill=(240, 236, 226))
+    for k in range(0, int(pw), int(S(40))): d.polygon([(x0 + k, y0 + ph), (x0 + k + S(20), y0 + ph + S(20)), (x0 + k + S(40), y0 + ph)], fill=(240, 236, 226))
+    text_c(d, (W / 2, y0 + S(80)), title, fit_font(title, pw * 0.9, int(S(84))), BG); d.line((x0 + S(40), y0 + S(150), x0 + pw - S(40), y0 + S(150)), fill=GREY, width=2)
+    per = max(0.5, (dur - 1.6) / n)
+    for i, (lab, val) in enumerate(items):
+        yy = y0 + S(220) + i * S(115); d.text((x0 + S(50), yy), lab, font=fit_font(lab, pw * 0.58, int(S(48)), lambda s: fi(s, True)), fill=BG, anchor="lm")
+        if t > 0.6 + i * per:
+            u = eob((t - 0.6 - i * per) / 0.3); c = RED if val.startswith("-") else (20, 120, 80)
+            text_c(d, (x0 + pw - S(50), yy), val, fb(S(80 * (2 - u))), c, "rm")
+    if t > 0.6 + n * per:
+        d.line((x0 + S(40), y0 + ph - S(120), x0 + pw - S(40), y0 + ph - S(120)), fill=GREY, width=2)
+        text_c(d, (W / 2, y0 + ph - S(65)), footer, fit_font(footer, pw * 0.9, int(S(40)), lambda s: fi(s, True)), BG)
+
+
+def sc_ledger(img, t, dur, ll, rl, total, moved, sub):
+    d = ImageDraw.Draw(img); vert = H > W
+    u = ease((t - 0.8) / max(0.8, dur * 0.45)) if moved else 0
+    lv, rv = total - moved * u, moved * u
+    bw, bh = (W * 0.8, H * 0.2) if vert else (W * 0.34, H * 0.46)
+    if vert: bl = (W * .1, H * .14, W * .9, H * .33); br = (W * .1, H * .46, W * .9, H * .65)
+    else: bl = (W * .1, H * .22, W * .44, H * .72); br = (W * .56, H * .22, W * .9, H * .72)
+    for box, lab, val, col in ((bl, ll, lv, RED), (br, rl, rv, EMER)):
+        d.rounded_rectangle(box, radius=int(S(26)), fill=(24, 25, 30), outline=col, width=int(S(6)))
+        text_c(d, ((box[0] + box[2]) / 2, box[1] + (box[3] - box[1]) * 0.25), lab, fit_font(lab, (box[2] - box[0]) * 0.85, int(S(86))), CREAM)
+        text_c(d, ((box[0] + box[2]) / 2, box[1] + (box[3] - box[1]) * 0.64), f"${val:,.0f}", fb(S(170)), col)
+    if moved and 0 < u < 1:  # moeda viajando
+        if vert: cx, cy = W / 2, lerp(bl[3], br[1], u)
+        else: cx, cy = lerp(bl[2], br[0], u), H * 0.47 - math.sin(u * math.pi) * S(120)
+        r = S(40); d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GOLD); text_c(d, (cx, cy), "$", fb(S(60)), BG)
+    if sub: text_c(d, (W / 2, H * (0.72 if vert else 0.84)), sub, fit_font(sub, W * 0.9, int(S(46)), lambda s: fi(s)), GOLD)
+
+
+def sc_dollar(img, t, dur, title, parts):
+    d = ImageDraw.Draw(img); vert = H > W; L, R = W * 0.08, W * 0.92; y0, y1 = H * 0.42, H * (0.52 if vert else 0.58)
+    text_c(d, (W / 2, H * (0.3 if vert else 0.25)), title, fit_font(title, W * 0.9, int(S(50)), lambda s: fi(s, True)), CREAM)
+    u = ease(t / 1.2); x = L; tot = sum(p[1] for p in parts)
+    for i, (lab, cents, cn) in enumerate(parts):
+        w = (R - L) * cents / tot; col = COLS[cn]
+        x1 = min(x + w, L + (R - L) * u)
+        if x1 > x: d.rectangle((x, y0, x1, y1), fill=col)
+        if u > 0.95:
+            lv = f"{cents:g} CENTS"
+            if i == 0: text_c(d, (x + S(20), y1 + S(70)), lab + " · " + lv, fi(S(42), True), col, "lm")
+            else:
+                pu = eob((t - 1.3) / 0.4); text_c(d, (R, y0 - S(70) * pu), lab + " · " + lv, fit_font(lab + " · " + lv, W * 0.8, int(S(64 * max(0.3, pu))), lambda s: fb(s)), col, "rm")
+                if pu > 0.5: d.line((x + w / 2, y0 - S(8), x + w / 2, y0 - S(40) * pu), fill=col, width=int(S(4)))
+        x += w
+
+
+EXT = {"gcard": sc_gcard, "people": sc_people, "bars2": sc_bars2, "receipt2": sc_receipt2, "ledger": sc_ledger, "dollar": sc_dollar}
+_render_scene_old = render_scene
+
+
+def render_scene(img, spec, t, dur, extra=None):
+    if spec[0] in EXT: return EXT[spec[0]](img, t, dur, *spec[1:])
+    return _render_scene_old(img, spec, t, dur, extra)
+
+
