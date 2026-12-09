@@ -1,4 +1,5 @@
-RESULT_LINE = 'Ontem, na mesma Doha, o Palmeiras pegou outro mexicano. E dessa lista o Verdão escapou!'
+RESULT_LINE = 'Ontem, na mesma Doha, o Palmeiras pegou outro mexicano e venceu o Toluca por dois a um. Dessa lista o Verdão escapou!'
+RES = (2, 1)
 TOP = [('O Mazembe NÃO é o maior vexame brasileiro no Mundial!', 1.12, 0.12),
        ('Top cinco. E o primeiro foi na cidade onde o Palmeiras jogou ontem.', 1.1, 0.12),
        ('Quinto. Flamengo, dois mil e vinte e três. Três a dois pro Al Hilal, e adeus final.', 1.1, 0.12),
