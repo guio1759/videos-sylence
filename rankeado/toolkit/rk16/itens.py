@@ -1,0 +1,1 @@
+IT={"m01":("Ganimedes","Ganymede (moon)"),"m02":("Titã","Titan (moon)"),"m03":("Calisto","Callisto (moon)"),"m04":("Io","Io (moon)"),"m05":("Lua","Moon"),"m06":("Europa","Europa (moon)"),"m07":("Tritão","Triton (moon)"),"m08":("Titânia","Titania (moon)"),"m09":("Reia","Rhea (moon)"),"m10":("Oberon","Oberon (moon)"),"merc":("Mercúrio","Mercury (planet)")}
