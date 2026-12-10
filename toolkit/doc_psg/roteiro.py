@@ -27,7 +27,7 @@ R = [
  ("Em maio de dois mil e vinte e cinco, o Paris ganhou a primeira Champions da história, com um cinco a zero na Inter de Milão.", 1.1, 0.2, ("gfx", "placar", {"a": "PSG", "b": "INM", "ga": 5, "gb": 0, "sub": "FINAL DA CHAMPIONS 2025 • MUNIQUE"})),
  ("Foi a maior goleada da história de uma final de Champions. E naquela temporada ainda veio a tríplice coroa.", 1.08, 0.2, ("gfx", "numero", {"num": "5x0", "txt": "MAIOR GOLEADA EM FINAL", "nota": "Final da Champions 2025 • Munique", "logo": "INM"})),
  ("Um ano depois, fez de novo. Final contra o Arsenal, um a um, e título nos pênaltis.", 1.08, 0.2, ("clip", [("18_ars_penalti_decisivo", 3.6, 6.2, 7.1)])),
- ("Quem levantou a taça foi um brasileiro: o capitão Marquinhos.", 1.05, 0.2, ("clip", [("23_psg_levanta_taca", 6.8, 4.6, 7.6)])),
+ ("Quem levantou a taça foi um brasileiro: o capitão Marquinhos.", 1.05, 0.2, ("clip", [("23_psg_levanta_taca", 6.3, 4.6, 7.6)])),
  ("Detalhe: o Marquinhos foi revelado pelo Corinthians.", 1.02, 0.35, ("gfx", "chamada", {"txt": "CRIA DO CORINTHIANS", "sub": "O CAPITÃO DO PSG"})),
  ("Bicampeão da Europa.", 1.0, 0.5, ("clip", [("21_marquinhos_taca", 2.2, 3.0)])),
  ("__PAUSA__", 4.0, 0, ("clip", [("22_comissao_festa", 0.0, 4.0)])),
@@ -51,7 +51,7 @@ R = [
  ("No meio, quem dita o ritmo é o Vitinha.", 1.05, 0.2, ("gfx", "tatico", {"modo": "vitinha"})),
  ("Na frente, Dembélé, Ferran Torres e companhia atacam a área o tempo todo.", 1.08, 0.2, ("clip", [("37_psg_gols_luis_enrique", 0.0), ("35_psg_toque_de_bola", 44.0)])),
  ("Só que esse ataque perdeu duas peças.", 1.0, 0.3, ("clip", [("36_psg_trio_ataque", 0.0)])),
- ("O Doué rompeu o ligamento do joelho e foi operado em novembro. E o Kvaratskhelia tem uma lesão no joelho que acabou com a temporada dele.", 1.1, 0.2, ("clip", [("36_psg_trio_ataque", 0.0), ("14_psg_trio_desfalques", 3.3)])),
+ ("O Doué rompeu o ligamento do joelho e foi operado em novembro. E o Kvaratskhelia tem uma lesão no joelho que acabou com a temporada dele.", 1.1, 0.2, ("clip", [("36_psg_trio_ataque", 0.0), ("14_psg_trio_desfalques", 4.7)])),
  ("São dois titulares fora da final.", 1.0, 0.4, ("gfx", "desfalques", {})),
  ("Pra repor as estrelas que saíram, o clube trouxe o Ferran Torres, do Barcelona, e o Akliouche, do Monaco.", 1.05, 0.3, ("gfx", "reforcos", {})),
 

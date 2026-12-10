@@ -136,7 +136,7 @@ def render_clip(sc, out):
         pass
         op = f"/tmp/ov_{sc['i']}_{k}.png"; ov.save(op)
         src = f"{CLIPS}/{nm}.mp4"; L = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {src}", shell=True))
-        off = min(off, max(0, L - 0.5)); sp = f"/tmp/cs_{sc['i']}_{k}.mp4"
+        off = max(0, min(off, L - 0.08 - d)); sp = f"/tmp/cs_{sc['i']}_{k}.mp4"
         pad = max(0, d - (L - off)) + 0.2
         zw, zh = (2180, 1226) if nm[:2] in ("35", "36", "37") else (1980, 1114)  # 35-37: zoom maior esconde a marca d'água da compilação
         cx0, cy0 = (zw - 1920) // 2, (zh - 1080) // 2
@@ -197,25 +197,28 @@ def final():
             parts = sc["vis"][1]; DS = part_durs(sc); acc = 0.0
             for k, pp in enumerate(parts):
                 nm, off = pp[0], pp[1]; d = DS[k]; st = acc; acc += d
+                Lc = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {CLIPS}/{nm}.mp4", shell=True)); off = max(0, min(off, Lc - 0.08 - d))
                 subprocess.run(f"ffmpeg -loglevel error -y -ss {off} -t {d:.3f} -i {CLIPS}/{nm}.mp4 -vn -ac 1 -ar {SR} /tmp/c.wav", shell=True)
                 try:
                     a, _ = sf.read("/tmp/c.wav", dtype="float32"); fi = min(len(a), int(0.15 * SR)); a[:fi] *= np.linspace(0, 1, fi); a[-fi:] *= np.linspace(1, 0, fi)
-                    g = np.full(len(a), 0.55 if sc["pausa"] else 0.16, np.float32)
+                    g = np.full(len(a), 0.6 if sc["pausa"] else 0.12, np.float32)
                     if len(pp) > 3:  # momento-chave (gol/defesa): som da torcida sobe e entra o efeito
                         tm = pp[3] - off
                         if 0 <= tm < d:
                             env_ = np.clip(1 - np.abs(np.arange(len(a)) / SR - (tm + 1.0)) / 1.6, 0, 1); g = np.maximum(g, 0.75 * env_)
-                            add(fx, sfxlib.load("bass_hit"), sc["t0"] + st + tm - 0.05, 0.35)
-                            add(fx, sfxlib.load("torcida_reacao_gol"), sc["t0"] + st + tm, 0.22)
+                            add(fx, sfxlib.load("bass_hit"), sc["t0"] + st + tm - 0.05, 0.25)
                     add(amb, a * g, sc["t0"] + st, 1.0)
                 except Exception: pass
         nm = ("whoosh_1", "whoosh_2", "whoosh_3")[sc["i"] % 3]
-        if sc["i"]: add(fx, sfxlib.load(nm), sc["t0"] - SE.pico(nm), 0.32); add(fx, sfxlib.load("swish_1"), sc["t0"] - SE.pico("swish_1"), 0.3)
+        if sc["i"]: add(fx, sfxlib.load(nm), sc["t0"] - SE.pico(nm), 0.24)
         if sc["vis"][0] == "clip":
             DS = part_durs(sc); acc = 0.0
             for k in range(1, len(DS)):
-                acc += DS[k - 1]; w2 = ("whoosh_2", "whoosh_3", "whoosh_1")[k % 3]; add(fx, sfxlib.load(w2), sc["t0"] + acc - SE.pico(w2), 0.26); add(fx, sfxlib.load("swish_1"), sc["t0"] + acc - SE.pico("swish_1"), 0.28)
+                acc += DS[k - 1]; w2 = ("whoosh_2", "whoosh_3", "whoosh_1")[k % 3]; add(fx, sfxlib.load(w2), sc["t0"] + acc - SE.pico(w2), 0.2)
+        evs, lastt = [], -9
         for t0, snd in scene_events(sc):
+            if t0 - lastt >= 0.25 and len(evs) < 5: evs.append((t0, snd)); lastt = t0
+        for t0, snd in evs:
             try: add(fx, sfxlib.load(snd), sc["t0"] + t0, {"pop_1": 0.22, "carimbo": 0.5, "tecla": 0.3, "obturador": 0.3, "swipe_rapido": 0.3, "bass_hit": 0.4, "coracao_batida": 0.45, "tambor_impacto": 0.42, "whoosh_boom": 0.38, "riser": 0.14, "digitando": 0.24, "buzzer": 0.18, "ding": 0.2}.get(snd, 0.18))
             except Exception as e: print("sfx", snd, e)
     # trilhas por capítulo (trecho contínuo de cada faixa, fade entre capítulos)
@@ -231,8 +234,9 @@ def final():
         fi = int(0.8 * SR); a2[:fi] *= np.linspace(0, 1, fi); a2[-fi:] *= np.linspace(1, 0, fi)
         add(mus, a2, a - 0.3)
     env = np.sqrt(np.convolve(voz ** 2, np.ones(4410) / 4410, "same"))
-    duck = np.convolve(np.where(env > 0.02, 0.5, 1.0).astype(np.float32), np.ones(8820) / 8820, "same")
-    mix = voz + amb * np.where(env > 0.02, 0.6, 1.0) + mus * duck + fx
+    act = np.convolve((env > 0.02).astype(np.float32), np.ones(13230) / 13230, "same")  # fala ativa (suavizado)
+    duck = 1.0 - 0.6 * act
+    mix = voz + amb * (1.0 - 0.72 * act) + mus * duck + fx * (1.0 - 0.3 * act)
     mix /= max(1.0, np.abs(mix).max() / 0.98); sf.write(f"{OUT}/mix.wav", mix[:int(total * SR)], SR)
     subprocess.run(f"ffmpeg -loglevel error -y -i {OUT}/mix.wav -af loudnorm=I=-14:TP=-1.5 -ar 44100 {OUT}/mixn.wav", shell=True, check=True)
     open(f"{OUT}/l.txt", "w").write("".join(f"file '{SEG}/{sc['i']:03d}.mp4'\n" for sc in tl))
