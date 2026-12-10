@@ -30,3 +30,9 @@ Encontrados via Openverse (openverse.org), filtro de licença CC0. Arquivos cort
 | coracao_rapido | Openverse/freesound "Fast Heartbeat" – DenzelDev657 – CC0 – https://freesound.org/people/DenzelDev657/sounds/693935 |
 | stinger_3 | Openverse/freesound "Stinger 3.wav" – AudioPapkin – CC0 – https://freesound.org/people/AudioPapkin/sounds/441342 |
 | sussurros | Openverse/freesound "Creepy Whispering" – RaspberryTickle – CC0 – https://freesound.org/people/RaspberryTickle/sounds/234044 |
+| carimbo | Openverse/freesound "Thump.mp3" – mpuffenbarger – CC0 – https://freesound.org/people/mpuffenbarger/sounds/683031 |
+| coracao_batida | Openverse/freesound "Heavy Heartbeat" – MickBoere – CC0 – https://freesound.org/people/MickBoere/sounds/276578 |
+| obturador | Openverse/freesound "Camera Shutter" – roachpowder – CC0 – https://freesound.org/people/roachpowder/sounds/170229 |
+| tecla | Openverse/freesound "Typewriter - single key - type 3.wav" – yottasounds – CC0 – https://freesound.org/people/yottasounds/sounds/380136 |
+| swipe_rapido | Openverse/freesound "Fast swipe.wav" – ParadoxTheSock – CC0 – https://freesound.org/people/ParadoxTheSock/sounds/412595 |
+| bass_hit | Openverse/freesound "bass 16b.wav" – Logicogonist – CC0 – https://freesound.org/people/Logicogonist/sounds/209943 |

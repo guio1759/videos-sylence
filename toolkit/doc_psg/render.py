@@ -2,7 +2,7 @@
 - plan: monta a linha do tempo (timeline.json) a partir do roteiro + durações das falas
 - cenas k K: renderiza as cenas k, k+K, k+2K... (paralelo) em /home/claude/psg/seg/NNN.mp4
 - final: concatena + áudio (voz, ambiente dos clipes, trilhas por capítulo com ducking, efeitos) + loudnorm"""
-import sys, os, json, math, subprocess, hashlib
+import sys, os, json, math, subprocess, hashlib, functools
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, "/home/claude/videos-sylence/toolkit/common")
 import cenas as CN
@@ -23,8 +23,11 @@ def plan():
         if it[0] == "CAP": cap, mus = it[1], it[3]; continue
         if it[0] == "MAMELODI": continue  # entra no sábado, depois do jogo
         if it[0] is None and it[3][0] == "vinheta": d = 2.2; txt = None; wav = None
-        elif it[0] == "__PAUSA__": d = it[1]; txt = None; wav = None
+        elif it[0] == "__PAUSA__":
+            d = it[1]; txt = None; wav = None
+            if all(len(p) > 2 for p in it[3][1]): d = max(d, sum(p[2] for p in it[3][1]))
         else: wav, dv = VI[it[0]]; d = dv + it[2]; txt = it[0]
+        if it[3][0] == "clip" and all(len(p) > 2 for p in it[3][1]): d = max(d, sum(p[2] for p in it[3][1]))
         tl.append({"i": len(tl), "t0": round(T, 3), "dur": round(d, 3), "txt": txt, "wav": wav, "vis": it[3], "cap": cap, "mus": mus, "pausa": it[0] == "__PAUSA__"})
         T += d
     json.dump(tl, open(f"{OUT}/timeline.json", "w"), ensure_ascii=False, indent=0)
@@ -49,15 +52,51 @@ def gfx_frame(sc, t):
     return img
 
 
+NUM = [("dois mil e vinte e cinco", "2025"), ("dois mil e vinte e seis", "2026"), ("dois mil e vinte e dois", "2022"), ("dois mil e onze", "2011"),
+       ("dois mil e quinze", "2015"), ("setenta e dois por cento", "72%"), ("cinco a zero", "5 a 0"), ("um a um", "1 a 1"), ("um a zero", "1 a 0"),
+       ("dois a dois", "2 a 2"), ("três a zero", "3 a 0"), ("dois a um", "2 a 1"), ("quatro, três, três", "4-3-3"), ("Treze títulos", "13 títulos"),
+       ("nove gols", "9 gols"), ("seis no", "6 no"), ("três na", "3 na"), ("quatro cobranças", "4 cobranças"), ("quatro vezes", "4 vezes"),
+       ("oito dias", "8 dias"), ("cinco minutos", "5 minutos"), ("três jogos", "3 jogos"), ("treze horas", "13h"), ("dois titulares", "2 titulares"),
+       ("duas peças", "2 peças"), ("Botafogo um, PSG zero", "Botafogo 1, PSG 0")]
+
+
+def cap_chunks(sc):
+    s = sc["txt"]
+    if not s: return []
+    for a, b in NUM: s = s.replace(a, b)
+    if len(s) <= 75: return [(0.0, sc["dur"], s)]
+    cut = None; mid = len(s) / 2
+    for m in __import__("re").finditer(r"[.,:;] ", s):
+        if cut is None or abs(m.end() - mid) < abs(cut - mid): cut = m.end()
+    if cut is None: cut = s.rfind(" ", 0, int(mid)) + 1
+    a, b = s[:cut].strip(), s[cut:].strip(); ta = sc["dur"] * len(a) / (len(a) + len(b))
+    return [(0.0, ta, a), (ta, sc["dur"], b)]
+
+
+@functools.lru_cache(256)
+def cap_img(text):
+    f = I(44, "Bold"); words = text.split(); lines, cur = [], ""
+    for w_ in words:
+        if f.getlength((cur + " " + w_).strip()) > 1500: lines.append(cur); cur = w_
+        else: cur = (cur + " " + w_).strip()
+    lines.append(cur); lh = 58; w = int(max(f.getlength(l) for l in lines)) + 60; h = lh * len(lines) + 30
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.rounded_rectangle((0, 0, w - 1, h - 1), 18, fill=(6, 9, 13, 210))
+    for k, l in enumerate(lines): d.text((w / 2, 15 + lh * k + lh / 2), l, font=f, fill=CREME, anchor="mm")
+    return im
+
+
+def draw_caption(img, sc, t):
+    for a, b, s in cap_chunks(sc):
+        if a <= t < b: c = cap_img(s); img.alpha_composite(c, (int(W / 2 - c.width / 2), H - c.height - 36))
+
+
 def badge_for(sc):
     if sc["cap"] in (5, 6): return wordmark(46, sub=False)
     return promise_badge("O MAIS PERIGOSO • NO FIM", min(1, sc["t0"] / 420)).resize((560, 108), Image.LANCZOS)
 
 
 def overlay_common(img, sc, t):
-    if sc["cap"] == 0 and sc["i"] < 2: return
-    b = badge_for(sc); b = b.resize((int(b.width * 0.72), int(b.height * 0.72)), Image.LANCZOS); img.alpha_composite(b, (W - b.width - 22, 18))
-    if t < 0.12 and sc["i"]: img.alpha_composite(Image.new("RGBA", img.size, (255, 255, 255, int(90 * (1 - t / 0.12)))))
+    draw_caption(img, sc, t)
 
 
 def ffpipe(out):
@@ -75,17 +114,26 @@ def render_vinheta(sc, out):
     subprocess.run(f"python3 /home/claude/videos-sylence/toolkit/identidade/vinheta.py 1920 1080 /tmp/vin.mp4 >/dev/null && ffmpeg -loglevel error -y -i /tmp/vin.mp4 -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -r 30 {out}", shell=True, check=True)
 
 
+def part_durs(sc):
+    parts = sc["vis"][1]; fx = [p[2] if len(p) > 2 else None for p in parts]
+    if all(f is None for f in fx): return [sc["dur"] / len(parts)] * len(parts)
+    tot = sum(f or 2.0 for f in fx); k = sc["dur"] / tot
+    return [(f or 2.0) * k for f in fx]
+
+
 def render_clip(sc, out):
-    parts = sc["vis"][1]; d = sc["dur"] / len(parts); segs = []
-    for k, (nm, off) in enumerate(parts):
+    parts = sc["vis"][1]; segs = []; DS = part_durs(sc)
+    for k, pp in enumerate(parts):
+        nm, off = pp[0], pp[1]; d = DS[k]
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); lab = ETQ.get(nm, "")
-        lt = lower_third(lab, "LANCE"); ov.alpha_composite(lt, (48, H - 120))
+        lt = lower_third(lab, "LANCE"); ov.alpha_composite(lt, (40, 34))
         if not (sc["cap"] == 0 and sc["i"] < 2) or True:
             b = badge_for(sc); ov.alpha_composite(b, (W - b.width - 22, 18))
         if nm[:2] in ("35", "36", "37"):  # cobre a marca d'água da compilação (canto sup. direito, abaixo do selo)
             wm = wordmark(44, sub=False); plate = Image.new("RGBA", (wm.width + 40, wm.height + 24), (0, 0, 0, 0))
             ImageDraw.Draw(plate).rounded_rectangle((0, 0, plate.width - 1, plate.height - 1), 16, fill=NOITE + (235,)); plate.alpha_composite(wm, (20, 12))
             ov.alpha_composite(plate, (W - plate.width - 22, 132))
+        pass
         op = f"/tmp/ov_{sc['i']}_{k}.png"; ov.save(op)
         src = f"{CLIPS}/{nm}.mp4"; L = float(subprocess.check_output(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {src}", shell=True))
         off = min(off, max(0, L - 0.5)); sp = f"/tmp/cs_{sc['i']}_{k}.mp4"
@@ -95,7 +143,16 @@ def render_clip(sc, out):
         subprocess.run(f"ffmpeg -loglevel error -y -ss {off} -i {src} -i {op} -filter_complex \"[0:v]tpad=stop_mode=clone:stop_duration={pad:.2f},scale={zw}:{zh},crop=1920:1080:'{cx0}+20*sin(t/3)':'{cy0}',setsar=1,fps=30[v];[v][1:v]overlay=0:0:format=auto[o]\" -map \"[o]\" -t {d:.3f} -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p {sp}", shell=True, check=True)
         segs.append(sp)
     lst = f"/tmp/cl_{sc['i']}.txt"; open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
-    subprocess.run(f"ffmpeg -loglevel error -y -f concat -safe 0 -i {lst} -c copy {out}", shell=True, check=True)
+    raw = f"/tmp/cr_{sc['i']}.mp4"
+    subprocess.run(f"ffmpeg -loglevel error -y -f concat -safe 0 -i {lst} -c copy {raw}", shell=True, check=True)
+    ch = cap_chunks(sc)
+    if not ch: os.replace(raw, out); return
+    ins, fl, last = "", "", "0:v"
+    for k, (a, b, txt) in enumerate(ch):
+        c = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ci = cap_img(txt); c.alpha_composite(ci, (int(W / 2 - ci.width / 2), H - ci.height - 36))
+        cp = f"/tmp/cap_{sc['i']}_{k}.png"; c.save(cp); ins += f" -i {cp}"
+        fl += f"[{last}][{k + 1}:v]overlay=0:0:enable='between(t,{a:.3f},{b:.3f})'[o{k}];"; last = f"o{k}"
+    subprocess.run(f"ffmpeg -loglevel error -y -i {raw}{ins} -filter_complex \"{fl[:-1]}\" -map \"[{last}]\" -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p {out}", shell=True, check=True)
 
 
 def scene_events(sc):
@@ -137,21 +194,29 @@ def final():
     for sc in tl:
         if sc["wav"]: add(voz, load(sc["wav"]), sc["t0"] + 0.05)
         if sc["vis"][0] == "clip":
-            parts = sc["vis"][1]; d = sc["dur"] / len(parts)
-            for k, (nm, off) in enumerate(parts):
+            parts = sc["vis"][1]; DS = part_durs(sc); acc = 0.0
+            for k, pp in enumerate(parts):
+                nm, off = pp[0], pp[1]; d = DS[k]; st = acc; acc += d
                 subprocess.run(f"ffmpeg -loglevel error -y -ss {off} -t {d:.3f} -i {CLIPS}/{nm}.mp4 -vn -ac 1 -ar {SR} /tmp/c.wav", shell=True)
                 try:
                     a, _ = sf.read("/tmp/c.wav", dtype="float32"); fi = min(len(a), int(0.15 * SR)); a[:fi] *= np.linspace(0, 1, fi); a[-fi:] *= np.linspace(1, 0, fi)
-                    add(amb, a, sc["t0"] + k * d, 0.55 if sc["pausa"] else 0.16)
+                    g = np.full(len(a), 0.55 if sc["pausa"] else 0.16, np.float32)
+                    if len(pp) > 3:  # momento-chave (gol/defesa): som da torcida sobe e entra o efeito
+                        tm = pp[3] - off
+                        if 0 <= tm < d:
+                            env_ = np.clip(1 - np.abs(np.arange(len(a)) / SR - (tm + 1.0)) / 1.6, 0, 1); g = np.maximum(g, 0.75 * env_)
+                            add(fx, sfxlib.load("bass_hit"), sc["t0"] + st + tm - 0.05, 0.35)
+                            add(fx, sfxlib.load("torcida_reacao_gol"), sc["t0"] + st + tm, 0.22)
+                    add(amb, a * g, sc["t0"] + st, 1.0)
                 except Exception: pass
         nm = ("whoosh_1", "whoosh_2", "whoosh_3")[sc["i"] % 3]
         if sc["i"]: add(fx, sfxlib.load(nm), sc["t0"] - SE.pico(nm), 0.32); add(fx, sfxlib.load("swish_1"), sc["t0"] - SE.pico("swish_1"), 0.3)
         if sc["vis"][0] == "clip":
-            n = len(sc["vis"][1])
-            for k in range(1, n):
-                w2 = ("whoosh_2", "whoosh_3", "whoosh_1")[k % 3]; add(fx, sfxlib.load(w2), sc["t0"] + k * sc["dur"] / n - SE.pico(w2), 0.26); add(fx, sfxlib.load("swish_1"), sc["t0"] + k * sc["dur"] / n - SE.pico("swish_1"), 0.28)
+            DS = part_durs(sc); acc = 0.0
+            for k in range(1, len(DS)):
+                acc += DS[k - 1]; w2 = ("whoosh_2", "whoosh_3", "whoosh_1")[k % 3]; add(fx, sfxlib.load(w2), sc["t0"] + acc - SE.pico(w2), 0.26); add(fx, sfxlib.load("swish_1"), sc["t0"] + acc - SE.pico("swish_1"), 0.28)
         for t0, snd in scene_events(sc):
-            try: add(fx, sfxlib.load(snd), sc["t0"] + t0, {"pop_1": 0.22, "tambor_impacto": 0.42, "whoosh_boom": 0.38, "riser": 0.14, "digitando": 0.24, "buzzer": 0.18, "ding": 0.2}.get(snd, 0.18))
+            try: add(fx, sfxlib.load(snd), sc["t0"] + t0, {"pop_1": 0.22, "carimbo": 0.5, "tecla": 0.3, "obturador": 0.3, "swipe_rapido": 0.3, "bass_hit": 0.4, "coracao_batida": 0.45, "tambor_impacto": 0.42, "whoosh_boom": 0.38, "riser": 0.14, "digitando": 0.24, "buzzer": 0.18, "ding": 0.2}.get(snd, 0.18))
             except Exception as e: print("sfx", snd, e)
     # trilhas por capítulo (trecho contínuo de cada faixa, fade entre capítulos)
     caps = []

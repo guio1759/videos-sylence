@@ -54,10 +54,10 @@ def credit(img, s):
 # ---------------- cenas ----------------
 def versus(img, t, dur, final=False):
     put(img, title("A FINAL" if final else "QUARTA-FEIRA • CATAR", 70, VERDE), W / 2, 215, t, 0.0)
-    put(img, crest_card(L("PAL", 300), "PALMEIRAS", "CAMPEÃO DA LIBERTADORES", None, 520, 600), W / 2 - 420, 580, t, 0.2, snd="whoosh_1")
-    put(img, title("x", 160, CREME), W / 2, 580, t, 0.45)
-    put(img, crest_card(L("PSG", 300), "PSG", "CAMPEÃO DA EUROPA", None, 520, 600), W / 2 + 420, 580, t, 0.6, snd="whoosh_2")
-    put(img, pill("QUA 16/12 • 13H • AL RAYYAN", "info", 44), W / 2, 960, t, dur * 0.55, snd="ding")
+    put(img, crest_card(L("PAL", 280), "PALMEIRAS", "CAMPEÃO DA LIBERTADORES", None, 480, 540), W / 2 - 400, 560, t, 0.2, snd="whoosh_1")
+    put(img, title("x", 160, CREME), W / 2, 560, t, 0.45)
+    put(img, crest_card(L("PSG", 280), "PSG", "CAMPEÃO DA EUROPA", None, 480, 540), W / 2 + 400, 560, t, 0.6, snd="whoosh_2")
+    put(img, pill("QUA 16/12 • 13H • AL RAYYAN", "info", 44), W / 2, 905, t, dur * 0.55, snd="ding")
 
 
 def sangra(img, t, dur):
@@ -75,12 +75,12 @@ def promessa(img, t, dur):
         c = card(1060, 160, VERDE if k < 2 else AMARELO); d = ImageDraw.Draw(c)
         d.text((44, 80), f"0{k + 1}", font=A(96), fill=VERDE if k < 2 else AMARELO, anchor="lm"); d.text((180, 80), s, font=A(82), fill=CREME, anchor="lm")
         put(img, c, 690, 400 + k * 210, t, dur * f, snd="whoosh_3")
-    put(img, silhouette_reveal(760), 1540, 640, t, dur * 0.7, snd="riser")
+    put(img, silhouette_reveal(620), 1560, 560, t, dur * 0.7, snd="coracao_batida")
 
 
 def nao_dembele(img, t, dur):
-    put(img, silhouette_reveal(900), W / 2, 580, t, 0.0, snd=None)
-    put(img, stamp("NÃO É O DEMBÉLÉ", 130, VERMELHO, -8), W / 2 + shake(t, 0.5, 14), 700, t, 0.5, snd="tambor_impacto")
+    put(img, silhouette_reveal(800), W / 2, 520, t, 0.0, snd="coracao_batida")
+    put(img, stamp("NÃO É O DEMBÉLÉ", 120, VERMELHO, -8), W / 2 + shake(t, 0.5, 14), 640, t, 0.5, snd="carimbo")
 
 
 CAPS = ["QUEM É", "COMO JOGA", "ONDE SANGRA", "COMO DERRUBAR", "O PERIGOSO"]
@@ -95,7 +95,7 @@ def capitulo(img, t, dur, n):
 
 def estrelas(img, t, dur, fase=1):
     put(img, L("PSG", 150), 150, 215, t, 0.0, snd=None)
-    put(img, title("DESDE 2011 NAS MÃOS DO CATAR", 64, CREME, ["CATAR"]), 1050, 180, t, 0.1)
+    if fase == 1: put(img, title("DESDE 2011 NAS MÃOS DO CATAR", 64, CREME, ["CATAR"]), 1050, 215, t, 0.1)
     for k, nm in enumerate(["NEYMAR", "MESSI", "MBAPPÉ"]):
         c = card(540, 380, AMARELO); d = ImageDraw.Draw(c); d.text((270, 150), nm, font=A(120), fill=CREME, anchor="mm")
         d.text((270, 290), "0 CHAMPIONS", font=I(44, "Black"), fill=VERMELHO, anchor="mm")
@@ -105,8 +105,8 @@ def estrelas(img, t, dur, fase=1):
             u = ease((t - 0.2) / 0.8); c2 = c.copy(); c2.putalpha(c2.getchannel("A").point(lambda v: int(v * (1 - 0.65 * u))))
             img.alpha_composite(c2, (int(x - 270), int(590 - 190 + 60 * u)))
     if fase == 2:
-        put(img, stamp("FORAM EMBORA", 130, VERMELHO, -6), W / 2, 590, t, 0.5, snd="tambor_impacto")
-        put(img, pill("AÍ VEIO A CHAMPIONS", "win", 56), W / 2, 920, t, dur * 0.55, snd="ding")
+        put(img, stamp("FORAM EMBORA", 110, VERMELHO, -4), W / 2, 850, t, 0.5, snd="carimbo")
+        put(img, pill("AÍ VEIO A CHAMPIONS", "win", 56), 1050, 215, t, dur * 0.55, snd="ding")
 
 
 def chamada(img, t, dur, txt, sub=None):
@@ -118,21 +118,55 @@ def resultados(img, t, dur, titulo, rows):
     put(img, title(titulo, 92, CREME, [w for w in titulo.split() if w in ("PERFEITO", "PÊNALTIS", "BRASILEIRO", "VENCER", "MONACO")]), W / 2, 215, t, 0.0)
     n = len(rows); y0 = 590 - (n - 1) * 105
     for k, (lg, a, b, kd) in enumerate(rows):
-        put(img, result_row(L(lg, 120), a, b, kd, 1440, 170), W / 2, y0 + k * 210, t, 0.35 + k * max(0.35, dur * 0.18), snd="whoosh_1")
+        put(img, result_row(L(lg, 120), a, b, kd, 1440, 170), W / 2, y0 + k * 210, t, 0.35 + k * max(0.35, dur * 0.18), snd="swipe_rapido")
 
 
-def numero(img, t, dur, num, txt, nota, logo=None):
-    """número no padrão 'papel' (regra de 10/12): número gigante à esquerda + marca-texto + anotação à mão."""
-    if logo: put(img, L(logo, 170), 1700, 200, t, 0.0, snd=None)
-    f = A(400); nw = f.getlength(num)
-    u = ease((t - 0.15) / 0.45)
-    if t > 0.15:
-        lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        d.rectangle((150, 520, 150 + (nw + 60) * u, 640), fill=AMARELO + (210,))
-        img.alpha_composite(lay)
-    put(img, title(num, 400, CREME), 180 + nw / 2, 470, t, 0.0, snd="tambor_impacto")
-    put(img, title(txt, 90, VERDE), 230 + nw + 40 + A(90).getlength(txt) / 2, 520, t, 0.4)
-    put(img, text_hand(nota, 64), 640, 820, t, dur * 0.45, snd="digitando")
+def numero(img, t, dur, num, txt, nota, logo=None, foto=None):
+    """número grande no centro + rótulo + anotação à mão; tudo entra no 1º segundo."""
+    x0 = W / 2
+    if foto:
+        ph = foto_card(foto, 560); put(img, ph, 1450, 520, t, 0.0, snd=None); x0 = 700
+    elif logo: put(img, L(logo, 200), 330, 470, t, 0.0, snd=None); x0 = 1080
+    f = A(380); nw = f.getlength(num)
+    if t > 0.1:
+        u = ease((t - 0.1) / 0.4); lay = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        d.rectangle((x0 - nw / 2 - 30, 520, x0 - nw / 2 - 30 + (nw + 60) * u, 610), fill=AMARELO + (200,)); img.alpha_composite(lay)
+    put(img, title(num, 380, CREME), x0, 450, t, 0.0, snd="bass_hit")
+    put(img, title(txt, 96, VERDE), x0, 700, t, 0.3, snd=None)
+    put(img, text_hand(nota, 62), x0, 810, t, 0.6, snd="tecla")
+
+
+@functools.lru_cache(4)
+def foto_card(path, w):
+    im = Image.open(path).convert("RGB"); h = int(w * 1.15)
+    sc = max(w / im.width, h / im.height); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+    cx_ = im.width // 2; y0 = max(0, (im.height - h) // 3); im = im.crop((max(0, cx_ - w // 2), y0, max(0, cx_ - w // 2) + w, y0 + h))
+    c = Image.new("RGBA", (w + 16, h + 16), (0, 0, 0, 0)); d = ImageDraw.Draw(c); d.rounded_rectangle((0, 0, w + 15, h + 15), 24, fill=VERDE)
+    m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, w - 1, h - 1), 20, fill=255); c.paste(im, (8, 8), m); return c
+
+
+def dembele(img, t, dur):
+    put(img, title("TODO MUNDO OLHA PRO", 84, CREME), W / 2, 230, t, 0.0, snd=None)
+    put(img, title("DEMBÉLÉ", 300, AMARELO), W / 2, 470, t, 0.15, snd="whoosh_boom")
+    put(img, pill("BOLA DE OURO 2025", "info", 56), W / 2, 720, t, 0.5, snd="ding")
+
+
+def tecnico(img, t, dur, fase=2):
+    if fase == 1:
+        put(img, foto_card("/home/claude/videos-sylence/toolkit/doc_psg/le_crop.png", 620), 1350, 520, t, 0.0, snd="obturador")
+        put(img, title("O TÉCNICO", 110, VERDE), 560, 380, t, 0.1, snd=None); put(img, title("LUIS ENRIQUE", 150, CREME), 560, 540, t, 0.3, snd="bass_hit"); return
+    put(img, foto_card("/home/claude/videos-sylence/toolkit/doc_psg/le_crop.png", 520), 1460, 520, t, 0.0, snd=None)
+    put(img, title("LUIS ENRIQUE", 150, CREME), 640, 250, t, 0.0, snd=None)
+    for k, (s_, kd) in enumerate([("TRÍPLICE COROA COM O BARCELONA • 2015", "win"), ("TÉCNICO DA SELEÇÃO DA ESPANHA", "dark"), ("BICAMPEÃO DA CHAMPIONS COM O PSG", "info")]):
+        put(img, pill(s_, kd, 40), 640, 460 + k * 130, t, 0.4 + k * dur * 0.25, snd="swipe_rapido")
+
+
+def revela(img, t, dur):
+    flash(img, t, 0.0, AMARELO, 200, 0.2)
+    put(img, foto_card("/home/claude/videos-sylence/toolkit/doc_psg/ferran_crop.png", 600), 1420, 560, t, 0.0, snd="bass_hit"); EVENTS.append((0.0, "obturador"))
+    put(img, title("FERRAN", 230, CREME), 620, 430, t, 0.1, snd=None)
+    put(img, title("TORRES", 230, VERDE), 620, 650, t, 0.2, snd=None)
+    put(img, pill("O ARTILHEIRO DO PSG", "info", 48), 620, 860, t, 0.5, snd="ding")
 
 
 def text_hand(s, size, col=AMARELO):
@@ -141,13 +175,14 @@ def text_hand(s, size, col=AMARELO):
     return im
 
 
-def placar(img, t, dur, a, b, ga, gb, sub):
+def placar(img, t, dur, a, b, ga, gb, sub, nota=None):
     c = card(1500, 420, VERDE); d = ImageDraw.Draw(c)
     la, lb = L(a, 300), L(b, 300); c.alpha_composite(la, (int(240 - la.width / 2), int(210 - la.height / 2))); c.alpha_composite(lb, (int(1260 - lb.width / 2), int(210 - lb.height / 2)))
     d.text((750, 210), f"{ga} x {gb}", font=A(260), fill=CREME, anchor="mm")
     put(img, c, W / 2, 470, t, 0.0, snd="tambor_impacto")
     put(img, pill(sub, "dark", 46), W / 2, 770, t, 0.5)
     win = a if ga > gb else b
+    if nota: put(img, pill(nota, "info", 44), W / 2, 880, t, 0.9, snd="ding"); return
     put(img, pill(NAMES.get(win, win) + " VENCEU", "win" if win in ("BOT", "PAL") else "info", 44), W / 2, 880, t, 0.9, snd="ding")
 
 
@@ -159,7 +194,7 @@ def desfalques(img, t, dur):
         while f.getlength(nm) > 700: f = A(f.size - 4)
         d.text((380, 440), nm, font=f, fill=CREME, anchor="mm"); d.text((380, 515), why, font=I(32, "Black"), fill=VERMELHO, anchor="mm")
         put(img, c, W / 2 - 420 + k * 840, 620, t, 0.2 + 0.3 * k)
-        put(img, stamp("FORA", 100, VERMELHO, -10), W / 2 - 220 + k * 840, 470, t, 0.6 + 0.3 * k, snd="tambor_impacto")
+        put(img, stamp("FORA", 90, VERMELHO, -10), W / 2 - 420 + k * 840 + 230, 400, t, 0.6 + 0.3 * k, snd="carimbo")
 
 
 def reforcos(img, t, dur):
@@ -201,9 +236,8 @@ def silhueta(img, t, dur, fase=1):
     put(img, title("O MAIS", 120, CREME), 480, 380, t, 0.0, snd=None)
     put(img, title("PERIGOSO", 190, AMARELO), 520, 540, t, 0.1, snd=None)
     s = silhouette_reveal(860); sc = 1 + (0.04 * math.sin(t * 6) if fase == 2 else 0)
-    put(img, s.resize((int(s.width * sc), int(s.height * sc))), 1400, 600, t, 0.0, snd="riser" if fase == 2 else "whoosh_grave", fade_only=True)
-    if fase == 1: put(img, stamp("BOLA DE OURO 2025?", 64, AMARELO, -6), 1400, 850, t, dur * 0.5)
-    else: put(img, pill("É OUTRO", "loss", 40), 1400, 900, t, dur * 0.4, snd="buzzer")
+    put(img, s.resize((int(s.width * sc), int(s.height * sc))), 1400, 600, t, 0.0, snd="coracao_batida", fade_only=True)
+    put(img, pill("QUEM É?", "info", 48), 520, 760, t, 0.4, snd=None)
 
 
 def resumo(img, t, dur):
@@ -233,12 +267,12 @@ def chave(img, t, dur):
         u = ease((t - 0.5) / 0.6); d.line((540, 600, 540 + 210 * u, 600), fill=VERDE, width=10)
     if t > dur * 0.6:
         u = ease((t - dur * 0.6) / 0.6); d.line((1170, 600, 1170 + 210 * u, 600), fill=CINZA, width=10)
-    put(img, pill("SÁB 12/12 • 14H", "info", 40), 960, 900, t, dur * 0.55, snd=None)
-    put(img, pill("QUA 16/12 • 13H", "dark", 40), 1590, 900, t, dur * 0.75, snd=None)
+    put(img, pill("SÁB 12/12 • 14H", "info", 40), 960, 870, t, dur * 0.55, snd=None)
+    put(img, pill("QUA 16/12 • 13H", "dark", 40), 1590, 870, t, dur * 0.75, snd=None)
 
 
 # ---------------- prancheta tática ----------------
-PX0, PY0, PX1, PY1 = 250, 150, 1670, 990
+PX0, PY0, PX1, PY1 = 345, 150, 1575, 900
 def P(x, y): return (PX0 + (PX1 - PX0) * x, PY0 + (PY1 - PY0) * y)
 
 
@@ -314,9 +348,11 @@ def block442(img, col, x=0.8, labels=None, gap=0.09):
 
 def tatico(img, t, dur, modo):
     pitch(img); EVENTS.append((0.0, "whoosh_2"))
+    for ta in {"psg_ataque": (0.5, 0.7), "transicao": (dur * 0.45, dur * 0.55), "botafogo": (dur * 0.45, dur * 0.55), "bola_parada": (0.8,), "pressao": (1.2,), "costas": (0.6,), "bloco": (1.4,)}.get(modo, ()):
+        EVENTS.append((round(ta, 2), "swipe_rapido"))
     tag = {"psg_ataque": "COMO O PSG ATACA", "vitinha": "O CÉREBRO", "pressao": "PRESSÃO LÁ EM CIMA", "botafogo": "COMO O BOTAFOGO GANHOU",
            "costas": "ONDE ELE SANGRA", "bloco": "1 • BLOCO BAIXO", "transicao": "2 • TRANSIÇÃO", "bola_parada": "3 • BOLA PARADA"}[modo]
-    put(img, pill(tag, "info" if modo in ("costas", "bloco", "transicao", "bola_parada") else "win", 34), W / 2, 92, t, 0.0, snd=None)
+    put(img, pill(tag, "info" if modo in ("costas", "bloco", "transicao", "bola_parada") else "win", 34), W / 2, 80, t, 0.0, snd=None)
     u = ease((t - 0.4) / 1.4)
     if modo == "psg_ataque":
         psg_tokens(img, 0.12, 0.3 * u)
@@ -329,15 +365,15 @@ def tatico(img, t, dur, modo):
         for k, o in enumerate(["M1", "M3", "DEMBÉLÉ", "HAKIMI", "LE"]):
             p = PSG433[o]; arrow(img, (v[0] + 0.12, v[1]), (p[0] + 0.12 + (0.3 if o in ("HAKIMI", "LE") else 0), p[1]), (t - 0.4 - k * 0.25) / 0.4, AMARELO, 5, 0.05, True)
     elif modo == "pressao":
-        block442(img, OPC, 0.84, gap=0.06)
-        psg_tokens(img, 0.1 + 0.08 * u, 0.25)
+        block442(img, OPC, 0.86, gap=0.05)
+        psg_tokens(img, 0.04 + 0.06 * u, 0.2, hide=("A1", "DEMBÉLÉ", "FERRAN"))
         for k, (a, b) in enumerate([((0.88, 0.18), (0.95, 0.3)), ((0.88, 0.5), (0.95, 0.47)), ((0.84, 0.82), (0.93, 0.7))]):
             arrow(img, a, b, (t - 1.2 - 0.25 * k) / 0.4, VERMELHO, 7, 0.1)
     elif modo in ("botafogo", "bloco", "transicao"):
         col = BOTC if modo == "botafogo" else PALC
         lab = {7: "SOSA", 9: "FLACO"} if modo == "transicao" else None
-        pos = block442(img, col, 0.84 - 0.03 * u if modo != "transicao" else 0.83, lab, 0.06 if modo == "bloco" else 0.07)
-        psg_tokens(img, 0.06, 0.3)
+        pos = block442(img, col, 0.84, lab, 0.06)
+        psg_tokens(img, -0.02, 0.27, hide=("A1", "DEMBÉLÉ", "FERRAN"))
         if modo == "bloco":
             d = ImageDraw.Draw(img)
             for a, b in [(0, 1), (1, 2), (2, 3), (4, 5), (5, 6), (6, 7)]:
@@ -356,9 +392,9 @@ def tatico(img, t, dur, modo):
         token(img, 0.1, 0.44, PALC, "GUSTAVO GÓMEZ", CREME, glow=True); token(img, 0.13, 0.6, PALC, None, CREME, r=26); token(img, 0.16, 0.36, PALC, None, CREME, r=26)
         d = ImageDraw.Draw(img); X, Y = P(0.0, 0.0); d.ellipse((X - 14, Y - 14, X + 14, Y + 14), fill=CREME)
         arrow(img, (0.0, 0.0), (0.1, 0.42), (t - 0.8) / 0.9, AMARELO, 9, 0.25)
-        put(img, stamp("CABEÇA", 70, AMARELO, -8), *P(0.32, 0.45), t, 1.8, snd="tambor_impacto")
+        put(img, stamp("CABEÇA", 70, AMARELO, -8), *P(0.32, 0.45), t, 1.8, snd="carimbo")
 
 
 SCENES = {k: v for k, v in globals().items() if callable(v) and k in (
     "versus", "sangra", "promessa", "nao_dembele", "capitulo", "estrelas", "chamada", "resultados", "numero", "placar", "desfalques",
-    "reforcos", "tacas", "abel", "silhueta", "resumo", "cta", "fim", "chave", "tatico")}
+    "reforcos", "tacas", "abel", "silhueta", "resumo", "cta", "fim", "chave", "tatico", "dembele", "revela", "tecnico")}
