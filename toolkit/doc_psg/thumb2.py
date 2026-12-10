@@ -27,7 +27,7 @@ dd.line((x0, 0, x1, H), fill=(255, 255, 255, 230), width=6); dl = dl.filter(Imag
 # escudo do PSG gigante, rachado
 psg = Image.open("/home/claude/work/logos/PSG.png").convert("RGBA"); psg = psg.crop(psg.getbbox()); psg = psg.resize((560, int(560 * psg.height / psg.width)), Image.LANCZOS)
 g = Image.new("RGBA", (psg.width + 160, psg.height + 160), (0, 0, 0, 0)); g.paste((255, 40, 60, 230), (80, 80), psg.split()[3]); g = g.filter(ImageFilter.GaussianBlur(34))
-cx, cy = 320, 290
+cx, cy = 300, 300
 im.alpha_composite(g, (cx - g.width // 2, cy - g.height // 2)); im.alpha_composite(psg, (cx - psg.width // 2, cy - psg.height // 2))
 cr = Image.new("RGBA", (W, H), (0, 0, 0, 0)); cd = ImageDraw.Draw(cr)
 pts = [(300, -10), (345, 110), (300, 200), (372, 300), (330, 400), (390, 520), (360, 600)]
@@ -36,14 +36,14 @@ for a, b in [((345, 110), (420, 140)), ((372, 300), (440, 280)), ((330, 400), (2
 im.alpha_composite(cr)
 im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 0)))
 # jogador gritando (recorte) com contorno branco e brilho verde
-pl = Image.open("/home/claude/videos-sylence/toolkit/doc_psg/th_grito_cut.png").convert("RGBA"); pl = pl.crop(pl.getbbox())
-pl = ImageEnhance.Contrast(ImageEnhance.Sharpness(pl).enhance(1.8)).enhance(1.12)
-sc = 640 / pl.height; pl = pl.resize((int(pl.width * sc), int(pl.height * sc)), Image.LANCZOS)
+pl = Image.open("/home/claude/videos-sylence/toolkit/doc_psg/sosa_cut.png").convert("RGBA"); pl = pl.crop(pl.getbbox())
+pl = ImageEnhance.Contrast(ImageEnhance.Sharpness(pl).enhance(1.3)).enhance(1.08)
+sc = 700 / pl.height; pl = pl.resize((int(pl.width * sc), int(pl.height * sc)), Image.LANCZOS)
 a = pl.split()[3]
-outline = Image.new("RGBA", (pl.width + 40, pl.height + 40), (0, 0, 0, 0)); ol = a.filter(ImageFilter.MaxFilter(15))
+outline = Image.new("RGBA", (pl.width + 40, pl.height + 40), (0, 0, 0, 0)); ol = a.filter(ImageFilter.MaxFilter(11))
 outline.paste((255, 255, 255, 255), (20, 20), ol)
 glow = Image.new("RGBA", outline.size, (0, 0, 0, 0)); glow.paste((40, 255, 140, 200), (20, 20), a.filter(ImageFilter.MaxFilter(31))); glow = glow.filter(ImageFilter.GaussianBlur(26))
-px, py = W - pl.width + 40, H - pl.height + 10
+px, py = 330, H - pl.height + 30
 im.alpha_composite(glow, (px - 20, py - 20)); im.alpha_composite(outline, (px - 20, py - 20)); im.alpha_composite(pl, (px, py))
 # escudo do Palmeiras pequeno
 pal = CN.L("PAL", 150); im.alpha_composite(pal, (W - pal.width - 30, 24))
