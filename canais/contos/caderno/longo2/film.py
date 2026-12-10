@@ -12,7 +12,7 @@ ROOM = (600, 40, 1320, 1040); DOOR = (885, 1035)   # porta no meio da parede de 
 def rgbf(c): return tuple(v / 255 for v in c)
 def scr(self, x, y): return 960 + (x - self.cx) * self.z, 540 + (y - self.cy) * self.z
 Fr.scr = scr
-def topdown(F_, T, ang, kid="dormindo", bed=True, saltn=160, ward=0.0, fig=None, slide=0.0, sepia=False, who="kid", dog=None, arrow=True, night=True, z=1.0, cx=960, cy=540, salt_door=False, pull=0.0):
+def topdown(F_, T, ang, kid="dormindo", bed=True, saltn=160, mom=False, ward=0.0, fig=None, slide=0.0, sepia=False, who="kid", dog=None, arrow=True, night=True, z=1.0, cx=960, cy=540, salt_door=False, pull=0.0):
     """ang em graus: 0 = cabeça pra cima e PÉS PRA PORTA (posição do morto); 180 = cabeça pra porta (certo)."""
     F_.blank((14, 10, 8)); F_.z, F_.cx, F_.cy = z, cx, cy; c = F_.ctx(); x0, y0, x1, y1 = ROOM
     c.rectangle(x0, y0, x1 - x0, y1 - y0); c.set_source_rgb(*rgbf((122, 84, 54))); c.fill()
@@ -29,7 +29,12 @@ def topdown(F_, T, ang, kid="dormindo", bed=True, saltn=160, ward=0.0, fig=None,
     c.rectangle(1150, 90, 120, 110); c.set_source_rgb(*rgbf((80, 50, 30))); c.fill_preserve(); c.set_source_rgb(.1, .06, .04); c.set_line_width(5); c.stroke()
     wx = 640 + 330 * ward; c.rectangle(wx, 640, 150, 300); c.set_source_rgb(*rgbf((96, 60, 36))); c.fill_preserve(); c.set_source_rgb(.1, .06, .04); c.set_line_width(6); c.stroke()
     c.move_to(wx + 75, 650); c.line_to(wx + 75, 930); c.stroke()
+    if mom:   # colchão no chão com a mãe dormindo
+        c.save(); c.translate(745, 560); c.rectangle(-110, -230, 220, 460); c.set_source_rgb(.9, .88, .82); c.fill()
+        C.draw(c, "rose_h", dict(C.EXP["dormindo"]), 0, -150, .5, T, None, 0, False, False, False)
+        c.rectangle(-110, -70, 220, 300); c.set_source_rgb(*rgbf((70, 120, 150))); c.fill(); c.restore()
     bx, by = 960, 450 + slide * 520
+    if mom: bx = 1110
     c.save(); c.translate(bx, by); c.rotate(math.radians(ang))
     if not bed: c.scale(0.0001, 0.0001)
     c.rectangle(-165, -290, 330, 580); c.set_source_rgb(*rgbf((70, 42, 26))); c.fill()
@@ -207,6 +212,65 @@ def mini_bed(img, x, y, ang, col=(110, 12, 12), sc=1.0):
     def P(px, py): return (x + (px * math.cos(r) - py * math.sin(r)) * sc, y + (px * math.sin(r) + py * math.cos(r)) * sc)
     d.polygon([P(-60, -110), P(60, -110), P(60, 110), P(-60, 110)], outline=col, width=6); d.line([P(-60, -60), P(60, -60)], fill=col, width=5); d.ellipse((x - 24 * sc, y - 100 * sc, x + 24 * sc, y - 66 * sc), outline=col, width=4)
 
+def fade_bottom(img, y0, y1, col=(0, 0, 0), x0=0, x1=W):
+    m = Image.new("L", (W, H), 0); d = ImageDraw.Draw(m)
+    for y in range(int(y0), int(min(H, y1 + 1)), 4): d.rectangle((x0, y, x1, y + 4), fill=int(255 * min(1, (y - y0) / max(1, y1 - y0))))
+    if y1 < H: d.rectangle((x0, y1, x1, H), fill=255)
+    img.paste(Image.new("RGB", (W, H), col), (0, 0), m)
+DOORWAY = (769, 34, 1190, 1065)
+def doorway(F_, T, name="rose_hn", exp="disf0", talk=None, z=1.0, sc=0.95, blink=False, tilt=0.0):
+    """mãe parada na porta aberta do quarto (busto recortado na porta, corpo some no escuro)."""
+    F_.bg("porta_ab", z, 980, 540, dim=.8, tint=(.75, .8, 1.1)); x0, y0, x1, y1 = DOORWAY
+    g = Fr(T); g.blank((0, 0, 0)); g.z, g.cx, g.cy = F_.z, F_.cx, F_.cy; g.ch(name, 980, 400, sc, exp, talk=talk, blink=blink, tilt=tilt); g.flush((.7, .68, .78))
+    a0 = F_.scr(x0, y0); a1 = F_.scr(x1, y1); gi = g.img.convert("RGB"); fade_bottom(gi, F_.scr(0, 650)[1], F_.scr(0, 830)[1])
+    m = Image.new("L", (W, H), 0); ImageDraw.Draw(m).rectangle((a0[0], a0[1], a1[0], a1[1]), fill=255); F_.img.paste(gi, (0, 0), m)
+    glow(F_.img, 980, 380, 420, (255, 200, 150), .1); dark(F_.img, .55, 980, 420, 350, 1150)
+def farmom(F_, T, name, exp, x=960, y=560, sc=.42, talk=None, blink=True, col=(30, 22, 16)):
+    g = Fr(T); g.blank((0, 0, 0)); g.z, g.cx, g.cy = F_.z, F_.cx, F_.cy; g.ch(name, x, y, sc, exp, talk=talk, blink=blink); g.flush((.9, .85, .8))
+    a = np.asarray(g.surf_alpha) if False else None
+    gi = g.img; F_.flush()
+    fy0 = F_.scr(0, y + 150 * sc)[1]; fy1 = F_.scr(0, y + 330 * sc)[1]; lay = gi.convert("RGBA"); al = np.asarray(lay)[:, :, :3].max(2) > 8
+    mask = Image.fromarray((al * 255).astype(np.uint8)); fm = Image.new("L", (W, H), 255); dd = ImageDraw.Draw(fm)
+    for yy in range(int(fy0), int(fy1), 3): dd.rectangle((0, yy, W, yy + 3), fill=int(255 * (1 - (yy - fy0) / max(1, fy1 - fy0))))
+    dd.rectangle((0, int(fy1), W, H), fill=0); mask = Image.fromarray((np.asarray(mask).astype(np.float32) * np.asarray(fm) / 255).astype(np.uint8))
+    F_.img.paste(gi.convert("RGB"), (0, 0), mask)
+HOUSE = dict(q=(360, 140, 860, 540), s=(360, 540, 860, 940), c=(860, 140, 1060, 940), k=(1060, 140, 1560, 940))
+def plan(F_, T, salt=(0.0, 0.0), kitchen_x=0.0, steps=None, steps_n=0, z=1.0, cx=960, cy=540, labels=True, hl=None):
+    """planta da casa vista de cima: sal na porta da frente e na janela; porta da cozinha sem sal; pegadas de terra."""
+    F_.blank((14, 10, 8)); F_.z, F_.cx, F_.cy = z, cx, cy; c = F_.ctx()
+    cols = dict(q=(122, 84, 54), s=(132, 92, 60), c=(110, 76, 50), k=(150, 120, 90))
+    for k_, (x0, y0, x1, y1) in HOUSE.items(): c.rectangle(x0, y0, x1 - x0, y1 - y0); c.set_source_rgb(*rgbf(cols[k_])); c.fill()
+    c.set_source_rgb(*rgbf((40, 26, 18))); c.set_line_width(26); c.rectangle(360, 140, 1200, 800); c.stroke()
+    c.set_line_width(16)
+    for (a_, b_) in (((860, 140), (860, 330)), ((860, 430), (860, 940)), ((1060, 140), (1060, 470)), ((1060, 570), (1060, 940)), ((360, 540), (860, 540))):
+        c.move_to(*a_); c.line_to(*b_); c.stroke()
+    for (x0, y0, x1, y1) in ((560, 928, 680, 952), (1548, 600, 1572, 720), (520, 128, 700, 152)): c.rectangle(x0, y0, x1 - x0, y1 - y0); c.set_source_rgb(*rgbf((150, 120, 90))); c.fill()
+    c.rectangle(520, 132, 180, 16); c.set_source_rgb(.6, .75, .9); c.fill()
+    rnd = random.Random(4)
+    for (sx0, sx1, sy0, sy1, u) in ((550, 690, 900, 925, salt[0]), (515, 705, 155, 175, salt[1])):
+        for _ in range(int(90 * u)): c.new_sub_path(); c.arc(rnd.uniform(sx0, sx1), rnd.uniform(sy0, sy1), rnd.uniform(4, 7), 0, 7); c.set_source_rgb(.98, .98, .96); c.fill()
+    if steps:
+        for i, (x, y, a) in enumerate(steps[:steps_n]):
+            c.save(); c.translate(x, y); c.rotate(a); sx = 1 if i % 2 else -1; c.translate(sx * 14, 0); c.scale(1, 1.7); c.arc(0, 0, 13, 0, 7); c.restore(); c.set_source_rgba(.25, .16, .08, .9); c.fill()
+    F_.flush((.75, .78, 1.0)); im = F_.img
+    if labels:
+        for txt, (x, y) in (("SEU QUARTO", (610, 300)), ("SALA", (610, 740)), ("COZINHA", (1310, 400)), ("CORREDOR", (960, 700))):
+            sx_, sy_ = F_.scr(x, y); paste(im, Tx(txt, int(40 * F_.z), (240, 230, 210), 5, "bebas"), sx_, sy_, 1, 1, 90 if txt == "CORREDOR" else 0)
+        for txt, (x, y), ok in (("PORTA DA FRENTE", (620, 870), salt[0] > .9), ("JANELA", (610, 200), salt[1] > .9), ("PORTA DA COZINHA", (1310, 560), False)):
+            if txt == "PORTA DA COZINHA" and kitchen_x <= 0: continue
+            if txt != "PORTA DA COZINHA" and not ok: continue
+            sx_, sy_ = F_.scr(x, y); col = (60, 230, 90) if ok else RED; paste(im, Tx(txt + (": COM SAL" if ok else ": SEM SAL"), int(44 * F_.z), col, 6), sx_, sy_, kitchen_x if txt == "PORTA DA COZINHA" else 1)
+    if hl:
+        x, y = F_.scr(*hl); ring(im, x, y, 110 * F_.z, RED, 12)
+    return F_
+def trail(pts, spacing=46):
+    out = []
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, y1 - y0); a = math.atan2(y1 - y0, x1 - x0) + math.pi / 2; n = int(L / spacing)
+        out += [(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, a) for i in range(n)]
+    return out
+TR_FRONT = trail([(620, 920), (620, 640), (960, 600), (960, 380), (880, 380)]) + trail([(880, 400), (990, 420), (990, 640), (650, 660), (650, 930)])
+TR_KITCH = trail([(1540, 660), (1250, 660), (1100, 520), (960, 520), (960, 380), (880, 380)])
 # ---------------- cenas ----------------
 SC = {}
 def S(k):
@@ -223,8 +287,7 @@ def _(F_, T, t, d):
     tp = wt("c2", "porta", 7)
     if T > tp: paste(F_.img, Tx("PÉS PRA PORTA", 110, RED, 10), W / 2, 110, 1, back((T - tp) / .3))
 def door_imp(F_, T, t, d, k, z0=1.0, z1=1.4, exp="disf0"):
-    F_.bg("quarto", lz(t, d, z0, z1), 900, 400, dim=.5, tint=(.7, .8, 1.2)); glow(F_.img, 900, 380, 300, (255, 200, 140), .12)
-    F_.ch("rose_hn", 900, 290, .3, ex("disf0", exp, t / max(d, .1)), talk=k, long=True, blink=False); F_.flush((.55, .5, .62)); dark(F_.img, .65, 900, 380, 260, 1000)
+    doorway(F_, T, "rose_hn", ex("disf0", exp, t / max(d, .1)), talk=k, z=lz(t, d, 1.0 + (z0 - 1) * .3, 1.0 + (z1 - 1) * .3))
 SC["c3"] = lambda F_, T, t, d: door_imp(F_, T, t, d, "c3", 2.0, 2.8, "disf1")
 @S("c4")
 def _(F_, T, t, d):
@@ -310,11 +373,8 @@ def _(F_, T, t, d):
     if T > tc: paste(F_.img, Tx("ÃÃÃINN…", 80, (200, 220, 255), 8), 1000, 450, min(1, (T - tc) / .3))
 @S("b4")
 def _(F_, T, t, d):
-    F_.bg("corredor", lz(t, d, 1.0, 1.5), lz(t, d, 960, 1000), lz(t, d, 540, 780), dim=1.05); im = F_.img; d2 = ImageDraw.Draw(im, "RGBA"); rnd = random.Random(2); n = int(60 * ease(t / 3))
-    for i in range(n):
-        u = i / 60; yy = 1080 - u * 560; xx = 1000 + math.sin(u * 9) * 40 * (1 - u) + rnd.uniform(-60, 60) * (1 - u * .7); r = (22 - u * 14) * rnd.uniform(.6, 1.3)
-        sx, sy = F_.scr(xx, yy); r *= F_.z; d2.ellipse((sx - r * 1.6, sy - r * .6, sx + r * 1.6, sy + r * .6), fill=(74, 50, 26, 220))
-    tag(F_.img, "DE MANHÃ", t - .2, INK)
+    tv = wt("b4", "voltava", 7); n = int(len(TR_FRONT) * min(1, max(0, (T - wt("b4", "vinha", 3.5)) / max(1, tv - wt("b4", "vinha", 3.5) + .8))))
+    plan(F_, T, steps=TR_FRONT, steps_n=n, z=lz(t, d, 1.0, 1.08), labels=True); tag(F_.img, "DE MANHÃ · PEGADAS DE TERRA SECA", t - .2, INK)
 @S("b5")
 def _(F_, T, t, d): F_.bg("corredor", 1.4, 960, 600); F_.ch("rose_h", 1000, 520, 1.9, ex("brava", "serio", t / d), talk="b5", look=(.3, .7)); F_.flush((1, .97, .92))
 @S("b6")
@@ -392,7 +452,7 @@ def zefa_close(F_, T, t, d, k, e0, e1, z0=1.3, z1=1.6):
     F_.bg("zefa", lz(t, d, z0, z1), 1150, 470); F_.ch("zefa", 1100, 500, lz(t, d, 1.7, 1.8), ex(e0, e1, t / d), talk=k, look=(-.3, .1)); F_.flush((1, .9, .8)); wash(F_.img, (0, 0, 0), flick(T, .1)); dark(F_.img, .5, 1050, 480, 400, 1200)
 def lazaro(F_, T, t, z=1.0, x=960, walk=0.0, fade=1.0, k=None):
     F_.bg("pasto", z, 960, 560, dim=.45, tint=(.55, .65, 1.1)); bob = math.sin(T * 5) * 8 * walk
-    F_.ch("seco", x, 330 + bob, .55, "monstro", long=True, blink=False, tilt=.05 * math.sin(T * 2), talk=k); F_.flush((.6, .62, .75))
+    F_.ch("seco", x, 480 + bob, 1.35, "monstro", blink=False, tilt=.05 * math.sin(T * 2), talk=k); F_.flush((.6, .62, .75)); fade_bottom(F_.img, 760, 1000, (40, 44, 58))
     fog(F_.img, T, .45); dark(F_.img, .55, 960, 500, 350, 1100)
     if fade < 1: wash(F_.img, (40, 44, 60), 1 - fade)
 @S("f2")
@@ -424,7 +484,7 @@ def _(F_, T, t, d):
 @S("f8")
 def _(F_, T, t, d):
     t1 = wt("f8", "sal", 1.2); t2 = wt("f8", "cama", 6); t3 = wt("f8", "olha", 11); F_.blank()
-    full = ["1. Sal grosso na porta e na janela.", "2. Cama de cabeça pra porta.", "3. Olha o chão: ele NÃO tem sombra."]
+    full = ["1. Sal grosso em TODA porta e janela.", "2. Cama de cabeça pra porta.", "3. Olha o chão: ele NÃO tem sombra."]
     lines = [l for l, tt in zip(full, (t1, t2, t3)) if T > tt - .2]
     page(F_.img, T, "Dona Zefa disse:", lines, -99, -98, (25, 25, 60), 92)
 @S("f9")
@@ -432,10 +492,10 @@ def _(F_, T, t, d): F_.bg("quintal", lz(t, d, 1.0, 1.25), 900, 540, dim=lz(t, d,
 @S("g1")
 def _(F_, T, t, d):
     tc = wt("g1", "cama", 7)
-    if T < tc - .3:
-        topdown(F_, T, 180, bed=False, salt_door=True, saltn=int(220 * ease((t - .6) / 3)), arrow=False, z=lz(t, 6, 1.6, 1.9), cy=900); paste(F_.img, Tx("PORTA DA FRENTE", 70, WHITE, 8), W / 2, 260)
-        tag(F_.img, "SAL GROSSO", t - .5, INK)
-    else: topdown(F_, T, 180, kid="leve")
+    tj = wt("g1", "janela", 5.5); tp = wt("g1", "pelo", 9)
+    if T < tc - .3: plan(F_, T, salt=(ease((T - wt("g1", "sal", 3)) / 1.5), ease((T - tj) / 1.2)), z=1.0); tag(F_.img, "SAL GROSSO", t - .5, INK)
+    elif T < tp - .3: topdown(F_, T, 180, kid="leve")
+    else: plan(F_, T, salt=(1, 1), z=lz(T - tp, 3, 1.0, 1.25), cx=lz(T - tp, 3, 960, 1200)); dark(F_.img, .5, 960, 540, 350, 1100)
 @S("g2")
 def _(F_, T, t, d):
     td = wt("g2", "duas", 1.5)
@@ -449,27 +509,35 @@ def _(F_, T, t, d):
 SC["g4"] = lambda F_, T, t, d: door_imp(F_, T, t, d, "g4", 2.0, 2.6, "disf1")
 @S("g5")
 def _(F_, T, t, d):
-    ts = wt("g5", "sal", 2.5); tj = wt("g5", "ela", 7)
-    if T < ts - .2: door_imp(F_, T, t, d, None, 2.6, 2.9, "disf2")
-    elif T < tj - .2:
-        topdown(F_, T, 180, bed=False, salt_door=True, saltn=220, arrow=False, z=1.7, cy=900)
-        paste(F_.img, Tx("PORTA DA FRENTE: TEM SAL", 80, (60, 230, 90), 8), W / 2, 110); paste(F_.img, Tx("PORTA DO SEU QUARTO: NÃO", 80, RED, 8), W / 2, 220, 1 if T > wt("g5", "nao", 5) else 0)
-    else: door_imp(F_, T, T - tj, 3, None, 2.9, 3.6, "disf2"); paste(F_.img, Tx("JÁ TAVA DENTRO", 110, RED, 10), W / 2, 110, 1, back((T - tj) / .3))
+    tm = wt("g5", "mas", 2.5); tc = wt("g5", "cozinha", 9.5); te = wt("g5", "esqueceu", 11.5)
+    if T < tm - .2: door_imp(F_, T, t, d, None, 2.6, 2.9, "disf2")
+    elif T < tc - .2: plan(F_, T, salt=(1, 1), z=1.0)
+    elif T < te - .2: plan(F_, T, salt=(1, 1), kitchen_x=min(1, (T - tc + .2) / .3), steps=TR_KITCH, steps_n=int(len(TR_KITCH) * min(1, (T - tc) / 1.6)), hl=(1560, 660))
+    else:
+        u = T - te; F_.bg("coz_porta", lz(u, 3, 1.0, 1.3), 1150, 640, dim=.55, tint=(.7, .8, 1.15)); dark(F_.img, .5, 1100, 600, 350, 1100)
+        paste(F_.img, Tx("PORTA DA COZINHA: SEM SAL", 96, RED, 10), W / 2, 110, 1, back(u / .3))
 @S("g6")
 def _(F_, T, t, d):
     tc = wt("g6", "porta", 5.5)
     if T < tc - .3: window(F_, T, t, None, lights=min(1, t / 2.6))
     else: F_.bg("corredor", lz(T - tc, 2, 1.0, 1.2), 999, 482, dim=.6); glow(F_.img, 999, 400, 400, (255, 220, 160), .35); dark(F_.img, .6, 999, 480, 300, 1100)
 @S("g7")
-def _(F_, T, t, d): F_.bg("corredor", lz(t, d, 1.2, 1.9), 999, 470, dim=.6); glow(F_.img, 999, 420, 380, (255, 220, 160), .35); F_.ch("rose_h", 999, 395, .16, "pavor", talk="g7", long=True); F_.flush((.9, .85, .8)); dark(F_.img, .6, 999, 480, 300, 1100)
+def _(F_, T, t, d): F_.bg("corr2", lz(t, d, 1.3, 1.9), 960, 600, dim=.65); farmom(F_, T, "rose_h", "pavor", 960, 600, .5, talk="g7"); glow(F_.img, 960, 300, 380, (255, 220, 160), .25); dark(F_.img, .55, 960, 560, 300, 1100)
 FY = {}
-def gA(g, mon=0.0): FY["a"] = standing(g, g.T, "rose_hn", ex("disf0", "monstro", mon) if mon else "disf0", 0, .55, shadow=False, blink=False, bgz=1.15, bgx=900)
-def gB(g): FY["b"] = standing(g, g.T, "rose_h", "inquieto", 0, .55, shadow=True, bgz=1.15, bgx=1100)
+def wall_mom(g, name, exp, shadow, blink=True):
+    g.bg("parede", 1.0, 960, 540, dim=1.0, tint=(1.0, .95, .85))
+    if shadow:
+        sh = Fr(g.T); sh.blank((0, 0, 0)); sh.ch(name, 960, 620, 2.05, exp, blink=False); sh.flush(); a = np.asarray(sh.img)[:, :, :3].max(2) > 6
+        m = Image.fromarray((a * 210).astype(np.uint8)).filter(ImageFilter.GaussianBlur(10)); m = m.transform((W, H), Image.AFFINE, (1, 0, -150, 0, 1, -40))
+        g.img.paste(Image.new("RGB", (W, H), (30, 20, 12)), (0, 0), m)
+    g.ch(name, 960, 620, 1.9, exp, blink=blink); g.flush((1, .95, .88)); glow(g.img, 960, 40, 500, (255, 220, 150), .15)
+def gA(g, mon=0.0): wall_mom(g, "rose_hn", ex("disf0", "monstro", mon) if mon else "disf0", False, blink=False)
+def gB(g): wall_mom(g, "rose_h", "inquieto", True)
 @S("g8")
 def _(F_, T, t, d):
     tq = wt("g8", "qual", 9); to = wt("g8", "outra", 4)
     if T < to - .2:
-        F_.bg("corredor", lz(t, 4, 1.0, 1.2), 999, 500, dim=.6); glow(F_.img, 999, 420, 380, (255, 220, 160), .35); F_.ch("rose_h", 999, 400, .15, "medo", long=True); F_.ch("rose_hn", 420, 330, .55, "disf1", long=True, blink=False); F_.flush((.8, .78, .8)); dark(F_.img, .55, 800, 500, 400, 1200)
+        F_.bg("corr2", lz(t, 4, 1.3, 1.45), 960, 600, dim=.65); farmom(F_, T, "rose_h", "medo", 960, 600, .5); F_.ch("rose_hn", 420, 560, 2.2, "disf1", blink=False, look=(.8, 0)); F_.flush((.6, .58, .66)); dark(F_.img, .5, 800, 500, 400, 1200)
     else: two_up(F_, T, gA, gB, "A · PORTA DO QUARTO", "B · FIM DO CORREDOR")
     if T > tq - .2: qt(F_.img, 1, back((T - tq + .2) / .3))
 @S("GAME2")
@@ -478,9 +546,8 @@ def _(F_, T, t, d): two_up(F_, T, gA, gB, "A · PORTA DO QUARTO", "B · FIM DO C
 def _(F_, T, t, d):
     tn = wt("g9", "da", 3.4); u = ease((T - tn - .8) / .8) if T > tn else 0
     two_up(F_, T, lambda g: gA(g, u), gB, "A · PORTA DO QUARTO", "B · FIM DO CORREDOR"); im = F_.img; fy = FY.get("b", 900)
-    fb = FY.get("b", (960, 900)); fa = FY.get("a", (960, 900))
-    if T > wt("g9", "do", 1.2): ring(im, fb[0] - 480 + 960 + 50, int(fb[1] + 25), 150, (60, 230, 90), 10); paste(im, Tx("TEM SOMBRA", 70, (60, 230, 90), 8), 1440, 300)
-    if T > tn: ring(im, fa[0] - 480 + 30, int(fa[1] + 20), 150, RED, 12); paste(im, Tx("SEM SOMBRA!", 90, WHITE, 10), 480, 300, 1, back((T - tn) / .25), -5)
+    if T > wt("g9", "do", 1.2): ring(im, 960 + 770, 520, 170, (60, 230, 90), 10); paste(im, Tx("TEM SOMBRA", 70, (60, 230, 90), 8), 1440, 330)
+    if T > tn: ring(im, 770, 520, 170, RED, 12); paste(im, Tx("SEM SOMBRA!", 90, WHITE, 10), 480, 330, 1, back((T - tn) / .25), -5)
     wash(im, (255, 0, 0), .25 * max(0, 1 - (T - tn) * 3) if T > tn else 0)
 @S("JUMP")
 def _(F_, T, t, d):
@@ -514,12 +581,12 @@ def _(F_, T, t, d):
         F_.blank((30, 20, 16)); F_.ch("rose_hn", 1100, 480, 2.6, ex("monstro_grito", "monstro", t / 2), blink=False, tilt=.05 * math.sin(T * 40)); F_.flush((.75, .7, .7)); d2 = ImageDraw.Draw(F_.img); rnd = random.Random(9)
         for _ in range(int(min(14, t * 10))): x = rnd.uniform(800, 1400); y = rnd.uniform(150, 850); d2.line([(x, y), (x + rnd.uniform(-90, 90), y + rnd.uniform(40, 120))], fill=(250, 210, 150), width=5)
     elif T < tm - .2: F_.bg("corredor", 1.8, 700, 900, dim=.5, shake=14); c = F_.ctx(); pup.caramelo(c, 900, 1000, 1.8, T, 1.0, 0, 1); F_.flush((.9, .7, .7)); paste(F_.img, Tx("GRRRR!", 120, YEL, 10), 1350, 300, 1, back((T - tc) / .25), 6)
-    else: F_.bg("corredor", lz(T - tm, 3, 1.3, 1.1), 999, 520, dim=.6); F_.ch("rose_h", 1150, 330, .5, "pavor", long=True, look=(-.6, .4)); F_.ch("kid", 760, 420, .45, "pavor", long=True, look=(.6, -.2), tilt=-.2); F_.flush((.95, .85, .8)); dark(F_.img, .5, 960, 540, 400, 1200)
+    else: F_.bg("corr2", lz(T - tm, 3, 1.2, 1.0), 960, 560, dim=.7, shake=6); F_.ch("rose_h", 1220, 540, 1.9, "pavor", look=(-.7, .3), tilt=-.1); F_.ch("kid", 700, 640, 1.8, "pavor", look=(.6, -.3), tilt=.15); F_.flush((.95, .85, .8)); dark(F_.img, .45, 960, 540, 400, 1200)
 @S("g14")
 def _(F_, T, t, d): lazaro(F_, T, t, z=lz(t, d, 1.3, 1.0), x=lz(t, d, 960, 1500), walk=1, fade=max(0, 1 - t / max(1, d - 1.0)))
 @S("h1")
 def _(F_, T, t, d):
-    F_.bg("quarto", lz(t, d, 1.2, 1.4), 1100, 700, tint=(1.15, 1.1, 1.0), dim=1.15, sat=.8); F_.ch("rose_h", 800, 800, 1.6, "dormindo", tilt=1.3); F_.ch("kid", 1500, 760, 1.6, "dormindo", tilt=.5); F_.flush((1, .97, .92)); wash(F_.img, (255, 240, 200), .15 + max(0, .7 - t))
+    topdown(F_, T, 180, kid="dormindo", mom=True, arrow=False, night=False, z=lz(t, d, 1.0, 1.15)); wash(F_.img, (255, 240, 200), .12 + max(0, .6 - t))
 @S("h2")
 def _(F_, T, t, d):
     F_.bg("quarto", lz(t, d, 1.4, 1.6), 1000, 560, tint=(1.15, 1.1, 1.0), dim=1.15, sat=.8); F_.ch("kid", 1200, 640, 1.6, ex("inquieto", "alivio", t / 1.5), look=(-.8, -.1), tilt=-.1)

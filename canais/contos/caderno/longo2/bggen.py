@@ -8,9 +8,10 @@ def gen(prompt,out,steps=8):
     req=urllib.request.Request(url,data=body,headers={"Authorization":f"Bearer {tok}","Content-Type":"application/json"})
     d=json.load(urllib.request.urlopen(req,timeout=120)); open(out,"wb").write(base64.b64decode(d["result"]["image"])); return out
 P={
- "janela":"inside a dark rural bedroom at night, close view of a closed old wooden window with four glass panes in the center of the wall, outside through the glass a dark misty pasture under moonlight, wooden wall, deep blue night shadows",
- "pasto":"a foggy cow pasture at night in rural Minas Gerais, barbed wire fence, a lonely dead tree, thick white mist close to the ground, old farmhouse with one lit window far away, moonlight, eerie",
- "hospital":"an empty hospital corridor at night in a small Brazilian town, pale green walls, fluorescent ceiling lights, a nurse station counter, wheelchair, cold light",
+ "porta_aberta":"view from inside a dark bedroom at night looking at a wide open doorway in the exact center of the image, tall dark rectangular doorway opening onto a pitch black hallway, plain wooden walls on both sides, wooden floor, symmetrical composition, empty",
+ "parede":"a plain old whitewashed plaster wall in a rural farmhouse hallway at night, a bare light bulb hanging from the ceiling at the top center lighting the wall with a warm cone of light, wooden baseboard and floor at the bottom, empty and simple, front view",
+ "corredor2":"a long straight narrow farmhouse hallway at night seen from one end, symmetrical one point perspective, a single bare light bulb hanging from the ceiling far at the other end making a pool of warm light on the wooden floor, plain dark wooden walls, empty",
+ "cozinha_porta":"an old farmhouse kitchen at night, a wooden back door in the center of the back wall standing half open to the dark yard, moonlight coming through the gap, wood stove on the side, empty",
 }
 with cf.ThreadPoolExecutor(4) as ex:
     fs={ex.submit(gen,p,f"bg/{k}.jpg"):k for k,p in P.items() if not os.path.exists(f"bg/{k}.jpg")}

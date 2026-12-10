@@ -73,7 +73,7 @@ def caption(img, T):
 BOX = {"quarto": ("quarto_noite", 0, 230, 1024), "quarto_mae": ("quarto_mae", 0, 300, 1024), "corredor": ("corredor", 170, 200, 854), "coz_dia": ("cozinha_dia", 0, 170, 1024),
        "coz_noite": ("cozinha_noite", 0, 300, 1024), "quintal": ("quintal", 0, 330, 1024), "zefa": ("zefa", 0, 230, 1024), "estrada": ("estrada", 0, 260, 1024),
        "porta": ("porta_quarto", 40, 460, 944), "janela": ("janela", 40, 150, 900), "pasto": ("pasto", 0, 250, 1024), "hospital": ("hospital", 0, 220, 1024),
-       "sala": ("sala_espelho", 0, 300, 1024), "casa": ("tempestade", 0, 330, 1024)}
+       "sala": ("sala_espelho", 0, 300, 1024), "porta_ab": ("porta_aberta", 0, 200, 1024), "parede": ("parede", 0, 250, 1024), "corr2": ("corredor2", 0, 180, 1024), "coz_porta": ("cozinha_porta", 0, 300, 1024), "casa": ("tempestade", 0, 330, 1024)}
 @functools.lru_cache(40)
 def bgim(name, dim=1.0, tint=None, mirror=False, sat=1.0):
     f, x0, y0, w = BOX[name]; h = int(w * 9 / 16)
