@@ -211,3 +211,27 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   com pyworld (WORLD); `patch.py` re-renderiza só o trecho no longo. Longo novo = `Caderno_da_Vo_Pagina1_LONGO_v2.mp4` (trocar no Metricool só após o ok do usuário).
 - SEMPRE montar folha de contato densa (1 quadro a cada ~2 s) e olhar antes de enviar qualquer vídeo.
 - APROVADO pelo usuário (04/12 noite): longo trocado pelo `LONGO_v2` (cantiga cantada) e os 6 shorts v2 agendados (draft:false), mesmos uuids.
+
+## Página 2 — FEITA em 09/12/2026 (tarefa automática de quarta; rascunhos no Metricool aguardando "aprovado")
+- Crendice: "Nunca durma com os pés virados pra porta — é assim que defunto sai de casa" ("posição do morto"). Criatura: **Corpo-seco** (Lázaro, antigo dono do sítio,
+  batia na mãe, a terra cuspiu o corpo 3 vezes; puxa pelos pés quem dorme igual defunto; não tem sombra; não passa por cima de sal grosso). Não repetir.
+- Comentários do YouTube não pediram crendice específica (só "a mãe sabe de alguma coisa" e "cachorro vê coisas" — usados: a mãe esconde que achou a vó com a cama virada).
+- Novidades do universo: Dona Rose agora é técnica de enfermagem em plantão noturno na Santa Casa (roupa verde de hospital = chars "rose_h"; "rose_hn" = sem os
+  brincos de ouro da vó = impostora); Vó Cida morreu "há um mês"; o celular dela manda áudio/foto preso sem sinal. Fio pra Página 3: a foto do seu quarto com a
+  cama virada, enviada pelo celular da vó.
+- Jogo: rodada 1 = brincos (selfie do plantão × janela); rodada 2 = sombra no chão (porta do quarto × fim do corredor).
+- Motor: canais/contos/caderno/longo2 (base.py = helpers do longo1; film.py com quarto VISTO DE CIMA e cama girando, celular/WhatsApp, janela, Corpo-seco "seco" em
+  chars.py, névoa; split.py corta as chamadas longas do Speko por fala com whisper; lips.py = Rhubarb; shorts2.py = shorts tela cheia com regra só no 1º segundo,
+  split-screen do jogo com as duas metades inteiras; mix.py põe whoosh em todo corte detectado). Fontes da tela "a crendice é real": Toda Matéria (Corpo-seco) e
+  Catraca Livre ("posição do morto").
+- Voz: 10 chamadas ElevenLabs v3 (≈ 7,4 mil caracteres). Saldo Speko depois: ver painel (antes: US$ 3,52).
+- Longo: "Se a Sua Mãe Virar a Sua Cama Pra Porta às 3 da Manhã… NÃO DEITE", 9:57, qui 10/12 21:00, uuid 96333762152124315. Arquivo contos/2026-12/Caderno_da_Vo_Pagina2_LONGO.mp4 + _thumb.jpg.
+- Shorts (contos/2026-12/Caderno_P2_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
+  1 sex 11/12 12:00 "Se a Sua Mãe Virar a Sua Cama Pra Porta às 3 da Manhã… NÃO DEITE" (3654162873764302229)
+  2 sex 19:00 "Se a Sua Vó Que Já Morreu Mandar Áudio às 3 da Manhã… OUÇA ATÉ O FIM" (-3984488996483217013)
+  3 sáb 12/12 12:00 "Se a Sua Mãe Bater na Sua Janela de Madrugada… OLHA OS BRINCOS" (-1622243291897248305)
+  4 sáb 19:00 "Se o Caderno da Vó Mandar Virar a Sua Cama… VIRA" (7987324437685094891) — sem rodada do jogo
+  5 dom 13/12 12:00 "Se a Sua Mãe Não Tiver Sombra… NÃO É ELA" (-833376506291599253)
+  6 dom 19:00 "Se a Sua Mãe Te Mandar Dormir às 3 da Manhã… OLHA O CHÃO" (-2602403241613572642)
+  7 seg 14/12 12:00 "Se Alguém Te Puxar Pelos Pés de Madrugada… JOGA SAL GROSSO" (-2218945010887865936) — sem rodada do jogo
+  8 seg 19:00 "Se a Sua Vó Que Morreu Te Mandar uma Foto às 3 da Manhã… NÃO ABRA" (-5318267816693315670) — sem rodada do jogo
