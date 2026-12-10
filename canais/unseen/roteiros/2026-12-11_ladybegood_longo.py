@@ -8,7 +8,7 @@ CFG = {
     "meter": ("RESCUED", "LOST", "WILL ANYONE FIND THEM?"),
     "years": ((1943, "LOST"), (1960, "FOUND"), (1994, "MOVED")),
     "end": {"bg": "tail", "words": ("STAY", "OR", "WALK?"),
-            "credits": ['Music: "Darkest Child", "Echoes of Time", "Unseen Horrors", "Lightless Dawn", "Heartbreaking", "Ghost Story", "Clean Soul" — Kevin MacLeod (incompetech.com), CC BY 4.0',
+            "credits": ['Music: "Ether Vox", "Night Vigil", "Gathering Darkness", "Lost Frontier", "Anguish", "Hiding Your Reality", "Dreams Become Real" — Kevin MacLeod (incompetech.com), CC BY 4.0',
                         "Photos: U.S. Air Force / Wikimedia Commons (public domain), NASA (public domain), Wikimedia Commons (CC BY 4.0). Map: illustrative. Narration: AI voice.",
                         "Sources: National Museum of the U.S. Air Force, Air & Space Forces Magazine, Smithsonian Air & Space, National Archives."]},
 }

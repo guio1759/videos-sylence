@@ -3,8 +3,8 @@ import sys, os, json, subprocess
 import numpy as np
 from scipy.io import wavfile
 sys.path.insert(0, "/home/claude/videos-sylence/toolkit/common"); import sfx_encaixe as SE
-SR = 44100; MUS = "/home/claude/us/mus/"
-CH_MUS = {0: ("Darkest_Child", 4), 1: ("Echoes_of_Time", 0), 2: ("Unseen_Horrors", 0), 3: ("Lightless_Dawn", 20), 4: ("Heartbreaking", 0), 5: ("Ghost_Story", 0), 6: ("Clean_Soul", 0)}
+SR = 44100; MUS = "/home/claude/musica/"
+CH_MUS = {0: ("Ether_Vox", 0), 1: ("Night_Vigil", 5), 2: ("Gathering_Darkness", 0), 3: ("Lost_Frontier", 5), 4: ("Anguish", 0), 5: ("Hiding_Your_Reality", 5), 6: ("Dreams_Become_Real", 0)}
 
 
 def track(name, off, n):
