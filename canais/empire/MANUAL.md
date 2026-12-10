@@ -76,7 +76,7 @@ O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto pr�
 - A textura do papel pesa no arquivo: longo de 8 min a CRF 20 passa de 100 MB → re-encode 2 passes a 1450k (98 MB). Para > 8 min, 1300k.
 - Rascunhos atualizados no Metricool com as versões v3 (arquivos *_v3.mp4).
 
-## Shorts Costco s2–s8 (tarefa de qui 10/12/2026) — RASCUNHOS esperando "aprovado"
+## Shorts Costco s2–s8 (tarefa de qui 10/12/2026) — APROVADOS e agendados em 10/12 (draft false; novos ids 463164115, 463164123, 463164134, 463164145, 463164156, 463164164, 463164171; uuids abaixo não mudam)
 - s2 dom 13 14:00 "Costco Loses Millions on This $4.99 Chicken. On Purpose." (id 463162341, uuid -8891931748492229120) · s3 dom 13 22:00 "Costco Keeps Just 3 Cents of Every Dollar You Spend" (463162382, -3171160443792504191) · s4 seg 14 14:00 "81 Million People Pay Costco Just to Walk In" (463162408, 4837924673292750168) · s5 seg 14 22:00 "Costco vs Sam's Club: The Great Hot Dog Price War" (463162432, 6130159149155959745) · s6 ter 15 14:00 "Even Losing $1 per Hot Dog, Costco Would Still Win" (463162456, -9101736851559134427) · s7 ter 15 22:00 "Costco Raised One Price in 2024. Members Barely Blinked." (463162473, 7904561833660272120) · s8 qua 16 14:00 "Costco Sells More Hot Dogs Than Every MLB Ballpark" (463162499, 5861779606662628712). 31–35 s cada, -15 LUFS.
 - Roteiro em canais/empire/roteiros/2026-12-12_costco_shorts.py. shorts.py agora aceita `HOOKS = {sid: (linha1, linha2)}` por short; só usar gancho sobreposto quando a 1ª cena é FOTO (sobre count/vs/big ele cobre o rótulo — nesses o próprio número cheio no 1º frame é o gancho).
 - Trilhas (uma por short): Thinking Music, Fretless, Daily Beetle, Bossa Antigua, Funky Chunk, Groove Grove, Off to Osaka.
