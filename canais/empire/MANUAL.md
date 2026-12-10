@@ -63,3 +63,9 @@ O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto pr�
 ## O que funciona
 - 07/12/2026: 1º longo (Spirit Airlines, 05/12) e 2 shorts publicados; a API do YouTube ainda não trouxe views (atraso de 2–3 dias). Inscritos 18→19. Comparar no relatório de 14/12.
 
+
+## PILOTO v2 (09/12/2026, pedido do usuário: "tá muito ruim ainda e flopando"; foco nos LONGOS)
+- Diagnóstico: Spirit 78 views (45 s médios em 8:47); shorts 2–179 views com 6–11 s médios. Visual de "slide": número parado 6 s sobre foto BORRADA, muito espaço vazio, quase nunca a coisa real na tela; foto de fundo em rodízio aleatório.
+- Mudanças (toolkit/empire_v2): fundo das cenas big/count = foto NÍTIDA escurecida e escolhida pela frase (SCENE_BG no roteiro; sem foto que combine = fundo liso); foto com outro formato aparece INTEIRA num cartão (sem corte); `HOOK0` = texto do gancho no frame 0 (longo e short); `bars2` com casa decimal.
+- Tema: empresa que TODO MUNDO conhece + 1 decisão/mecanismo surpreendente (Costco: o cachorro-quente de US$ 1,50 desde 1984 → as taxas de sócio = ~2/3 do lucro). Título "Why Costco Will Never Raise the Price of This Hot Dog"; thumb fundo vermelho saturado + rosto real do fundador (Commons, domínio público) + foto real do produto + "$1.50 / FOREVER?".
+- Status: rascunhos no Metricool (longo sáb 12/12 21:00 id 461789518 uuid -606613654392519526; short sáb 22:00 id 461789535 uuid -1098560624209213795) aguardando "aprovado". Faltam os outros 7 shorts do longo (dom 13/12 → qua 16/12) se o piloto for aprovado.
