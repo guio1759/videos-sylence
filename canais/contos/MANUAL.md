@@ -243,3 +243,9 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   ROTEIRO: o Corpo-seco entrou pela PORTA DA COZINHA, que ficou sem sal (Dona Zefa: "sal em TODA porta e janela"; você salgou só a frente e a janela; a planta
   mostra as três portas; ele foge pela cozinha). Longo v2 = 10:06 (contos/2026-12/Caderno_da_Vo_Pagina2_LONGO_v2.mp4), shorts = Caderno_P2_v2_shortN.mp4,
   mesmos uuids no Metricool (mídia trocada, ainda rascunho).
+- **SHORTS v3 (10/12, usuário: "os shorts tão sem nenhum sentido" → "faz bem mais bem feito, está aprovado")**: recorte do longo NÃO funciona como short
+  (as falas citam coisas explicadas antes). REGRA NOVA: cada short tem NARRAÇÃO PRÓPRIA escrita pra ele (sscript.py: 5–8 frases que contam a história
+  inteira em 40–60 s: situação → regra da vó → o que deu errado → jogo/virada → "comenta aí, a página completa tá no canal"), gravada no Brian; as IMAGENS
+  vêm das cenas do longo (shorts3.py: cena esticada pra caber na frase, SPAN = trecho certo da cena, ambiente do longo sem voz em bed.wav, whoosh e punch-in
+  em todo corte); falas de personagem/jogo/susto (L) reaproveitam o trecho do longo. Página 2: longo + 8 shorts v3 (Caderno_P2_v3_shortN.mp4) APROVADOS e
+  agendados (draft false) em 10/12.
