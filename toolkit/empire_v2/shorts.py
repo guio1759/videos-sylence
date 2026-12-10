@@ -64,7 +64,7 @@ def render(sid):
         spec, a, b = sc[j]; t = tt - a
         if j == 0 and spec[0] == "count": t += 2.0  # gancho: número já cheio no 1º frame
         elif j == 0: t += 0.6
-        bgp = ph if spec[0] in ("big", "count", "chain", "quote") else None
+        bgp = ph if spec[0] in ("quote",) else None  # v3: números no papel
         img = E.frame(tuple(spec), t, b - a, tt + 3 * k, "", bgp)
         if spec[0] not in ("plane", "photo"):
             z = 1 + 0.05 * min(1, t / max(b - a, 1)); w2, h2 = 1080 / z, 1920 / z

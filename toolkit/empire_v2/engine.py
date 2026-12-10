@@ -438,11 +438,12 @@ def frame(spec, t, dur, T, chap_label="", bgphoto=None, extra=None):
     d = ImageDraw.Draw(img)
     if spec[0] not in ("chap", "end"):
         if W > H:
-            d.text((S(40), S(36)), "EMPIRE MATH", font=fb(S(40)), fill=(*GOLD,));
-            if chap_label: d.text((S(40) + fb(S(40)).getlength("EMPIRE MATH  "), S(36)), chap_label, font=fb(S(40)), fill=GREY)
+            hc = (150, 110, 30) if globals().get("ON_PAPER") else GOLD; gc = (120, 110, 100) if globals().get("ON_PAPER") else GREY
+            d.text((S(40), S(36)), "EMPIRE MATH", font=fb(S(40)), fill=hc)
+            if chap_label: d.text((S(40) + fb(S(40)).getlength("EMPIRE MATH  "), S(36)), chap_label, font=fb(S(40)), fill=gc)
     if cr: d.text((W - S(24), H - S(18)), cr, font=fi(S(20)), fill=(200, 200, 200), anchor="rd")
     # fade de entrada curto (corte com respiro)
-    if t < 0.12 and T > 0.5: img = Image.blend(Image.new("RGB", (W, H), BG), img, t / 0.12)
+    if t < 0.12 and T > 0.5: img = Image.blend(Image.new("RGB", (W, H), PAPER_BG if globals().get("ON_PAPER") else BG), img, t / 0.12)
     return img
 
 
@@ -603,3 +604,9 @@ def render_scene(img, spec, t, dur, extra=None):
     return _render_scene_old(img, spec, t, dur, extra)
 
 
+
+
+# ---- v3 (10/12/2026): números editoriais (papel, marca-texto, anotações à mão) — gfx3.py
+PAPER_BG = (238, 231, 216); ON_PAPER = False; PAPER_SCENES = set()
+import gfx3 as _G3
+_G3.install()

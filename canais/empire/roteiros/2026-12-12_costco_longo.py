@@ -11,8 +11,8 @@ PHOTOS = {k: k + ".jpg" for k in ("hotdog", "hotdog2", "foodcourt", "sinegal", "
 SCENE_BG = {"HOT DOG & SODA COMBOS SOLD · FISCAL 2023 (NPR)": "cart", "MLB": "foodcourt",
             "NOT THE HOT DOG": "inside", "1984": "cart", "NOT A LOT": "foodcourt",
             "GROSS MARGIN COSTCO SAID IT WOULD GIVE UP · PER YEAR (2015)": "chicken", "THE BACK": "inside", "SAME TRICK": "chicken",
-            "COSTCO NET SALES · FISCAL 2025": "inside", "PAID COSTCO MEMBERSHIPS · END OF FISCAL 2025": "ext", "MEMBERSHIP FEES · FISCAL 2025": "card",
-            "EXECUTIVE MEMBERSHIPS · FISCAL 2025": "card", "9 IN 10": "ext", "BUT WHY": "ext",
+            "COSTCO NET SALES · FISCAL 2025": "inside", "PAID COSTCO MEMBERSHIPS · END OF FISCAL 2025": "ext",
+            "9 IN 10": "ext", "BUT WHY": "ext",
             "A SYMBOL": "cart", "FREE ADS": "cart", "NEVER": "cart", "THE DOOR": "ext", "$1.50": "cart"}
 HOOK0 = ("$1.50", "SINCE 1984")
 END_Q = "Would you pay $65 a year for Costco? Tell us why."
@@ -73,7 +73,7 @@ CAPS = [
  (("count", 0, 38.7, "", "M", "EXECUTIVE MEMBERSHIPS · FISCAL 2025", "gold"), "And almost half of those members, thirty eight point seven million, pay for the more expensive executive tier."),
  (("big", "2X", "the executive fee vs. the basic one"), "That tier costs twice as much as the basic card. Millions of people are choosing to pay Costco more, for the right to shop there."),
  (("big", "9 IN 10", "customers coming back, every single year"), "To put that in perspective, a store that keeps nine out of ten customers every year, while they pay just to get in, is extremely rare."),
- (("vs", "BEFORE", "$60", "SEPT 2024", "$65", 1), "And in September twenty twenty four, Costco raised the basic fee from sixty to sixty five dollars, and the executive tier from a hundred twenty to a hundred thirty. The first increase since twenty seventeen."),
+ (("vs", "BEFORE", "$60", "SEPT 2024", "$65", 2), "And in September twenty twenty four, Costco raised the basic fee from sixty to sixty five dollars, and the executive tier from a hundred twenty to a hundred thirty. The first increase since twenty seventeen."),
  (("big", "+14%", "membership fee income · fiscal 2025"), "The members barely blinked. Membership fee income grew fourteen percent in fiscal twenty twenty five."),
  (("big", "BUT WHY", "do people keep paying?"), "But why would eighty one million people keep paying for the right to go shopping?"),
 ]),
@@ -87,7 +87,7 @@ CAPS = [
  (("count", 0, 200, "$", "M", "HYPOTHETICAL COST · $1 × ~200M COMBOS (OUR MATH)", "red"), "With around two hundred million combos a year, that's about two hundred million dollars."),
  (("dollar", "THAT HYPOTHETICAL LOSS VS. MEMBERSHIP FEES (OUR MATH)", [("MEMBERSHIP FEES", 96, "gold"), ("HOT DOG", 4, "red")]), "Compared with five point three billion dollars in membership fees, that's under four percent. And that's in our worst case."),
  (("big", "2.5", "combos per member, per year (our math)"), "Now flip it around. Two hundred million combos, eighty one million memberships. That's about two and a half combos per member, per year."),
- (("vs", "HOT DOG 'LOSS'", "$2.50", "FEE INCREASE", "$5.00", 1), "So even in our worst case, the hot dog would cost Costco about two dollars and fifty cents per member, per year. The twenty twenty four fee increase alone brought in five dollars per basic member. In other words, the fee increase alone would cover that worst case twice."),
+ (("vs", "HOT DOG 'LOSS'", "$2.50", "FEE INCREASE", "$5.00", 2), "So even in our worst case, the hot dog would cost Costco about two dollars and fifty cents per member, per year. The twenty twenty four fee increase alone brought in five dollars per basic member. In other words, the fee increase alone would cover that worst case twice."),
  (("big", "NEVER", "raising it would cost more than it saves"), "Raising the hot dog to two dollars might save a little money. But it would break the one promise everyone remembers. That's why Costco keeps saying it won't."),
  (("big", "NOT ON HIS WATCH", "Ron Vachris, Costco CEO, 2024"), "In twenty twenty four, the current CEO, Ron Vachris, said Costco has gone to great lengths to hold those prices. And that raising them won't happen on his watch."),
 ]),
@@ -97,7 +97,7 @@ CAPS = [
  (("big", "THE DOOR", "Costco sells the right to walk in"), "Costco isn't selling you products. It's selling you the door. The hot dog just makes the door feel like a bargain."),
  (("chain", ["PAY UP FRONT", "FEEL COMMITTED", "COME BACK", "SPEND MORE"], 4), "It's the same psychology behind every membership you've ever paid for. Once you've paid up front, you want to get your money's worth. So you come back. And you spend."),
  (("photo", "cart"), "And that's the part most companies never figure out. A price can be a product. A promise can be worth more than a margin."),
- (("vs", "YOU GET", "LOW PRICES", "COSTCO GETS", "A STEADY FEE", 1), "And it works because both sides of the deal feel fair. You get low prices. Costco gets a steady fee, every year, from people who are happy to pay it."),
+ (("vs", "YOU GET", "LOW PRICES", "COSTCO GETS", "A STEADY FEE", 0), "And it works because both sides of the deal feel fair. You get low prices. Costco gets a steady fee, every year, from people who are happy to pay it."),
  (("photo", "hotdog"), "So the next time you see that dollar fifty sign, you're not really looking at a menu. You're looking at Costco's best marketing department."),
  (("big", "$1.50", "the most profitable loss in retail"), "The dollar fifty hot dog might be the most profitable money loser in American retail."),
  (("big", "YOUR TURN", "would you pay $65 a year?"), "So tell us in the comments. Would you pay sixty five dollars a year for Costco? And is it the hot dog that keeps you coming back?"),
