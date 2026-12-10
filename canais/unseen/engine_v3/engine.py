@@ -416,15 +416,15 @@ def s_num(img, t, dur, a):
 
 @sc("list")
 def s_list(img, t, dur, a):
-    img.alpha_composite(darkbg("dark")); n = len(a); cols = 2 if (n > 4 or VERT) else 1
+    img.alpha_composite(darkbg("dark")); n = len(a); cols = 1 if VERT else (2 if n > 4 else 1)
     rows = math.ceil(n / cols); step = dur * 0.8 / n
     for k, w in enumerate(a):
         tk = 0.05 + k * step
         if t < tk: continue
         u = (t - tk) / 0.2; cx = W / 2 + ((k % cols) - (cols - 1) / 2) * W * (0.36 if not VERT else 0.46)
-        cy = H / 2 + ((k // cols) - (rows - 1) / 2) * (120 * SC if not VERT else 150)
+        cy = H / 2 + ((k // cols) - (rows - 1) / 2) * (120 * SC if not VERT else 190)
         col = RED if w.startswith("NO ") else BONE
-        fs = 96 * SC if not VERT else 84; maxw = W * (0.34 if cols == 2 and not VERT else (0.44 if cols == 2 else 0.86))
+        fs = 96 * SC if not VERT else 96; maxw = W * (0.34 if cols == 2 and not VERT else (0.44 if cols == 2 else 0.86))
         while F("anton", fs).getlength(w) > maxw and fs > 30: fs -= 4
         paste(img, text_el(w, "anton", fs, col, 0), cx, cy, 1, 1 + 0.5 * (1 - eout(u)))
     S.cred = None

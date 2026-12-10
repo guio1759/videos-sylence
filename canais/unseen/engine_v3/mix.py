@@ -65,9 +65,9 @@ def main(tl, narr, out, fixed=None):
     for s in hooks: ev.append((s["start"] + 0.75, "riser", 0.25))
     for t, nm, g in ev:
         x = SE.load(nm) * g; a = int(max(0, t - SE.pico(nm)) * SR); e = min(N, a + len(x)); fx[a:e] += x[:e - a]
-    mix = vo * 1.0 + mus + fx * 1.9; mix /= max(1.0, np.abs(mix).max() / 0.98)
+    mix = vo * 1.0 + mus + fx * 2.6; mix /= max(1.0, np.abs(mix).max() / 0.98)
     wavfile.write(out + ".raw.wav", SR, (mix * 32767).astype(np.int16))
-    subprocess.run(f"ffmpeg -loglevel error -y -i {out}.raw.wav -af loudnorm=I=-11.8:TP=-1.5:LRA=11 -ar {SR} {out}", shell=True, check=True)
+    subprocess.run(f"ffmpeg -loglevel error -y -i {out}.raw.wav -af loudnorm=I=-10.8:TP=-1.5:LRA=11 -ar {SR} {out}", shell=True, check=True)
     print("ok", out)
 
 
