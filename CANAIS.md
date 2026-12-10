@@ -25,6 +25,12 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 - Contos: longo de seg → 6 shorts (ter 12:00 … qui 19:00); longo de qui → 8 shorts (sex 12:00 … seg 19:00). **Desde 04/12 os shorts do Contos NÃO são mais capítulos (Parte 1, 2…): cada um é uma regra/história COMPLETA de 40–60 s do formato "O Caderno da Vó" (canais/contos/MANUAL.md).**
 - Short cortado NÃO é recorte bruto do 16:9: é refeito em 9:16 nativo, com gancho próprio no 1º segundo e CTA "história completa no canal".
 
+## REGRAS DE FOTO E THUMB (pedido do usuário 09/12/2026 — vale para TODOS os canais, inclusive Sylence)
+- **Fotos: "muita foto cortada e sem sentido" — acabou.** Toda foto tem que ilustrar EXATAMENTE a frase em que aparece (falou "o avião" → o avião; falou "o fundador" → o rosto dele). Nada de foto aleatória de fundo em rodízio.
+- Foto com formato diferente da tela (vertical num 16:9, horizontal num 9:16) aparece INTEIRA num cartão com fundo desfocado da própria foto; nunca recortar cabeça, rosto, o objeto principal ou deixar só um pedaço sem sentido. Zoom só se o ponto de foco estiver dentro do quadro do começo ao fim (conferir no preview).
+- Revisar cada foto no preview (frame do meio da cena) antes do render: se o sujeito estiver cortado ou a foto não tiver relação direta com a frase, troca.
+- **Thumbs e títulos (prioridade)**: rosto real com emoção (Commons/foto do usuário) ou o objeto real do vídeo em destaque, fundo saturado e contrastado, 2–4 palavras GIGANTES (no máximo 5), 1 elemento de curiosidade (círculo/seta vermelha no detalhe, "?" ). Título ≤ 60 caracteres com fato concreto + mistério ("They Found a WWII Bomber in the Sahara. The Crew Was Gone."). Base: estudos vidIQ jul/2026 (rosto em 75–80% dos outliers) e TubeAnalytics 2026 (3–5 palavras, fundo saturado). Pilotos em canais/unseen/engine_v3/thumb_lbg.py e toolkit/empire_v2/thumb_costco.py.
+
 ## TAREFAS AUTOMÁTICAS (nomes no app)
 | Tarefa | Quando roda | O que faz |
 |---|---|---|

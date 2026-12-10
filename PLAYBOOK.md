@@ -14,6 +14,8 @@ bash /home/claude/videos-sylence/toolkit/setup.sh
 - **Fotos livres (23/11)**: `python3 toolkit/common/fotos.py "termo" prefixo n` busca no Pixabay (chave em ~/.secrets/pixabay_key; o usuário passa no prompt como PIXABAY_KEY) e no Openverse (sem chave, CC: crédito pequeno na tela). Só estádios, cidades, torcida, bola, objetos. NUNCA baixar foto de jogador/pessoa real da internet; foto de jogador só se o usuário mandar. Jogadores e personagens = bonecos 3D (cfimg, chaves Cloudflare em ~/.secrets/cf_account e cf_token).
 - Saída do shell para a internet: só github, pypi, texttospeech.googleapis.com e speech.platform.bing.com (voz grátis Microsoft "Antonio" via `edge-tts --proxy "$HTTPS_PROXY"`, reserva). Pesquisa = WebSearch/WebFetch.
 
+**FOTOS E THUMBS (09/12/2026): siga a seção "REGRAS DE FOTO E THUMB" do CANAIS.md — nenhuma foto cortada ou sem relação com a frase.**
+
 ## 0.3 QUADROS FIXOS (decisão de 28/11/2026 — o usuário achou os vídeos "repetitivos e sem graça"; baseado em pesquisa de shorts virais do nicho)
 Referências BR que estão crescendo: Futcerto (quiz/rivalidade de torcida, jogo da velha do futebol), storable futebol (iceberg, tier list), Futebol Máximo (opinião polêmica com a torcida no título em CAIXA ALTA), FutParódias (séries "um craque por número/letra", "e se os jogadores fossem…"), FUTFLIX (polêmica do dia postada em minutos), GOAL (adivinhe o jogador pela carreira). Lá fora: quizzes "guess the player" (olhos, sorriso, carreira) com 60–160x a média da conta.
 **Grade semanal (12:30 = quadro interativo; 19:30 = edit de lance OU polêmica/notícia do dia em 13–20 s):**
