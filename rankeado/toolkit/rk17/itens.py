@@ -1,0 +1,18 @@
+IT={
+"s01":("Amazonas","Amazon Theatre"),
+"s02":("Pará","Ver-o-Peso"),
+"s03":("Mato Grosso","Chapada dos Guimarães National Park"),
+"s04":("Minas Gerais","Ouro Preto"),
+"s05":("Bahia","Pelourinho"),
+"s06":("Mato Grosso do Sul","Bonito, Mato Grosso do Sul"),
+"s07":("Goiás","Chapada dos Veadeiros National Park"),
+"s08":("Maranhão","Lençóis Maranhenses National Park"),
+"s09":("Rio Grande do Sul","Aparados da Serra National Park"),
+"s10":("Tocantins","Jalapão State Park"),
+"b01":("AM","File:Bandeira do Amazonas.svg"),"b02":("PA","File:Bandeira do Pará.svg"),"b03":("MT","File:Bandeira de Mato Grosso.svg"),
+"b04":("MG","File:Bandeira de Minas Gerais.svg"),"b05":("BA","File:Bandeira da Bahia.svg"),"b06":("MS","File:Bandeira de Mato Grosso do Sul.svg"),
+"b07":("GO","File:Flag of Goiás.svg"),"b08":("MA","File:Bandeira do Maranhão.svg"),"b09":("RS","File:Bandeira do Rio Grande do Sul.svg"),"b10":("TO","File:Bandeira do Tocantins.svg"),
+"c01":("Peru","File:Flag of Peru.svg"),"c02":("Colômbia","File:Flag of Colombia.svg"),"c03":("Chile","File:Flag of Chile.svg"),"c04":("França","File:Flag of France.svg"),
+"c05":("Espanha","File:Flag of Spain.svg"),"c06":("Alemanha","File:Flag of Germany.svg"),"c07":("Vietnã","File:Flag of Vietnam.svg"),"c08":("Itália","File:Flag of Italy.svg"),
+"c09":("Nova Zelândia","File:Flag of New Zealand.svg"),"c10":("Reino Unido","File:Flag of the United Kingdom.svg"),
+}
