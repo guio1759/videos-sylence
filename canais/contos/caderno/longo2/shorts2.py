@@ -76,7 +76,7 @@ def raw(T):
 def feather(h, f=110):
     m = np.full((h, W), 255, np.uint8); r = (np.linspace(0, 1, f) ** 1.5 * 255).astype(np.uint8); m[:f] = r[:, None]; m[-f:] = r[::-1][:, None]; return Image.fromarray(m)
 FE = {}
-def backdrop(fr, fx=960, dim=.62):
+def backdrop(fr, fx=960, dim=.78):
     s = fr.resize((342, 192), Image.BILINEAR); x = int(min(max(fx / 1920 * 342, 54), 288)); s = s.crop((x - 54, 0, x + 54, 192)).resize((W, H), Image.BICUBIC)
     return Image.blend(s, Image.new("RGB", (W, H), (6, 4, 5)), dim)
 def compose(T, t_in):

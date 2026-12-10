@@ -80,6 +80,7 @@ win("Darkest_Child", wt("d2", "uma", .2), b("d3") + 1, 20, .9); win("Ghost_Story
 win("Ghost_Story", a("g3"), a("JUMP") + .3, 150, 1.2, 1.0); win("Darkest_Child", a("g10"), b("g14") + 1, 120, 1.2, .5)
 win("Heartbreaking", a("CH5"), a("h4"), 40, 1.1); win("Darkest_Child", a("h4"), b("h6") + .5, 60, 1.0); win("Dark_Fog", a("h7"), R.TOTAL, 80, .9)
 env = np.sqrt(np.convolve(v ** 2, np.ones(4410) / 4410, "same")); duck = np.convolve(np.where(env > 0.02, 0.5, 1.0).astype(np.float32), np.ones(8820) / 8820, "same")
+sf.write("/home/claude/longo2/bed.wav", (fx + mus * duck).astype(np.float32), SR)
 mix = v + fx + mus * duck
 j0, j1 = int((a("JUMP") + 1.0) * SR), int(b("JUMP") * SR); mix[j0:j1] *= 0.03
 mix /= max(1.0, np.abs(mix).max() / 0.98); sf.write("/home/claude/longo2/mix.wav", mix, SR)
