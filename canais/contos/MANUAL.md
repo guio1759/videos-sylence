@@ -235,3 +235,11 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   6 dom 19:00 "Se a Sua Mãe Te Mandar Dormir às 3 da Manhã… OLHA O CHÃO" (-2602403241613572642)
   7 seg 14/12 12:00 "Se Alguém Te Puxar Pelos Pés de Madrugada… JOGA SAL GROSSO" (-2218945010887865936) — sem rodada do jogo
   8 seg 19:00 "Se a Sua Vó Que Morreu Te Mandar uma Foto às 3 da Manhã… NÃO ABRA" (-5318267816693315670) — sem rodada do jogo
+- **v2 (10/12, pedido do usuário: "personagem mal encaixado no cenário, cara cortada pela legenda, sujeira voando; explica por que ele entrou com o sal")**:
+  REGRA NOVA DE ENCAIXE: nada de mãe de corpo inteiro vetorial em pé (corpo de retângulo fica feio e flutua). Usar BUSTO sempre: na porta = busto recortado na
+  porta aberta com o corpo sumindo no escuro (cenário porta_aberta); no fim do corredor = busto pequeno com a base sumindo (corredor2); jogo da sombra = busto na
+  frente de uma parede clara com lâmpada (cenário parede) e a sombra projetada na parede. Rótulos A/B no alto, nunca em cima do rosto. Mapas/rastros = PLANTA DA
+  CASA vista de cima (pegadas), nunca manchas soltas por cima de cenário em perspectiva. Cenários novos em longo2/bg: porta_aberta, parede, corredor2, cozinha_porta.
+  ROTEIRO: o Corpo-seco entrou pela PORTA DA COZINHA, que ficou sem sal (Dona Zefa: "sal em TODA porta e janela"; você salgou só a frente e a janela; a planta
+  mostra as três portas; ele foge pela cozinha). Longo v2 = 10:06 (contos/2026-12/Caderno_da_Vo_Pagina2_LONGO_v2.mp4), shorts = Caderno_P2_v2_shortN.mp4,
+  mesmos uuids no Metricool (mídia trocada, ainda rascunho).
