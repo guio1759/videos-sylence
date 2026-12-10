@@ -69,7 +69,8 @@ def render(sid):
         if spec[0] not in ("plane", "photo"):
             z = 1 + 0.05 * min(1, t / max(b - a, 1)); w2, h2 = 1080 / z, 1920 / z
             img = img.crop((int((1080 - w2) / 2), int((1920 - h2) / 2), int((1080 + w2) / 2), int((1920 + h2) / 2))).resize((1080, 1920), Image.BILINEAR)
-        if j == 0 and getattr(SR_, "HOOK0", None): img = E.hook0(img, SR_.HOOK0)
+        hk = getattr(SR_, "HOOKS", {}).get(sid, getattr(SR_, "HOOK0", None))
+        if j == 0 and hk and sid in getattr(SR_, "HOOKS", {}): img = E.hook0(img, hk)
         dr = ImageDraw.Draw(img)
         dr.text((540, 110), SR_.HEADER, font=E.fb(56), fill=E.GOLD, anchor="mm")
         caption(img, E, words, tt)

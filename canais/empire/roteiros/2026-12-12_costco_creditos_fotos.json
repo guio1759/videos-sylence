@@ -1,9 +1,11 @@
 {
  "hotdog.jpg": {
-  "credit": "Photo: Deans Charbal / Wikimedia Commons, CC BY-SA 4.0"
+  "credit": "Photo: Deans Charbal / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:$1.5_hot-dog_combo_at_Costco_Wholesale_Queens,_October_21_2023,_New_York.jpg"
  },
  "foodcourt.jpg": {
-  "credit": "Photo: Deans Charbal / Wikimedia Commons, CC BY-SA 4.0"
+  "credit": "Photo: Deans Charbal / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_court_at_Costco_Wholesale_Queens,_October_21_2023,_New_York.jpg"
  },
  "sinegal.jpg": {
   "credit": "Photo: US Department of Labor / Wikimedia Commons (public domain)"
@@ -15,7 +17,8 @@
   "credit": "Photo: Drumstick21 / Wikimedia Commons, CC BY-SA 4.0"
  },
  "chicken.jpg": {
-  "credit": "Photo: Cullen328 / Wikimedia Commons, CC BY-SA 3.0"
+  "credit": "Photo: Cullen328 / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Costco_rotisserie_chicken_packaging.jpg"
  },
  "ext.jpg": {
   "credit": "Photo: Jacob Blanck / Wikimedia Commons, CC BY-SA 4.0"
