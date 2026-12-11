@@ -1,0 +1,30 @@
+# SÁB 12/12 12:30 — NESSE MUNDO #2 "o ingresso único". Cada item = uma cena (frase da legenda). CHUNKS = grupos enviados ao TTS (Pedro eleven_v3) com tags.
+MUNDO = [
+ "Nesse mundo... você só pode ver UM jogo do seu time no estádio. Um só. Na vida inteira.",
+ "Passou na catraca, o ingresso apita, e o seu nome some da lista. Pra sempre.",
+ "Tem gente que guarda o ingresso por cinquenta anos.",
+ "E tem gente que gasta num zero a zero de terça, e se arrepende até hoje.",
+ "O Davi, de dez anos, é esse cara. Gastou o dele aos seis. Zero a zero, debaixo de chuva.",
+ "Na família, todo mundo zoa. O menino que gastou no zero a zero.",
+ "Já o avô dele, seu Jorge, oitenta e um anos, nunca usou o dele. Ouvia todos os jogos do Aurora num radinho de pilha.",
+ "Sessenta anos com o ingresso dobrado na mesma carteira velha. Esperando o jogo certo.",
+ "Até que, esse ano, o Aurora chegou na final do Mundial.",
+ "A família inteira falou: é agora, vô. É o jogo da sua vida.",
+ "E o seu Jorge respondeu: eu vou. E o Davi vai comigo.",
+ "O Davi achou que era piada. O ingresso dele já tinha acabado.",
+ "Na porta do estádio, o avô abriu a carteira velha... e entregou o ingresso pro neto.",
+ "O Davi passou na catraca. E ela apitou verde. Na tela: Davi, dez anos. Primeiro jogo.",
+ "Porque aquele ingresso na carteira nunca foi do avô.",
+ "Quatro anos antes, naquele zero a zero, o seu Jorge trocou os ingressos sem ninguém ver.",
+ "O Davi entrou com o pai, usando o ingresso do avô. E o seu Jorge ficou lá fora, na chuva, com o radinho.",
+ "Pro seu Jorge, o único jogo de um neto não podia ser um zero a zero na chuva.",
+ "Na final, o Aurora fez o gol do título. O Davi chorou lá dentro. Lá fora, um radinho gritou sozinho.",
+ "Nesse mundo, cada um só vê um jogo. O seu Jorge viu dois. Pelos olhos do neto.",
+]
+CHUNKS = [
+ (0, 4, "[mysterious] Nesse mundo... você só pode ver UM jogo do seu time no estádio. Um só. Na vida inteira. Passou na catraca, o ingresso apita, e o seu nome some da lista. Pra sempre. [deadpan] Tem gente que guarda o ingresso por cinquenta anos. E tem gente que gasta num zero a zero de terça, e se arrepende até hoje."),
+ (4, 8, "[laughs] O Davi, de dez anos, é esse cara. Gastou o dele aos seis. Zero a zero, debaixo de chuva. Na família, todo mundo zoa. O menino que gastou no zero a zero. [warmly] Já o avô dele, seu Jorge, oitenta e um anos, nunca usou o dele. Ouvia todos os jogos do Aurora num radinho de pilha. [softly] Sessenta anos com o ingresso dobrado na mesma carteira velha. Esperando o jogo certo."),
+ (8, 13, "[excited] Até que, esse ano, o Aurora chegou na final do Mundial. A família inteira falou: é agora, vô. É o jogo da sua vida. [warmly] E o seu Jorge respondeu: eu vou. E o Davi vai comigo. [tense] O Davi achou que era piada. O ingresso dele já tinha acabado. Na porta do estádio, o avô abriu a carteira velha... e entregou o ingresso pro neto."),
+ (13, 17, "[tense] O Davi passou na catraca. E ela apitou verde. [mysterious] Na tela: Davi, dez anos. Primeiro jogo. Porque aquele ingresso na carteira nunca foi do avô. [emotional] Quatro anos antes, naquele zero a zero, o seu Jorge trocou os ingressos sem ninguém ver. O Davi entrou com o pai, usando o ingresso do avô. E o seu Jorge ficou lá fora, na chuva, com o radinho."),
+ (17, 20, "[emotional] Pro seu Jorge, o único jogo de um neto não podia ser um zero a zero na chuva. [shouting] Na final, o Aurora fez o gol do título! [emotional] O Davi chorou lá dentro. [softly] Lá fora, um radinho gritou sozinho. Nesse mundo, cada um só vê um jogo. O seu Jorge viu dois. Pelos olhos do neto."),
+]
