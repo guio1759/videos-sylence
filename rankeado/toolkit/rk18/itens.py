@@ -1,0 +1,17 @@
+IT={
+"a01":("Atlanta","Hartsfield–Jackson Atlanta International Airport"),
+"a02":("Dubai","Dubai International Airport"),
+"a03":("Tóquio Haneda","Haneda Airport"),
+"a04":("Dallas/Fort Worth","Dallas Fort Worth International Airport"),
+"a05":("Xangai Pudong","Shanghai Pudong International Airport"),
+"a06":("Chicago O'Hare","O'Hare International Airport"),
+"a07":("Londres Heathrow","Heathrow Airport"),
+"a08":("Istambul","Istanbul Airport"),
+"a09":("Guangzhou Baiyun","Guangzhou Baiyun International Airport"),
+"a10":("Denver","Denver International Airport"),
+"g00":("Guarulhos","São Paulo/Guarulhos International Airport"),
+"f01":("EUA","File:Flag of the United States.svg"),"f02":("EAU","File:Flag of the United Arab Emirates.svg"),
+"f03":("Japão","File:Flag of Japan.svg"),"f05":("China","File:Flag of the People's Republic of China.svg"),
+"f07":("Reino Unido","File:Flag of the United Kingdom.svg"),"f08":("Turquia","File:Flag of Turkey.svg"),
+"f00":("Brasil","File:Flag of Brazil.svg"),
+}
