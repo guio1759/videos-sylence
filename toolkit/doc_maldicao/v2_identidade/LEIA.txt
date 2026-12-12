@@ -1,0 +1,5 @@
+Versão final (v2) do longo "A MALDIÇÃO do Mundial do Palmeiras": engine e identidade do toolkit/doc_psg (Sylence v1, seções 19/20 do PLAYBOOK).
+A v1 (arquivos na pasta de cima, engine doc_abel) foi descartada: o usuário queria o modelo do doc_psg.
+Fluxo: voz por capítulo (../runvoz.py + ../roteiro.py, Chirp 3 HD Sadaltager) -> splitvoz.py (corta por frase + tempos por palavra)
+-> render2.py plan | prev i... | cenas k K | final  (saída em /home/claude/maldicao2) -> thumb3.py out.jpg
+Clipes reais: assets/clips_originais/2026-12_longo_psg (12_pal_toluca_gol1, 13_pal_toluca_golaco_sosa).
