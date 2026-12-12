@@ -190,22 +190,24 @@ def s8(img, t, T):  # Maracanã que chorou o Uruguai, gritava Palmeiras (foto do
         emo(img, "coracao_verde", 880, 1320, t, tg + 0.2, 170)
     fotofx.credit(img, CR_T, y=H - 110)
 def s9(img, t, T):  # FIFA 2014 / 2017
-    t17 = wt(9, "dezessete", 3.6, 0) - 0.6
+    t17 = wt(9, "propria", 2.2, 0) - 0.15
     if os.path.exists(DOC): paste(img, photo_card(DOC, 640, 3), cx + 120, 900, 1, 0.95 + 0.03 * t)
-    pop(img, chip("FIFA", 90, WHITE, (20, 60, 160)), cx - 300, 420, t, 0.0, 0.22, -4)
-    pop(img, stamp("2014: 1º MUNDIAL DE CLUBES", 70, (40, 170, 80)), cx, 600, t, 0.25, 0.22, -4)
+    if t < t17:
+        pop(img, stamp("NÃO VALE?", 110, RED), cx, 520, t, 0.0, 0.22, -5)
+        emo(img, "palhaco", 180, 700, t, 0.3, 140)
     if t > t17:
-        img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(120 * min(1, (t - t17) / 0.2)))))
-        pop(img, stamp("2017: MUDOU DE IDEIA", 96, RED), cx + shake(t, t17, 16), 1240, t, t17, 0.22, 5)
-        emo(img, "pensando", 180, 1420, t, t17 + 0.2, 150)
+        pop(img, chip("A PRÓPRIA FIFA", 80, WHITE, (20, 60, 160)), cx - 120, 420, t, t17, 0.22, -4)
+        pop(img, stamp("1º MUNDIAL DE CLUBES", 84, (40, 170, 80)), cx + shake(t, t17 + 0.6, 14), 1300, t, t17 + 0.6, 0.22, 5)
     if os.path.exists(DOC): fotofx.credit(img, CR_D, y=H - 110)
 def s10(img, t, T):  # CTA
     img.alpha_composite(rays(W, H, cx, 800, T, (255, 230, 120), 14, 40))
     paste(img, photo_card(TEAM, 820, -3), cx, 760, 1, 1.0 + 0.02 * math.sin(t * 3))
-    pop(img, big("1951 É MUNDIAL?", 140, YEL, 14), cx, 360, t, 0.0, 0.22, -2)
-    tc = wt(10, "comenta", 1.6) - 0.1
-    pop(img, chip("SIM", 120, WHITE, (40, 170, 80)), cx - 220, 1270, t, tc, 0.25, -4)
-    pop(img, chip("NÃO", 120, WHITE, RED), cx + 220, 1270, t, tc + 0.15, 0.25, 4)
+    pop(img, big("CONTA SIM", 170, YEL, 14), cx, 340, t, 0.0, 0.22, -2)
+    tm = wt(10, "campeao", 1.2) - 0.1
+    pop(img, chip("CAMPEÃO DO MUNDO • 1951", 62, INK, YEL), cx, 1200, t, tm, 0.22, 3)
+    emo(img, "trofeu", 880, 1060, t, tm + 0.1, 150)
+    tc = wt(10, "discorda", 2.6) - 0.1
+    pop(img, chip("DISCORDA? COMENTA", 70, WHITE, RED), cx, 1330, t, tc, 0.22, -3)
     fotofx.credit(img, CR_T, y=H - 205, size=20); fotofx.credit(img, (CR_D + " • Taça: " + CR_X.replace("Foto: ", "")), y=H - 172, size=18)
     paste(img, text_el(emoji.CREDIT, font("sb", 20), (235, 235, 235), 3), W / 2, H - 125, 0.85)
 
@@ -229,10 +231,6 @@ if __name__ == "__main__":
           ("tique", sg[7][0] + 0.1, 0.3), ("tique", sg[7][0] + 0.6, 0.3), ("tique", sg[7][0] + 1.1, 0.3), ("riser", o(7, "liminha", 2.0) - 0.12 - SE.pico("riser"), 0.25),
           ("chute_bola_2", o(7, "liminha", 2.0) - 0.25, 0.35), ("torcida_grita_gol", o(7, "liminha", 2.0), 0.3), ("tambor_impacto", o(7, "campeao", 3.4) - 0.15, 0.45), ("torcida_comemora", o(7, "campeao", 3.4), 0.28),
           ("camera_click", sg[8][0] + 0.05, 0.3), ("torcida_grito_homens", o(8, "gritava", 1.8) - 0.1, 0.25),
-          ("pop_1", sg[9][0] + 0.05, 0.3), ("tambor_impacto", sg[9][0] + 0.25, 0.3), ("buzzer", o(9, "dezessete", 3.6) - 0.6, 0.2), ("glitch_1", o(9, "dezessete", 3.6) - 0.6, 0.25),
-          ("whoosh_boom", sg[10][0] - SE.pico("whoosh_boom"), 0.3), ("ding", o(10, "comenta", 1.6) - 0.1, 0.3), ("pop_1", o(10, "comenta", 1.6) + 0.05, 0.3)]
-    for c in (3.70, 9.47, 13.13, 16.93, 20.77, 22.07, 23.30, 29.30, 34.97, 40.60):
-        ev.append((("whoosh_1", "whoosh_2", "whoosh_3")[int(c * 10) % 3], c - SE.pico("whoosh_1"), 0.32))
-    ev += [("pop_1", c - SE.pico("pop_1"), 0.45) for c in (3.70, 9.47, 13.13, 16.93, 20.77, 29.30, 34.97, 40.60)]
-    ev += [("tambor_impacto", 30.73, 0.4), ("pop_1", 33.2, 0.3), ("camera_click", 34.3, 0.25)]
+          ("pop_1", sg[9][0] + 0.05, 0.3), ("tambor_impacto", sg[9][0] + 0.25, 0.3), ("buzzer", sg[9][0] + 0.05, 0.2), ("tambor_impacto", o(9, "propria", 2.2) - 0.15, 0.3), ("carimbo", o(9, "propria", 2.2) + 0.45, 0.3),
+          ("whoosh_boom", sg[10][0] - SE.pico("whoosh_boom"), 0.3), ("ding", o(10, "campeao", 1.2) - 0.1, 0.3), ("torcida_comemora", o(10, "campeao", 1.2), 0.2), ("pop_1", o(10, "discorda", 2.6) - 0.1, 0.3)]
     main(S, extra=ev)

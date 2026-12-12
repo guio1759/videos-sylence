@@ -7,5 +7,5 @@ HIST=[('O Palmeiras tomou QUATRO da Juventus. E duas semanas depois, tirou a ta�
       ('Na volta, mais de cem mil pessoas. E a Juventus sai na frente duas vezes!', 1.08, 0.06),
       ('Aos trinta e dois do segundo tempo, Liminha empata. Palmeiras campeão!', 1.1, 0.08),
       ('O Maracanã que chorou o Uruguai agora gritava Palmeiras.', 1.0, 0.1),
-      ('Em dois mil e catorze, a FIFA chamou de primeiro mundial de clubes. Em dois mil e dezessete, mudou de ideia.', 1.12, 0.06),
-      ('Mil novecentos e cinquenta e um é Mundial? Comenta sim ou não!', 1.1, 0.06)]
+      ('Tem gente que diz que não vale. Mas foi a própria FIFA que chamou de primeiro mundial de clubes, numa ata de dois mil e catorze.', 1.12, 0.06),
+      ('Então conta sim. O Palmeiras é campeão do mundo de cinquenta e um. Discorda? Comenta aí!', 1.08, 0.06)]
