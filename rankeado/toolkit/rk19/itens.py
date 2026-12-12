@@ -1,0 +1,17 @@
+IT={
+"s01":("Estátua da Unidade","Statue of Unity"),
+"s02":("Buda do Templo da Primavera","Spring Temple Buddha"),
+"s03":("Laykyun Sekkya","Laykyun Sekkya"),
+"s04":("Estátua da Crença","Statue of Belief"),
+"s05":("Ushiku Daibutsu","Ushiku Daibutsu"),
+"s06":("Guanyin de Guishan","Guishan Guanyin"),
+"s07":("Mãe de Toda a Ásia","Mother of All Asia – Tower of Peace"),
+"s08":("Grande Buda da Tailândia","Great Buddha of Thailand"),
+"s09":("Sendai Daikannon","Sendai Daikannon"),
+"s10":("Dai Kannon de Kita no Miyako","Dai Kannon of Kita no Miyako park"),
+"c00":("Cristo Redentor","Christ the Redeemer (statue)"),
+"f01":("Índia","File:Flag of India.svg"),"f02":("China","File:Flag of the People's Republic of China.svg"),
+"f03":("Mianmar","File:Flag of Myanmar.svg"),"f05":("Japão","File:Flag of Japan.svg"),
+"f07":("Filipinas","File:Flag of the Philippines.svg"),"f08":("Tailândia","File:Flag of Thailand.svg"),
+"f00":("Brasil","File:Flag of Brazil.svg"),
+}
