@@ -1,0 +1,11 @@
+HIST=[('O Palmeiras tomou QUATRO da Juventus. E duas semanas depois, tirou a taça dela!', 1.1, 0.08),
+      ('Mil novecentos e cinquenta e um. Um ano depois do Maracanazo, o Brasil ainda chorava.', 1.04, 0.08),
+      ('Aí nasce a Copa Rio. Oito campeões, da Europa e da América do Sul.', 1.1, 0.06),
+      ('No Pacaembu, a Juventus do Boniperti enfia quatro a zero no Palmeiras!', 1.12, 0.06),
+      ('Parecia o fim. Mas o Verdão elimina o Vasco e reencontra a Juventus na final.', 1.1, 0.06),
+      ('Primeiro jogo, no Maracanã. Rodrigues, um a zero!', 1.12, 0.06),
+      ('Na volta, mais de cem mil pessoas. E a Juventus sai na frente duas vezes!', 1.08, 0.06),
+      ('Aos trinta e dois do segundo tempo, Liminha empata. Palmeiras campeão!', 1.1, 0.08),
+      ('O Maracanã que chorou o Uruguai agora gritava Palmeiras.', 1.0, 0.1),
+      ('Em dois mil e catorze, a FIFA chamou de primeiro mundial de clubes. Em dois mil e dezessete, mudou de ideia.', 1.12, 0.06),
+      ('Mil novecentos e cinquenta e um é Mundial? Comenta sim ou não!', 1.1, 0.06)]
