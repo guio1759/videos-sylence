@@ -1,0 +1,10 @@
+QUIZ=[('Os quatro nomes mais quentes do mercado. Duvido você acertar o último!', 1.14, 0.05),
+      ('Número um. Camisa dez, e o contrato acaba no fim do ano.', 1.12, 2.6),
+      ('Paulo Henrique Ganso!', 1.08, 0.2),
+      ('Número dois. Bicampeão da Libertadores, e o Palmeiras quer de volta.', 1.12, 2.6),
+      ('Danilo!', 1.08, 0.2),
+      ('Número três. Ganhou na Justiça o direito de sair de graça.', 1.12, 2.6),
+      ('Yuri Alberto!', 1.08, 0.2),
+      ('O último, só raiz acerta. Jogou no Tottenham do Mourinho e fechou com o Vasco.', 1.1, 2.6),
+      ('Carlos Vinícius!', 1.05, 0.25),
+      ('Quantos você acertou? Comenta de zero a quatro!', 1.12, 0.1)]
