@@ -27,7 +27,9 @@ CRED = json.load(open(D + "creditos.json")) if os.path.exists(D + "creditos.json
 
 
 def cred(k):
-    v = CRED.get(k); return f"Foto: {v[2]} / Wikimedia Commons, {v[1]}" if v else ""
+    v = CRED.get(k)
+    if not v: return ""
+    return f"Foto: {v[2]} / Wikimedia Commons, {v[1]}" if v[2] else f"Foto: Wikimedia Commons, {v[1]}"
 
 
 def wq(i, w, d=0.5):
@@ -66,13 +68,16 @@ def mystery(sz):
 
 
 def career(img, ks, y, t, t0, step=0.3):
-    n = len(ks); h = 165 if n <= 3 else (150 if n <= 4 else 118); gap = min(250, 1000 / n); x0 = cx - gap * (n - 1) / 2
+    n = len(ks); h = 140 if n <= 3 else (128 if n <= 4 else 100); gap = min(250, 1000 / n); x0 = cx - gap * (n - 1) / 2
     d = ImageDraw.Draw(img)
     for j, k in enumerate(ks):
         x = x0 + gap * j; tj = t0 + step * j
         if j and t > tj - 0.05:
             xa = x - gap / 2; d.polygon([(xa - 12, y - 14), (xa + 10, y), (xa - 12, y + 14)], fill=WHITE)
-        pop(img, logo(k, h), x, y, t, tj, 0.25, (-4, 3, -3, 4, -2, 3)[j])
+        r_ = h * 0.66
+        if t > tj: d.ellipse((x - r_, y - r_, x + r_, y + r_), fill=(245, 245, 248))
+        el = logo(k, h) if os.path.exists(LOG + k + ".png") else chip(k, 40, WHITE, INK)
+        pop(img, el, x, y, t, tj, 0.25, (-4, 3, -3, 4, -2, 3)[j])
 
 
 # ---- painel de aeroporto (split-flap) ----
@@ -114,8 +119,8 @@ def s0(img, t, T):
     td = wq(0, "duvido", 2.0) - 0.1
     if t > td:
         flash(img, t, td, (255, 255, 255), 160)
-        pop(img, mystery(230), cx - 150, 1215, t, td, 0.25, -5)
-        pop(img, stamp("DUVIDO O 4º!", 92, RED), cx + 170, 1230, t, td + 0.1, 0.22, -6)
+        pop(img, mystery(210), cx - 330, 1225, t, td, 0.25, -5)
+        pop(img, stamp("DUVIDO O 4º!", 92, RED), cx + 120, 1230, t, td + 0.1, 0.22, -6)
 
 
 def make_q(r):
@@ -137,10 +142,10 @@ def make_q(r):
         f = face(ph, 440); pop(img, f if f else jersey2(name.split()[0], 0, 360, (20, 120, 60), WHITE, WHITE), cx, 640, t, 0.0, 0.3, -2)
         pop(img, check(110, True), cx + 200, 820, t, 0.1)
         pop(img, txt(name, 92 if len(name) < 13 else 76, WHITE, 12), cx, 925, t, 0.05, 0.25, 2)
-        career(img, ks, 1090, 9, 0)
-        pop(img, sticker(st, 46), cx, 1215, t, 0.25, 0.2, -3)
+        career(img, ks, 1075, 9, 0)
+        pop(img, sticker(st, 46), cx, 1250, t, 0.25, 0.2, -3)
         c = cred(ph)
-        if c: paste(img, text_el(c, font("sb", 24), (235, 235, 235), 3), cx, 1310, 0.9)
+        if c: paste(img, text_el(c, font("sb", 24), (235, 235, 235), 3), cx, 1335, 0.9)
     return sq, sa
 
 
