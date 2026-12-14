@@ -250,7 +250,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   em todo corte); falas de personagem/jogo/susto (L) reaproveitam o trecho do longo. Página 2: longo + 8 shorts v3 (Caderno_P2_v3_shortN.mp4) APROVADOS e
   agendados (draft false) em 10/12.
 
-## Página 3 — FEITA em 13/12/2026 (tarefa automática de domingo; rascunhos no Metricool aguardando "aprovado")
+## Página 3 — FEITA em 13/12/2026 — APROVADA pelo usuário e AGENDADA (draft false) em 14/12
 - Crendice: jogar o dente de leite no telhado com o versinho ("Mourão, mourão, leva esse dente podre e me dá um são"). Criatura: **Romãozinho** (pedido nos comentários do YouTube em 12/12: "faz do Romãozinho"). Não repetir.
   Lenda usada: menino que comeu o frango do almoço do pai, levou só os ossos e mentiu que a mãe comeu com outro homem; o pai voltou cego de raiva e a mãe "não viu o dia nascer" (sem violência mostrada); a mãe amaldiçoou: nunca crescer, nunca morrer, nunca descansar. Joga pedra nos telhados e ri.
   Regras do episódio (inventadas sobre a lenda): ele pega o dente que as crianças jogam no telhado; quem sobe pra buscar o dente perde o lugar pra ele; ele imita a voz da mãe dos outros; não pisca; não aguenta a verdade ("Romão, a sua mãe não fez nada").
