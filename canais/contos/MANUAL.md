@@ -249,3 +249,23 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   vêm das cenas do longo (shorts3.py: cena esticada pra caber na frase, SPAN = trecho certo da cena, ambiente do longo sem voz em bed.wav, whoosh e punch-in
   em todo corte); falas de personagem/jogo/susto (L) reaproveitam o trecho do longo. Página 2: longo + 8 shorts v3 (Caderno_P2_v3_shortN.mp4) APROVADOS e
   agendados (draft false) em 10/12.
+
+## Página 3 — FEITA em 13/12/2026 (tarefa automática de domingo; rascunhos no Metricool aguardando "aprovado")
+- Crendice: jogar o dente de leite no telhado com o versinho ("Mourão, mourão, leva esse dente podre e me dá um são"). Criatura: **Romãozinho** (pedido nos comentários do YouTube em 12/12: "faz do Romãozinho"). Não repetir.
+  Lenda usada: menino que comeu o frango do almoço do pai, levou só os ossos e mentiu que a mãe comeu com outro homem; o pai voltou cego de raiva e a mãe "não viu o dia nascer" (sem violência mostrada); a mãe amaldiçoou: nunca crescer, nunca morrer, nunca descansar. Joga pedra nos telhados e ri.
+  Regras do episódio (inventadas sobre a lenda): ele pega o dente que as crianças jogam no telhado; quem sobe pra buscar o dente perde o lugar pra ele; ele imita a voz da mãe dos outros; não pisca; não aguenta a verdade ("Romão, a sua mãe não fez nada").
+- Fio da Página 2 resolvido: a foto do quarto com a cama virada era MENTIRA do Romãozinho, que roubou o celular da Vó Cida da gaveta (devolvido no telhado com 127 fotos de meninos jogando dente). Final: o seu dente de leite nasce de novo e você não cresce mais nem 1 cm (fio pra frente, se quiser).
+- Jogo (3 rodadas): 1 = pisca × não pisca (videochamada do plantão × janela); 2 = pinta (telhado, impostora "rose_nm" sem a pinta × porta da cozinha com lanterna); 3 = "QUAL É O FILHO DELA?" — dois de você, o de verdade está BANGUELA ("kidg", sem o canino) e a cópia de boca cheia; Caramelo rosna pra cópia.
+- Personagens novos em chars.py (longo3): "rose_nm" (Dona Rose sem a pinta), "kidg" (você banguela — usar em toda cena depois de perder o dente), "romao" (Romãozinho: menino escuro, camisa velha, sujo de terra, sem óculos). Novo parâmetro de boca: gap. Fundos novos (FLUX, só cenário): telhado (parede + beira do telhado, EAVE=382), quarto_telha (telhas vistas de dentro), mangueira.
+- Motor: canais/contos/caderno/longo3 (film.py = film_head.py helpers da P2 + film_p3.py cenas novas: ceiling com poeira e "TOC", roof com busto atrás da beira do telhado e escada, mango, sill, plate, throw, heights, mirror, lantern_mom, romao_road, marmita, two_kids, vcall, gallery, morph cópia→Romãozinho). getaudio.py tira o áudio do resultado do Speko salvo em arquivo.
+- Voz: 11 chamadas ElevenLabs v3 no longo (≈7,5 mil caracteres) + 3 dos shorts. Romãozinho e "você" = Aline com pitch +14% / +8%. Saldo Speko antes: US$ 2,15.
+- Trilhas: Moorland, Comfortable Mystery 4, Dark Walk, Nerves, Night of Chaos, Ossuary 5 - Rest, Malicious, Ouroboros, Lasting Hope, Wholesome, Rites, Ice Flow. Fontes da tela "a crendice é real": "O arremesso dos dentes de leite" (estudo etnográfico, Portugal) e Portal São Francisco (Romãozinho).
+- Longo: "Se a Sua Mãe Te Chamar Pra Subir no Telhado às 3 da Manhã… NÃO SUBA", 10:12, seg 14/12 21:00, uuid -5256798252622068769. Arquivo contos/2026-12/Caderno_da_Vo_Pagina3_LONGO.mp4 + _thumb.jpg.
+- Shorts v3 (narração própria, contos/2026-12/Caderno_P3_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
+  1 ter 15/12 12:00 "Se a Sua Mãe Te Chamar Pra Subir no Telhado às 3 da Manhã… NÃO SUBA" (8274010735831107662)
+  2 ter 19:00 "Se a Sua Vó Mandar Jogar o Dente no Telhado… NUNCA VAI BUSCAR" (8145508432588587629) — sem rodada do jogo
+  3 qua 16/12 12:00 "Se o Celular da Sua Vó Que Morreu Mandar Foto às 3 da Manhã… NÃO ABRA" (-8643510814296881047) — sem rodada do jogo
+  4 qua 19:00 "Se a Sua Mãe Bater na Sua Janela de Madrugada… OLHA SE ELA PISCA" (-8838071205348818018)
+  5 qui 17/12 12:00 "Se Aparecerem Dois de Você no Corredor às 3 da Manhã… OLHA O DENTE" (7682970807605609117)
+  6 qui 19:00 "Se o Seu Dente de Leite Nascer de Novo… VOCÊ NUNCA MAIS CRESCE" (897184368097905183) — sem rodada do jogo
+- Aprendizado: short que começa em tela preta (lanterna apagada) não serve — o 1º quadro tem que ser o familiar/cópia na tela (short 5 refeito começando nos dois de você).
