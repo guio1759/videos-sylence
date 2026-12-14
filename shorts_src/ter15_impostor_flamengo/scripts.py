@@ -1,0 +1,10 @@
+QUIZ=[('Um desses craques NUNCA jogou no Flamengo!', 1.12, 0.05),
+      ('O Yuri Alberto topa jogar lá. E esses aqui? Valendo!', 1.12, 0.1),
+      ('Rodada um. Três desses vestiram o manto.', 1.1, 2.4),
+      ('Thiago Silva! Ídolo do Fluminense, nunca jogou no Flamengo.', 1.08, 0.2),
+      ('Rodada dois. Agora complicou.', 1.1, 2.4),
+      ('Ronaldo! Treinou na Gávea em dois mil e oito, mas assinou com o Corinthians.', 1.1, 0.2),
+      ('Agora só palmeirense raiz.', 1.05, 2.4),
+      ('São Marcos! Só jogou no Palmeiras.', 1.05, 0.15),
+      ('E presta atenção: o Alex, ídolo do Verdão, jogou no Flamengo em dois mil!', 1.1, 0.2),
+      ('Quantos você acertou? Comenta de zero a três e marca um flamenguista!', 1.12, 0.1)]
