@@ -76,7 +76,16 @@ O usuário gostou porque é "bem fluido e prende". Manter NOSSO formato (gráfic
 8. Final com reviravolta + gancho para a próxima parte.
 O vídeo de referência NÃO vai para o repositório (é de outro criador e o repo é público); só estas notas.
 
-## 1. Escolher o tema (o que funciona) — atualizado 07/12/2026 (relatório semanal, dados 30/11–06/12 vs 23–29/11)
+## 1. Escolher o tema (o que funciona) — atualizado 14/12/2026 (relatório semanal, dados 07–13/12 vs 30/11–06/12)
+**Semana 07–13/12 (13 shorts; 12/12 teve só 1 — faltou o das 19:30; YouTube com dados até 12/12):**
+- TikTok 6.060 views (+116%; média 466 vs 234), Instagram 16.452 (+49%; média 1.266 vs 919), YouTube shorts média 1.251 (11 shorts, vs ~1.040). Seguidores: YT +17 (774→791), TikTok +4, IG +1 (vs +13).
+- TOP: (1) Copa Rio 1951 "tomou 4x0 da Juventus e 14 dias depois tirou a taça" (13/12 12:30) IG 4.361 com **138 compartilhamentos** (resto da semana: 0–5) + TikTok 511, YT pendente; (2) Você prefere "MUNDIAL ou ABEL?" (09/12 12:30) 4.033 somando redes, YT 1.870 (melhor YT); (3) ICEBERG #2 Mamelodi (11/12 12:30) 3.247. **História do clube que vira briga de torcida ("conta SIM, discorda?") = o que mais se espalha.**
+- PIOR: "€15 MILHÕES podem virar ZERO" (Corinthians/liminar, 10/12 19:30) 1.705 — IG 187; e "STJD ARQUIVOU" (08/12 19:30) 1.761 — IG 171. 2ª semana seguida: **bastidor jurídico/mercado flopa no IG** (antes: Barboza 161).
+- Slot × formato no IG: os 7 posts das 12:30 (quadros: quiz, você prefere, top 5, iceberg, Nesse mundo, história) fizeram média **1.889**; os 6 das 19:30 (notícia) **539** (284 sem o Veiga, que tinha "TITULAR ou RESERVA?"). No TikTok e YT os dois slots empatam (~470 / ~1.200). Às 19:30, usar notícia SÓ com debate de torcida (A/B sobre uma pessoa), nunca processo/STJD/liminar.
+- "Nesse mundo…" (12/12): IG 47,8 s médios e YT 35 s (599 min) — de novo a maior retenção do canal. Manter 1x/semana.
+- Longo de qua 09/12 ("A torcida pediu a saída do Abel") 27 views, 40 s médios; longo de dom 06/12 31 views. Longos não estão sendo achados (shorts têm 1.000+).
+- **Mudar esta semana:** (a) 19:30 = notícia com debate de torcida sobre uma pessoa ou quadro; zero processo/STJD/liminar/mercado; (b) 1 "história do clube que vira briga" por semana no estilo Copa Rio 51 (fato histórico + "conta SIM? discorda?"); (c) conferir que saem os 2 shorts todo dia (12/12 saiu 1).
+
 **Semana 30/11–06/12 (12 shorts publicados; YouTube com dados só até 04/12 por atraso da API):**
 - TikTok 2.682 views (−62% vs 7.113, mas com 12 posts contra 30); média por vídeo estável (223 vs 237). Instagram 10.827 views em 12 Reels, média 902 (vs 870). YouTube shorts média 1.041 (8 shorts até 04/12; 1.189 sem o do Sinho). Seguidores: YT +11 (vs +40), IG +13 (vs +60), TikTok +1 (vs +10) — a semana da final da Libertadores puxava muito mais.
 - TOP: (1) "Do TÍTULO à SÉRIE B: Botafogo" (Top 5, 03/12 12:30) 3.534 somando redes, YT 1.916 (618 min, melhor da semana) e 24 curtidas/5 coment. no TikTok; (2) ICEBERG Grêmio x Palmeiras (04/12 12:30) 3.176, IG 1.919, YT 1.107 (292 min); (3) Inter na Série B aos 47' (03/12 19:30) 2.789. **Quadros da 0.3 (Top 5, Iceberg) ligados a fato quente > notícia simples.**

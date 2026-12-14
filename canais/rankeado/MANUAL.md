@@ -23,6 +23,14 @@ Atenção 08/12: o clone completo do branch trava (vídeos pesados). Use `git fe
 Fotos 07/12 à noite: o Commons deu 429 em TUDO (API e upload) por ~20 min depois de umas 10 buscas seguidas; esperar com 1 teste a cada 4 min (rk15/espera.sh) resolveu. Original pequeno: a URL do imageinfo vem com '?utm_…' (tirar!) e original < 960 px só baixa como miniatura de tamanho padrão (250/330/500/960/1280) — baixa2.py do rk15 já faz isso. Openverse também limita (1 busca/min) e acha pouco para itens obscuros; Pixabay não tem essas cachoeiras.
 
 ## O que funciona
+**Relatório 14/12/2026 (dados 07–13/12 vs 30/11–06/12):**
+- Semana: 7 shorts. YouTube shorts média 1.116 (6 com dados, vs ~606) — todos entre 1.014 e 1.224; TikTok 2.906 (média 415, estável); Instagram 3.236 (−47%; média 462 vs 877). Inscritos YT 18→27 (+9), TikTok 14→17, IG 13→13.
+- TOP: (1) "Cada estado desses é MAIOR que um PAÍS" (10/12) 2.728 somando redes — IG 1.137 e 51 curtidas (3x a mediana do IG); (2) Lagos "o nº 1 se chama MAR" (07/12) 2.020 — TikTok 771 (melhor TikTok); (3) Luas maiores que planeta (09/12) 1.878. **Tema com o Brasil dentro ("seu estado entrou?") puxa o IG; virada no gancho segue valendo no YT.**
+- PIOR: Cachoeiras (08/12) 1.576 — TikTok 150 (menor da semana), legenda A/B longa demais.
+- Longo quiz "Adivinhe o país em 3 dicas" (sáb 12/12) 29 views, 4:16 médios: quem entra assiste, mas quase ninguém entra. Longo de dom 13/12 ainda sem dados.
+- Aviões/aeroportos/estátuas (11–13/12) ficaram na média do YT mas fracos no IG (175–616): IG prefere geografia/Brasil.
+- **Mudar esta semana:** (a) 1–2 rankings com o Brasil dentro (estados, cidades, rios, praias do BR) e CTA "comenta o seu estado"; (b) legenda A/B em 1 linha curta; (c) longo: título/thumb com a virada do quiz ("só 1% acerta o nº 1") para ganhar clique.
+
 **Relatório 07/12/2026 (dados 30/11–06/12 vs 24–29/11):**
 - Semana: 7 shorts. TikTok 2.561 views (+73%; média 366 vs 247), Instagram 6.066 (+53%; média 867 vs 659), YouTube shorts 3.029 em 5 até 04/12 (vs 4.932 em 6). Seguidores: YT 15→18, IG 5→13, TikTok 5→14. Longo quiz de 05/12 ainda sem dados.
 - TOP: (1) Montanhas/zona da morte + virada Mauna Kea (05/12) 2.402+ (IG 1.962 com 29,5 s médios, TikTok 440; YT pendente); (2) Sistema solar (01/12) 2.205 (YT 1.192, 473 min); (3) Cidades mais populosas "a nº 1 nem é Tóquio" (02/12) 2.055 (TikTok 460, IG 1.320). Geografia/espaço com VIRADA ("o nº 1 não é o que você pensa") é o filão.

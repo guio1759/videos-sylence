@@ -170,7 +170,16 @@ mais cortes por cena (2–3 imagens por fala longa), close-ups e zoom rápido no
 de verdade (lamparina, tela do celular), tremor de câmera de mão, transições criativas (glitch, apagão, tela de celular virando a cena).
 Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 
-## O que funciona (relatório semanal — atualizado 07/12/2026, dados 30/11–06/12 vs 23–29/11)
+## O que funciona (relatório semanal — atualizado 14/12/2026, dados 07–13/12 vs 30/11–06/12)
+**Semana 07–13/12 (14 shorts, 10 do "Caderno da Vó" + 2 longos):**
+- YouTube explodiu: views de vídeos da semana 20.165 (vs 7.865, +156%), inscritos 136→200 (+64, vs +33). TikTok 3.762 (média 269 vs 279) com +14 seguidores; Instagram 4.978 (média 356 vs 555) com +13.
+- TOP: (1) "Sua Mãe NUNCA Fez Cuscuz… Então Quem É Essa?" (09/12 12:00) **YT 9.924 views / 3.494 min** + IG 894 + TikTok 379 = 11.197; (2) "Pés pra porta é posição de defunto" / virar a cama (12/12 19:00) 2.589 (IG 1.216, melhor IG); (3) "Se a Sua Mãe Virar a Sua Cama Pra Porta… NÃO DEITE" (11/12 12:00) 2.432 (YT 1.709). **Fórmula: "alguém da família faz algo normal que ela NUNCA faz" + regra da vó como saída.** Detalhe doméstico concreto (cuscuz, cama, chinelo) > sobrenatural explícito.
+- PIOR: os 2 shorts de "teste" de 10/12 — "Olha o Espelho: TEM ALGO ERRADO" 710 somando redes (YT 129) e "QUAL É A SUA MÃE? 6 segundos" 780 (YT 107), contra mediana de ~1.150 no YT dos outros. Desafio/adivinhação sem história não segura: short sempre com mini-história completa.
+- Longos subiram 20–30x: Página 1 (07/12) 248 views, 2:46 médios; Página 2 (10/12) 348 views, 3:14 médios (vs Chamado 12 views). O formato Caderno da Vó funciona também no longo.
+- O Chamado Cap. 7–8 (07/12, formato antigo) 338–1.005: fim confirmado do formato capítulos.
+- IG caiu (comentários 1 vs 31): legendas "Comenta 👇" genéricas; as de A/B com escolha concreta seguem melhores no TikTok (21–30 curtidas).
+- **Mudar esta semana:** (a) 2–3 shorts da próxima Página na fórmula "sua mãe/vó NUNCA faz X… então quem é essa?" com detalhe doméstico no título; (b) cortar shorts de teste/adivinhação; (c) legenda sempre A/B concreta, nunca só "Comenta 👇".
+
 - Semana: 12 shorts. TikTok 2.868 views (média 239 vs 332), Instagram 6.561 (média 547 vs 598), YouTube shorts 6.356 em 8 até 04/12 (vs 7.974 em 10). Inscritos YT 103→136 (+33, maior crescimento dos canais); IG +8, TikTok +6.
 - TOP: Matinta Cap.1 "Nunca assobie de volta" (30/11 12h) 3.804 somando redes (TikTok 499, IG 2.039 com 26 s médios, YT 1.266 com 876 min); Cap.2 3.415 (IG 1.773); Cap.3 1.979. Folclore clássico + escolha A/B na legenda = 22–49 curtidas por TikTok.
 - O padrão "lenda + celular" (O Chamado / Áudio das 3:17, 04–06/12) rendeu ~1/3: TikTok 95–154 (média 130 vs 442 nos caps 1–4 da Matinta), IG 44–199 (média 125 vs 1.228), YT 30–178. Legendas do Chamado não tinham pergunta → 0 comentários no TikTok nos 6. Amostra pequena, mas é queda forte.

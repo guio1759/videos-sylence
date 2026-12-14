@@ -55,7 +55,15 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 ## O QUE FICOU DE FORA / A MELHORAR
 - Ver métricas do Sudário (retenção do cold open, CTR da thumb "DNA TEST") antes do próximo longo.
 
-## O que funciona (relatório semanal — atualizado 07/12/2026, dados 30/11–06/12)
+## O que funciona (relatório semanal — atualizado 14/12/2026, dados 07–13/12 vs 30/11–06/12)
+**Semana 07–13/12 (14 shorts + longos Maine 08/12 e Lady Be Good 11/12 — os 2 longos foram publicados, mas o Metricool ainda não trouxe números deles):**
+- YouTube shorts média 271 views (9 com dados, vs ~90) — 3x; inscritos 4→7. TikTok parado: 1.698 (média 121 vs 120), 0 comentários, +1 seguidor. Instagram 2.103, mas 1.065 vieram do D.B. Cooper reciclado com 2,9 s médios (89% pulam) — sem ele, média 80.
+- TOP: (1) "Divers Found the Ship a Nazi Spy Sub Sank" (09/12 13h) 709 somando redes, YT 512; (2) "The 1898 Photo That Shocked the World" (08/12 21h) 683, YT 432 com 38 s médios (277 min, melhor retenção pela 2ª semana); (3) "The American Who Came Back as a Nazi Spy" (09/12 21h) 595. **Descoberta recente ("divers just found") e foto real impressionante > fato explicado.**
+- PIOR: "A Nazi Spy Caught Because of a Newspaper" (10/12 13h) 195 — IG 15, YT 68 (6 s médios): o título entrega a resposta.
+- Comentários = 0 em todas as redes de novo, mesmo nos shorts do Lady Be Good que já tinham pergunta. Pergunta precisa ser de lado/escolha curta e aparecer TAMBÉM na tela final ("Stay or walk? 👇").
+- Shorts do Lady Be Good (12–13/12): TikTok 118–125, IG 19–136; YT ainda sem dados.
+- **Mudar esta semana:** (a) nenhum título/gancho que entregue a resposta (proibido "caught because of X"); preferir "just found", data/hora exata, foto real; (b) pergunta de escolha também na tela final; (c) não republicar short antigo no IG (D.B. Cooper: 2,9 s médios).
+
 - Semana: 10 shorts. TikTok 1.174 views (média 117; semana anterior 1 short, 62), Instagram 1.074 (média 107), YouTube shorts 457 (5 até 04/12). Longo Hiroshima (02/12) 4 views no YT (média 176 s assistidos); Sudário (04/12) ainda sem dados. Seguidores: YT 1→4, IG ~6, TikTok sem dado.
 - TOP: (1) "August 6, 1945. 8:15 AM" (03/12 21h) 441 somando redes — YT 162 com 18 s médios e 51 min (melhor), IG 12,7 s médios; (2) "He forgot one small thing" (03/12 13h) 374, YT 175; (3) "She thought it was his phone number" (D.B. Cooper, 30/11 21h) 339, IG 218 (melhor IG). **Gancho com hora/data exata ou mistério sem revelar a virada > título que entrega o fato.**
 - PIOR: "He survived Hiroshima… then took a train home to Nagasaki" (02/12 13h): IG 18 views (2,5 s médios), YT 32 — o gancho entrega a virada inteira. Também o longo do dia (4 views): canal com 4 inscritos ainda não tem quem veja longo; os shorts são a porta.

@@ -61,6 +61,11 @@ O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto pr�
 - Ideias B ainda não usadas: "How airlines make money from credit cards", "Where your Netflix money goes", "Why your grocery bill went up", "How BNPL (Klarna/Affirm) makes money".
 
 ## O que funciona
+- 14/12/2026 (dados 07–13/12; YouTube só até 10/12): 399 views na semana (vs 93), inscritos 19→21. Longo Spirit (05/12) 119 views, 43 s médios; longo Starbucks (09/12, piloto v2) só 12 views, mas **3:06 médios (4x o Spirit)** — o v2 segura quem entra, falta descoberta (título/thumb). Longo Costco (12/12) sem dados ainda.
+- Shorts: melhor "How Spirit Made Money Selling the Cheapest Seats" 180 views (explica o modelo de negócio); "Spirit Said Yes to $33.50" 77. Shorts de notícia/queda ("Asked for $500 Million", "Lost 47% in One Day", "What's Left of Spirit") 0–2 views. **Short que ensina "como a empresa ganha dinheiro" > short de manchete.**
+- A partir da semana que vem, comparar o Costco (formato B) com o Starbucks.
+- **Mudar esta semana:** shorts cortados do longo sempre no ângulo "como ganham/perdem dinheiro" com número no título; nada de short-manchete.
+
 - 07/12/2026: 1º longo (Spirit Airlines, 05/12) e 2 shorts publicados; a API do YouTube ainda não trouxe views (atraso de 2–3 dias). Inscritos 18→19. Comparar no relatório de 14/12.
 
 
