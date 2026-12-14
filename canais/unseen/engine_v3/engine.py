@@ -14,7 +14,7 @@ SC = min(W, H) / 1080  # escala de fontes
 INK = (8, 8, 10); BONE = (238, 228, 208); RED = (214, 32, 40); AMB = (255, 196, 70); GREEN = (90, 255, 150)
 FD = "/home/claude/videos-sylence/assets/fonts/"
 IMG = BASE + "/img/"
-CRED = json.load(open(IMG + "creditos.json"))
+CRED = json.loads(open(IMG + "creditos.json").read().replace("Unknown authorUnknown author", "Unknown author"))
 import importlib
 CFG = getattr(importlib.import_module(os.environ.get("SCR", "script")), "CFG", {})
 
@@ -388,6 +388,7 @@ def s_quote(img, t, dur, a):
     txt = " ".join(a); n = int(len(txt) * min(1, t / max(0.8, min(1.4, dur * 0.3))))
     shown = txt[:n]; l1 = a[0][:min(n, len(a[0]))]; l2 = shown[len(a[0]) + 1:] if n > len(a[0]) else ""
     fs = 76 * SC if not VERT else 58
+    while max(F("mono", fs * 0.8).getlength(a[0]), F("mono", fs * 0.8).getlength(" ".join(a[1:]))) > pw * 0.88 and fs > 20: fs *= 0.95
     d.text((pw / 2, ph * 0.45), l1, font=F("mono", fs * 0.8), fill=INK, anchor="mm"); d.text((pw / 2, ph * 0.66), l2, font=F("mono", fs * 0.8), fill=RED, anchor="mm")
     paste(img, p, W / 2, H / 2, 1, 0.9 + 0.1 * eout(t / 0.4), -1.5)
     S.cred = None
@@ -544,8 +545,8 @@ def s_dossier(img, t, dur, a):
     d.rectangle((0, 0, fw - 1, fh - 1), outline=(150, 120, 70), width=6); d.rectangle((fw * 0.62, -2, fw * 0.95, fh * 0.07), fill=(196, 166, 112))
     d.text((fw * 0.05, fh * 0.07), CFG.get("dossier_head", "FEDERAL BUREAU OF INVESTIGATION"), font=F("mono", fh * 0.035), fill=(70, 50, 30))
     d.line((fw * 0.05, fh * 0.13, fw * 0.95, fh * 0.13), fill=(110, 80, 50), width=3)
-    pw = int(fw * (0.36 if not VERT else 0.62)); im = photo(key, "gray"); ph = int(pw * im.height / im.width)
-    if ph > fh * 0.62: ph = int(fh * 0.62); pw = int(ph * im.width / im.height)
+    pw = int(fw * (0.36 if not VERT else 0.5)); im = photo(key, "gray"); ph = int(pw * im.height / im.width)
+    if ph > fh * (0.62 if not VERT else 0.5): ph = int(fh * (0.62 if not VERT else 0.5)); pw = int(ph * im.width / im.height)
     pic = im.resize((pw, ph), Image.BILINEAR).convert("RGBA"); fr = Image.new("RGBA", (pw + 24, ph + 24), (245, 240, 230, 255)); fr.alpha_composite(pic, (12, 12))
     f.alpha_composite(fr.rotate(-3, expand=True, resample=Image.BILINEAR), (int(fw * 0.05), int(fh * 0.18)))
     d = ImageDraw.Draw(f); tx = fw * 0.05 + pw + 70
@@ -730,17 +731,69 @@ def s_route(img, t, dur, a):
     S.cred = None
 
 
+
+CLOCK = {}
+def _secs(x):
+    h, m, z = [int(v) for v in x.split(":")]; return h * 3600 + m * 60 + z
+@sc("clock")
+def s_clock(img, t, dur, a):
+    """clock:H:MM:SS|TEXTO — relógio digital âmbar que corre do relógio anterior até este; com CFG clock_zero mostra a contagem até a explosão."""
+    v = _secs(a[0]); prev = CLOCK.get(S.i, v - 60)
+    bgk = CFG.get("clock_bg")
+    if bgk: img.alpha_composite(blurbg(bgk, "gray")); img.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 165)))
+    else: img.alpha_composite(darkbg("dark"))
+    u = eout(t / 1.1); cur = prev + (v - prev) * u
+    h = int(cur // 3600); m = int(cur % 3600 // 60); z = int(cur % 60)
+    fs = 300 * SC if not VERT else 210; cy = H * (0.45 if not VERT else 0.42)
+    paste(img, text_el(f"{h}:{m:02d}:{z:02d}", "mono", fs, AMB, 0), W / 2, cy)
+    paste(img, text_el("AM" if h < 12 else "PM", "bebas", 80 * SC if not VERT else 80, AMB, 0, track=6), W / 2, cy + (190 * SC if not VERT else 150))
+    zero = CFG.get("clock_zero")
+    if zero:
+        zz = _secs(zero); st = _secs(CFG.get("clock_start", "8:46:00")); left = max(0, zz - cur); fr = min(1, max(0, (cur - st) / (zz - st)))
+        bw = W * (0.6 if not VERT else 0.8); bx = W / 2 - bw / 2; by = cy + (270 * SC if not VERT else 230); d = ImageDraw.Draw(img)
+        d.rectangle((bx, by, bx + bw, by + 22 * SC), outline=BONE, width=3); d.rectangle((bx + 4, by + 4, bx + 4 + (bw - 8) * fr, by + 22 * SC - 4), fill=RED)
+        lab = "DETONATION" if left <= 0 else (f"{int(left // 60)} MIN {int(left % 60):02d} SEC TO DETONATION" if cur >= st else "")
+        if lab: paste(img, text_el(lab, "bebas", 58 * SC if not VERT else 62, RED if left <= 0 or left < 300 else BONE, 0, track=4), W / 2, by + (75 * SC if not VERT else 80))
+    if len(a) > 1 and a[1] and t > 0.3:
+        e = text_el(a[1], "anton", 90 * SC if not VERT else 84, BONE, 0); b2 = Image.new("RGBA", (e.width + 40, e.height), RED + (255,)); b2.alpha_composite(e, (20, 0))
+        paste(img, b2, W / 2, H * (0.17 if not VERT else 0.22), 1, back((t - 0.3) / 0.35), -2)
+    S.cred = None
+
+
+@sc("shock")
+def s_shock(img, t, dur, a):
+    """shock:foto|TEXTO|SUB — a foto treme, clarão branco e onda de choque em anel."""
+    key = a[0]; mode = "color"
+    kb(img, key, t, dur, mode, z=(1.22, 1.06), f0=(.5, .5), f1=(.5, .45))
+    tb = 0.12
+    if t > tb:
+        u = t - tb; lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        for q in range(3):
+            r = (u * 1.4 - q * 0.12) * max(W, H)
+            al = int(max(0, 230 * (1 - u / 1.3)) / (q + 1))
+            if r > 0 and al > 0: d.ellipse((W / 2 - r, H * 0.55 - r * 0.55, W / 2 + r, H * 0.55 + r * 0.55), outline=(255, 236, 210, al), width=int(26 * SC) if not VERT else 26)
+        img.alpha_composite(lay)
+    flash(img, t, tb, 0.6, a=255)
+    if t < 1.4: S.shake = max(S.shake, 1.2 * (1 - t / 1.4))
+    if len(a) > 1 and t > 0.5:
+        cy = H * (0.3 if VERT else 0.38)
+        paste(img, text_el(a[1], "anton", 150 if VERT else 170 * SC, BONE, 8), W / 2, cy, 1, max(0.8, back((t - 0.5) / 0.3)))
+        if len(a) > 2:
+            e = text_el(a[2], "anton", 100 if VERT else 110 * SC, BONE, 0); b2 = Image.new("RGBA", (e.width + 40, e.height), RED + (255,)); b2.alpha_composite(e, (20, 0))
+            paste(img, b2, W / 2, cy + (160 if VERT else 165 * SC), 1, 1 + 0.35 * (1 - eout((t - 0.5) / 0.25)), -3)
+
 # ---------------- motor ----------------
 class Story:
     def __init__(self, tl):
         j = json.load(open(tl)); self.segs = j["segs"]; self.words = j["words"]; self.total = j["total"]; self.cred = None
         self.chap = j.get("chap", {}); self.glitch = 0; self.shake = 0; self.i = 0
         # valores anteriores para year/meter
-        py, pm = None, 0.5
+        py, pm, pc = None, 0.5, None
         for i, s in enumerate(self.segs):
             k, a = s["kind"], s["args"]
             if k == "year": YEARS[i] = py if py else int(a[0]) - 60; py = int(a[0])
             if k == "meter": METER[i] = pm; pm = float(a[0])
+            if k == "clock": CLOCK[i] = pc if pc is not None else _secs(a[0]) - 60; pc = _secs(a[0])
 
     def seg_at(self, T):
         for i, s in enumerate(self.segs):
@@ -781,10 +834,10 @@ class Story:
         h0 = CFG.get("hook0")
         if h0 and i == 0:
             a0 = 1.0 if T < s["end"] - 0.35 else max(0.0, (s["end"] - T) / 0.35)
-            paste(img, text_el(h0[0], "anton", (150 if not VERT else 130) * SC if not VERT else 130, BONE, 8), W / 2, H * (0.2 if not VERT else 0.22), a0)
+            paste(img, text_el(h0[0], "anton", (150 if not VERT else 130) * SC if not VERT else 130, BONE, 8), W / 2, H * (0.2 if not VERT else CFG.get("hook0_y", (0.22, 0.31))[0]), a0)
             if len(h0) > 1:
                 e = text_el(h0[1], "anton", (84 if not VERT else 80) * SC if not VERT else 80, BONE, 0); b2 = Image.new("RGBA", (e.width + 40, e.height), RED + (255,)); b2.alpha_composite(e, (20, 0))
-                paste(img, b2, W / 2, H * (0.33 if not VERT else 0.31), a0, 1, -2)
+                paste(img, b2, W / 2, H * (0.33 if not VERT else CFG.get("hook0_y", (0.22, 0.31))[1]), a0, 1, -2)
         if s["kind"] not in ("chapter", "end", "cta"): self.caption(img, T)
         return img.convert("RGB")
 

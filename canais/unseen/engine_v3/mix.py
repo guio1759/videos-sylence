@@ -4,6 +4,8 @@ import numpy as np
 from scipy.io import wavfile
 sys.path.insert(0, "/home/claude/videos-sylence/toolkit/common"); import sfx_encaixe as SE
 SR = 44100; MUS = "/home/claude/musica/"
+import importlib
+_CFG = getattr(importlib.import_module(os.environ.get("SCR", "script")), "CFG", {}) if os.environ.get("SCR") else {}
 CH_MUS = {0: ("Ether_Vox", 0), 1: ("Night_Vigil", 5), 2: ("Gathering_Darkness", 0), 3: ("Lost_Frontier", 5), 4: ("Anguish", 0), 5: ("Hiding_Your_Reality", 5), 6: ("Dreams_Become_Real", 0)}
 
 
@@ -16,6 +18,8 @@ def track(name, off, n):
 
 
 def main(tl, narr, out, fixed=None):
+    global CH_MUS
+    if _CFG.get("music"): CH_MUS = {k: (n, o) for k, (n, o) in enumerate(_CFG["music"])}
     j = json.load(open(tl)); segs = j["segs"]; total = j["total"]; N = int(total * SR)
     _, v = wavfile.read(narr); v = v.astype(np.float32) / 32768; vo = np.zeros(N, np.float32); vo[:min(N, len(v))] = v[:N]
     # trilha
@@ -37,7 +41,7 @@ def main(tl, narr, out, fixed=None):
     wh = ["whoosh_1", "whoosh_2", "whoosh_3", "swish_1"]
     for i, s in enumerate(segs):
         t0 = s["start"]; k = s["kind"]
-        if i: ev.append((t0, "whoosh_boom" if k in ("chapter", "hook") else ("glitch_1" if k in ("neg", "dna", "sonar") else wh[i % 4]), 0.5 if k == "chapter" else 0.32))
+        if i: ev.append((t0, "whoosh_boom" if k in ("chapter", "hook") else ("glitch_1" if k in ("neg", "dna", "sonar", "shock") else wh[i % 4]), 0.5 if k == "chapter" else 0.32))
         if k == "stamp": ev.append((t0 + 0.85, "tambor_impacto", 0.55))
         if k == "hook": ev.append((t0 + 0.8, "tambor_impacto", 0.6))
         if k == "bigtext": ev.append((t0 + 0.3, "tambor_impacto", 0.4))
@@ -60,6 +64,9 @@ def main(tl, narr, out, fixed=None):
             if any(x.startswith("!") for x in s["args"]): ev.append((t0 + min(s["end"] - t0 - 0.6, 0.6 + nl * 0.45) + 0.25, "tambor_impacto", 0.55))
         if k == "sonar": ev.append((t0 + 0.2, "riser", 0.2))
         if k == "snow": ev.append((t0 + 0.05, "sussurros", 0.12))
+        if k == "clock":
+            for q in range(int(min(4, (s["end"] - t0) / 0.5))): ev.append((t0 + 0.15 + q * 0.5, "tique", 0.35))
+        if k == "shock": ev.append((t0 + 0.12, "explosao", 0.9))
         if k == "route": ev.append((t0 + 0.25, "swish_1", 0.3)); ev.append((t0 + 1.2, "pop_1", 0.25))
     hooks = [s for s in segs if s["kind"] == "hook"]
     for s in hooks: ev.append((s["start"] + 0.75, "riser", 0.25))

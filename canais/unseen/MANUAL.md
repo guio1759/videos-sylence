@@ -8,6 +8,8 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 - D.B. Cooper (longo + 5 shorts, nov/2026)
 - Tsutomu Yamaguchi, sobreviveu às duas bombas (longo + 7 shorts, nov/2026)
 - **Sudário de Turim + o teste de DNA de 2026** (longo sex 04/12/2026 + 3 shorts seg 07/12 13:00 e 21:00, ter 08/12 13:00)
+- **Lady Be Good** (bombardeiro no Saara, piloto v3, longo sex 11/12 + 8 shorts)
+- **Explosão de Halifax, 1917** (Mont-Blanc × Imo, Vince Coleman, árvore de Natal de Boston) — longo ter 15/12/2026 20:00 + 6 shorts ter 21:00 → sex 18/12 13:00
 - **Operation Magpie / espiões nazistas em Maine (U-1230, Colepaugh e Gimpel, 1944) + naufrágio do SS Cornwallis achado em 2026** (longo ter 08/12/2026 20:00 + 6 shorts ter 21:00 → sex 11/12 13:00). Gancho atual: Nomad Exploration Team achou o Cornwallis (11/07/2026, anunciado out–nov/2026).
 
 ## DECISÃO DO USUÁRIO (03/12/2026, durante a produção do longo de 04/12)
@@ -75,3 +77,13 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 - Fotos: img/ não fica no repo; baixar de novo com dlx.py a partir de roteiros/2026-12-11_ladybegood_creditos_fotos.json e depois SOBRESCREVER img/creditos.json com esse arquivo (o dlx grava autor "Unknown author" duplicado). "sea" e "b24s" dão 429 por muito tempo — os shorts não usam.
 - Push: clone com --filter=blob:limit=2m + sparse-checkout sem *.mp4/*.wav (o clone cheio estoura o tempo); `git add --sparse` para os mp4 novos. Shorts recodificados a ~5,5 Mbps (25–35 MB).
 - 10/12/2026: usuário respondeu "aprovado" → os 7 shorts agendados (draft false; ids novos 461935901, 461935908, 461935919, 461935929, 461935943, 461935947, 461935958). O piloto Lady Be Good (longo sex 20:00 id 461935823 + short sex 21:00 id 461935830) também já consta agendado → estilo v3 aprovado como padrão do canal.
+
+## EXECUÇÃO SEG 14/12/2026 (tarefa automática) — Explosão de Halifax (longo ter 15/12 + 6 shorts)
+- Tema: Halifax Explosion (06/12/1917). Escolhido por: história real forte e pouco contada fora do Canadá, virada dupla (a multidão parou pra assistir → janelas cegaram centenas; termina na árvore de Natal que a Nova Escócia manda pra Boston todo ano desde 1971 = gancho de DEZEMBRO), muitas fotos de domínio público (Nova Scotia Archives, LAC, LOC, NARA) e 6 momentos distintos para shorts.
+- Longo: "They Watched a Ship Burn. Nobody Knew What Was Inside." 8:25, 90 frases (~1.420 palavras), 6 capítulos, Algenib 1.0. Thumb: nuvem real da explosão em laranja + "THEY WATCHED / A BOMB" + polaroid do Mont-Blanc com seta (engine_v3/thumb_halifax.py).
+- Shorts (roteiro próprio, 35–41 s, Algenib 1.05, 1 faixa cada): ter 21h "They All Went to the Window" · qua 13h "His Last Message: Good-bye Boys" (Coleman) · qua 21h "Half a Ton of Iron Flew Over a City" (âncora) · qui 13h "December 6, 1917. 8:46 AM." · qui 21h "2,000 Dead. No One Was Punished." · sex 13h "Why Canada Sends Boston a Christmas Tree".
+- Motor (engine_v3) ganhou: `clock:H:MM:SS|TEXTO` (relógio âmbar que corre do relógio anterior + barra/contagem até CFG clock_zero = motivo recorrente no lugar do medidor em histórias minuto a minuto), `shock:foto|TXT|SUB` (clarão + anel de onda de choque + tremida, som assets/sfx/explosao.wav sintetizado), CFG `music` (lista de faixas por capítulo lida pelo mix.py com SCR), CFG `hook0_y` (altura do gancho no 9:16 — usar quando o rosto fica embaixo do texto), `quote` encolhe a fonte para caber, dossier no 9:16 com foto menor (texto não fica sob a legenda), crédito "Unknown authorUnknown author" corrigido na leitura.
+- dlx.py: miniatura de 1280 px dá 429 em arquivo nunca pedido; agora tenta 960 → 1280 → 500 → 330 (960 quase sempre está em cache). Mesmo assim ~1 foto/min: baixar SÓ as fotos usadas no roteiro (lista fneed), começando pelas do cold open.
+- Regra reforçada na revisão: foto de DEPOIS da explosão (ruínas com neve) não pode ilustrar frase de ANTES (multidão olhando, navio chegando). Antes = harbor1900 / waterfront / mapa; depois = ruínas.
+- Fatos conferidos: Canadian Encyclopedia, Maritime Museum of the Atlantic, Parks Canada, USNI Naval History (fev/2024), WGBH, Yankee Magazine. Onde divergem, número conservador (mortos ~2.000; âncora "mais de 2 milhas"; carga "mais de 2.500 t"; cegos "centenas").
+- Cuidado com `pgrep -f` dentro de `bash -c` (casa com a própria linha de comando e trava a fila de render).
