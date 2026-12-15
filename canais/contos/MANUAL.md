@@ -24,6 +24,16 @@ Cada vídeo tem que ser uma história ou conto diferente: 1 vez sobre crenças b
 - Visual: animação (motor vetorial de canais/contos/caderno/longo3), mas com elenco NOVO a cada história (novos CFG em chars.py) e
   cenários novos; mais escuro e mais assustador que o Caderno (o terror tem que aparecer na thumb e nos primeiros 3 s).
 - Shorts: continuam 40–60 s, completos, com narração própria e gancho no 1º segundo, tirados da história da semana.
+- **CLAREZA (pedido do usuário 15/12): "histórias com sentido, que as pessoas consigam entender o que está acontecendo, sem colocar
+  várias coisas uma em cima da outra".** Regras: 1 protagonista, 1 ameaça, 1 regra/mistério central por história; cada cena
+  mostra exatamente o que a frase diz; nada de mecânicas paralelas (celular + jogo + benzedeira + foto + regra extra ao mesmo
+  tempo); toda virada é preparada antes (o espectador entende por que aconteceu); antes de gravar, resumir a história em 3 frases
+  (começo, meio, fim) — se não couber, simplificar. Na tela: um elemento de cada vez, sem texto em cima de texto ou de rosto.
+- **SHORTS (pedido do usuário 15/12): começo, meio e fim "bonitinho"**: situação clara nos 3 primeiros segundos → o que acontece →
+  final que FECHA aquela mini-história (resposta/virada ligada ao começo, nunca um final solto ou "nada a ver"). Tela cheia de
+  verdade (cena ocupando a tela, sem faixas, sem tela preta, sem tela dividida apertada, sem cortar rosto), legenda sem cobrir
+  rosto, nenhum quadro com erro (personagem cortado, texto sobreposto, cena que não bate com a fala). Conferir cada short na folha
+  de contato e refazer o que tiver qualquer quadro ruim.
 - Página 3 (Romãozinho) já está agendada até qui 17/12 e fica. A partir da quinta 17/12 21:00 vale este formato.
 
 ## Grade (decidida em 03/12/2026)
