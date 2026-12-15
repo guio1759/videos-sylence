@@ -3,6 +3,29 @@
 Terror e folclore brasileiro em pt-BR. YouTube, TikTok e Instagram. Marca Metricool **8387429**.
 Leia também CANAIS.md (grade, aprovação, regras gerais).
 
+## 🚨 DECISÃO DO USUÁRIO 15/12/2026 — FIM DO "CADERNO DA VÓ" (vale ACIMA de tudo abaixo)
+"Não estão passando das 500 views. Quero mais chamativo e foda. Caderno da Vó é sempre a mesma coisa, essa continuação é chata.
+Cada vídeo tem que ser uma história ou conto diferente: 1 vez sobre crenças brasileiras e 1 sobre lenda, folclore ou caso real."
+- **Acabou a série**: nada de "Página N", caderno, cartela de caderno, Vó Cida/Dona Zefa/Caramelo nem ganchos que continuam no próximo
+  vídeo. Cada longo é UMA história fechada, com personagens e lugar próprios, e termina nele mesmo.
+- **Rodízio dos 2 longos da semana**:
+  - SEGUNDA = **CRENÇA BRASILEIRA COM TERROR**: uma crendice/superstição real que todo brasileiro conhece (espelho na tempestade,
+    varrer a casa à noite, assobiar de madrugada, chinelo virado, apontar estrela, guarda-chuva aberto em casa, rede de defunto,
+    coruja rasga-mortalha, gato preto na estrada, ouvir chamar o nome…) virando uma história de terror pesada. Título em ordem/aviso.
+  - QUINTA = **LENDA / FOLCLORE / CASO REAL**: alterna entre lenda/criatura do folclore contada como história de terror e CASO REAL
+    brasileiro de mistério (ET de Varginha, Operação Prato, Chupa-cabra de 1997, Edifício Joelma e os 13 corpos, Corpo-seco de
+    Itaguaí, casa assombrada famosa…). Caso real = fatos verificados em 2 fontes, datas e lugares reais, sem inventar vítima; tom
+    respeitoso com mortes reais; o "terror" vem do mistério e dos relatos, sem violência gráfica.
+- **Mais chamativo**: cold open de 15–30 s com o momento mais assustador ANTES de qualquer contexto; susto/virada a cada ~60–90 s;
+  jumpscare com som; final seco com virada. Título curto e forte (≤ 60 caracteres, CAIXA ALTA parcial). Thumb: rosto/criatura
+  assustador GRANDE, olhos que brilham, 2–3 palavras gigantes, fundo saturado e contrastado (nada de cena clara e fofa).
+- Pode continuar usando o que funcionou: vozes ElevenLabs v3 com emoção, celular na tela quando fizer sentido, jogo "qual é o
+  verdadeiro?" quando couber na história (não é obrigatório), "a crendice/lenda é real" no fim com 1 fonte, pergunta nos comentários.
+- Visual: animação (motor vetorial de canais/contos/caderno/longo3), mas com elenco NOVO a cada história (novos CFG em chars.py) e
+  cenários novos; mais escuro e mais assustador que o Caderno (o terror tem que aparecer na thumb e nos primeiros 3 s).
+- Shorts: continuam 40–60 s, completos, com narração própria e gancho no 1º segundo, tirados da história da semana.
+- Página 3 (Romãozinho) já está agendada até qui 17/12 e fica. A partir da quinta 17/12 21:00 vale este formato.
+
 ## Grade (decidida em 03/12/2026)
 - Longos 16:9 (só YouTube): **seg e qui 21:00**.
 - Shorts 9:16 (Instagram REEL + TikTok + YouTube short): **12:00 e 19:00 todo dia**, feitos do longo, mas cada um COMPLETO (uma regra, desde 04/12; não mais capítulos).

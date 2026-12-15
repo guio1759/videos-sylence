@@ -22,7 +22,7 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 
 **Shorts cortados do longo (Unseen e Contos)**: cada longo rende os shorts dos slots seguintes até o próximo longo.
 - Unseen: longo de ter → 6 shorts (ter 21:00, qua 13:00/21:00, qui 13:00/21:00, sex 13:00); longo de sex → 8 shorts (sex 21:00 … ter 13:00).
-- Contos: longo de seg → 6 shorts (ter 12:00 … qui 19:00); longo de qui → 8 shorts (sex 12:00 … seg 19:00). **Desde 04/12 os shorts do Contos NÃO são mais capítulos (Parte 1, 2…): cada um é uma regra/história COMPLETA de 40–60 s do formato "O Caderno da Vó" (canais/contos/MANUAL.md).**
+- Contos: longo de seg → 6 shorts (ter 12:00 … qui 19:00); longo de qui → 8 shorts (sex 12:00 … seg 19:00). **Desde 04/12 os shorts do Contos NÃO são mais capítulos (Parte 1, 2…): cada um é uma história COMPLETA de 40–60 s. Desde 15/12 acabou a série "O Caderno da Vó": cada longo é uma história nova e fechada, seg = crença brasileira com terror, qui = lenda/folclore/caso real (canais/contos/MANUAL.md).**
 - Short cortado NÃO é recorte bruto do 16:9: é refeito em 9:16 nativo, com gancho próprio no 1º segundo e CTA "história completa no canal".
 
 ## REGRAS DE FOTO E THUMB (pedido do usuário 09/12/2026 — vale para TODOS os canais, inclusive Sylence)
@@ -40,7 +40,7 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 | Sylence FC | todo dia 06:43 | 2 shorts de amanhã (+ hoje se faltar) |
 | Sylence longos | seg e sex 16:23 (mudado em 03/12 para não bater com o relatório de seg 10:17) | longo de qua / dom |
 | Unseen Story longos | seg e qui 01:13 | longo de ter / sex + shorts cortados |
-| Contos Sombrosos longos | dom e qua 22:07 | longo de seg / qui (próxima Página do "Caderno da Vó") + shorts completos de 40–60 s (prompt da tarefa alinhado ao manual em 07/12) |
+| Contos Sombrosos longos | dom e qua 22:07 | longo de seg (crença brasileira com terror) / qui (lenda, folclore ou caso real), sempre história nova e fechada (decisão 15/12) + shorts completos de 40–60 s |
 | Rankeado longos | qui e sex 23:29 | longo de sáb / dom |
 | Empire Math longos | ter e qui 19:13 | longo de qua / sáb + shorts do YouTube cortados dele |
 | Comentários dos canais | todo dia 20:47 | lê comentários do YouTube dos 5 canais sem resposta (API própria, toolkit/common/yt_comments.py; credenciais só no prompt da tarefa), sugere respostas e publica após o "aprovado". TikTok/Instagram: manual pela Caixa de entrada do Metricool. vidIQ não é mais usado. |
