@@ -286,7 +286,7 @@ def sc_chain3(img, t, dur, items, _n):
         cs = []
         for i in range(n): cs.append((x + i * (sz + gap), H * 0.52 + (S(40) if i % 2 else -S(40))))
     else:
-        sz = W * 0.46; cs = [(W * (0.32 if i % 2 == 0 else 0.68), H * 0.2 + i * (H * 0.6 / max(1, n - 1))) for i in range(n)]
+        sz = W * 0.40; cs = [(W * (0.3 if i % 2 == 0 else 0.7), H * 0.17 + i * (H * 0.49 / max(1, n - 1))) for i in range(n)]  # 15/12: acima da legenda
     for i, s in enumerate(items):
         if i >= shown: break
         u = eob((t - i * per) / 0.4); cx, cy = cs[i]
