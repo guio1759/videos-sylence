@@ -1,0 +1,12 @@
+Fotos do short 'As maiores cidades do Brasil em área' (15/12/2026)
+10. Lábrea — Fernanda Beda (CC BY-SA 4.0, Wikimedia Commons) https://commons.wikimedia.org/w/index.php?curid=49343837
+9. Jutaí — Marcelo CASTRO (CC BY 3.0, Wikimedia Commons) https://commons.wikimedia.org/w/index.php?curid=58566171
+8. Almeirim — Tribunal de Justiça do Estado do Pará (domínio público, Flickr) https://www.flickr.com/photos/110516466@N06/55670324546
+7. Atalaia do Norte — Agência Amazônia Real (CC BY 2.0, Flickr) https://www.flickr.com/photos/135932571@N06/32876629658
+6. São Félix do Xingu — Valter Campanato/ABr (CC BY 3.0, Wikimedia Commons) https://commons.wikimedia.org/w/index.php?curid=4814073
+5. Tapauá — autor desconhecido (domínio público, Wikimedia Commons) https://commons.wikimedia.org/w/index.php?curid=181822993
+4. Oriximiná — Tribunal de Justiça do Estado do Pará (domínio público, Flickr) https://www.flickr.com/photos/110516466@N06/55312985801
+3. São Gabriel da Cachoeira — Daniele Gidsicki (CC BY 2.0, Wikimedia Commons) https://commons.wikimedia.org/w/index.php?curid=12602319
+2. Barcelos — MTur Destinos (domínio público, Flickr) https://www.flickr.com/photos/163189519@N03/39164465870
+1. Altamira — Túllio F (CC BY-SA 4.0, Wikimedia Commons) https://commons.wikimedia.org/w/index.php?curid=140789233
+Mapas: IBGE via github.com/tbrugz/geodata-br e click_that_hood; países: johan/world.geo.json (redimensionados para a área real); bandeiras: lipis/flag-icons (MIT)
