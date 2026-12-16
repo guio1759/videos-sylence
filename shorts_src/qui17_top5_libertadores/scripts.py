@@ -1,0 +1,10 @@
+TOP = [('Quatro a quatro! E só um número desempata Palmeiras e Flamengo.', 1.12, 0.1),
+       ('Top cinco maiores brasileiros da Libertadores. Fica até o fim!', 1.14, 0.1),
+       ('Quinto. Grêmio, três títulos. O último, em dois mil e dezessete.', 1.1, 0.1),
+       ('Quarto. Santos, três também, e dois deles com Pelé.', 1.1, 0.1),
+       ('Terceiro. São Paulo, três títulos, em seis finais.', 1.1, 0.1),
+       ('Presta atenção, que agora o empate é de quatro.', 1.04, 0.15),
+       ('Segundo. Flamengo, quatro títulos em cinco finais. O último, contra o Palmeiras, em Lima.', 1.1, 0.1),
+       ('E o primeiro. Palmeiras, quatro títulos, mas em oito finais! Nenhum brasileiro chegou tantas vezes.', 1.08, 0.12),
+       ('E o tetra veio contra o mesmo Estudiantes que tirou a taça do Verdão em sessenta e oito.', 1.08, 0.12),
+       ('Quem é o maior do Brasil? Comenta Palmeiras ou Flamengo!', 1.12, 0.1)]
