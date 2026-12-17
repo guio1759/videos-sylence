@@ -421,10 +421,11 @@ def _bg_dof(s, name, z=1.0, cx=960, cy=540, shake=0, **kw):
     return s
 Fr.bg = _bg_dof
 NIGHT_T = (.62, .7, .95); KITCH_N = (.72, .74, .92); DUSK_T = (1.08, .86, .72); DAY_T = (1, 1, 1); LAMP_T = (.85, .78, .8)
+FGH = .80
 NEAR = {"med": (1.7, .62), "close": (2.5, .32)}
 def near_y(bgn, who, kind, zm=1.0):
     z, frac = NEAR[kind]; z *= zm; h = 1080 / (frac * z); yh, s_ = BD.PERSP[bgn]; return yh + h / (s_ * BD.ALT[who]), z, h
-def shot(F_, T, bgn, cast, focus=0, kind="med", tint=DAY_T, dim=1.0, btint=None, zmul=1.0, dx=0, dy=0, under=0.0, shake=0, cam=None):
+def shot(F_, T, bgn, cast, focus=0, kind="med", tint=DAY_T, dim=1.0, btint=None, zmul=1.0, dx=0, dy=0, under=0.0, shake=0, cam=None, fg=True):
     """cast = [(nome, expressão, x_pé, y_pé, {kw})]. kind 'full'/'wide' = câmera longe (pés no chão visíveis);
     'med'/'close' = a pessoa em foco vem pra PERTO da câmera (perspectiva: cabeça na linha do horizonte, pés fora do quadro)."""
     cast = list(cast)
@@ -441,15 +442,19 @@ def shot(F_, T, bgn, cast, focus=0, kind="med", tint=DAY_T, dim=1.0, btint=None,
             if abs(hc + offp / z - cy) > 1 and k > 1.08: yn = (cy - offp / z - k * yh_) / (1 - k)
             dyf = yn - y; cast = [(a, b, c_, d_ + dyf, k_) for (a, b, c_, d_, k_) in cast]; cx = x
         else:
-            h = BD.hpx(bgn, y, n); span = (1.3 if kind == "wide" else 1.15) * h; z = min(2.2, max(1.0, 1080 / span)) * zmul; cx, cy = x, y - .5 * h
+            z = (1.0 if kind == "wide" else 1.12) * zmul; cx, cy = x, 540
     else: z, cx, cy = cam
+    fgnd = fg and (kind not in NEAR or cam is not None)
     F_.bg(bgn, z, cx + dx, cy + dy, shake=shake, dim=dim, **({"tint": btint} if btint else {}))
+    if fgnd:   # plano geral: todos em PRIMEIRO PLANO, corpo inteiro ocupando ~80% da altura do quadro, pés perto da borda de baixo
+        yl = F_.cy + (1045 - 540) / F_.z; cast = [(a, b, c_, yl, k_) for (a, b, c_, d_, k_) in cast]
+    HF = (lambda n, y: FGH * 1080 / F_.z * BD.ALT[n] / 1.80) if fgnd else (lambda n, y: BD.hpx(bgn, y, n))
     for (n, e, x, y, kw) in sorted(cast, key=lambda q: q[3]):
-        kw = dict(kw); kw.setdefault("tint", tint); BD.fig(F_, n, e, x, y, BD.hpx(bgn, y, n), **kw)
+        kw = dict(kw); kw.setdefault("tint", tint); BD.fig(F_, n, e, x, y, HF(n, y), **kw)
     global FOCUS_SX
     n, e, x, y, kw = cast[focus]; FOCUS_SX = scr(F_, x, y)[0]
     if under > 0:
-        h = BD.hpx(bgn, y, n); sx, sy = scr(F_, x, y - .75 * h); glow(F_.img, sx, sy + 200, 700, (255, 160, 60), under)
+        h = HF(n, y); sx, sy = scr(F_, x, y - .75 * h); glow(F_.img, sx, sy + 200, 700, (255, 160, 60), under)
 # --- ato 1
 TIO_D = (1110, 940); VOCE_D = (640, 1050)
 @S("a1")
@@ -502,11 +507,11 @@ def _(F_, T, t, d):
         F_.blank((30, 20, 14)); im = F_.img; dd = ImageDraw.Draw(im); dd.ellipse((560, 300, 1360, 860), fill=(230, 226, 214), outline=(80, 60, 40), width=8)
         dd.ellipse((720, 420, 1200, 740), fill=(150, 30, 38)); dd.ellipse((760, 450, 1000, 600), fill=(190, 60, 66)); dark(im, .5)
     else:
-        u = (T - tl) / max(1, SEG["d1"][1] - tl); x = 1480 + 300 * u; y = 1030 + 30 * u
-        shot(F_, T, "casa_noite", [("tio", "serio", x, y, dict(pose="lamp", props=("lamp",), walk=(T * .8) % 1, sil=True))], cam=(lz(T - tl, 3, 1.2, 1.35), 1300, 700))
-        sx, sy = scr(F_, x + 150 * BD.hpx("casa_noite", y, "tio") / 1000, y - .45 * BD.hpx("casa_noite", y, "tio")); glow(F_.img, sx, sy, 160, (255, 200, 90), .7 + flick(T, .1))
+        u = (T - tl) / max(1, SEG["d1"][1] - tl); x = 1250 + 450 * u
+        shot(F_, T, "casa_noite", [("tio", "serio", x, 1040, dict(pose="lamp", props=("lamp",), walk=(T * .8) % 1, tint=(.45, .5, .7)))], kind="full", zmul=.9)
+        hs = FGH * 1080; sx, sy = scr(F_, x, 0)[0] + .15 * hs, 1045 - .45 * hs; glow(F_.img, sx, sy, 220, (255, 200, 90), .6 + flick(T, .1))
 def cane_tio(F_, T, z=1.0, cy=600):
-    shot(F_, T, "canavial", [("tio", "serio", CANE_D[0], CANE_D[1], dict(pose="lamp", props=("lamp",), sil=True, shadow=0))], cam=(z, 960, cy))
+    shot(F_, T, "canavial", [("tio", "serio", CANE_D[0], CANE_D[1], dict(pose="lamp", props=("lamp",), sil=True, shadow=0))], cam=(z * 1.7, 960, 760), fg=False)
     h = BD.hpx("canavial", CANE_D[1], "tio"); sx, sy = scr(F_, CANE_D[0] + 150 * h / 1000, CANE_D[1] - .45 * h); glow(F_.img, sx, sy, 180 * F_.z, (255, 190, 90), .55 + flick(T, .1))
 SC["d2"] = lambda F_, T, t, d: cane_tio(F_, T, lz(t, d, 1.0, 1.15))
 SC["CANE"] = lambda F_, T, t, d: cane_tio(F_, T, 1.15 + .03 * t)
@@ -526,7 +531,7 @@ def _(F_, T, t, d):
 SC["e3"] = lambda F_, T, t, d: shot(F_, T, "casa_noite", [("tio", "serio", PORCH[0][0], PORCH[0][1], dict(talk="e3", pose="gun", props=("gun",), look=(.3, 0)))], 0, "med", tint=(.75, .72, .85), zmul=lz(t, d, 1.0, 1.2), under=.35)
 KV = (600, 1075)
 def voce_k(F_, T, t, e, scratch=.9, zz=1.0, bar=True):
-    door(F_, T, t, zz, 560, scratch, bar=bar); BD.fig(F_, "voce", e, KV[0], KV[1], BD.hpx("cozinha", KV[1], "voce"), look=(.8, -.15), tint=KITCH_N)
+    door(F_, T, t, zz, 560, scratch, bar=bar); BD.fig(F_, "voce", e, KV[0] - 120, F_.cy + 505 / F_.z, FGH * 1080 / F_.z * BD.ALT["voce"] / 1.8, look=(.8, -.15), tint=KITCH_N)
 @S("e4")
 def _(F_, T, t, d):
     tm = wt("e4", "mesma", 2)

@@ -340,3 +340,6 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - film_lobo.py shot(): 'full'/'wide' = câmera mostra o corpo todo no lugar; 'med'/'close' = a pessoa vem pra PERTO da câmera (pés fora do quadro, cabeça na altura certa),
   nunca "zoom num boneco minúsculo"; fundo desfoca quando a câmera aproxima (profundidade). Shorts recortam no x da pessoa em foco (FOCUS_SX).
 - Longo v2 = contos/2026-12/Lobisomem_LONGO_v2.mp4; shorts = Lobisomem_v2_shortN.mp4 (mesmos uuids no Metricool, mídia trocada, continuam rascunho).
+- **v3 (17/12, usuário: "os personagens estão minúsculos agora")**: perspectiva realista deixava gente pequena nos planos gerais. REGRA: personagem sempre GRANDE —
+  plano geral = todos em PRIMEIRO PLANO, corpo inteiro ocupando ~80% da altura do quadro, pés perto da borda de baixo (FGH=0,80 em shot()); conversa = plano médio/close
+  com a pessoa perto da câmera. Silhueta pequena ao longe só em cena de clima (ex.: canavial), e mesmo assim com zoom. Arquivos _v3 (Lobisomem_LONGO_v3.mp4, Lobisomem_v3_shortN.mp4).
