@@ -377,5 +377,5 @@ if __name__ == "__main__":
            ("pop_1", at(6, "maracana", 3.8) - 0.15, 0.2), ("riser", at(6, "fim", 5.9) - 0.1 - _SE.pico("riser"), 0.14), ("pop_1", at(6, "arrascaeta", 5.0) - 0.12, 0.25),
            ("tambor_impacto", at(6, "fim", 5.9) - 0.1, 0.5), ("torcida_grita_gol", at(6, "fim", 5.9), 0.12), ("carimbo", at(6, "fim", 5.9) - 0.1, 0.4)]
     s7_ = sg[7][0]; ev += [("pop_1", s7_ + 0.05, 0.25), ("pop_1", at(7, "campeao", 1.2) - 0.12, 0.25), ("buzzer", at(7, "jardim", 2.3) - 0.2, 0.12), ("ding", at(7, "jardim", 2.3) + 0.05, 0.2), ("pop_1", at(7, "jardim", 2.3) + 0.15, 0.2)]
-    s8_ = sg[8][0]; ev += [("pop_1", s8_ + 0.05, 0.2), ("tambor_impacto", s8_ + 0.15, 0.25), ("pop_1", s8_ + 0.3, 0.2), ("digitando", at(8, "comenta", 2.0) - 0.1, 0.25)]
+    s8_ = sg[8][0]; ev += [("whoosh_boom", s8_ - _SE.pico("whoosh_boom"), 0.35), ("tambor_impacto", s8_ - 0.02, 0.3), ("pop_1", s8_ + 0.05, 0.2), ("tambor_impacto", s8_ + 0.15, 0.25), ("pop_1", s8_ + 0.3, 0.2), ("digitando", at(8, "comenta", 2.0) - 0.1, 0.25)]
     main(S, extra=ev)
