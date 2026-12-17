@@ -222,6 +222,7 @@ Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 - Toda legenda termina com pergunta A/B ("Você obedeceria a regra? A sim / B não 👇").
 
 ## Lendas já usadas (NÃO repetir)
+- **Lobisomem / sétimo filho homem** (quinta 17/12/2026, 1ª LENDA do formato novo). Próxima quinta (24/12) = CASO REAL.
 - O Gato Preto · Me Dá a Minha Perna · A Pata do Macaco · Loira do Banheiro · Pisadeira · Matinta Perera
 - **O Chamado** ("não responda quem te chama pelo nome de madrugada") + golpe da voz clonada por IA — série "O ÁUDIO DAS 3:17",
   8 capítulos, longo de qui 03/12/2026 21:00 (7:34), capítulos sex 04/12 12:00 → seg 07/12 19:00. APROVADO e agendado em 03/12 (versão v2, voz ElevenLabs). Arquivos em contos/2026-12/.
@@ -311,3 +312,21 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   5 qui 17/12 12:00 "Se Aparecerem Dois de Você no Corredor às 3 da Manhã… OLHA O DENTE" (7682970807605609117)
   6 qui 19:00 "Se o Seu Dente de Leite Nascer de Novo… VOCÊ NUNCA MAIS CRESCE" (897184368097905183) — sem rodada do jogo
 - Aprendizado: short que começa em tela preta (lanterna apagada) não serve — o 1º quadro tem que ser o familiar/cópia na tela (short 5 refeito começando nos dois de você).
+
+## LOBISOMEM — FEITO em 16/12/2026 (tarefa de quarta; 1º longo do formato novo; tipo da semana: LENDA). Rascunhos no Metricool aguardando "aprovado"
+- Próxima quinta (24/12) = **CASO REAL** (rodízio lenda ↔ caso real). Comentários do YouTube não tinham pedido (só "A").
+- História em 3 frases: (1) você passa as férias no sítio do tio Zé (interior de Minas) e o vizinho Seu Tonho avisa: o tio é o sétimo filho homem, na sexta de lua cheia não abra pra ninguém, nem pro tio; (2) na sexta o tio sai com a espingarda, às 3h algo arranha a porta com a voz dele, você não abre e corta com o facão a mão peluda que entra pela janela; (3) de manhã o tio volta sem nenhum arranhão — quem aparece no portão com a mão enfaixada (e pelo cinza na calça) é o Seu Tonho, "caçula de sete homens". Regra preparada antes: "se ferir o lobisomem, a ferida aparece no homem".
+- Elenco NOVO (canais/contos/historias/lobisomem/cast.py, por cima do chars.py): "voce" (menino 14, cacheado, camiseta verde), "tio"/"tio_suj" (bigode, chapéu de couro, barba por fazer, camisa xadrez), "tonho" (velho magro, bigode branco, chapéu de palha; olho amarelo com glint=1). Novidades no motor: bigode, chapéu (couro/palha), barba, olho amarelo; wolf.py = lobisomem vetorial (cabeça de frente com boca/rosnado, silhueta uivando, silhueta andando, braço peludo com garras, pegada, tufo de pelo, mãos humanas com arranhão/curativo). Fundos FLUX novos em historias/lobisomem/bg (casa dia/noite, cozinha com porta, cerca, galinheiro, canavial, quarto, portão, serra com lua laranja, janela). Cenas sem fala (slots) dão respiro de terror: TITLE, PRINTS, CANE, EYES, MOON, HOWL, SCRATCH, KEYHOLE, BANG, HAND, JUMP, DAWN, GATE, SMILE.
+- Voz: tudo no Brian (narrador e personagens; tio = pitch 0,93; Tonho = 1,06 + vibrato; bicho na porta = abafado + eco; "ABRE!" = grave + crusher), 7 chamadas no longo (~6,9 mil caracteres) + 1 chamada pros shorts (~1,1 mil). **Saldo Speko depois: ~US$ 0,39 — NÃO dá pra próxima produção; o usuário precisa recarregar.** Shorts economizam reaproveitando falas do longo (beats "L") + narração nova só onde precisa ("v") + uma frase final comum.
+- Som: uivo e rosnado sintetizados (mix_lobo.py), arranhado = ruído filtrado; trilhas Crypto, Deep Haze, Penumbra, Ether Vox, Long Note Three, Long Note Four, Private Reflection. Fonte da tela "a lenda é real": Câmara Cascudo + NPR (29/12/2014) / Smithsonian sobre a lei argentina de 1974 (presidente padrinho do 7º filho).
+- Shorts (shorts_lobo.py): tela cheia de verdade = quadro 16:9 ampliado até 1920 de altura e recorte de 1080 no ponto de interesse (FX por cena); cenas com texto largo (sevens, "a lenda é real") são redesenhadas nativas em 9:16. Etiqueta de hora desligada nos shorts.
+- Longo: "Se o Seu Tio Bater na Porta na Lua Cheia… NÃO ABRA", 8:08, qui 17/12 21:00, uuid 5405628859051429722 (contos/2026-12/Lobisomem_LONGO.mp4 + _thumb.jpg).
+- Shorts (contos/2026-12/Lobisomem_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
+  1 sex 18/12 12:00 "Se o Seu Tio Bater na Porta às 3 da Manhã… OLHA EMBAIXO DELA" (3855299711286726297)
+  2 sex 19:00 "O Sétimo Filho Homem VIRA LOBISOMEM… Se Ninguém Fizer Isso" (3016599436894750152)
+  3 sáb 19/12 12:00 "Se o Galinheiro Amanhecer Destruído na Lua Cheia… OLHA AS PEGADAS" (-991324665712262307)
+  4 sáb 19:00 "Se Aparecerem Dois Olhos Amarelos no Canavial… CORRE" (180984419665987696)
+  5 dom 20/12 12:00 "Se Alguém Te Olhar Pelo Buraco da Fechadura às 3 da Manhã… NÃO OLHA" (-5160866919709522654)
+  6 dom 19:00 "Se uma Mão Peluda Entrar Pela Sua Janela… PEGA O FACÃO" (8513122938640418806)
+  7 seg 21/12 12:00 "Se Você Ferir um Lobisomem… OLHA A MÃO DE TODO MUNDO" (1779958191108344817)
+  8 seg 19:00 "Se o Seu Tio Disser 'Não Abre Nem Se For Eu'… OBEDECE" (2953262645474904915)
