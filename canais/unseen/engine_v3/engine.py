@@ -263,7 +263,7 @@ def s_dark(img, t, dur, a):
 @sc("grid")
 def s_grid(img, t, dur, a):
     img.alpha_composite(darkbg("dark")); items = [x.split("=") for x in a[0].split(",")]; keys = [x[0] for x in items]; lab = {x[0]: (x[1] if len(x) > 1 else x[0].upper()) for x in items}; n = len(keys)
-    cols = 4 if (n == 4 and not VERT) else 2; rows = math.ceil(n / cols)
+    cols = 4 if (n == 4 and not VERT) else (3 if (n == 3 and not VERT) else 2); rows = math.ceil(n / cols)
     cw = (W * (0.9 if not VERT else 0.9)) / cols - 24; chh = cw * 1.05
     x0 = W / 2 - (cols * (cw + 24) - 24) / 2; y0 = H / 2 - (rows * (chh + 60)) / 2
     step = (dur * 0.8) / n
@@ -351,7 +351,8 @@ def s_year(img, t, dur, a):
     for ev, lab in CFG.get("years", []):
         x = W / 2 + (ev - cur) * ppy
         if ev <= y and 0 <= x <= W:
-            d.ellipse((x - 9, cy - 9, x + 9, cy + 9), fill=RED); d.text((x, cy - 46), lab, font=F("bebas", 32 * SC), fill=RED, anchor="mm")
+            d.ellipse((x - 9, cy - 9, x + 9, cy + 9), fill=RED)
+            if ev == max([e for e, _ in CFG.get("years", []) if e <= y] or [ev]): d.text((x, cy - 46), lab, font=F("bebas", 32 * SC), fill=RED, anchor="mm")
     d.polygon([(W / 2 - 16, cy - 70), (W / 2 + 16, cy - 70), (W / 2, cy - 40)], fill=BONE)
     paste(img, text_el(str(int(round(cur))), "anton", 260 * SC, BONE, 0), W / 2, H * 0.33)
     S.cred = None
