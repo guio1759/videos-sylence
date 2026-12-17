@@ -343,3 +343,4 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - **v3 (17/12, usuário: "os personagens estão minúsculos agora")**: perspectiva realista deixava gente pequena nos planos gerais. REGRA: personagem sempre GRANDE —
   plano geral = todos em PRIMEIRO PLANO, corpo inteiro ocupando ~80% da altura do quadro, pés perto da borda de baixo (FGH=0,80 em shot()); conversa = plano médio/close
   com a pessoa perto da câmera. Silhueta pequena ao longe só em cena de clima (ex.: canavial), e mesmo assim com zoom. Arquivos _v3 (Lobisomem_LONGO_v3.mp4, Lobisomem_v3_shortN.mp4).
+- **APROVADO pelo usuário em 17/12 e AGENDADO (draft false)**: longo v3 (qui 17/12 21:00) + 8 shorts v3, mesmos uuids.
