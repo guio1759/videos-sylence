@@ -330,3 +330,13 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   6 dom 19:00 "Se uma Mão Peluda Entrar Pela Sua Janela… PEGA O FACÃO" (8513122938640418806)
   7 seg 21/12 12:00 "Se Você Ferir um Lobisomem… OLHA A MÃO DE TODO MUNDO" (1779958191108344817)
   8 seg 19:00 "Se o Seu Tio Disser 'Não Abre Nem Se For Eu'… OBEDECE" (2953262645474904915)
+
+### v2 do Lobisomem (17/12, pedido do usuário: "personagens com corpo inteiro e bem encaixados no cenário; os caras voando aleatoriamente no cenário tá ridículo")
+**REGRA NOVA PARA TODA HISTÓRIA: nada de busto solto. Personagem sempre de CORPO INTEIRO, com os pés no chão do cenário, sombra no chão e escala da perspectiva.**
+- body.py (historias/lobisomem): fig(F_, nome, expressão, x_pé, y_pé, altura) = corpo inteiro vetorial (pernas/braços em tubo, roupa por personagem, sapato, cinto/suspensório,
+  poses rest/gun/lamp/cheese/machete/palms, adereços espingarda/lampião/queijo/facão/curativo, caminhada), cabeça do chars.py; sombra no chão; tinta da luz da cena.
+- PERSP por fundo = (y do horizonte/olho da câmera, s) com pixels-por-metro = s*(y_pé - y_horizonte); altura real (tio 1,80, Tonho 1,68, você 1,58). Medir em cada fundo novo
+  com grade (porta = 2,1 m) antes de animar.
+- film_lobo.py shot(): 'full'/'wide' = câmera mostra o corpo todo no lugar; 'med'/'close' = a pessoa vem pra PERTO da câmera (pés fora do quadro, cabeça na altura certa),
+  nunca "zoom num boneco minúsculo"; fundo desfoca quando a câmera aproxima (profundidade). Shorts recortam no x da pessoa em foco (FOCUS_SX).
+- Longo v2 = contos/2026-12/Lobisomem_LONGO_v2.mp4; shorts = Lobisomem_v2_shortN.mp4 (mesmos uuids no Metricool, mídia trocada, continuam rascunho).

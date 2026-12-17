@@ -410,6 +410,168 @@ def _(F_, T, t, d):
     paste(im, text_el("história fictícia inspirada no folclore · narração e vozes por IA · Contos Sombrosos", "inter", 26, (200, 200, 200), 3), W / 2, 1060)
     paste(im, text_el("Música: Kevin MacLeod (incompetech.com) — CC BY 4.0", "inter", 26, (200, 200, 200), 3), W / 2, 1024)
 import chars as C
+FOCUS_SX = None
+# ================= v2 (17/12): CORPO INTEIRO, pé no chão, perspectiva do cenário, câmera que aproxima (com desfoque de fundo) =================
+import body as BD
+def scr(F_, x, y): return 960 + (x - F_.cx) * F_.z, 540 + (y - F_.cy) * F_.z
+_bg0 = Fr.bg
+def _bg_dof(s, name, z=1.0, cx=960, cy=540, shake=0, **kw):
+    _bg0(s, name, z, cx, cy, shake, **kw)
+    if s.z > 1.45: s.img = s.img.filter(ImageFilter.GaussianBlur(float(min(7, (s.z - 1.3) * 2.0))))
+    return s
+Fr.bg = _bg_dof
+NIGHT_T = (.62, .7, .95); KITCH_N = (.72, .74, .92); DUSK_T = (1.08, .86, .72); DAY_T = (1, 1, 1); LAMP_T = (.85, .78, .8)
+NEAR = {"med": (1.7, .62), "close": (2.5, .32)}
+def near_y(bgn, who, kind, zm=1.0):
+    z, frac = NEAR[kind]; z *= zm; h = 1080 / (frac * z); yh, s_ = BD.PERSP[bgn]; return yh + h / (s_ * BD.ALT[who]), z, h
+def shot(F_, T, bgn, cast, focus=0, kind="med", tint=DAY_T, dim=1.0, btint=None, zmul=1.0, dx=0, dy=0, under=0.0, shake=0, cam=None):
+    """cast = [(nome, expressão, x_pé, y_pé, {kw})]. kind 'full'/'wide' = câmera longe (pés no chão visíveis);
+    'med'/'close' = a pessoa em foco vem pra PERTO da câmera (perspectiva: cabeça na linha do horizonte, pés fora do quadro)."""
+    cast = list(cast)
+    if cam is None:
+        n, e, x, y, kw = cast[focus]
+        if kind in NEAR:
+            yn, z, h = near_y(bgn, n, kind, zmul); offp = (540 - 420) if kind == 'close' else (540 - 360)
+            yh_, s_ = BD.PERSP[bgn]; k = .912 * s_ * BD.ALT[n]
+            for _ in range(3):
+                hc = yn - k * (yn - yh_)
+                if hc + offp / z <= 1080 - 540 / z + 1 or k > 1.08: break
+                z = min(3.4, (540 + offp) / max(60, 1080 - hc)); fr = NEAR[kind][1]; h = 1080 / (fr * z); yn = yh_ + h / (s_ * BD.ALT[n])
+            hc = yn - k * (yn - yh_); cy = min(max(hc + offp / z, 540 / z), 1080 - 540 / z)
+            if abs(hc + offp / z - cy) > 1 and k > 1.08: yn = (cy - offp / z - k * yh_) / (1 - k)
+            dyf = yn - y; cast = [(a, b, c_, d_ + dyf, k_) for (a, b, c_, d_, k_) in cast]; cx = x
+        else:
+            h = BD.hpx(bgn, y, n); span = (1.3 if kind == "wide" else 1.15) * h; z = min(2.2, max(1.0, 1080 / span)) * zmul; cx, cy = x, y - .5 * h
+    else: z, cx, cy = cam
+    F_.bg(bgn, z, cx + dx, cy + dy, shake=shake, dim=dim, **({"tint": btint} if btint else {}))
+    for (n, e, x, y, kw) in sorted(cast, key=lambda q: q[3]):
+        kw = dict(kw); kw.setdefault("tint", tint); BD.fig(F_, n, e, x, y, BD.hpx(bgn, y, n), **kw)
+    global FOCUS_SX
+    n, e, x, y, kw = cast[focus]; FOCUS_SX = scr(F_, x, y)[0]
+    if under > 0:
+        h = BD.hpx(bgn, y, n); sx, sy = scr(F_, x, y - .75 * h); glow(F_.img, sx, sy + 200, 700, (255, 160, 60), under)
+# --- ato 1
+TIO_D = (1110, 940); VOCE_D = (640, 1050)
+@S("a1")
+def _(F_, T, t, d):
+    shot(F_, T, "casa_dia", [("voce", ex("leve", "sorrindo", t / 3), VOCE_D[0], VOCE_D[1], dict(look=(.6, -.1), walk=(t * .9) % 1 if t < 3 else 0)),
+                            ("tio", "neutro", TIO_D[0], TIO_D[1], {})], cam=(lz(t, d, 1.0, 1.5), lz(t, d, 960, 760), lz(t, d, 540, 760)))
+SC["a2"] = lambda F_, T, t, d: shot(F_, T, "casa_dia", [("tio", "neutro", TIO_D[0], TIO_D[1], {}), ("voce", "leve", 820, 1070, dict(look=(.7, -.2)))], 0, "full", zmul=lz(t, d, 1.0, 1.15))
+SC["a3"] = lambda F_, T, t, d: shot(F_, T, "casa_dia", [("tio", "leve", TIO_D[0], TIO_D[1], dict(talk="a3", look=(-.3, .1)))], 0, "med")
+PORCH = ((1330, 1005), (1530, 1012))
+SC["a3b"] = lambda F_, T, t, d: shot(F_, T, "casa_noite", [("tio", "serio", PORCH[0][0], PORCH[0][1], dict(look=(.4, 0))), ("voce", "neutro", PORCH[1][0], PORCH[1][1], dict(look=(-.6, -.1)))],
+                                     cam=(lz(t, d, 2.2, 2.5), 1430, 770), tint=(.75, .72, .85), under=.25 + flick(T, .08))
+SC["a3c"] = lambda F_, T, t, d: shot(F_, T, "casa_noite", [("tio", ex("serio", "triste", t / d), PORCH[0][0], PORCH[0][1], dict(talk="a3c", look=(.3, .1))),
+                                                           ("voce", "neutro", PORCH[1][0], PORCH[1][1], dict(look=(-.6, -.1)))], 0, "med", tint=(.75, .72, .85), under=.35 + flick(T, .1))
+TON_C = (1380, 985)
+def tonho_c(F_, T, e, talk=None, kind="med", tint=DAY_T, btint=None, dim=1.0, cheese_=False, look=(-.2, 0), tilt=0.0, zmul=1.0, walk=0.0, x=None):
+    pose = "cheese" if cheese_ else "rest"; pr = ("cheese",) if cheese_ else ()
+    shot(F_, T, "cerca", [("tonho", e, x or TON_C[0], TON_C[1], dict(talk=talk, look=look, tilt=tilt, pose=pose, props=pr, walk=walk))], 0, kind, tint=tint, btint=btint, dim=dim, zmul=zmul)
+@S("a4")
+def _(F_, T, t, d):
+    tc = wt("a4", "queijo", 6); u = min(1, t / 3.0)
+    tonho_c(F_, T, "leve" if T < tc else "sorrindo", kind="full", cheese_=True, zmul=lz(t, d, .7, 1.0), walk=(t * .9) % 1 if t < 3 else 0, x=1560 - 180 * ease(u))
+SC["a5"] = lambda F_, T, t, d: tonho_c(F_, T, "leve", "a5", "med", cheese_=True)
+SC["a6"] = SC["a6"]
+@S("a7")
+def _(F_, T, t, d):
+    tl = wt("a7", "vira", d - 1.5)
+    if T < tl - .1: tonho_c(F_, T, ex("serio", "inquieto", t / d), "a7", "close", zmul=lz(t, d, .85, 1.0)); wash(F_.img, (0, 0, 20), .3 * ease(t / d))
+    else: moon_scene(F_, T, t, 1.15, 500, 1.0, 1350, 950); wash(F_.img, (255, 255, 255), max(0, .6 - (T - tl) * 3))
+SC["a8"] = lambda F_, T, t, d: shot(F_, T, "cerca", [("voce", "sorrindo", 860, 1060, dict(look=(.6, -.1))), ("tonho", "serio", TON_C[0], TON_C[1], dict(look=(-.6, 0)))], cam=(1.25, 1120, 640))
+@S("a9")
+def _(F_, T, t, d):
+    tonho_c(F_, T, "serio", "a9", "close"); tc = wt("a9", "cacula", 3)
+    if tc - .1 < T < wt("a9", "so", 5.5): paste(F_.img, Tx("CAÇULA DE 7 HOMENS", 78, YEL, 8), W / 2, 90, 1, back((T - tc) / .25))
+SC["a10"] = lambda F_, T, t, d: (tonho_c(F_, T, ex("serio", "inquieto", t / d), "a10", "close", zmul=lz(t, d, 1.0, 1.25), tint=(.85, .85, .95)), wash(F_.img, (0, 0, 30), .25))
+GAL = (1360, 1062)
+SC["b3"] = lambda F_, T, t, d: shot(F_, T, "galinheiro", [("tio", "inquieto", GAL[0], GAL[1], dict(talk="b3", look=(-.5, .2)))], 0, "med")
+@S("b4")
+def _(F_, T, t, d):
+    ta = wt("b4", "braco", 2.5)
+    if T < ta - .1: shot(F_, T, "galinheiro", [("tio", "serio", GAL[0], GAL[1], dict(look=(-.5, .2)))], 0, "full")
+    else: arm_close(F_, T, T - ta, min(1, (T - ta) / .8))
+# --- ato 2
+CANE_D = (960, 1010)
+@S("d1")
+def _(F_, T, t, d):
+    tl = wt("d1", "toda", 5); tc = wt("d1", "carne", 3)
+    if T < tc - .15:
+        shot(F_, T, "casa_noite", [("tio", "serio", PORCH[0][0], PORCH[0][1], dict(look=(-.3, .1)))], 0, "med", tint=(.75, .72, .85), under=.3 + flick(T, .1))
+    elif T < tl - .1:
+        F_.blank((30, 20, 14)); im = F_.img; dd = ImageDraw.Draw(im); dd.ellipse((560, 300, 1360, 860), fill=(230, 226, 214), outline=(80, 60, 40), width=8)
+        dd.ellipse((720, 420, 1200, 740), fill=(150, 30, 38)); dd.ellipse((760, 450, 1000, 600), fill=(190, 60, 66)); dark(im, .5)
+    else:
+        u = (T - tl) / max(1, SEG["d1"][1] - tl); x = 1480 + 300 * u; y = 1030 + 30 * u
+        shot(F_, T, "casa_noite", [("tio", "serio", x, y, dict(pose="lamp", props=("lamp",), walk=(T * .8) % 1, sil=True))], cam=(lz(T - tl, 3, 1.2, 1.35), 1300, 700))
+        sx, sy = scr(F_, x + 150 * BD.hpx("casa_noite", y, "tio") / 1000, y - .45 * BD.hpx("casa_noite", y, "tio")); glow(F_.img, sx, sy, 160, (255, 200, 90), .7 + flick(T, .1))
+def cane_tio(F_, T, z=1.0, cy=600):
+    shot(F_, T, "canavial", [("tio", "serio", CANE_D[0], CANE_D[1], dict(pose="lamp", props=("lamp",), sil=True, shadow=0))], cam=(z, 960, cy))
+    h = BD.hpx("canavial", CANE_D[1], "tio"); sx, sy = scr(F_, CANE_D[0] + 150 * h / 1000, CANE_D[1] - .45 * h); glow(F_.img, sx, sy, 180 * F_.z, (255, 190, 90), .55 + flick(T, .1))
+SC["d2"] = lambda F_, T, t, d: cane_tio(F_, T, lz(t, d, 1.0, 1.15))
+SC["CANE"] = lambda F_, T, t, d: cane_tio(F_, T, 1.15 + .03 * t)
+SC["d3"] = lambda F_, T, t, d: (shot(F_, T, "canavial", [("tio", "serio", CANE_D[0], CANE_D[1], dict(pose="lamp", props=("lamp",), look=(lz(t, d, -.9, 0), .1), tilt=lz(t, d, .25, 0), blink=False))], 0, "med", tint=LAMP_T, dim=.6, zmul=lz(t, d, .8, 1.15), under=.35 + flick(T, .1)))
+SC["d4"] = lambda F_, T, t, d: shot(F_, T, "canavial", [("tio", "serio", CANE_D[0], CANE_D[1], dict(talk="d4", pose="lamp", props=("lamp",), blink=False))], 0, "close", tint=LAMP_T, dim=.6, under=.4)
+SC["d6"] = lambda F_, T, t, d: tonho_c(F_, T, "neutro", None, "full", tint=DUSK_T, btint=(1.2, .8, .6), dim=.85, zmul=lz(t, d, .8, 1.0))
+SC["d7"] = lambda F_, T, t, d: tonho_c(F_, T, "inquieto", "d7", "med", tint=DUSK_T, btint=(1.2, .8, .6), dim=.85, look=(-.3, 0))
+@S("d8")
+def _(F_, T, t, d):
+    ts = wt("d8", "cheirou", 3); u = max(0, min(1, (T - ts) / .6)); e = dict(ex("neutro", "dormindo", u)); tonho_c(F_, T, e, None, "close", tint=DUSK_T, btint=(1.2, .8, .6), dim=.85, tilt=-.25 * u)
+# --- ato 2b
+@S("e2")
+def _(F_, T, t, d):
+    tt = wt("e2", "trancou", 5)
+    if T < tt: shot(F_, T, "casa_noite", [("tio", "serio", PORCH[0][0], PORCH[0][1], dict(pose="gun", props=("gun",))), ("voce", "inquieto", PORCH[1][0], PORCH[1][1], dict(look=(-.6, -.1)))], 0, "full", tint=(.75, .72, .85), under=.2)
+    else: door(F_, T, t, 1.3, 600, 0, bar=False); paste(F_.img, Tx("TRANCADO POR FORA", 70, WHITE, 8), W / 2, 960, 1, back((T - tt) / .3))
+SC["e3"] = lambda F_, T, t, d: shot(F_, T, "casa_noite", [("tio", "serio", PORCH[0][0], PORCH[0][1], dict(talk="e3", pose="gun", props=("gun",), look=(.3, 0)))], 0, "med", tint=(.75, .72, .85), zmul=lz(t, d, 1.0, 1.2), under=.35)
+KV = (600, 1075)
+def voce_k(F_, T, t, e, scratch=.9, zz=1.0, bar=True):
+    door(F_, T, t, zz, 560, scratch, bar=bar); BD.fig(F_, "voce", e, KV[0], KV[1], BD.hpx("cozinha", KV[1], "voce"), look=(.8, -.15), tint=KITCH_N)
+@S("e4")
+def _(F_, T, t, d):
+    tm = wt("e4", "mesma", 2)
+    if T < tm - .1: voce_k(F_, T, t, "inquieto", 0, 1.0, False)
+    else: tonho_c(F_, T, "serio", None, "close"); wash(F_.img, (110, 80, 40), .35)
+SC["e9"] = lambda F_, T, t, d: voce_k(F_, T, t, ex("inquieto", "medo", t / d), .9, lz(t, d, 1.0, 1.15))
+SC["e10"] = lambda F_, T, t, d: voce_k(F_, T, t, "pavor", .9, 1.2)
+# --- ato 3
+QV = (800, 1075)
+@S("f4")
+def _(F_, T, t, d):
+    tg = wt("f4", "pegou", 4); td = wt("f4", "desceu", d - 1)
+    if T < tg - .1: machete(F_, T, t)
+    elif T < td - .2: shot(F_, T, "quarto", [("voce", "pavor" if T > tg + 1 else "medo", QV[0], QV[1], dict(look=(.9, -.3), pose="machete", props=("machete",)))], 0, "med", tint=(.6, .68, .95))
+    else: machete(F_, T, t, min(1, (T - td + .2) / .3)); wash(F_.img, (255, 255, 255), min(.9, max(0, (T - td) * 3)))
+@S("f5")
+def _(F_, T, t, d):
+    tr = wt("f5", "passou", 5)
+    if T < tr - .1: sill(F_, T, t, lz(t, d, 1.0, 1.2))
+    else: shot(F_, T, "quarto", [("voce", "medo", 700, 1075, dict(look=(.8, -.1), pose="machete", props=("machete",)))], 0, "full", tint=(.55, .62, .9), dim=.8, zmul=lz(T - tr, 5, 1.0, 1.2))
+KD = (980, 1060)
+SC["g1"] = lambda F_, T, t, d: shot(F_, T, "cozinha", [("tio_suj", "triste", KD[0], KD[1], dict(pose="gun", props=("gun",)))], 0, "full", dim=1.4, btint=(1.3, 1.15, 1.0), zmul=.95)
+@S("g2")
+def _(F_, T, t, d):
+    tm = wt("g2", "ele", 3)
+    if T < tm - .1: shot(F_, T, "cozinha", [("tio_suj", "triste", KD[0], KD[1], dict(pose="gun", props=("gun",))), ("voce", "pavor", KV[0], KV[1], dict(look=(.8, -.2)))], 1, "med", dim=1.3, btint=(1.3, 1.15, 1.0))
+    else: human_hands(F_, T, t)
+SC["g3"] = lambda F_, T, t, d: shot(F_, T, "cozinha", [("tio_suj", ex("triste", "leve", t / d), KD[0], KD[1], dict(talk="g3", look=(-.4, .1)))], 0, "med", dim=1.4, btint=(1.3, 1.15, 1.0))
+GT = (960, 880)
+@S("g5")
+def _(F_, T, t, d):
+    tb = wt("g5", "outra", 6)
+    if T < tb - .1: shot(F_, T, "portao", [("tonho", "sorrindo", GT[0], GT[1], dict(pose="cheese", props=("cheese", "bandage")))], 0, "full", zmul=lz(t, d, .8, 1.0))
+    else: human_hands(F_, T, t, True, bgn="portao", tint=(1, 1, 1))
+SC["g6"] = lambda F_, T, t, d: shot(F_, T, "portao", [("tonho", "sorrindo", GT[0], GT[1], dict(talk="g6", pose="cheese", props=("cheese", "bandage")))], 0, "med")
+@S("g8")
+def _(F_, T, t, d):
+    p = dict(C.EXP["disf1"]); p["glint"] = min(1, t / 2.0); p["blush"] = 0
+    shot(F_, T, "portao", [("tonho", p, GT[0], GT[1], dict(talk="g8", blink=False, props=("bandage",)))], 0, "close", dim=lz(t, d, 1.0, .6), zmul=lz(t, d, 1.0, 1.35)); dark(F_.img, .5 * ease(t / d))
+@S("SMILE")
+def _(F_, T, t, d):
+    p = dict(C.EXP["disf2"]); p["glint"] = 1; p["blush"] = 0
+    shot(F_, T, "portao", [("tonho", p, GT[0], GT[1], dict(blink=False, props=("bandage",)))], 0, "close", dim=.5, zmul=1.45 + .2 * t)
+    if .5 < t < .9: im = F_.img; scr_draw(im, lambda c: WF.head(c, 960, 480, 1.5, .4, 1.0, T)); wash(im, (120, 0, 0), .3)
+    dark(F_.img, .6)
 NOCAP = {"TITLE", "CH1", "CH2", "CH3", "CH4", "REAL", "EYES", "HOWL", "SCRATCH", "BANG", "JUMP", "SMILE", "END", "PRINTS", "CANE", "MOON", "KEYHOLE", "HAND", "DAWN", "GATE", "r1", "h1"}
 HARD = {"a1", "a3b", "a4", "a6", "a11", "b1", "b2", "d1", "d2", "d6", "e1", "e2", "e5", "e7", "f2", "f3", "g1", "g5", "g9", "TITLE", "r1", "h1", "END"}
 def isH(k): return k in HARD or k.startswith("CH") or k == "REAL"

@@ -66,7 +66,7 @@ FX = {"a3b": 1000, "a8": 1000, "a4": 1200, "a5": 1260, "a7": 1260, "a9": 1260, "
 FIT = {"r1", "a6", "g4", "g7", "TITLE", "h1", "CH1", "CH2", "CH3", "CH4", "REAL", "END"}
 def raw(T):
     i = max([n for n, s in enumerate(R.SEGS) if T >= s[2]] or [0]); k, sp, a0, b0 = R.SEGS[i]; n1 = R.SEGS[i + 1][2] if i + 1 < len(R.SEGS) else R.TOTAL
-    F_ = R.Fr(T); R.SC[k](F_, T, T - a0, n1 - a0); F_.flush(); return k, F_.img.convert("RGB")
+    R.FOCUS_SX = None; F_ = R.Fr(T); R.SC[k](F_, T, T - a0, n1 - a0); F_.flush(); return k, F_.img.convert("RGB")
 def fx_of(k, T):
     if k == "f4" and T > R.wt("f4", "pegou", 4) - .1 and T < R.wt("f4", "desceu", 6) - .2: return 730
     if k == "f5" and T > R.wt("f5", "passou", 5) - .1: return 700
@@ -104,7 +104,7 @@ def compose(T):
     if k in FIT or (k in ("g4", "g7") ):
         bg = fr.resize((3413, 1920), Image.BILINEAR).crop((1166, 0, 2246, 1920)).filter(ImageFilter.GaussianBlur(30)); bg = Image.blend(bg, Image.new("RGB", (W, H)), .55)
         s = fr.resize((1080, 608), Image.LANCZOS); bg.paste(s, (0, 600)); return bg.convert("RGBA"), 1420
-    fx = min(max(fx_of(k, T) * 1.7778, 540), 3413 - 540); big = fr.resize((3413, 1920), Image.BILINEAR)
+    fx = min(max((R.FOCUS_SX if R.FOCUS_SX is not None else fx_of(k, T)) * 1.7778, 540), 3413 - 540); big = fr.resize((3413, 1920), Image.BILINEAR)
     return big.crop((int(fx - 540), 0, int(fx + 540), 1920)).convert("RGBA"), 1480
 def endcard(cfg, t):
     im = Image.new("RGBA", (W, H), (14, 4, 6, 255)); R.glow(im, 540, 700, 900, (200, 30, 20), .25)
