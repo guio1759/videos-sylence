@@ -92,25 +92,31 @@ def crash_line(img, pts, col=(255, 40, 50)):
     d2.polygon(tri, fill=col, outline=(0, 0, 0))
 
 
-v = sys.argv[1] if len(sys.argv) > 1 else "1"
-out = sys.argv[2] if len(sys.argv) > 2 else f"/home/claude/em/out/thumb3_{v}.jpg"
+def hand_arrow(img, p0, p1, p2, col=(255, 40, 50)):
+    d = ImageDraw.Draw(img); pts = []
+    for k in range(41):
+        t = k / 40; pts.append(((1-t)**2*p0[0] + 2*(1-t)*t*p1[0] + t*t*p2[0], (1-t)**2*p0[1] + 2*(1-t)*t*p1[1] + t*t*p2[1]))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(lay).line(pts, fill=(0, 0, 0, 230), width=22, joint="curve")
+    img.alpha_composite(lay.filter(ImageFilter.GaussianBlur(5)))
+    d.line(pts, fill=col, width=12, joint="curve")
+    a = math.atan2(pts[-1][1] - pts[-4][1], pts[-1][0] - pts[-4][0]); x1, y1 = pts[-1]; L = 44
+    for da in (2.55, -2.55):
+        d.line((x1, y1, x1 + L*math.cos(a+da), y1 + L*math.sin(a+da)), fill=(0, 0, 0), width=20)
+    for da in (2.55, -2.55):
+        d.line((x1, y1, x1 + L*math.cos(a+da), y1 + L*math.sin(a+da)), fill=col, width=12)
+
+
+v = sys.argv[1] if len(sys.argv) > 1 else "A"
+out = sys.argv[2] if len(sys.argv) > 2 else f"/home/claude/em/out/thumb4_{v}.jpg"
 img = base()
-if v == "1":  # Inter Tight Black Italic + Unbounded, gráfico caindo atrás
-    crash_line(img, [(40, 70), (150, 120), (230, 95), (330, 210), (400, 185), (500, 330)])
-    t = text_layer("$93M", font("InterTight-Italic[wght].ttf", 215), extrude=12, glow=(255, 150, 0))
-    img.alpha_composite(t, (20, 200))
-    s = sticker("ON ITSELF?", font("Unbounded[wght].ttf", 70), rot=-5)
-    img.alpha_composite(s, (4, 445))
-elif v == "2":  # Dela Gothic One + Barlow Condensed, vermelho/branco
-    t = text_layer("$93M", font("DelaGothicOne-Regular.ttf", 210), top=(255, 255, 255), bottom=(205, 210, 225), extrude=12, glow=(255, 40, 50))
-    img.alpha_composite(t, (26, 175))
-    s = sticker("SPENT ON ITSELF?", font("BarlowCondensed-BlackItalic.ttf", 92), bgc=(255, 214, 0), fg=(10, 10, 10), rot=4)
-    img.alpha_composite(s, (10, 440))
-    crash_line(img, [(40, 70), (150, 120), (230, 95), (330, 190), (400, 165), (480, 300)])
-else:  # Bowlby One + Montserrat Italic: pergunta curta
-    t = text_layer("WHY?", font("BowlbyOne-Regular.ttf", 210), top=(255, 80, 80), bottom=(190, 0, 20), extrude=12, glow=(255, 30, 40))
-    img.alpha_composite(t, (24, 150))
-    s = sticker("$93M ON ITSELF", font("Montserrat-Italic[wght].ttf", 66), bgc=(255, 214, 0), fg=(10, 10, 10), rot=-4)
-    img.alpha_composite(s, (8, 440))
-img = grain(img, 7)
-img.convert("RGB").save(out, quality=93); print(out)
+FAM = {"A": ("InterTight-Italic[wght].ttf", 190, 84, -3), "B": ("BigShouldersDisplay[wght].ttf", 250, 104, -3)}[v]
+t = text_layer("$93M", font(FAM[0], FAM[1]), extrude=10, glow=(255, 150, 0))
+img.alpha_composite(t, (28, 200))
+s = sticker("ON ITSELF?", font(FAM[0], FAM[2]), rot=FAM[3])
+sx, sy = 18, 200 + t.height - 14
+img.alpha_composite(s, (sx, sy))
+# seta: sai da ponta direita do adesivo, sobe em curva e aponta para a placa CLOSED (~800,345 no fundo)
+x0 = sx + s.width - 30; y0 = sy + s.height / 2
+hand_arrow(img, (x0 + 8, y0), (x0 + 175, y0 - 10), (792, 372))
+img = grain(img, 5)
+img.convert("RGB").save(out, quality=93); print(out, t.size, s.size, (x0, y0))
