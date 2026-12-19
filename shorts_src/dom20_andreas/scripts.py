@@ -1,0 +1,11 @@
+HIST=[('Ele deu uma Libertadores pro Palmeiras. Jogando pelo Flamengo!', 1.1, 0.08),
+      ('Montevidéu, dois mil e vinte e um. Final no Centenário, prorrogação, um a um.', 1.05, 0.06),
+      ('O Andreas Pereira erra o domínio. O Deyverson rouba, e faz o gol do título!', 1.14, 0.06),
+      ('Ele vira o maior vilão do Flamengo. E vai embora pra Europa.', 1.04, 0.08),
+      ('Quatro anos depois, ele volta pro Brasil. Com a camisa do Palmeiras!', 1.1, 0.06),
+      ('E a final da Libertadores de vinte e cinco é logo contra o Flamengo. Um a zero pra eles, em Lima.', 1.08, 0.06),
+      ('E o Flamengo ainda provoca, relembrando o erro de vinte e um.', 1.1, 0.08),
+      ('Mas no dia vinte e oito de novembro de dois mil e vinte e seis, ele volta pro mesmo Centenário.', 1.03, 0.06),
+      ('Palmeiras um, Estudiantes zero. Tetracampeão da América!', 1.13, 0.1),
+      ('E ele diz: ser campeão da Libertadores neste estádio, para mim, é muito marcante.', 0.98, 0.1),
+      ('Em janeiro tem Palmeiras e Flamengo na Supercopa. O Andreas é vilão ou herói? Comenta aí!', 1.08, 0.06)]
