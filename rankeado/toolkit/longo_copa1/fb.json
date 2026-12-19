@@ -1,0 +1,162 @@
+{
+ "BRA": {
+  "alto_fb": "Pico da Neblina 2,994 m",
+  "area_fb": "8,515,770 sq km",
+  "pop_fb": "221,359,387 (2025 est.)"
+ },
+ "ARG": {
+  "alto_fb": "Cerro Aconcagua (located in the northwestern corner of the province of Mendoza; highest point in South America) 6,962 m",
+  "area_fb": "2,780,400 sq km",
+  "pop_fb": "45,418,098 (2025 est.)"
+ },
+ "URY": {
+  "alto_fb": "Cerro Catedral 514 m",
+  "area_fb": "176,215 sq km",
+  "pop_fb": "3,449,444 (2025 est.)"
+ },
+ "CHL": {
+  "alto_fb": "Nevado Ojos del Salado 6,893 m (highest volcano in the world)",
+  "area_fb": "756,102 sq km",
+  "pop_fb": "19,091,343 (2025 est.)"
+ },
+ "COL": {
+  "alto_fb": "Pico Cristobal Colon 5,730 m",
+  "area_fb": "1,138,910 sq km",
+  "pop_fb": "49,842,298 (2025 est.)"
+ },
+ "MEX": {
+  "alto_fb": "Volcan Pico de Orizaba 5,636 m",
+  "area_fb": "1,964,375 sq km",
+  "pop_fb": "130,739,927 (2024 est.)"
+ },
+ "USA": {
+  "alto_fb": "Mount McKinley 6,190 m (highest point in North America)",
+  "area_fb": "9,833,517 sq km",
+  "pop_fb": "338,016,259 (2025 est.)"
+ },
+ "CAN": {
+  "alto_fb": "Mount Logan 5,959 m",
+  "area_fb": "9,984,670 sq km",
+  "pop_fb": "39,187,155 (2025 est.)"
+ },
+ "PRT": {
+  "alto_fb": "Ponta do Pico (Pico or Pico Alto) on Ilha do Pico in the Azores 2,351 m",
+  "area_fb": "92,090 sq km",
+  "pop_fb": "10,194,277 (2025 est.)"
+ },
+ "ESP": {
+  "alto_fb": "Pico de Teide (Tenerife) on Canary Islands 3,718 m",
+  "area_fb": "505,370 sq km",
+  "pop_fb": "47,280,433 (2024 est.)"
+ },
+ "FRA": {
+  "alto_fb": "Mont Blanc 4,810",
+  "area_fb": "643,801 sq km ; 551,500 sq km (metropolitan France)",
+  "pop_fb": "68,512,806 (2025 est.)"
+ },
+ "ITA": {
+  "alto_fb": "Mont Blanc (Monte Bianco) de Courmayeur (a secondary peak of Mont Blanc) 4,748 m",
+  "area_fb": "301,340 sq km",
+  "pop_fb": "60,924,851 (2025 est.)"
+ },
+ "DEU": {
+  "alto_fb": "Zugspitze 2,963 m",
+  "area_fb": "357,022 sq km",
+  "pop_fb": "84,012,284 (2025 est.)"
+ },
+ "GBR": {
+  "alto_fb": "Ben Nevis 1,345 m",
+  "area_fb": "243,610 sq km",
+  "pop_fb": "68,751,311 (2025 est.)"
+ },
+ "NLD": {
+  "alto_fb": "Mount Scenery (on the island of Saba in the Caribbean, now considered an integral part of the Netherlands following the dissolution of the Netherlands Antilles) 862 m",
+  "area_fb": "41,543 sq km",
+  "pop_fb": "17,833,885 (2025 est.)"
+ },
+ "BEL": {
+  "alto_fb": "Botrange 694 m",
+  "area_fb": "30,528 sq km",
+  "pop_fb": "11,960,170 (2025 est.)"
+ },
+ "HRV": {
+  "alto_fb": "Dinara 1,831 m",
+  "area_fb": "56,594 sq km",
+  "pop_fb": "4,071,208 (2025 est.)"
+ },
+ "CHE": {
+  "alto_fb": "Dufourspitze on Monte Rosa 4,634 m",
+  "area_fb": "41,277 sq km",
+  "pop_fb": "8,925,741 (2025 est.)"
+ },
+ "NOR": {
+  "alto_fb": "Galdhopiggen 2,469 m",
+  "area_fb": "323,802 sq km",
+  "pop_fb": "5,509,733 (2024 est.)"
+ },
+ "RUS": {
+  "alto_fb": "Gora El'brus (highest point in Europe) 5,642 m",
+  "area_fb": "17,098,242 sq km",
+  "pop_fb": "140,134,279 (2025 est.)"
+ },
+ "TUR": {
+  "alto_fb": "Mount Ararat 5,137 m",
+  "area_fb": "783,562 sq km",
+  "pop_fb": "84,625,585 (2025 est.)"
+ },
+ "EGY": {
+  "alto_fb": "Mount Catherine 2,629 m",
+  "area_fb": "1,001,450 sq km",
+  "pop_fb": "112,870,457 (2025 est.)"
+ },
+ "MAR": {
+  "alto_fb": "Jebel Toubkal 4,165 m",
+  "area_fb": "716,550 sq km",
+  "pop_fb": "37,387,585 (2024 est.)"
+ },
+ "NGA": {
+  "alto_fb": "Chappal Waddi 2,419 m",
+  "area_fb": "923,768 sq km",
+  "pop_fb": "244,344,065 (2025 est.)"
+ },
+ "ZAF": {
+  "alto_fb": "Ntheledi (Mafadi) 3,450 m",
+  "area_fb": "1,219,090 sq km",
+  "pop_fb": "61,089,926 (2025 est.)"
+ },
+ "SAU": {
+  "alto_fb": "As Sarawat range, 3,000 m",
+  "area_fb": "2,149,690 sq km",
+  "pop_fb": "36,544,431 (2024 est.)"
+ },
+ "IND": {
+  "alto_fb": "Kanchenjunga 8,586 m",
+  "area_fb": "3,287,263 sq km",
+  "pop_fb": "1,419,316,933 (2025 est.)"
+ },
+ "CHN": {
+  "alto_fb": "Mount Everest (highest peak in Asia and highest point on earth above sea level) 8,849 m",
+  "area_fb": "9,596,960 sq km",
+  "pop_fb": "1,407,181,209 (2025 est.)"
+ },
+ "JPN": {
+  "alto_fb": "Mount Fuji 3,776 m",
+  "area_fb": "377,915 sq km",
+  "pop_fb": "123,201,945 (2024 est.)"
+ },
+ "KOR": {
+  "alto_fb": "Halla-san 1,950 m",
+  "area_fb": "99,720 sq km",
+  "pop_fb": "51,486,343 (2025 est.)"
+ },
+ "AUS": {
+  "alto_fb": "Mount Kosciuszko 2,228 m",
+  "area_fb": "7,741,220 sq km",
+  "pop_fb": "27,490,921 (2025 est.)"
+ },
+ "JAM": {
+  "alto_fb": "Blue Mountain Peak 2,256 m",
+  "area_fb": "10,991 sq km",
+  "pop_fb": "2,938,503 (2025 est.)"
+ }
+}

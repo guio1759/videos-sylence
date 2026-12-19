@@ -1,0 +1,577 @@
+{
+ "BRA": {
+  "pop_un23": 211140729.0,
+  "area_wp": 8510346.0,
+  "pib_imf26": 2654761.0,
+  "pibpc_imf26": 12397.0,
+  "vida_wp24": 76.02,
+  "ouro_wp": [
+   40.0,
+   1.0,
+   41.0
+  ],
+  "ouro_nome": "Brazil",
+  "alto_wp": [
+   2995.0,
+   "Brazil"
+  ],
+  "alto_nome": "Pico da Neblina"
+ },
+ "ARG": {
+  "pop_un23": 45538401.0,
+  "area_wp": 2780400.0,
+  "pib_imf26": 768206.0,
+  "pibpc_imf26": 16021.0,
+  "vida_wp24": 77.54,
+  "ouro_wp": [
+   22.0,
+   0.0,
+   22.0
+  ],
+  "ouro_nome": "Argentina",
+  "alto_wp": [
+   6961.0,
+   "Argentina"
+  ],
+  "alto_nome": "Aconcagua"
+ },
+ "URY": {
+  "pop_un23": 3388081.0,
+  "area_wp": 176215.0,
+  "pib_imf26": 95155.0,
+  "pibpc_imf26": 27339.0,
+  "vida_wp24": 78.29,
+  "ouro_wp": [
+   2.0,
+   0.0,
+   2.0
+  ],
+  "ouro_nome": "Uruguay",
+  "alto_wp": [
+   514.0,
+   "Uruguay"
+  ],
+  "alto_nome": "Cerro Catedral"
+ },
+ "CHL": {
+  "pop_un23": 19658835.0,
+  "area_wp": 756102.0,
+  "pib_imf26": 402243.0,
+  "pibpc_imf26": 19962.0,
+  "vida_wp24": 81.36,
+  "ouro_wp": [
+   3.0,
+   0.0,
+   3.0
+  ],
+  "ouro_nome": "Chile",
+  "alto_wp": [
+   6893.0,
+   "Chile"
+  ],
+  "alto_nome": "Ojos del Salado"
+ },
+ "COL": {
+  "pop_un23": 52321152.0,
+  "area_wp": 1138910.0,
+  "pib_imf26": 572735.0,
+  "pibpc_imf26": 10726.0,
+  "vida_wp24": 77.91,
+  "ouro_wp": [
+   5.0,
+   0.0,
+   5.0
+  ],
+  "ouro_nome": "Colombia",
+  "alto_wp": [
+   5775.0,
+   "Colombia"
+  ],
+  "alto_nome": "Pico Cristóbal Colón"
+ },
+ "MEX": {
+  "pop_un23": 129739759.0,
+  "area_wp": 1964375.0,
+  "pib_imf26": 2176236.0,
+  "pibpc_imf26": 16191.0,
+  "vida_wp24": 75.26,
+  "ouro_wp": [
+   13.0,
+   0.0,
+   13.0
+  ],
+  "ouro_nome": "Mexico",
+  "alto_wp": [
+   5636.0,
+   "Mexico"
+  ],
+  "alto_nome": "Volcán Citlaltépetl"
+ },
+ "USA": {
+  "pop_un23": 343477335.0,
+  "area_wp": 9525067.0,
+  "pib_imf26": 32642373.0,
+  "pibpc_imf26": 95212.0,
+  "ouro_wp": [
+   1106.0,
+   126.0,
+   1232.0
+  ],
+  "ouro_nome": "United States",
+  "alto_wp": [
+   6190.0,
+   "United States"
+  ],
+  "alto_nome": "Denali"
+ },
+ "CAN": {
+  "pop_un23": 39299105.0,
+  "area_wp": 9984670.0,
+  "pib_imf26": 2490256.0,
+  "pibpc_imf26": 60105.0,
+  "vida_wp24": 82.11,
+  "ouro_wp": [
+   79.0,
+   82.0,
+   161.0
+  ],
+  "ouro_nome": "Canada",
+  "alto_wp": [
+   5959.0,
+   "Canada"
+  ],
+  "alto_nome": "Mount Logan"
+ },
+ "PRT": {
+  "pop_un23": 10430738.0,
+  "area_wp": 92090.0,
+  "pib_imf26": 375197.0,
+  "pibpc_imf26": 34815.0,
+  "vida_wp24": 82.38,
+  "ouro_wp": [
+   6.0,
+   0.0,
+   6.0
+  ],
+  "ouro_nome": "Portugal",
+  "alto_wp": [
+   2351.0,
+   "Portugal"
+  ],
+  "alto_nome": "Montanha do Pico on Pico Island"
+ },
+ "ESP": {
+  "pop_un23": 47911579.0,
+  "area_wp": 505370.0,
+  "pib_imf26": 2085276.0,
+  "pibpc_imf26": 41756.0,
+  "vida_wp24": 83.89,
+  "ouro_wp": [
+   53.0,
+   2.0,
+   55.0
+  ],
+  "ouro_nome": "Spain",
+  "alto_wp": [
+   3715.0,
+   "Spain"
+  ],
+  "alto_nome": "Teide on Tenerife"
+ },
+ "FRA": {
+  "pop_un23": 66438822.0,
+  "area_wp": 643801.0,
+  "pib_imf26": 3554155.0,
+  "pibpc_imf26": 51448.0,
+  "vida_wp24": 82.98,
+  "ouro_wp": [
+   243.0,
+   50.0,
+   293.0
+  ],
+  "ouro_nome": "France",
+  "alto_wp": [
+   4806.0,
+   "France"
+  ],
+  "alto_nome": "Mont Blanc"
+ },
+ "ITA": {
+  "pop_un23": 59499453.0,
+  "area_wp": 302068.0,
+  "pib_imf26": 2701737.0,
+  "pibpc_imf26": 45886.0,
+  "vida_wp24": 83.95,
+  "ouro_wp": [
+   229.0,
+   52.0,
+   281.0
+  ],
+  "ouro_nome": "Italy",
+  "alto_wp": [
+   4806.0,
+   "Italy"
+  ],
+  "alto_nome": "Mont Blanc"
+ },
+ "DEU": {
+  "pop_un23": 84548231.0,
+  "area_wp": 357581.0,
+  "pib_imf26": 5471299.0,
+  "pibpc_imf26": 65699.0,
+  "vida_wp24": 80.79,
+  "ouro_wp": [
+   214.0,
+   113.0,
+   327.0
+  ],
+  "ouro_nome": "Germany",
+  "alto_wp": [
+   2962.0,
+   "Germany"
+  ],
+  "alto_nome": "Zugspitze"
+ },
+ "GBR": {
+  "pop_un23": 68682962.0,
+  "area_wp": 244376.0,
+  "pib_imf26": 4268446.0,
+  "pibpc_imf26": 61108.0,
+  "vida_wp24": 81.39,
+  "ouro_wp": [
+   303.0,
+   15.0,
+   318.0
+  ],
+  "ouro_nome": "Great Britain",
+  "alto_wp": [
+   1345.0,
+   "United Kingdom"
+  ],
+  "alto_nome": "Ben Nevis"
+ },
+ "NLD": {
+  "pop_un23": 18092524.0,
+  "area_wp": 41865.0,
+  "pib_imf26": 1423856.0,
+  "pibpc_imf26": 78535.0,
+  "vida_wp24": 81.97,
+  "ouro_wp": [
+   111.0,
+   63.0,
+   174.0
+  ],
+  "ouro_nome": "Netherlands",
+  "alto_wp": [
+   870.0,
+   "Netherlands"
+  ],
+  "alto_nome": "Mount Scenery on Saba"
+ },
+ "BEL": {
+  "pop_un23": 11712893.0,
+  "area_wp": 30528.0,
+  "pib_imf26": 772699.0,
+  "pibpc_imf26": 64773.0,
+  "vida_wp24": 82.3,
+  "ouro_wp": [
+   47.0,
+   2.0,
+   49.0
+  ],
+  "ouro_nome": "Belgium",
+  "alto_wp": [
+   694.0,
+   "Belgium"
+  ],
+  "alto_nome": "Signal de Botrange"
+ },
+ "HRV": {
+  "pop_un23": 3896023.0,
+  "area_wp": 56594.0,
+  "pib_imf26": 115915.0,
+  "pibpc_imf26": 29860.0,
+  "vida_wp24": 78.93,
+  "ouro_wp": [
+   16.0,
+   4.0,
+   20.0
+  ],
+  "ouro_nome": "Croatia",
+  "alto_wp": [
+   1831.0,
+   "Croatia"
+  ],
+  "alto_nome": "Dinara"
+ },
+ "CHE": {
+  "pop_un23": 8870561.0,
+  "area_wp": 41291.0,
+  "pib_imf26": 1135739.0,
+  "pibpc_imf26": 124478.0,
+  "vida_wp24": 84.41,
+  "ouro_wp": [
+   53.0,
+   69.0,
+   122.0
+  ],
+  "ouro_nome": "Switzerland",
+  "alto_wp": [
+   4634.0,
+   "Switzerland"
+  ],
+  "alto_nome": "Dufourspitze"
+ },
+ "NOR": {
+  "pop_un23": 5519167.0,
+  "area_wp": 386224.0,
+  "pib_imf26": 651712.0,
+  "pibpc_imf26": 115188.0,
+  "vida_wp24": 83.16,
+  "ouro_wp": [
+   63.0,
+   166.0,
+   229.0
+  ],
+  "ouro_nome": "Norway",
+  "alto_wp": [
+   2469.0,
+   "Norway"
+  ],
+  "alto_nome": "Galdhøpiggen"
+ },
+ "RUS": {
+  "pop_un23": 145440500.0,
+  "area_wp": 17098246.0,
+  "pib_imf26": 2861156.0,
+  "pibpc_imf26": 19953.0,
+  "vida_wp24": 73.44,
+  "ouro_wp": [
+   147.0,
+   45.0,
+   192.0
+  ],
+  "ouro_nome": "Russia",
+  "alto_wp": [
+   5642.0,
+   "Russia"
+  ],
+  "alto_nome": "Mount Elbrus"
+ },
+ "TUR": {
+  "pop_un23": 87270501.0,
+  "area_wp": 783562.0,
+  "pib_imf26": 1817987.0,
+  "pibpc_imf26": 21079.0,
+  "vida_wp24": 77.42,
+  "ouro_wp": [
+   41.0,
+   0.0,
+   41.0
+  ],
+  "ouro_nome": "Turkey",
+  "alto_wp": [
+   5137.0,
+   "Turkey"
+  ],
+  "alto_nome": "Mount Ararat"
+ },
+ "EGY": {
+  "pop_un23": 114535772.0,
+  "area_wp": 1001450.0,
+  "pib_imf26": 442886.0,
+  "pibpc_imf26": 4024.0,
+  "vida_wp24": 71.81,
+  "ouro_wp": [
+   9.0,
+   0.0,
+   9.0
+  ],
+  "ouro_nome": "Egypt",
+  "alto_wp": [
+   2629.0,
+   "Egypt"
+  ],
+  "alto_nome": "Mount Catherine"
+ },
+ "MAR": {
+  "pop_un23": 37712505.0,
+  "area_wp": 446550.0,
+  "pib_imf26": 195632.0,
+  "pibpc_imf26": 5141.0,
+  "vida_wp24": 75.49,
+  "ouro_wp": [
+   8.0,
+   0.0,
+   8.0
+  ],
+  "ouro_nome": "Morocco",
+  "alto_wp": [
+   4167.0,
+   "Morocco"
+  ],
+  "alto_nome": "Jbel Toubkal"
+ },
+ "NGA": {
+  "pop_un23": 227882945.0,
+  "area_wp": 923768.0,
+  "pib_imf26": 386671.0,
+  "pibpc_imf26": 1594.0,
+  "vida_wp24": 54.63,
+  "ouro_wp": [
+   3.0,
+   0.0,
+   3.0
+  ],
+  "ouro_nome": "Nigeria",
+  "alto_wp": [
+   2419.0,
+   "Nigeria"
+  ],
+  "alto_nome": "Chappal Waddi"
+ },
+ "ZAF": {
+  "pop_un23": 63212384.0,
+  "area_wp": 1219090.0,
+  "pib_imf26": 489083.0,
+  "pibpc_imf26": 7659.0,
+  "vida_wp24": 66.31,
+  "ouro_wp": [
+   28.0,
+   0.0,
+   28.0
+  ],
+  "ouro_nome": "South Africa",
+  "alto_wp": [
+   3446.0,
+   "South Africa"
+  ],
+  "alto_nome": "Mafadi"
+ },
+ "SAU": {
+  "pop_un23": 32264292.0,
+  "area_wp": 2149690.0,
+  "pib_imf26": 1343346.0,
+  "pibpc_imf26": 36577.0,
+  "vida_wp24": 78.98,
+  "ouro_wp": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "ouro_nome": "Saudi Arabia",
+  "alto_wp": [
+   3207.0,
+   "Saudi Arabia"
+  ],
+  "alto_nome": "Jabal Soudah  or Jabal Ferwa"
+ },
+ "IND": {
+  "pop_un23": 1438069596.0,
+  "area_wp": 3287263.0,
+  "pib_imf26": 4060207.0,
+  "pibpc_imf26": 2749.0,
+  "vida_wp24": 72.23,
+  "ouro_wp": [
+   10.0,
+   0.0,
+   10.0
+  ],
+  "ouro_nome": "India",
+  "alto_wp": [
+   8586.0,
+   "India"
+  ],
+  "alto_nome": "Kangchenjunga"
+ },
+ "CHN": {
+  "pop_un23": 1422584933.0,
+  "area_wp": 9596960.0,
+  "pib_imf26": 21546403.0,
+  "pibpc_imf26": 15371.0,
+  "vida_wp24": 78.02,
+  "ouro_wp": [
+   303.0,
+   27.0,
+   330.0
+  ],
+  "ouro_nome": "China",
+  "alto_wp": [
+   8849.0,
+   "China"
+  ],
+  "alto_nome": "Mount Everest"
+ },
+ "JPN": {
+  "pop_un23": 124370947.0,
+  "area_wp": 377915.0,
+  "pib_imf26": 4341986.0,
+  "pibpc_imf26": 35399.0,
+  "vida_wp24": 84.04,
+  "ouro_wp": [
+   189.0,
+   22.0,
+   211.0
+  ],
+  "ouro_nome": "Japan",
+  "alto_wp": [
+   3776.0,
+   "Japan"
+  ],
+  "alto_nome": "Mount Fuji on Honshu"
+ },
+ "KOR": {
+  "pop_un23": 51748739.0,
+  "area_wp": 100432.0,
+  "pib_imf26": 2245847.0,
+  "pibpc_imf26": 43512.0,
+  "vida_wp24": 83.63,
+  "ouro_wp": [
+   109.0,
+   36.0,
+   145.0
+  ],
+  "ouro_nome": "South Korea",
+  "alto_wp": [
+   1947.0,
+   "South Korea"
+  ],
+  "alto_nome": "Halla-san on Jejudo"
+ },
+ "AUS": {
+  "pop_un23": 26451124.0,
+  "area_wp": 7741220.0,
+  "pib_imf26": 2110657.0,
+  "pibpc_imf26": 75172.0,
+  "vida_wp24": 83.05,
+  "ouro_wp": [
+   180.0,
+   9.0,
+   189.0
+  ],
+  "ouro_nome": "Australia",
+  "alto_wp": [
+   2228.0,
+   "Australia"
+  ],
+  "alto_nome": "Mount Kosciuszko"
+ },
+ "JAM": {
+  "pop_un23": 2839786.0,
+  "area_wp": 10991.0,
+  "pib_imf26": 23906.0,
+  "pibpc_imf26": 8674.0,
+  "vida_wp24": 71.61,
+  "ouro_wp": [
+   27.0,
+   0.0,
+   27.0
+  ],
+  "ouro_nome": "Jamaica",
+  "alto_wp": [
+   2256.0,
+   "Jamaica"
+  ],
+  "alto_nome": "Blue Mountain Peak"
+ }
+}

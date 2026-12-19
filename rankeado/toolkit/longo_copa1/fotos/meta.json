@@ -1,0 +1,862 @@
+{
+ "_cand": {
+  "BRA/0": {
+   "tags": "christ-the-redeemer, rio-de-janeiro, corcovado, brazil, landmark, statue, mountain, summit, cloud, mist, fog, sunset, silhouette, sky, travel, tourism, south-america, scenic, nature, golden",
+   "user": "heibe",
+   "page": "https://pixabay.com/photos/rio-rio-de-janeiro-south-america-1303951/"
+  },
+  "BRA/1": {
+   "tags": "rio de janeiro, brazil, travel, rio, jesus, corcovado, christ, landscape, mountain, beach, city, statue, nature, sky, viewpoint, tourist, wave, brazil, brazil, brazil, brazil, brazil, jesus, jesus",
+   "user": "LhcCoutinho",
+   "page": "https://pixabay.com/photos/rio-de-janeiro-brazil-travel-rio-4566312/"
+  },
+  "BRA/2": {
+   "tags": "christ, redeemer, statue, monument, lightning, thunderstorm, storm, cloud, dark, dramatic, silhouette, mountain, summit, night, religion, faith, landmark, rio-de-janeiro, corcovado, brazil",
+   "user": "Schäferle",
+   "page": "https://pixabay.com/photos/christ-statue-lightning-a-hit-2625729/"
+  },
+  "BRA/3": {
+   "tags": "brazil, rio, landscape, tourism, ocean, mountain, guanabara, city, nature, summer, sky, viewpoint, landmark, vacations, stunning, aerial, helicopter, christ, redeemer, corcovado, statue, wonder, brazil, brazil, brazil, brazil, brazil",
+   "user": "guertzen",
+   "page": "https://pixabay.com/photos/brazil-rio-landscape-tourism-ocean-4809011/"
+  },
+  "ARG/0": {
+   "tags": "buenos aires, argentina, obelisk, obelisco, monument, landmark, avenue, intersection, traffic, light-trail, night, cityscape, urban, downtown, capital, street, plaza, architecture, travel, south-america",
+   "user": "matcuz",
+   "page": "https://pixabay.com/photos/buenos-aires-argentina-obelisk-city-508790/"
+  },
+  "ARG/1": {
+   "tags": "opera, orchestra, concert, theater, auditorium, stage, classical, symphony, performance, audience, balcony, box-seat, interior, architecture, ornate, golden, music, culture, teatro-colon, buenos-aires",
+   "user": "TravelCoffeeBook",
+   "page": "https://pixabay.com/photos/opera-orchestra-music-concert-594592/"
+  },
+  "ARG/2": {
+   "tags": "street, avenue, city, urban, road, traffic, intersection, downtown, architecture, building, facade, crosswalk, lane, asphalt, empty, travel, commute, buenos-aires, argentina, perspective, Argentina, Buenos Aires",
+   "user": "Lernestorod",
+   "page": "https://pixabay.com/photos/street-highway-city-traffic-travel-3242215/"
+  },
+  "ARG/3": {
+   "tags": "mausoleum, tomb, monument, angel, statue, sculpture, bronze, stone, historic, architecture, church, religion, memorial, guardian, ornament, san-telmo, buenos-aires, argentina, manuel-belgrano, neoclassical, Argentina, Buenos Aires",
+   "user": "WikimediaImages",
+   "page": "https://pixabay.com/photos/mausoleo-manuel-belgrano-san-telmo-836226/"
+  },
+  "URY/0": {
+   "tags": "palacio-salvo, montevideo, uruguay, landmark, architecture, building, tower, facade, historic, art-nouveau, downtown, cityscape, urban, palm, sky, blue, perspective, travel, heritage, south-america",
+   "user": "pirizluz",
+   "page": "https://pixabay.com/photos/palacio-salvo-montevideo-uruguay-2830233/"
+  },
+  "URY/1": {
+   "tags": "uruguay, montevideo, palace, uruguay, uruguay, uruguay, uruguay, uruguay, montevideo, montevideo, montevideo",
+   "user": "hernansuarez28",
+   "page": "https://pixabay.com/photos/uruguay-montevideo-palace-3627261/"
+  },
+  "URY/2": {
+   "tags": "palacio-salvo, building, architecture, landmark, montevideo, uruguay, tower, facade, historic, heritage, urban, cityscape, ornate, dome, neoclassical, eclectic, exterior, sky, blue, tourism",
+   "user": "pirizluz",
+   "page": "https://pixabay.com/photos/palacio-salvo-building-architecture-2830212/"
+  },
+  "URY/3": {
+   "tags": "montevideo, uruguay, square, architecture, building, outdoors, palace, independence, monument, tourism, landmark, travel, city, famous, tower, montevideo, montevideo, montevideo, montevideo, montevideo, uruguay",
+   "user": "QuaintPlanet",
+   "page": "https://pixabay.com/photos/montevideo-uruguay-square-5387008/"
+  },
+  "CHL/0": {
+   "tags": "easter-island, rapa-nui, moai, statue, silhouette, sunset, dusk, twilight, chile, archaeology, ancient, monument, heritage, landscape, sky, cloud, travel, polynesia, island, horizon",
+   "user": "LuisValiente",
+   "page": "https://pixabay.com/photos/easter-island-statues-silhouettes-1477188/"
+  },
+  "CHL/1": {
+   "tags": "island, oceas, coast, shore, pathway, road, hills, travel, tourism, culture, religion, tradition, south america, landscape, history, chile, easter island, south america, history, history, chile, easter island, easter island, easter island, easter island, easter island",
+   "user": "SOFCOR",
+   "page": "https://pixabay.com/photos/island-oceas-coast-shore-pathway-6302137/"
+  },
+  "CHL/2": {
+   "tags": "fantasy, easter, surealist, moon, star, darling, easter, easter, easter, easter, moon, moon, moon, moon, moon",
+   "user": "ELG21",
+   "page": "https://pixabay.com/photos/fantasy-easter-surealist-moon-star-4956789/"
+  },
+  "CHL/3": {
+   "tags": "moai, easter-island, rapa-nui, statue, monolith, archaeology, heritage, ancestral, ceremonial, ancient, chile, landscape, grassland, stone, sky, cloud, blue, green, travel, ahu",
+   "user": "voltamax",
+   "page": "https://pixabay.com/photos/moai-easter-island-rapa-nui-1857652/"
+  },
+  "COL/0": {
+   "tags": "colombia, cartagena, city, colonial building, travel, building, architecture, colonial style, historical, colombia, colombia, colombia, colombia, colombia, cartagena, cartagena, cartagena, cartagena",
+   "user": "Makalu",
+   "page": "https://pixabay.com/photos/colombia-cartagena-city-4936995/"
+  },
+  "COL/1": {
+   "tags": "colombia, cartagena, city, city square, colonial building, travel, building, architecture, colonial style, historical, colombia, colombia, colombia, cartagena, cartagena, cartagena, cartagena, cartagena",
+   "user": "Makalu",
+   "page": "https://pixabay.com/photos/colombia-cartagena-city-city-square-4938090/"
+  },
+  "COL/2": {
+   "tags": "colombia, cartagena, city, colonial building, travel, building, architecture, colonial style, historical",
+   "user": "Makalu",
+   "page": "https://pixabay.com/photos/colombia-cartagena-city-4947025/"
+  },
+  "COL/3": {
+   "tags": "window, facade, wall, yellow, shutter, colonial, architecture, cartagena, colombia, historic, caribbean, street, urban, weathered, paint, plaster, grille, building, old-town, spanish-colonial",
+   "user": "ShonEjai",
+   "page": "https://pixabay.com/photos/window-building-colonial-shutters-1571358/"
+  },
+  "MEX/0": {
+   "tags": "chichen-itza, kukulkan, pyramid, temple, mayan, archaeology, ruin, landmark, unesco, mexico, yucatan, night, milky-way, starry-sky, astronomy, ancient, historic, travel, tourism, stone",
+   "user": "Walkerssk",
+   "page": "https://pixabay.com/photos/chichen-itza-mexico-pyramid-1025099/"
+  },
+  "MEX/1": {
+   "tags": "mexico, chichén itzá, pyramid, architecture, maya, archaeology, culture, civilization, yucatán, mexico, mexico, mexico, mexico, mexico, pyramid, maya",
+   "user": "Makalu",
+   "page": "https://pixabay.com/photos/mexico-chich%C3%A9n-itz%C3%A1-pyramid-3774303/"
+  },
+  "MEX/2": {
+   "tags": "chichen-itza, kukulkan, el-castillo, pyramid, temple, mayan, archaeology, ruin, mexico, yucatan, landmark, heritage, ancient, stone, tourism, travel, historic, unesco, grass, sky",
+   "user": "FlavioMoura",
+   "page": "https://pixabay.com/photos/cancun-pyramid-maya-temple-mayan-2269936/"
+  },
+  "MEX/3": {
+   "tags": "pyramid, ruins, chichen-itza, temple, monument, mayan, mexico, yucatan, architecture, archeology, culture, old, history, mayan, mayan, mayan, mayan, mayan, mexico, mexico, mexico, mexico, mexico, yucatan",
+   "user": "Jose_pachecoph",
+   "page": "https://pixabay.com/photos/pyramid-ruins-chichen-itza-temple-5744558/"
+  },
+  "USA/0": {
+   "tags": "statue-of-liberty, new-york, new-york-city, nyc, usa, monument, statue, sculpture, landmark, icon, lady-liberty, liberty-island, american, tourism, travel, famous, copper, patina, blue-sky, architecture",
+   "user": "Ronile",
+   "page": "https://pixabay.com/photos/statue-of-liberty-new-york-statue-267948/"
+  },
+  "USA/1": {
+   "tags": "statue-of-liberty, new-york, nyc, landmark, monument, statue, sculpture, liberty-island, lady-liberty, america, usa, travel, tourism, patina, copper, crown, torch, blue-sky, iconic, close-up",
+   "user": "Ronile",
+   "page": "https://pixabay.com/photos/statue-of-liberty-new-york-statue-267949/"
+  },
+  "USA/2": {
+   "tags": "new york, city, night, light, manhattan, skyline, building, urban, evening, new york, new york, new york, new york, new york, city",
+   "user": "davidvives90",
+   "page": "https://pixabay.com/photos/new-york-city-night-light-7577186/"
+  },
+  "USA/3": {
+   "tags": "statue-of-liberty, new-york, usa, monument, statue, landmark, liberty-island, harbor, torch, sunset, evening, dusk, skyline, silhouette, travel, tourism, architecture, historic, famous, american",
+   "user": "Armelion",
+   "page": "https://pixabay.com/photos/statue-of-liberty-liberty-usa-992552/"
+  },
+  "CAN/0": {
+   "tags": "moraine-lake, banff, alberta, canada, rocky-mountain, lake, mountain, forest, reflection, sunrise, turquoise, water, pine, wilderness, landscape, nature, scenic, travel, shoreline, peak",
+   "user": "jameswheeler",
+   "page": "https://pixabay.com/photos/alberta-canada-lake-mountains-2297204/"
+  },
+  "CAN/1": {
+   "tags": "moraine-lake, canada, rocky-mountain, alberta, lake, mountain, reflection, forest, conifer, evergreen, landscape, nature, outdoor, wilderness, scenic, turquoise, water, peak, valley, travel",
+   "user": "12019",
+   "page": "https://pixabay.com/photos/moraine-lake-mountains-lake-2686353/"
+  },
+  "CAN/2": {
+   "tags": "mountain, lake, trees, forest, banff, alberta, canada, landscape, nature, water, sky, scenery, travel, outdoor, park, clouds, banff, canada, canada, canada, canada, canada",
+   "user": "jaywwild",
+   "page": "https://pixabay.com/photos/mountain-lake-trees-forest-banff-4331689/"
+  },
+  "CAN/3": {
+   "tags": "banff, moraine lake, canadian rockies, lake, blue water, mountains, clouds, canadian national parks, landscape, nature, travel, canada, alberta, scenery, hiking, park, atmosphere, tranquility, panorama, west, calm",
+   "user": "NUNZG",
+   "page": "https://pixabay.com/photos/banff-moraine-lake-canadian-rockies-10315633/"
+  },
+  "PRT/0": {
+   "tags": "lisbon, torre de belém, portugal, monument, story, tourism, to travel, belem, lisboa, lisbon, lisbon, lisbon, lisbon, lisbon, portugal, portugal, portugal, portugal, lisboa, lisboa",
+   "user": "Julius_Silver",
+   "page": "https://pixabay.com/photos/lisbon-torre-de-bel%C3%A9m-portugal-4876136/"
+  },
+  "PRT/1": {
+   "tags": "belem-tower, torre-de-belem, lisbon, portugal, landmark, monument, fortress, architecture, historic, unesco, tagus, river, waterfront, sunset, dusk, sky, travel, tourism, europe, coast",
+   "user": "AntonioFCalado",
+   "page": "https://pixabay.com/photos/bel%C3%A9m-tower-belem-tower-lisbon-2809818/"
+  },
+  "PRT/2": {
+   "tags": "portugal, lisbon, belem, belem-tower, torre-de-belem, tagus, river, shore, water, monument, fortress, tower, architecture, historic, unesco, travel, tourism, sky, cloud, sailboat",
+   "user": "Flensshot",
+   "page": "https://pixabay.com/photos/portugal-lisbon-belim-2614627/"
+  },
+  "PRT/3": {
+   "tags": "belem-tower, belem, lisbon, lisboa, portugal, fortress, tower, monument, landmark, architecture, historic, medieval, unesco, waterfront, reflection, river, tagus, travel, tourism, stone",
+   "user": "ArvidO",
+   "page": "https://pixabay.com/photos/belem-tower-lisboa-lisbon-portugal-2385507/"
+  },
+  "ESP/0": {
+   "tags": "barcelona, sagrada-familia, cityscape, skyline, panorama, spain, catalonia, urban, architecture, landmark, cathedral, basilica, europe, travel, rooftop, mountain, sunset, hazy, downtown, view",
+   "user": "jarmoluk",
+   "page": "https://pixabay.com/photos/cathedral-sagrada-familia-barcelona-427997/"
+  },
+  "ESP/1": {
+   "tags": "sagrada-familia, barcelona, spain, basilica, cathedral, church, architecture, monument, landmark, gaudi, facade, tower, spire, stone, heritage, religion, gothic, modernist, tourism, sky",
+   "user": "Patrice_Audet",
+   "page": "https://pixabay.com/photos/sagrada-fam%C3%ADlia-cathedral-552084/"
+  },
+  "ESP/2": {
+   "tags": "barcelona, sagrada-familia, cityscape, city, spain, catalonia, architecture, landmark, basilica, skyline, urban, travel, tourism, sunset, mountain, evening, panorama, gaudi, europe, district",
+   "user": "Walkerssk",
+   "page": "https://pixabay.com/photos/barcelona-the-city-spain-3226639/"
+  },
+  "ESP/3": {
+   "tags": "sagrada-familia, barcelona, basilica, cathedral, church, interior, column, vault, ceiling, stained-glass, architecture, gaudi, spain, religion, sacred, christian, nave, altar, light, landmark",
+   "user": "kirill_sobolev",
+   "page": "https://pixabay.com/photos/la-sagrada-fam%C3%ADlia-cathedral-columns-915071/"
+  },
+  "FRA/0": {
+   "tags": "eiffel-tower, paris, france, landmark, architecture, monument, tower, cityscape, skyline, travel, tourism, historic, europe, urban, sunset, cloudscape, symmetry, iconic, ironwork, viewpoint",
+   "user": "TheDigitalArtist",
+   "page": "https://pixabay.com/photos/eiffel-tower-paris-france-3349075/"
+  },
+  "FRA/1": {
+   "tags": "eiffel-tower, paris, france, landmark, monument, architecture, tower, iron, lattice, travel, tourism, cityscape, sky, cloud, blue, garden, symmetry, historic, europe, outdoor",
+   "user": "nuno_lopes",
+   "page": "https://pixabay.com/photos/eiffel-tower-france-paris-landscape-975004/"
+  },
+  "FRA/2": {
+   "tags": "eiffel tower, arch, tourism, crowd, paris, france, culture, europe, landmark, travel, engineering, majestic, visit, vacation, attraction, sightseeing, steel, famous, architectural, cityscape, structure, building, romantic, wonder, french, eiffel tower, paris, paris, paris, paris, paris, france, france, europe, french",
+   "user": "philriley427",
+   "page": "https://pixabay.com/photos/eiffel-tower-arch-tourism-crowd-4416700/"
+  },
+  "FRA/3": {
+   "tags": "arch, alley, street, road, eiffel tower, viaduct, paris, paris, paris, paris, paris, paris",
+   "user": "jpnanterre",
+   "page": "https://pixabay.com/photos/arch-alley-street-road-6356637/"
+  },
+  "ITA/0": {
+   "tags": "italy, rome, colosseum, sunset, ancient architecture, travel, nature, roman arena, tourists",
+   "user": "MARTINOPHUC",
+   "page": "https://pixabay.com/photos/italy-rome-colosseum-sunset-9505450/"
+  },
+  "ITA/1": {
+   "tags": "colosseum, amphitheatre, monument, ruins, perspective, roman, rome, italy, architecture, italian, city, coliseum, historical, culture, colosseum, rome, rome, rome, rome, rome",
+   "user": "Midicloriano",
+   "page": "https://pixabay.com/photos/colosseum-amphitheatre-monument-5773684/"
+  },
+  "ITA/2": {
+   "tags": "arch-of-constantine, colosseum, rome, italy, landmark, monument, ancient, historic, architecture, sunset, sunrise, sunflare, cobblestone, street, ruin, travel, tourism, roman, europe, silhouette",
+   "user": "Julius_Silver",
+   "page": "https://pixabay.com/photos/arc-of-constant-coliseum-rome-italy-3044634/"
+  },
+  "ITA/3": {
+   "tags": "rome, italy colosseum, ancient, metropolis, old, building, arena, rome, rome, rome, rome, rome",
+   "user": "Trimlack",
+   "page": "https://pixabay.com/photos/rome-italy-colosseum-ancient-3550739/"
+  },
+  "DEU/0": {
+   "tags": "brandenburg-gate, berlin, germany, landmark, monument, architecture, quadriga, silhouette, sunset, twilight, dusk, sky, cloud, sunbeam, sunray, dramatic, golden, travel, historic, cityscape",
+   "user": "ArtTower",
+   "page": "https://pixabay.com/photos/brandenburger-tor-dusk-dawn-201939/"
+  },
+  "DEU/1": {
+   "tags": "berlin, germany, brandenburg-gate, cityscape, skyline, architecture, landmark, urban, capital, boulevard, tiergarten, street, traffic, historic, travel, tourism, cathedral, telephoto, downtown, europe",
+   "user": "wal_172619",
+   "page": "https://pixabay.com/photos/berlin-germany-city-architecture-8429780/"
+  },
+  "DEU/2": {
+   "tags": "brand front of the brandenburg gate, berlin, places of interest, landmark, gate, architecture, story, germany, europe, monument, city, capital city, cityscape, historical, culture, to travel, tourism, vacations, bundestag, downtown, berlin, berlin, berlin, berlin, berlin, germany",
+   "user": "nikolaus_bader",
+   "page": "https://pixabay.com/photos/brand-front-of-the-brandenburg-gate-5117579/"
+  },
+  "DEU/3": {
+   "tags": "brandenburg gate, statue, berlin, architecture, building, landmark, monument, sculpture, berlin, berlin, berlin, berlin, berlin",
+   "user": "Couleur",
+   "page": "https://pixabay.com/photos/brandenburg-gate-statue-berlin-3601096/"
+  },
+  "GBR/0": {
+   "tags": "london, thames, river, westminster, parliament, big-ben, cityscape, skyline, aerial, sunset, bridge, landmark, england, britain, urban, architecture, travel, panorama, cloud, golden-hour",
+   "user": "liushuquan",
+   "page": "https://pixabay.com/photos/thames-london-river-uk-city-541456/"
+  },
+  "GBR/1": {
+   "tags": "big-ben, elizabeth-tower, westminster, london, thames, river, bridge, palace-of-westminster, parliament, clock-tower, landmark, skyline, cityscape, historic, travel, tourism, sunset, dusk, england, uk",
+   "user": "12019",
+   "page": "https://pixabay.com/photos/big-ben-bridge-city-sunrise-river-2393098/"
+  },
+  "GBR/2": {
+   "tags": "big ben, elizabeth tower, palace of westminster, westminster bridge, london, england, uk, river thames, parliament, landmark, gothic, architecture, clock tower, cityscape, skyline, historic, travel, tourism, waterfront, sunset",
+   "user": "derwiki",
+   "page": "https://pixabay.com/photos/palace-london-parliament-big-ben-530055/"
+  },
+  "GBR/3": {
+   "tags": "big ben, tower, london, england, city, westminster, tourism, travel, uk, big ben, london, london, london, london, london",
+   "user": "mathewbrowne",
+   "page": "https://pixabay.com/photos/big-ben-tower-london-england-city-7116305/"
+  },
+  "NLD/0": {
+   "tags": "mill, windmill, nature, travel, water, tour, tourism, europa, spring, architecture, clouds, kinderdijk, holland",
+   "user": "ValdasMiskinis",
+   "page": "https://pixabay.com/photos/mill-windmill-travel-water-tour-4093234/"
+  },
+  "NLD/1": {
+   "tags": "netherlands, flow, windmills, landscape, covered, kinderdijk, long exposure, netherlands, netherlands, netherlands, netherlands, netherlands, landscape, landscape, landscape, landscape",
+   "user": "Laney5569",
+   "page": "https://pixabay.com/photos/netherlands-flow-windmills-7617882/"
+  },
+  "NLD/2": {
+   "tags": "kinderdijk, mill, mills, netherlands, holland, blades, wind mill, windmill, reflection, tourism, windmills, kinderdijk, kinderdijk, kinderdijk, netherlands, holland, holland, holland, holland, holland, windmill, windmill, South Holland, Kinderdijk, Netherlands",
+   "user": "Ellen26",
+   "page": "https://pixabay.com/photos/kinderdijk-mill-mills-netherlands-3888136/"
+  },
+  "NLD/3": {
+   "tags": "kinderdijk, windmill, netherlands, dutch, canal, water, landscape, sky, cloud, storm, historic, heritage, traditional, countryside, architecture, travel, tourism, UNESCO, river, blue",
+   "user": "ClickerHappy",
+   "page": "https://pixabay.com/photos/kinderdijk-dutch-netherlands-3354198/"
+  },
+  "BEL/0": {
+   "tags": "architecture, landmark, travel, outdoors, belgian, city, tourism, architecture, architecture, architecture, architecture, architecture, landmark, travel, travel, travel, city",
+   "user": "ValdasMiskinis",
+   "page": "https://pixabay.com/photos/architecture-landmark-travel-4179270/"
+  },
+  "BEL/1": {
+   "tags": "brussels, belgium, city, europe, capital city, capital of europe, eu, european union, historic centre, urban, belgian, atomium, atom, world's fair, industrial fair, black and white, bruxelles, landmark, expo, architecture, belgium, belgium, belgium, europe, europe, europe, europe, europe, atom, atom, atom, bruxelles, architecture",
+   "user": "Leonhard_Niederwimmer",
+   "page": "https://pixabay.com/photos/brussels-belgium-city-europe-7826514/"
+  },
+  "BEL/2": {
+   "tags": "park, trees, model, nature, clouds, architecture, madrid",
+   "user": "ELG21",
+   "page": "https://pixabay.com/photos/park-trees-model-clouds-8172624/"
+  },
+  "BEL/3": {
+   "tags": "atomium, brussels, travel, landmark, building, attraction, atom, architecture, belgium, europe, connections, sphere, ball, atomium, atomium, atomium, brussels, brussels, brussels, brussels, atom, atom, atom, atom, atom, belgium, belgium",
+   "user": "dimitrisvetsikas1969",
+   "page": "https://pixabay.com/photos/atomium-brussels-travel-landmark-4035100/"
+  },
+  "HRV/0": {
+   "tags": "dubrovnik, croatia, old-town, adriatic, harbor, fortress, medieval, cityscape, seaside, architecture, historic, wall, rooftop, waterfront, boat, pier, travel, europe, summer, panorama, Dubrovnik, Dubrovnik-Neretva County, Croatia",
+   "user": "fjaka",
+   "page": "https://pixabay.com/photos/dubrovnik-croatia-kings-landing-512798/"
+  },
+  "HRV/1": {
+   "tags": "scooter, motor-scooter, moped, parked, street, night, wet, pavement, old-town, stone, wall, alley, urban, travel, tourism, dubrovnik, croatia, mediterranean, dalmatia, city, Dubrovnik, Dubrovnik-Neretva County, Croatia",
+   "user": "fjaka",
+   "page": "https://pixabay.com/photos/street-scooter-vespa-night-city-517227/"
+  },
+  "HRV/2": {
+   "tags": "island, buildings, fortress, tower, medieval, architecture, mediterranean, tourism, europe, travel, island, island, island, mediterranean, mediterranean, mediterranean, europe, europe, europe, europe, europe, travel",
+   "user": "sampaio_rafael",
+   "page": "https://pixabay.com/photos/island-buildings-fortress-tower-5549660/"
+  },
+  "HRV/3": {
+   "tags": "dubrovnik, croatia, architecture, city, tourism, dalmatia, europe, travel, landscape, adriatic, wall, red, dubrovnik, dubrovnik, dubrovnik, dubrovnik, croatia, croatia, croatia, croatia, croatia",
+   "user": "NeilMorrell",
+   "page": "https://pixabay.com/photos/dubrovnik-croatia-architecture-city-5214286/"
+  },
+  "CHE/0": {
+   "tags": "matterhorn, zermatt, switzerland, alpine, mountain, peak, summit, snow, sunset, dusk, twilight, sky, cloud, landscape, valais, gornergrat, monte-rosa, snowcapped, dramatic, winter",
+   "user": "klausdie",
+   "page": "https://pixabay.com/photos/mountains-snow-sunset-dusk-862870/"
+  },
+  "CHE/1": {
+   "tags": "pine hills, mountains, nature, white clouds, blue sky, switzerland, travel, horizon, green meadow, travel, travel, travel, travel, travel",
+   "user": "DUCTINH91",
+   "page": "https://pixabay.com/photos/pine-hills-mountains-nature-8419433/"
+  },
+  "CHE/2": {
+   "tags": "matterhorn, mountain, peak, summit, alp, alpine, switzerland, snow, snowy, winter, landscape, nature, glacier, ice, cold, ridge, panorama, scenic, europe, blue",
+   "user": "Julius_Silver",
+   "page": "https://pixabay.com/photos/matterhorn-summit-mountains-snow-3019429/"
+  },
+  "CHE/3": {
+   "tags": "matterhorn, switzerland, valais, zermatt, alps, mountain, landscape, snow, nature, summit, outlook, alpine panorama, mountain landscape, clouds, switzerland, switzerland, switzerland, zermatt, mountain, mountain, mountain, mountain, mountain",
+   "user": "suju-foto",
+   "page": "https://pixabay.com/photos/matterhorn-switzerland-valais-4535693/"
+  },
+  "NOR/0": {
+   "tags": "waterfall, river, mountains, trees, nature, forest, vegetation, sea, sky, clouds, fjords, norway, landscape",
+   "user": "ELG21",
+   "page": "https://pixabay.com/photos/waterfall-river-mountains-trees-5838582/"
+  },
+  "NOR/1": {
+   "tags": "mountains, valley, river, cruise, town, village, nature, geiranger, geirangerfjord, fjord, norway, scandinavia, village, village, geirangerfjord, norway, norway, norway, norway, norway",
+   "user": "Zachtleven",
+   "page": "https://pixabay.com/photos/mountains-valley-river-cruise-town-8108961/"
+  },
+  "NOR/2": {
+   "tags": "ships, sea, mountains, fjord, inlet, water, port, boats, nature, cruise, travel, mountain range",
+   "user": "ELG21",
+   "page": "https://pixabay.com/photos/ships-sea-mountains-fjord-inlet-6073537/"
+  },
+  "NOR/3": {
+   "tags": "norway, geirangerfjord, fjord, waterfall, mountains, snow, sunlight, landscape, nature, norway, norway, norway, norway, geirangerfjord, geirangerfjord, fjord, fjord, waterfall, waterfall, waterfall, waterfall, waterfall, mountains, mountains, snow, landscape, nature",
+   "user": "Lea_M",
+   "page": "https://pixabay.com/photos/norway-geirangerfjord-fjord-7427120/"
+  },
+  "RUS/0": {
+   "tags": "saint-basil-cathedral, moscow, red-square, russia, landmark, cathedral, church, architecture, historic, tourism, travel, dusk, evening, outdoor, facade, colorful, cityscape, crowd, cobblestone, monument",
+   "user": "designerpoint",
+   "page": "https://pixabay.com/photos/moscow-st-basils-cathedral-night-1556561/"
+  },
+  "RUS/1": {
+   "tags": "saint-basil-cathedral, st-basil, moscow, red-square, russia, cathedral, church, landmark, architecture, historic, tourism, travel, dome, colorful, orthodox, kremlin, sky, cloud, summer, facade",
+   "user": "opsa",
+   "page": "https://pixabay.com/photos/moscow-st-basile-red-square-church-2742642/"
+  },
+  "RUS/2": {
+   "tags": "moscow, spasskaya tower, st basil's cathedral, russia, nature, kremlin, clouds, architecture, famous",
+   "user": "essuera",
+   "page": "https://pixabay.com/photos/moscow-spasskaya-tower-3895333/"
+  },
+  "RUS/3": {
+   "tags": "saint-basil-cathedral, moscow, red-square, russia, cathedral, church, orthodox, landmark, architecture, dome, onion-dome, kremlin, christianity, cross, facade, sky, cloud, colorful, historic, tourism",
+   "user": "AKuptsova",
+   "page": "https://pixabay.com/photos/saint-basils-cathedral-1818695/"
+  },
+  "TUR/0": {
+   "tags": "hot air balloons, adventure, travel, tourism, exploration, aircraft, cappadocia, balloon, parking, travel, tourism, cappadocia, cappadocia, cappadocia, cappadocia, cappadocia, balloon",
+   "user": "Timrael",
+   "page": "https://pixabay.com/photos/hot-air-balloons-adventure-travel-4561267/"
+  },
+  "TUR/1": {
+   "tags": "hot-air-balloon, balloon, cappadocia, turkey, sunrise, dawn, sky, landscape, rock-formation, valley, travel, tourism, adventure, scenic, aerial, flight, festival, nature, outdoor, morning",
+   "user": "SeminPaek",
+   "page": "https://pixabay.com/photos/hot-air-balloon-balloon-sky-7217175/"
+  },
+  "TUR/2": {
+   "tags": "turkey, fairy chimneys, natural landscape, cappadocia, balloons, love valley, turkey, turkey, turkey, turkey, turkey, cappadocia",
+   "user": "flaviospugna",
+   "page": "https://pixabay.com/photos/turkey-fairy-chimneys-5201498/"
+  },
+  "TUR/3": {
+   "tags": "hot air balloons, sky, sunrise, dawn, morning, ballooning, hot air balloon ride, blue sky, nature, flying, floating, cappadocia, turkey",
+   "user": "Timrael",
+   "page": "https://pixabay.com/photos/hot-air-balloons-sky-sunrise-dawn-4561263/"
+  },
+  "EGY/0": {
+   "tags": "pyramid, giza, egypt, desert, sand, dune, ancient, historic, monument, landmark, architecture, stone, tomb, necropolis, plateau, sunset, sky, panorama, travel, archaeology",
+   "user": "TheDigitalArtist",
+   "page": "https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/"
+  },
+  "EGY/1": {
+   "tags": "desert, camel, pyramid, giza, egypt, sand, landscape, arid, travel, tourism, ancient, archaeology, historic, monument, sahara, dune, sunny, sky, heritage, vacation",
+   "user": "8moments",
+   "page": "https://pixabay.com/photos/desert-camel-sand-pyramid-dry-3217765/"
+  },
+  "EGY/2": {
+   "tags": "pyramid, giza, egypt, royal tomb, egyptian, desert, cairo, nature, black and white",
+   "user": "8moments",
+   "page": "https://pixabay.com/photos/pyramid-giza-egypt-royal-tomb-3478575/"
+  },
+  "EGY/3": {
+   "tags": "egypt, giza, pyramid, sphinx, great-pyramid, ancient, archaeology, egyptology, desert, sand, stone, monument, landmark, heritage, civilization, historic, architecture, tomb, travel, tourism",
+   "user": "Cezzare",
+   "page": "https://pixabay.com/photos/egypt-pyramids-egyptian-ancient-2267089/"
+  },
+  "MAR/0": {
+   "tags": "casablanca, morocco, hassan ii mosque, religion, inner space, columns, travel, mosaic, architecture, mosque, mosque, mosque, mosque, mosque, mosque",
+   "user": "akirEVarga",
+   "page": "https://pixabay.com/photos/casablanca-morocco-hassan-ii-mosque-8002792/"
+  },
+  "MAR/1": {
+   "tags": "mosque, hassan-ii-mosque, casablanca, morocco, minaret, islamic, architecture, landmark, courtyard, facade, tower, religion, worship, mosaic, ornament, arch, blue-sky, travel, heritage, exterior",
+   "user": "HansJuergenW",
+   "page": "https://pixabay.com/photos/mosque-casablanca-morocco-islam-4134459/"
+  },
+  "MAR/2": {
+   "tags": "casablanca, morocco, hassan-ii-mosque, mosque, minaret, islamic, architecture, landmark, seaside, atlantic, coast, waterfront, religion, worship, exterior, cityscape, blue-sky, sea, travel, moroccan",
+   "user": "MemoTravels",
+   "page": "https://pixabay.com/photos/casablanca-mosque-sea-morocco-2807439/"
+  },
+  "MAR/3": {
+   "tags": "morocco, casablanca, hassan-ii-mosque, mosque, arch, islamic, architecture, minaret, religious, landmark, courtyard, stone, sunburst, sunlight, sky, blue, travel, heritage, mosaic, facade",
+   "user": "kantsmith",
+   "page": "https://pixabay.com/photos/morocco-casablanca-mosque-hassan-1717196/"
+  },
+  "NGA/0": {
+   "tags": "kayak, kayaking, paddle, paddling, rowing, row, water sport, sport, activity, hobby, abuja, outdoors, nigeria, nature, africa, lake, sunset, landscape, african",
+   "user": "LifeOfDapo",
+   "page": "https://pixabay.com/photos/kayak-kayaking-paddle-paddling-5543935/"
+  },
+  "NGA/1": {
+   "tags": "children, almajiri, nigeria, africa, people, kano, northern nigeria, qur'an, nigeria, nigeria, nigeria, nigeria, nigeria",
+   "user": "Gpop_nl",
+   "page": "https://pixabay.com/photos/children-almajiri-nigeria-africa-7832779/"
+  },
+  "NGA/2": {
+   "tags": "boy, child, portrait, close-up, face, finger, pointing, looking, serious, sad, emotion, eye-contact, outdoor, people, youth, innocence, poverty, street, nigeria, africa",
+   "user": "Raphealny",
+   "page": "https://pixabay.com/photos/africa-child-children-people-young-2179608/"
+  },
+  "NGA/3": {
+   "tags": "africa, nigeria, child, boy, rural, village, street, outdoor, poverty, play, toy, container, barefoot, dust, sand, dry, candid, childhood, daily-life, community",
+   "user": "Raphealny",
+   "page": "https://pixabay.com/photos/africa-nigeria-children-street-2611788/"
+  },
+  "ZAF/0": {
+   "tags": "sunset, table mountain, wallpaper hd, landscape, sky, travel, beautiful wallpaper, nature, cape town, summer, blue, sea, blue sky, full hd wallpaper, unique, cool backgrounds, 4k wallpaper, desktop backgrounds, free background, clouds, hd wallpaper, laptop wallpaper, free wallpaper, outdoor, sky background, city, beach, water, 4k wallpaper 1920x1080, wallpaper 4k, windows wallpaper, mountains, tourism, mac wallpaper, background",
+   "user": "D_V_Rensburg",
+   "page": "https://pixabay.com/photos/sunset-table-mountain-landscape-sky-5004905/"
+  },
+  "ZAF/1": {
+   "tags": "landscape, vineyard, farm, mountain, valley, hill, field, countryside, rural, agriculture, winery, estate, pasture, scenic, sunset, horizon, cape-town, table-mountain, south-africa, green",
+   "user": "Justasurferdude",
+   "page": "https://pixabay.com/photos/nature-mountain-farm-grass-4430922/"
+  },
+  "ZAF/2": {
+   "tags": "cape-town, table-mountain, beach, coastline, sunset, aerial, seascape, ocean, shoreline, wave, surf, cityscape, south-africa, atlantic, bay, travel, landscape, sky, horizon, sand",
+   "user": "Justasurferdude",
+   "page": "https://pixabay.com/photos/capetown-beach-sunset-aerial-view-2295679/"
+  },
+  "ZAF/3": {
+   "tags": "cape-town, south-africa, table-mountain, devils-peak, golf-course, pond, reflection, sunset, landscape, panorama, tree, pine, water, nature, western-cape, travel, tourism, scenic, sky, shore",
+   "user": "4657743",
+   "page": "https://pixabay.com/photos/panorama-cape-town-golf-course-pond-2105955/"
+  },
+  "SAU/0": {
+   "tags": "alula, hegra, madain-saleh, saudi-arabia, desert, oasis, sandstone, cliff, rock-formation, palm, date-palm, wadi, landscape, nature, travel, arid, blue-sky, historic, archaeology, middle-east",
+   "user": "Konevi",
+   "page": "https://pixabay.com/photos/nature-trip-kennedy-sky-landscape-3035655/"
+  },
+  "SAU/1": {
+   "tags": "mosque, crowd, worship, mecca, islam, religion, kaaba, trip, architectural, city, qibla, tawaf, building, cami, mosque, mosque, mecca, islam, islam, islam, islam, islam, kaaba",
+   "user": "Konevi",
+   "page": "https://pixabay.com/photos/mosque-crowd-worship-mecca-islam-4372296/"
+  },
+  "SAU/2": {
+   "tags": "masjid prophetic, medina, religion, muslim, islam, architectural, hz, mohammed, the last prophet, architectural history",
+   "user": "Konevi",
+   "page": "https://pixabay.com/photos/masjid-prophetic-medina-religion-9883639/"
+  },
+  "SAU/3": {
+   "tags": "kaaba, mecca, makkah, mosque, masjid, islam, islamic, pilgrimage, hajj, umrah, qibla, prayer, worship, holy, sacred, saudi-arabia, kiswa, door, arabic, calligraphy",
+   "user": "Abdullah_Shakoor",
+   "page": "https://pixabay.com/photos/kaaba-mosque-mecca-house-of-allah-2217859/"
+  },
+  "IND/0": {
+   "tags": "taj-mahal, agra, india, mausoleum, marble, architecture, monument, landmark, unesco, heritage, islamic, mughal, dome, minaret, garden, reflection, symmetry, tourism, travel, historic",
+   "user": "wiganparky0",
+   "page": "https://pixabay.com/photos/taj-mahal-india-agra-islamic-866692/"
+  },
+  "IND/1": {
+   "tags": "taj mahal, india, monument, building, trees, travel, park, nature, agra, taj mahal, taj mahal, taj mahal, taj mahal, taj mahal, india, india, india, india",
+   "user": "Ma_Frank",
+   "page": "https://pixabay.com/photos/taj-mahal-india-monument-building-4109110/"
+  },
+  "IND/2": {
+   "tags": "cultural tourism, taj mahal, nature, garden, very beautiful",
+   "user": "yosratawakol",
+   "page": "https://pixabay.com/photos/cultural-tourism-taj-mahal-garden-5264542/"
+  },
+  "IND/3": {
+   "tags": "mehtab bagh, india, taj mahal, temple, monument, architecture, agra, park, india, india, india, india, india, taj mahal, taj mahal, taj mahal, taj mahal",
+   "user": "UlisesRomero",
+   "page": "https://pixabay.com/photos/mehtab-bagh-india-taj-mahal-temple-6698669/"
+  },
+  "CHN/0": {
+   "tags": "great wall of china, beijing, china, asia, chinese, travel, adventure, visit, destination, family, great wall, architecture, historical, landmark, tourist attraction, history, places of interest, stone wall, china, china, china, china, china",
+   "user": "viarami",
+   "page": "https://pixabay.com/photos/great-wall-of-china-beijing-china-5483516/"
+  },
+  "CHN/1": {
+   "tags": "great-wall, china, beijing, wall, fortification, landmark, mountain, ridge, autumn, fall, forest, tree, landscape, panoramic, sunset, haze, historic, ancient, travel, scenic",
+   "user": "JLB1988",
+   "page": "https://pixabay.com/photos/great-wall-of-china-mountain-ancient-3022907/"
+  },
+  "CHN/2": {
+   "tags": "great wall, china, mountain, sunset, landscape, panoramic, fortress, ridge, haze, mist, autumn, historic, travel, landmark, scenic, valley, sunlight, nature, outdoor, dusk",
+   "user": "JLB1988",
+   "page": "https://pixabay.com/photos/mountain-sunset-landscape-panoramic-3022908/"
+  },
+  "CHN/3": {
+   "tags": "great wall of china, mountains, forests, nature, sunrise, great wall of china, great wall of china, great wall of china, great wall of china, great wall of china",
+   "user": "HI-MXWG",
+   "page": "https://pixabay.com/photos/great-wall-of-china-mountains-8191166/"
+  },
+  "JPN/0": {
+   "tags": "mount-fuji, fuji, japan, volcano, mountain, peak, summit, snowcapped, landscape, nature, sunrise, dawn, sky, cloudscape, mist, scenic, panorama, blue, golden, outdoor",
+   "user": "kimura2",
+   "page": "https://pixabay.com/photos/mountain-volcano-peak-summit-477832/"
+  },
+  "JPN/1": {
+   "tags": "mount-fuji, fuji, japan, volcano, mountain, landscape, sky, cloud, mist, fog, silhouette, peak, summit, scenic, nature, travel, landmark, panorama, blue, sunray",
+   "user": "Kanenori",
+   "page": "https://pixabay.com/photos/mt-fuji-volcano-silhouettes-clouds-2232246/"
+  },
+  "JPN/2": {
+   "tags": "nature, mount fuji, travel, destination, exploration, japan, volcano, mountain, landscape, clouds, mount fuji, japan, japan, japan, japan, japan, volcano, volcano",
+   "user": "yoshitaka2",
+   "page": "https://pixabay.com/photos/nature-mount-fuji-travel-7081138/"
+  },
+  "JPN/3": {
+   "tags": "mount fuji, lake, beautiful flowers, nature, mountain, flower wallpaper, park, flower background, flowers, japan, spring",
+   "user": "ThuanJapan",
+   "page": "https://pixabay.com/photos/mount-fuji-lake-mountain-park-8010752/"
+  },
+  "KOR/0": {
+   "tags": "building, pond, reflection, scene, ancient building, ancient wall, gyeongbokgung palace, seoul, korea, pavilion, nature, snow",
+   "user": "Lancier",
+   "page": "https://pixabay.com/photos/building-pond-reflection-scene-7782841/"
+  },
+  "KOR/1": {
+   "tags": "gyeongbok palace, woman, nature, autumn, tree, leaves, benches, fall, model, girl, traditional, forbidden city, landmark, tourist attraction, tourism, outdoors, seoul, korea, republic of korea",
+   "user": "김경복",
+   "page": "https://pixabay.com/photos/gyeongbok-palace-woman-autumn-tree-5771324/"
+  },
+  "KOR/2": {
+   "tags": "gyeongbokgung, seoul, south-korea, korea, palace, pavilion, traditional, architecture, autumn, fall, maple, leaf, foliage, red, yellow, pond, reflection, garden, landmark, travel",
+   "user": "huongnguyen123",
+   "page": "https://pixabay.com/photos/korea-tree-gyeongbokgung-seoul-7366036/"
+  },
+  "KOR/3": {
+   "tags": "gyeongbokgung, gyeongbokgung-palace, palace, seoul, korea, south-korea, landmark, architecture, historic, traditional, korean, hanok, pavilion, temple, courtyard, roof, eaves, sunset, cloud, travel",
+   "user": "bongki66",
+   "page": "https://pixabay.com/photos/gyeongbokgung-pagoda-landmark-6200276/"
+  },
+  "AUS/0": {
+   "tags": "sydney-opera-house, sydney, australia, new-south-wales, port-jackson, sydney-harbour, landmark, architecture, building, waterfront, harbour, opera-house, performing-arts, illuminated, light-show, night, blue, reflection, travel, tourism",
+   "user": "pattyjansen",
+   "page": "https://pixabay.com/photos/sydney-opera-house-building-363244/"
+  },
+  "AUS/1": {
+   "tags": "sydney-opera-house, sydney, australia, harbour, harbor, architecture, landmark, cityscape, waterfront, bay, water, reflection, evening, dusk, twilight, illuminated, travel, tourism, building, skyline",
+   "user": "pattyjansen",
+   "page": "https://pixabay.com/photos/sydney-opera-house-sydney-354375/"
+  },
+  "AUS/2": {
+   "tags": "sydney-opera-house, sydney, australia, harbour, waterfront, architecture, landmark, travel, tourism, sunset, dusk, twilight, silhouette, skyline, water, reflection, cloudscape, cityscape, iconic, seascape",
+   "user": "RobertDychto",
+   "page": "https://pixabay.com/photos/opera-house-australia-architecture-3381786/"
+  },
+  "AUS/3": {
+   "tags": "sydney, australia, harbour-bridge, opera-house, bridge, harbour, skyline, cityscape, landmark, architecture, waterfront, dusk, twilight, night, illumination, urban, travel, bay, steel, panorama",
+   "user": "moremilu",
+   "page": "https://pixabay.com/photos/bridge-opera-house-sydney-opera-4337422/"
+  },
+  "JAM/0": {
+   "tags": "jamaica, dunns-river-falls, waterfall, cascade, river, tropical, forest, jungle, nature, travel, tourism, landmark, caribbean, outdoor, swimming, bathing, vacation, adventure, crowd, limestone",
+   "user": "neufal54",
+   "page": "https://pixabay.com/photos/jamaica-dunns-river-falls-to-travel-2695087/"
+  },
+  "JAM/1": {
+   "tags": "jamaica, jamaican-dollar, banknote, currency, money, cash, paper-money, one-hundred, hundred-dollar, dunns-river-falls, waterfall, landscape, engraving, security, finance, payment, note, green, caribbean, bank-of-jamaica",
+   "user": "ASSY",
+   "page": "https://pixabay.com/photos/hundred-jamaica-dollars-1139069/"
+  },
+  "JAM/2": {
+   "tags": "mckenzie river, central oregon, forest, lush, river, sahalie falls, nature, outdoors, travel, park, oregon, flowing, hiking, explore, wilderness, rugged, moss, green, kayaking, rapids, rushing, scenery, beauty, waterfalls, river, river, river, river, river",
+   "user": "15079075",
+   "page": "https://pixabay.com/photos/mckenzie-river-central-oregon-forest-5129717/"
+  },
+  "JAM/3": {
+   "tags": "river, autumn, fall, tree, foliage, leaf, forest, landscape, nature, shore, rock, reflection, sunset, dusk, twilight, cloud, sky, water, golden, scenic",
+   "user": "Larisa-K",
+   "page": "https://pixabay.com/photos/river-autumn-trees-leaves-foliage-219972/"
+  },
+  "NEB/0": {
+   "tags": "hike, nature, travel, adventure, family, outdoors, forest, drought, pico ruivo, trekking, adventure, adventure, family, family, family, drought, drought, drought, drought, drought, trekking, trekking, trekking, trekking, trekking",
+   "user": "pixelRaw",
+   "page": "https://pixabay.com/photos/hike-nature-travel-adventure-6775216/"
+  },
+  "NEB/1": {
+   "tags": "sunrise, boat, dawn, morning, sea, sky, coast, landscape, travel, silence, sunset, twilight, horizon, romantic, relaxation, happy, sense of calm, summer, nature, fishing",
+   "user": "datn",
+   "page": "https://pixabay.com/photos/sunrise-boat-dawn-morning-sea-sky-10467567/"
+  },
+  "NEB/2": {
+   "tags": "lake, forest, couple, nature, love, travel, romantic, relaxation, scenery, asian, city, calm, northern, peaceful, dalat, pine, vietnam, tourism, breathtaking",
+   "user": "HoangDongPhoto",
+   "page": "https://pixabay.com/photos/lake-forest-couple-nature-love-10412228/"
+  },
+  "NEB/3": {
+   "tags": "fisherman, fishing, lake, tuyen lam, da lat, vietnam, boat, water, sunset, landscape, sunrise, nature, clouds, fog, foggy, morning",
+   "user": "dangquangn",
+   "page": "https://pixabay.com/photos/fisherman-fishing-lake-tuyen-lam-5389426/"
+  }
+ },
+ "sel": {
+  "BRA": {
+   "src": "Pixabay",
+   "user": "heibe",
+   "page": "https://pixabay.com/photos/rio-rio-de-janeiro-south-america-1303951/",
+   "tags": "christ-the-redeemer, rio-de-janeiro, corcovado, brazil, landmark, statue, mountain, summit, cloud, mist, fog, sunset, silhouette, sky, travel, tourism, south-america, scenic, nature, golden"
+  },
+  "ARG": {
+   "src": "Pixabay",
+   "user": "matcuz",
+   "page": "https://pixabay.com/photos/buenos-aires-argentina-obelisk-city-508790/",
+   "tags": "buenos aires, argentina, obelisk, obelisco, monument, landmark, avenue, intersection, traffic, light-trail, night, cityscape, urban, downtown, capital, street, plaza, architecture, travel, south-america"
+  },
+  "URY": {
+   "src": "Pixabay",
+   "user": "pirizluz",
+   "page": "https://pixabay.com/photos/palacio-salvo-montevideo-uruguay-2830233/",
+   "tags": "palacio-salvo, montevideo, uruguay, landmark, architecture, building, tower, facade, historic, art-nouveau, downtown, cityscape, urban, palm, sky, blue, perspective, travel, heritage, south-america"
+  },
+  "CHL": {
+   "src": "Pixabay",
+   "user": "LuisValiente",
+   "page": "https://pixabay.com/photos/easter-island-statues-silhouettes-1477188/",
+   "tags": "easter-island, rapa-nui, moai, statue, silhouette, sunset, dusk, twilight, chile, archaeology, ancient, monument, heritage, landscape, sky, cloud, travel, polynesia, island, horizon"
+  },
+  "COL": {
+   "src": "Pixabay",
+   "user": "Makalu",
+   "page": "https://pixabay.com/photos/colombia-cartagena-city-4936995/",
+   "tags": "colombia, cartagena, city, colonial building, travel, building, architecture, colonial style, historical, colombia, colombia, colombia, colombia, colombia, cartagena, cartagena, cartagena, cartagena"
+  },
+  "MEX": {
+   "src": "Pixabay",
+   "user": "Walkerssk",
+   "page": "https://pixabay.com/photos/chichen-itza-mexico-pyramid-1025099/",
+   "tags": "chichen-itza, kukulkan, pyramid, temple, mayan, archaeology, ruin, landmark, unesco, mexico, yucatan, night, milky-way, starry-sky, astronomy, ancient, historic, travel, tourism, stone"
+  },
+  "USA": {
+   "src": "Pixabay",
+   "user": "Ronile",
+   "page": "https://pixabay.com/photos/statue-of-liberty-new-york-statue-267948/",
+   "tags": "statue-of-liberty, new-york, new-york-city, nyc, usa, monument, statue, sculpture, landmark, icon, lady-liberty, liberty-island, american, tourism, travel, famous, copper, patina, blue-sky, architecture"
+  },
+  "CAN": {
+   "src": "Pixabay",
+   "user": "jameswheeler",
+   "page": "https://pixabay.com/photos/alberta-canada-lake-mountains-2297204/",
+   "tags": "moraine-lake, banff, alberta, canada, rocky-mountain, lake, mountain, forest, reflection, sunrise, turquoise, water, pine, wilderness, landscape, nature, scenic, travel, shoreline, peak"
+  },
+  "PRT": {
+   "src": "Pixabay",
+   "user": "AntonioFCalado",
+   "page": "https://pixabay.com/photos/bel%C3%A9m-tower-belem-tower-lisbon-2809818/",
+   "tags": "belem-tower, torre-de-belem, lisbon, portugal, landmark, monument, fortress, architecture, historic, unesco, tagus, river, waterfront, sunset, dusk, sky, travel, tourism, europe, coast"
+  },
+  "ESP": {
+   "src": "Pixabay",
+   "user": "Patrice_Audet",
+   "page": "https://pixabay.com/photos/sagrada-fam%C3%ADlia-cathedral-552084/",
+   "tags": "sagrada-familia, barcelona, spain, basilica, cathedral, church, architecture, monument, landmark, gaudi, facade, tower, spire, stone, heritage, religion, gothic, modernist, tourism, sky"
+  },
+  "FRA": {
+   "src": "Pixabay",
+   "user": "TheDigitalArtist",
+   "page": "https://pixabay.com/photos/eiffel-tower-paris-france-3349075/",
+   "tags": "eiffel-tower, paris, france, landmark, architecture, monument, tower, cityscape, skyline, travel, tourism, historic, europe, urban, sunset, cloudscape, symmetry, iconic, ironwork, viewpoint"
+  },
+  "ITA": {
+   "src": "Pixabay",
+   "user": "Midicloriano",
+   "page": "https://pixabay.com/photos/colosseum-amphitheatre-monument-5773684/",
+   "tags": "colosseum, amphitheatre, monument, ruins, perspective, roman, rome, italy, architecture, italian, city, coliseum, historical, culture, colosseum, rome, rome, rome, rome, rome"
+  },
+  "DEU": {
+   "src": "Pixabay",
+   "user": "ArtTower",
+   "page": "https://pixabay.com/photos/brandenburger-tor-dusk-dawn-201939/",
+   "tags": "brandenburg-gate, berlin, germany, landmark, monument, architecture, quadriga, silhouette, sunset, twilight, dusk, sky, cloud, sunbeam, sunray, dramatic, golden, travel, historic, cityscape"
+  },
+  "GBR": {
+   "src": "Pixabay",
+   "user": "12019",
+   "page": "https://pixabay.com/photos/big-ben-bridge-city-sunrise-river-2393098/",
+   "tags": "big-ben, elizabeth-tower, westminster, london, thames, river, bridge, palace-of-westminster, parliament, clock-tower, landmark, skyline, cityscape, historic, travel, tourism, sunset, dusk, england, uk"
+  },
+  "NLD": {
+   "src": "Pixabay",
+   "user": "Ellen26",
+   "page": "https://pixabay.com/photos/kinderdijk-mill-mills-netherlands-3888136/",
+   "tags": "kinderdijk, mill, mills, netherlands, holland, blades, wind mill, windmill, reflection, tourism, windmills, kinderdijk, kinderdijk, kinderdijk, netherlands, holland, holland, holland, holland, holland, windmill, windmill, South Holland, Kinderdijk, Netherlands"
+  },
+  "BEL": {
+   "src": "Pixabay",
+   "user": "dimitrisvetsikas1969",
+   "page": "https://pixabay.com/photos/atomium-brussels-travel-landmark-4035100/",
+   "tags": "atomium, brussels, travel, landmark, building, attraction, atom, architecture, belgium, europe, connections, sphere, ball, atomium, atomium, atomium, brussels, brussels, brussels, brussels, atom, atom, atom, atom, atom, belgium, belgium"
+  },
+  "HRV": {
+   "src": "Pixabay",
+   "user": "fjaka",
+   "page": "https://pixabay.com/photos/dubrovnik-croatia-kings-landing-512798/",
+   "tags": "dubrovnik, croatia, old-town, adriatic, harbor, fortress, medieval, cityscape, seaside, architecture, historic, wall, rooftop, waterfront, boat, pier, travel, europe, summer, panorama, Dubrovnik, Dubrovnik-Neretva County, Croatia"
+  },
+  "CHE": {
+   "src": "Pixabay",
+   "user": "klausdie",
+   "page": "https://pixabay.com/photos/mountains-snow-sunset-dusk-862870/",
+   "tags": "matterhorn, zermatt, switzerland, alpine, mountain, peak, summit, snow, sunset, dusk, twilight, sky, cloud, landscape, valais, gornergrat, monte-rosa, snowcapped, dramatic, winter"
+  },
+  "NOR": {
+   "src": "Pixabay",
+   "user": "Lea_M",
+   "page": "https://pixabay.com/photos/norway-geirangerfjord-fjord-7427120/",
+   "tags": "norway, geirangerfjord, fjord, waterfall, mountains, snow, sunlight, landscape, nature, norway, norway, norway, norway, geirangerfjord, geirangerfjord, fjord, fjord, waterfall, waterfall, waterfall, waterfall, waterfall, mountains, mountains, snow, landscape, nature"
+  },
+  "RUS": {
+   "src": "Pixabay",
+   "user": "designerpoint",
+   "page": "https://pixabay.com/photos/moscow-st-basils-cathedral-night-1556561/",
+   "tags": "saint-basil-cathedral, moscow, red-square, russia, landmark, cathedral, church, architecture, historic, tourism, travel, dusk, evening, outdoor, facade, colorful, cityscape, crowd, cobblestone, monument"
+  },
+  "TUR": {
+   "src": "Pixabay",
+   "user": "SeminPaek",
+   "page": "https://pixabay.com/photos/hot-air-balloon-balloon-sky-7217175/",
+   "tags": "hot-air-balloon, balloon, cappadocia, turkey, sunrise, dawn, sky, landscape, rock-formation, valley, travel, tourism, adventure, scenic, aerial, flight, festival, nature, outdoor, morning"
+  },
+  "EGY": {
+   "src": "Pixabay",
+   "user": "TheDigitalArtist",
+   "page": "https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/",
+   "tags": "pyramid, giza, egypt, desert, sand, dune, ancient, historic, monument, landmark, architecture, stone, tomb, necropolis, plateau, sunset, sky, panorama, travel, archaeology"
+  },
+  "MAR": {
+   "src": "Pixabay",
+   "user": "HansJuergenW",
+   "page": "https://pixabay.com/photos/mosque-casablanca-morocco-islam-4134459/",
+   "tags": "mosque, hassan-ii-mosque, casablanca, morocco, minaret, islamic, architecture, landmark, courtyard, facade, tower, religion, worship, mosaic, ornament, arch, blue-sky, travel, heritage, exterior"
+  },
+  "ZAF": {
+   "src": "Pixabay",
+   "user": "D_V_Rensburg",
+   "page": "https://pixabay.com/photos/sunset-table-mountain-landscape-sky-5004905/",
+   "tags": "sunset, table mountain, wallpaper hd, landscape, sky, travel, beautiful wallpaper, nature, cape town, summer, blue, sea, blue sky, full hd wallpaper, unique, cool backgrounds, 4k wallpaper, desktop backgrounds, free background, clouds, hd wallpaper, laptop wallpaper, free wallpaper, outdoor, sky background, city, beach, water, 4k wallpaper 1920x1080, wallpaper 4k, windows wallpaper, mountains, tourism, mac wallpaper, background"
+  },
+  "SAU": {
+   "src": "Pixabay",
+   "user": "Konevi",
+   "page": "https://pixabay.com/photos/nature-trip-kennedy-sky-landscape-3035655/",
+   "tags": "alula, hegra, madain-saleh, saudi-arabia, desert, oasis, sandstone, cliff, rock-formation, palm, date-palm, wadi, landscape, nature, travel, arid, blue-sky, historic, archaeology, middle-east"
+  },
+  "IND": {
+   "src": "Pixabay",
+   "user": "wiganparky0",
+   "page": "https://pixabay.com/photos/taj-mahal-india-agra-islamic-866692/",
+   "tags": "taj-mahal, agra, india, mausoleum, marble, architecture, monument, landmark, unesco, heritage, islamic, mughal, dome, minaret, garden, reflection, symmetry, tourism, travel, historic"
+  },
+  "CHN": {
+   "src": "Pixabay",
+   "user": "JLB1988",
+   "page": "https://pixabay.com/photos/great-wall-of-china-mountain-ancient-3022907/",
+   "tags": "great-wall, china, beijing, wall, fortification, landmark, mountain, ridge, autumn, fall, forest, tree, landscape, panoramic, sunset, haze, historic, ancient, travel, scenic"
+  },
+  "JPN": {
+   "src": "Pixabay",
+   "user": "kimura2",
+   "page": "https://pixabay.com/photos/mountain-volcano-peak-summit-477832/",
+   "tags": "mount-fuji, fuji, japan, volcano, mountain, peak, summit, snowcapped, landscape, nature, sunrise, dawn, sky, cloudscape, mist, scenic, panorama, blue, golden, outdoor"
+  },
+  "KOR": {
+   "src": "Pixabay",
+   "user": "huongnguyen123",
+   "page": "https://pixabay.com/photos/korea-tree-gyeongbokgung-seoul-7366036/",
+   "tags": "gyeongbokgung, seoul, south-korea, korea, palace, pavilion, traditional, architecture, autumn, fall, maple, leaf, foliage, red, yellow, pond, reflection, garden, landmark, travel"
+  },
+  "AUS": {
+   "src": "Pixabay",
+   "user": "pattyjansen",
+   "page": "https://pixabay.com/photos/sydney-opera-house-building-363244/",
+   "tags": "sydney-opera-house, sydney, australia, new-south-wales, port-jackson, sydney-harbour, landmark, architecture, building, waterfront, harbour, opera-house, performing-arts, illuminated, light-show, night, blue, reflection, travel, tourism"
+  },
+  "JAM": {
+   "src": "Pixabay",
+   "user": "neufal54",
+   "page": "https://pixabay.com/photos/jamaica-dunns-river-falls-to-travel-2695087/",
+   "tags": "jamaica, dunns-river-falls, waterfall, cascade, river, tropical, forest, jungle, nature, travel, tourism, landmark, caribbean, outdoor, swimming, bathing, vacation, adventure, crowd, limestone"
+  },
+  "NGA": {
+   "src": "Wikimedia Commons",
+   "file": "File:Zuma_Rock.jpg"
+  },
+  "NEB": {
+   "src": "Wikimedia Commons",
+   "file": "File:Pico_da_Neblina_(FAB).jpg",
+   "artist": "Força Aérea do Brasil",
+   "license": "CC BY 3.0"
+  }
+ }
+}
