@@ -7,3 +7,5 @@ rev/
 *.mp4
 lista.txt
 wp/
+*.log
+info.json
