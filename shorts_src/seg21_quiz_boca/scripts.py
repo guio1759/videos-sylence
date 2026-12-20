@@ -1,0 +1,10 @@
+QUIZ=[('Um desses craques do Boca já treinou o Palmeiras. Duvido você acertar!', 1.14, 0.05),
+      ('Número um. Saiu do Boca, virou ídolo no Corinthians e ganhou a Champions.', 1.14, 2.2),
+      ('Carlitos Tevez!', 1.08, 0.15),
+      ('Número dois. Eliminou o Palmeiras na semi da Libertadores de vinte e três.', 1.14, 2.2),
+      ('Edinson Cavani!', 1.08, 0.15),
+      ('Número três. Ídolo da Fiorentina, jogou no River e no Boca.', 1.14, 2.2),
+      ('Gabriel Batistuta!', 1.08, 0.15),
+      ('O último, só raiz acerta. Jogou no Boca, e treinou o Palmeiras por treze jogos.', 1.12, 2.2),
+      ('Ricardo Gareca!', 1.05, 0.2),
+      ('Quantos você acertou? Comenta de zero a quatro!', 1.14, 0.1)]

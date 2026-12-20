@@ -16,6 +16,8 @@ bash /home/claude/videos-sylence/toolkit/setup.sh
 
 **FOTOS E THUMBS (09/12/2026): siga a seção "REGRAS DE FOTO E THUMB" do CANAIS.md — nenhuma foto cortada ou sem relação com a frase.**
 
+**TRILHA SEM INCOMPETECH (20/12/2026):** incompetech.com deu reset de conexão o dia todo e o setup não baixou nenhuma faixa. Saída que funcionou: o MP3 transcodificado do Wikimedia Commons (`https://upload.wikimedia.org/wikipedia/commons/transcoded/<h0>/<h0h1>/<arquivo>/<arquivo>.mp3`, h = md5 do nome do arquivo com _), achando o nome com WebSearch em commons.wikimedia.org ("MacLeod, Kevin" ou "Kevin MacLeod - ..."). O original (.ogg) dá 429; o transcodificado passa. Salvar em /home/claude/musica e ligar em /home/claude/ep1/music.
+
 ## 0.3 QUADROS FIXOS (decisão de 28/11/2026 — o usuário achou os vídeos "repetitivos e sem graça"; baseado em pesquisa de shorts virais do nicho)
 Referências BR que estão crescendo: Futcerto (quiz/rivalidade de torcida, jogo da velha do futebol), storable futebol (iceberg, tier list), Futebol Máximo (opinião polêmica com a torcida no título em CAIXA ALTA), FutParódias (séries "um craque por número/letra", "e se os jogadores fossem…"), FUTFLIX (polêmica do dia postada em minutos), GOAL (adivinhe o jogador pela carreira). Lá fora: quizzes "guess the player" (olhos, sorriso, carreira) com 60–160x a média da conta.
 **Grade semanal (12:30 = quadro interativo; 19:30 = edit de lance OU polêmica/notícia do dia em 13–20 s):**
