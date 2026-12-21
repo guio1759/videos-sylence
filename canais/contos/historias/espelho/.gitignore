@@ -1,0 +1,12 @@
+raw/
+sraw/
+vox/
+svox/
+__pycache__/
+*.wav
+*.mp4
+*.log
+enc.err
+l.txt
+cuts.txt
+pv.py
