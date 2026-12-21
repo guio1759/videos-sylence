@@ -14,7 +14,7 @@ SC = min(W, H) / 1080  # escala de fontes
 INK = (8, 8, 10); BONE = (238, 228, 208); RED = (214, 32, 40); AMB = (255, 196, 70); GREEN = (90, 255, 150)
 FD = "/home/claude/videos-sylence/assets/fonts/"
 IMG = BASE + "/img/"
-CRED = json.loads(open(IMG + "creditos.json").read().replace("Unknown authorUnknown author", "Unknown author"))
+CRED = json.loads(open(IMG + "creditos.json").read().replace("Unknown authorUnknown author", "Unknown author").replace('"? /', '"Unknown author /'))
 import importlib
 CFG = getattr(importlib.import_module(os.environ.get("SCR", "script")), "CFG", {})
 
@@ -23,7 +23,7 @@ CFG = getattr(importlib.import_module(os.environ.get("SCR", "script")), "CFG", {
 def F(name, size):
     p = {"anton": FD + "Anton-Regular.ttf", "bebas": FD + "BebasNeue-Regular.ttf", "black": "/usr/share/fonts/opentype/inter/Inter-Black.otf",
          "bold": "/usr/share/fonts/opentype/inter/Inter-Bold.otf", "mono": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
-         "semi": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "serif": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"}[name]
+         "semi": "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", "serif": "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", "caveat": FD + "Caveat-Bold.ttf"}[name]
     return ImageFont.truetype(p, int(size))
 
 
@@ -63,6 +63,8 @@ def paste(img, el, x, y, alpha=1.0, scale=1.0, rot=0, center=True):
 def photo(key, mode="color"):
     p = next(IMG + f for f in os.listdir(IMG) if f.rsplit(".", 1)[0] == key)
     im = Image.open(p).convert("RGB")
+    if VERT and key in CFG.get("vcrop", {}):  # recorte vertical seguro: (centro x, proporção) com o assunto inteiro
+        cx, ar = CFG["vcrop"][key]; cw = min(im.width, int(im.height * ar)); x0 = int(min(max(0, cx * im.width - cw / 2), im.width - cw)); im = im.crop((x0, 0, x0 + cw, im.height))
     if key == "full": im = im.rotate(90, expand=True)  # o sudário deitado (horizontal)
     if key in ("face", "facepn"):
         hw = im.width // 2; im = im.crop((0, 0, hw - 8, im.height)) if mode == "pos" else im.crop((hw + 30, 0, im.width, im.height))
@@ -111,7 +113,7 @@ def credit(key):
 def kb(img, key, t, dur, mode="color", z=(1.04, 1.14), f0=(.5, .5), f1=(.5, .42), dim=90):
     im = photo(key, mode); ar = im.width / im.height
     u = min(1, t / max(dur, .1)); zz = z[0] + (z[1] - z[0]) * ease(u)
-    if (not VERT and ar < 1.25) or (VERT and ar > 1.0):  # cartão no centro com fundo desfocado
+    if key in CFG.get('card', ()) or (not VERT and ar < 1.3) or (VERT and ar > 0.8):  # cartão no centro com fundo desfocado
         img.alpha_composite(blurbg(key, mode))
         if VERT: cw = int(W * 0.92); chh = int(cw / ar)
         else: chh = int(H * 0.84); cw = int(chh * ar)
@@ -119,6 +121,8 @@ def kb(img, key, t, dur, mode="color", z=(1.04, 1.14), f0=(.5, .5), f1=(.5, .42)
         sh = Image.new("RGBA", (card.width + 80, card.height + 80), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((40, 50, card.width + 40, card.height + 50), fill=(0, 0, 0, 200))
         sh = sh.filter(ImageFilter.GaussianBlur(18)); paste(img, sh, W / 2, H / 2 + 6); paste(img, card, W / 2, H / 2)
     else:
+        fy = CFG.get('focus', {}).get(key)
+        if fy is not None: f0 = (f0[0], fy); f1 = (f1[0], fy)
         fr = cover(im, zz, f0[0] + (f1[0] - f0[0]) * u, f0[1] + (f1[1] - f0[1]) * u)
         img.paste(fr.convert("RGBA"), (0, 0))
     if dim: img.alpha_composite(vig(dim))
@@ -290,25 +294,75 @@ def s_stamp(img, t, dur, a):
         el = Image.new("RGBA", (int(780 * SC), int(200 * SC)), (0, 0, 0, 0)); d = ImageDraw.Draw(el)
         d.rounded_rectangle((6, 6, el.width - 6, el.height - 6), 18, outline=RED, width=int(14 * SC))
         fs = 120 * SC if len(txt) <= 11 else 120 * SC * 11 / len(txt); d.text((el.width / 2, el.height / 2), txt, font=F("anton", fs), fill=RED, anchor="mm")
-        paste(img, el, W / 2, H * 0.5, 0.92, 1 + 1.2 * (1 - eout(u)), -8)
+        paste(img, el, W / 2, H * (0.5 if not VERT or key == "dark" else 0.65), 0.92, 1 + 1.2 * (1 - eout(u)), -8)
         if u < 1.4: S.shake = max(S.shake, 1 - (u - 1) / 0.4 if u > 1 else 0)
+
+
+@functools.lru_cache(2)
+def paperbg():
+    rng = np.random.default_rng(4); a = rng.normal(0, 1, (H // 2, W // 2)); n = Image.fromarray(np.clip(128 + a * 26, 0, 255).astype(np.uint8), "L").resize((W, H)).filter(ImageFilter.GaussianBlur(1.2))
+    arr = np.array(n).astype(np.float32)[..., None] - 128; base = np.array((232, 220, 194), np.float32) + arr * 0.35
+    yy, xx = np.mgrid[0:H, 0:W]; v = 1 - 0.32 * (((xx / W - .5) * 2) ** 2 + ((yy / H - .5) * 2) ** 2) / 2
+    im = Image.fromarray(np.clip(base * v[..., None], 0, 255).astype(np.uint8), "RGB").convert("RGBA"); d = ImageDraw.Draw(im, "RGBA")
+    for y in range(int(H * .08), H, int(64 * SC)): d.line((0, y, W, y), fill=(90, 110, 150, 34), width=2)
+    d.line((W * .075, 0, W * .075, H), fill=(200, 60, 60, 80), width=3)
+    return im
+
+
+def handline(d, x0, y0, x1, y1, u, col=RED, w=9, seed=1):
+    r = random.Random(seed); n = 26; pts = [(x0 + (x1 - x0) * k / n, y0 + (y1 - y0) * k / n + math.sin(k * .7 + seed) * 5 + r.uniform(-2, 2)) for k in range(n + 1)]; m = max(1, int(n * u))
+    if u > 0.02: d.line(pts[:m + 1], fill=col, width=int(w), joint="curve")
 
 
 @sc("bigtext")
 def s_big(img, t, dur, a):
-    img.alpha_composite(darkbg("red" if "%" in a[0] else "dark"))
-    big = a[0]; m = re.match(r"^([$]?)([\d,]+)([%+]?)$", big)
+    """número escrito num caderno de campo: marca-texto, sublinhado à mão e anotação manuscrita (regra do CANAIS.md)."""
+    img.paste(paperbg(), (0, 0)); big = a[0]; m = re.match(r"^([$]?)([\d,]+)([%+]?)$", big)
+    fs = 380 * SC; full = big; maxw = W * (0.8 if not VERT else 0.8)
+    while F("anton", fs).getlength(full) > maxw: fs *= 0.95
     if m:
         num = int(m.group(2).replace(",", "")); v = int(num * eout(t / 0.9)); big = m.group(1) + (f"{v:,}" if "," in m.group(2) else str(v)) + m.group(3)
-    bs = (320 if len(a[0]) <= 4 else 230) * SC
-    if VERT: bs *= 0.95
-    paste(img, text_el(big, "anton", bs, BONE, 0), W / 2, H * (0.42 if not VERT else 0.36), 1, back(t / 0.35))
+    x0 = W * 0.12; cy = H * (0.4 if not VERT else 0.34); w = F("anton", fs).getlength(full); d = ImageDraw.Draw(img, "RGBA")
+    um = eout((t - 0.5) / 0.5)
+    if t > 0.5: o = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(o).polygon([(x0 - 24, cy + fs * .06), (x0 - 24 + (w + 60) * um, cy + fs * .01), (x0 - 24 + (w + 60) * um, cy + fs * .42), (x0 - 24, cy + fs * .46)], fill=(255, 214, 40, 175)); img.alpha_composite(o)
+    d.text((x0, cy), big, font=F("anton", fs), fill=(24, 20, 20), anchor="lm")
+    if t > 0.9: handline(d, x0 - 6, cy + fs * .58, x0 + w * 1.02, cy + fs * .55, eout((t - 0.9) / 0.5), RED, 11 * SC)
+    cf = 112 * SC
     for k, ln in enumerate(a[1:]):
-        tk = 0.4 + 0.35 * k
-        if t > tk:
-            u = eout((t - tk) / 0.35); col = RED if k == len(a) - 2 and not m else (AMB if m and k == len(a) - 2 else BONE)
-            paste(img, text_el(ln, "anton", 78 * SC, col, 0, track=4), W / 2, H * ((0.64 + 0.085 * k) if not VERT else (0.5 + 0.06 * k)) + 40 * (1 - u), u)
+        tk = 0.45 + 0.35 * k; f = cf
+        while F("caveat", f).getlength(ln) > W * 0.8: f *= 0.95
+        n = int(len(ln) * min(1, max(0, (t - tk) / 0.5))); d.text((x0 + 10, cy + fs * .58 + 95 * SC + k * 115 * SC), ln[:n], font=F("caveat", f), fill=RED if k == len(a) - 2 else (40, 40, 60), anchor="lm")
     S.cred = None
+
+
+@sc("develop")
+def s_develop(img, t, dur, a):
+    """develop:foto|RÓTULO — bandeja de revelação sob luz vermelha: a foto real aparece no papel e depois enche a tela (motivo recorrente)."""
+    key = a[0]; tz = max(1.5, dur * 0.5); im = photo(key); ar = im.width / im.height
+    if t >= tz:
+        s_photo(img, t - tz, dur - tz, [key]); flash(img, t, tz, 0.3, (255, 60, 50), 210)
+        if len(a) > 1: _lab(img, a[1], 1)
+        return
+    img.alpha_composite(darkbg("red")); tw = int(W * (.66 if not VERT else .94)); th = int(tw / ar) + int(90 * SC)
+    if th > H * .78: th = int(H * .78); tw = int((th - 90 * SC) * ar) + int(90 * SC)
+    tray = Image.new("RGBA", (tw, th), (34, 5, 7, 255)); d = ImageDraw.Draw(tray); d.rectangle((0, 0, tw - 1, th - 1), outline=(150, 26, 26), width=int(16 * SC))
+    pw = tw - int(80 * SC); ph = int(pw / ar); g = ImageOps.colorize(ImageOps.grayscale(im).resize((pw, ph)), (40, 0, 2), (255, 128, 112))
+    u = ease((t + .15) / tz); blank = Image.new("RGB", (pw, ph), (255, 128, 112)); arr = np.array(g).astype(np.float32); bl = np.array(blank).astype(np.float32)
+    dk = 1 - arr[..., 1:2] / 128.0; al = np.clip(u * 1.9 - (1 - dk) * 0.75, 0, 1); pic = Image.fromarray((bl * (1 - al) + arr * al).astype(np.uint8), "RGB").convert("RGBA")
+    rip = np.array(pic); yy = (np.arange(ph) + 5 * np.sin(np.arange(ph) / 23 + t * 4)).astype(int).clip(0, ph - 1); pic = Image.fromarray(rip[yy], "RGBA")
+    tray.alpha_composite(pic, ((tw - pw) // 2, (th - ph) // 2)); o = Image.new("RGBA", tray.size, (0, 0, 0, 0)); dd = ImageDraw.Draw(o)
+    for q in range(5):
+        x = (t * 90 + q * tw / 5) % (tw * 1.2) - tw * .1; dd.line([(x + 40 * math.sin(k * .5 + t * 2 + q), th * k / 14) for k in range(15)], fill=(255, 200, 190, 26), width=int(26 * SC))
+    tray.alpha_composite(o.filter(ImageFilter.GaussianBlur(9 * SC)))
+    paste(img, tray, W / 2, H * (.5 if not VERT else .44), 1, 1.0 + 0.04 * u, 1.2 * math.sin(t * 1.4)); img.alpha_composite(vig(150))
+    if len(a) > 1: _lab(img, a[1], eout(t / .3))
+    credit(key)
+
+
+def _lab(img, s, al):
+    fs = 62 * SC if not VERT else 74
+    while F("bebas", fs).getlength(s) + 60 > W * .9: fs *= .95
+    e = text_el(s, "bebas", fs, BONE, 0, track=3); bg = Image.new("RGBA", (e.width + 36, e.height), RED + (235,)); bg.alpha_composite(e, (18, 2)); paste(img, bg, W / 2, H * (.13 if not VERT else .17), al)
 
 
 @sc("title")
@@ -352,7 +406,7 @@ def s_year(img, t, dur, a):
         x = W / 2 + (ev - cur) * ppy
         if ev <= y and 0 <= x <= W:
             d.ellipse((x - 9, cy - 9, x + 9, cy + 9), fill=RED)
-            if ev == max([e for e, _ in CFG.get("years", []) if e <= y] or [ev]): d.text((x, cy - 46), lab, font=F("bebas", 32 * SC), fill=RED, anchor="mm")
+            if ev == max([e for e, _ in CFG.get("years", []) if e <= y] or [ev]): d.text((x, cy + 110 * SC), lab, font=F("bebas", 58 * SC), fill=RED, anchor="mm")
     d.polygon([(W / 2 - 16, cy - 70), (W / 2 + 16, cy - 70), (W / 2, cy - 40)], fill=BONE)
     paste(img, text_el(str(int(round(cur))), "anton", 260 * SC, BONE, 0), W / 2, H * 0.33)
     S.cred = None
@@ -418,17 +472,16 @@ def s_num(img, t, dur, a):
 
 @sc("list")
 def s_list(img, t, dur, a):
-    img.alpha_composite(darkbg("dark")); n = len(a); cols = 1 if VERT else (2 if n > 4 else 1)
-    rows = math.ceil(n / cols); step = dur * 0.8 / n
+    """lista escrita à mão no caderno de campo, um item por vez."""
+    img.paste(paperbg(), (0, 0)); n = len(a); step = dur * 0.8 / n; gap = min((190 if VERT else 175) * SC, H * .66 / n); d = ImageDraw.Draw(img)
+    y0 = H * (.44 if not VERT else .4) - gap * (n - 1) / 2; x0 = W * .13
     for k, w in enumerate(a):
         tk = 0.05 + k * step
         if t < tk: continue
-        u = (t - tk) / 0.2; cx = W / 2 + ((k % cols) - (cols - 1) / 2) * W * (0.36 if not VERT else 0.46)
-        cy = H / 2 + ((k // cols) - (rows - 1) / 2) * (120 * SC if not VERT else 190)
-        col = RED if w.startswith("NO ") else BONE
-        fs = 96 * SC if not VERT else 96; maxw = W * (0.34 if cols == 2 and not VERT else (0.44 if cols == 2 else 0.86))
-        while F("anton", fs).getlength(w) > maxw and fs > 30: fs -= 4
-        paste(img, text_el(w, "anton", fs, col, 0), cx, cy, 1, 1 + 0.5 * (1 - eout(u)))
+        fs = gap * .86
+        while F("caveat", fs).getlength(w) > W * .76: fs *= .96
+        y = y0 + k * gap; handline(d, x0 - 8 * SC, y + 4, x0 + 44 * SC, y - 2, eout((t - tk) / .15), RED, 10 * SC, k + 1)
+        m = int(len(w) * min(1, (t - tk) / .35)); d.text((x0 + 74 * SC, y), w[:m], font=F("caveat", fs), fill=(28, 26, 44), anchor="lm")
     S.cred = None
 
 
@@ -830,12 +883,14 @@ class Story:
             d = ImageDraw.Draw(img); d.rectangle((0, 0, W, 34), fill=(0, 0, 0)); d.rectangle((0, H - 34, W, H), fill=(0, 0, 0))
         ch = self.chap_at(T)
         if ch and s["kind"] not in ("chapter", "end"):
-            paste(img, text_el(ch, "bebas", 32 * SC, BONE, 0, track=4), 48, 56 if not VERT else 120, 0.85, center=False)
+            paste(img, text_el(ch, "bebas", 32 * SC, BONE, 3, track=4), 48, 56 if not VERT else 120, 0.85, center=False)
         if self.cred: paste(img, text_el(self.cred, "semi", 20 * SC if not VERT else 24, (225, 225, 225), 2), 44, H - 76 if not VERT else H * 0.8, 0.85, center=False)
         h0 = CFG.get("hook0")
         if h0 and i == 0:
             a0 = 1.0 if T < s["end"] - 0.35 else max(0.0, (s["end"] - T) / 0.35)
-            paste(img, text_el(h0[0], "anton", (150 if not VERT else 130) * SC if not VERT else 130, BONE, 8), W / 2, H * (0.2 if not VERT else CFG.get("hook0_y", (0.22, 0.31))[0]), a0)
+            hs = 150 * SC if not VERT else 130
+            while F("anton", hs).getlength(h0[0]) > W * .92: hs *= .97
+            paste(img, text_el(h0[0], "anton", hs, BONE, 8), W / 2, H * (0.2 if not VERT else CFG.get("hook0_y", (0.22, 0.31))[0]), a0)
             if len(h0) > 1:
                 e = text_el(h0[1], "anton", (84 if not VERT else 80) * SC if not VERT else 80, BONE, 0); b2 = Image.new("RGBA", (e.width + 40, e.height), RED + (255,)); b2.alpha_composite(e, (20, 0))
                 paste(img, b2, W / 2, H * (0.33 if not VERT else CFG.get("hook0_y", (0.22, 0.31))[1]), a0, 1, -2)

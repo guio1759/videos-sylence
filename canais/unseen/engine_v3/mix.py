@@ -56,6 +56,7 @@ def main(tl, narr, out, fixed=None):
         if k == "quote": ev.append((t0 + 0.1, "digitando", 0.25))
         if k == "meter": ev.append((t0 + 0.4, "tique", 0.3))
         if k == "year": ev.append((t0 + 1.1, "ding", 0.18))
+        if k == "develop": ev.append((t0 + 0.1, "camera_click", 0.35)); ev.append((t0 + max(1.5, (s["end"] - t0) * 0.5), "whoosh_grave", 0.5))
         if k == "num": ev.append((t0 + 1.3, "tambor_impacto", 0.45))
         if k == "fire": ev.append((t0, "whoosh_grave", 0.35))
         if k == "date": ev.append((t0 + 0.42, "tambor_impacto", 0.35))
