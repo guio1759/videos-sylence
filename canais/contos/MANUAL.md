@@ -231,6 +231,7 @@ Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 - Toda legenda termina com pergunta A/B ("Você obedeceria a regra? A sim / B não 👇").
 
 ## Lendas já usadas (NÃO repetir)
+- **Espelho coberto na tempestade** (segunda 21/12/2026, 1ª CRENÇA do formato novo).
 - **Lobisomem / sétimo filho homem** (quinta 17/12/2026, 1ª LENDA do formato novo). Próxima quinta (24/12) = CASO REAL.
 - O Gato Preto · Me Dá a Minha Perna · A Pata do Macaco · Loira do Banheiro · Pisadeira · Matinta Perera
 - **O Chamado** ("não responda quem te chama pelo nome de madrugada") + golpe da voz clonada por IA — série "O ÁUDIO DAS 3:17",
@@ -353,3 +354,22 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   plano geral = todos em PRIMEIRO PLANO, corpo inteiro ocupando ~80% da altura do quadro, pés perto da borda de baixo (FGH=0,80 em shot()); conversa = plano médio/close
   com a pessoa perto da câmera. Silhueta pequena ao longe só em cena de clima (ex.: canavial), e mesmo assim com zoom. Arquivos _v3 (Lobisomem_LONGO_v3.mp4, Lobisomem_v3_shortN.mp4).
 - **APROVADO pelo usuário em 17/12 e AGENDADO (draft false)**: longo v3 (qui 17/12 21:00) + 8 shorts v3, mesmos uuids.
+
+## O ESPELHO — FEITO em 21/12/2026 (longo de segunda; tipo da semana: CRENÇA). Rascunhos no Metricool aguardando "aprovado"
+- Crendice: cobrir o espelho quando troveja ("espelho puxa raio"). Comentários do YouTube não tinham pedido (só "A").
+- História em 3 frases: (1) nas férias, a avó (Dona Nair, um olho cego) mantém um espelho enorme sempre coberto e avisa: quem encosta no espelho na hora do raio troca de lugar com o reflexo; (2) você percebe que ela está "ao contrário" (o olho cego mudou de lado, escreve com a esquerda) e, na tempestade, tira o lençol: a avó de verdade está presa lá dentro; (3) na hora do raio você empurra a falsa no vidro e a avó sai, mas a sua mão também tava no espelho: de manhã quem está preso é você, e o reflexo cobre o vidro com o lençol.
+- Motor NOVO (canais/contos/historias/espelho): eng.py = tudo em cairo, cenário quadrado 1920x1920 (FLUX 1024x1024) com câmera que serve 16:9 E 9:16 NATIVO (os shorts são redesenhados em 1080x1920, não são recorte); cast2.py = corpo inteiro com braços/mãos/costas, flip=True = reflexo; film.py = cenas + espelho, lençol com rosto e mãos por baixo, raio, chuva, vela; mix.py = chuva, trovão, batida no vidro e pano sintetizados; shorts.py (beats v/L/p; "anch" = palavra da narração nova -> instante da cena). ~0,2 s por quadro: longo em ~17 min com 2 processos.
+- cfimg/FLUX: a API passou a recusar o campo "seed" (erro 400): não mandar.
+- wt(): palavras de 1 ou 2 letras só com igualdade exata (senão "e" casa com "ela").
+- O clone do repo travou: usar `git clone --depth 1 --filter=blob:none --no-checkout --sparse` + `git sparse-checkout set --no-cone` só com o necessário (toolkit/common, setup.sh, assets/sfx, assets/fonts, canais/contos, contos/2026-12/sfx) e `git add --sparse` nos mp4.
+- Voz: Brian (narrador), Buzunga (avó falsa com pitch 0,95 e avó verdadeira 1,03), Aline (o reflexo). 13 chamadas = US$ 1,03 (longo + narração própria dos 6 shorts). Saldo Speko depois: ~US$ 4,25 (usuário recarregou US$ 5 em 21/12). Conferir o saldo ANTES de tudo: produção custa de US$ 0,70 a 1,05.
+- Fontes da tela "a crendice é real": O Imparcial (jul/2026, mitos dos raios) e USC Folklore Archives (2007, relato de brasileira sobre a avó).
+- Longo: "Se a Sua Vó Cobrir o Espelho na Tempestade… NÃO DESCUBRA", 8:40, seg 21/12 21:00, uuid -1772888926977244994 (contos/2026-12/Espelho_LONGO.mp4 + _thumb.jpg).
+- Shorts (contos/2026-12/Espelho_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
+  1 ter 22/12 12:00 "Se a Sua Vó Cobrir o Espelho na Tempestade… NÃO DESCUBRA" (1640763966993351074)
+  2 ter 19:00 "Se Baterem 3 Vezes DENTRO do Espelho… NÃO BATA DE VOLTA" (-4907611780186091881)
+  3 qua 23/12 12:00 "Se o Olho Cego da Sua Vó MUDAR DE LADO… NÃO É ELA" (7535051335988628808)
+  4 qua 19:00 "Se a Sua Vó Sorrir na Porta às 3 da Manhã… FINGE QUE DORME" (-605473544755394707)
+  5 qui 24/12 12:00 "NUNCA Encoste no Espelho na Hora do Raio" (-7369135618908992574)
+  6 qui 19:00 "Se a Sua Vó Não Te Ouvir de Manhã… PROCURA O VIDRO" (-4468848403596621538)
+- Próxima quinta (24/12) = CASO REAL.
