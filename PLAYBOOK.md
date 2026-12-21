@@ -81,7 +81,16 @@ O usuário gostou porque é "bem fluido e prende". Manter NOSSO formato (gráfic
 8. Final com reviravolta + gancho para a próxima parte.
 O vídeo de referência NÃO vai para o repositório (é de outro criador e o repo é público); só estas notas.
 
-## 1. Escolher o tema (o que funciona) — atualizado 14/12/2026 (relatório semanal, dados 07–13/12 vs 30/11–06/12)
+## 1. Escolher o tema (o que funciona) — atualizado 21/12/2026 (relatório semanal, dados 14–20/12 vs 07–13/12)
+**Semana 14–20/12 (14 shorts + longos Botafogo 16/12 e Endrick 20/12) (YouTube com dados só até ~17–18/12, atraso da API; posts do fim de semana ainda crescendo):**
+- TikTok 6.481 views (média 463 vs 478, estável); Instagram 8.019 (−55%; média 573 vs 1.377, a semana anterior tinha o Copa Rio 51, que chegou a 5.755 e 307 compart.); YouTube shorts média 1.122 em 8 (vs 1.163). Seguidores: YT +7 (791→798; antes +17), IG +2, TikTok −1.
+- TOP: (1) "Flamengo é DECA? A JUSTIÇA diz NOVE" (15/12 19:30) 3.024 somando redes, IG 1.235 e 11 coment., YT 1.370 (melhor YT); (2) "4 x 4: UM número desempata PALMEIRAS e FLAMENGO" (17/12 12:30) 3.014, IG 1.498; (3) Andreas "VILÃO ou HERÓI?" (20/12 12:30) 2.006 já sem YT, IG 1.573. Iceberg do Papa (18/12) teve o melhor IG: 1.596.
+- **Só 4 dos 14 Reels passaram de 1.000, e os 4 têm o FLAMENGO no centro (3 deles contra o Palmeiras). Os outros 10: média 212.** Rivalidade Fla x Pal com número, título contestado ou personagem que mudou de lado é o filão. Isso vale também às 19:30 (o DECA foi às 19:30).
+- PIOR: "Um desses NUNCA jogou no FLAMENGO" (15/12 12:30) 1.442, IG só 2 views (parece falha de distribuição do IG, não do tema). Os 2 do Mamelodi/PSG depois da eliminação (16/12): IG 168 e 149. Mercado: quiz IG 178, Danilo IG 150 (3ª semana seguida que mercado flopa no IG).
+- "Nesse mundo #3" (19/12): IG 248 com 22 s médios, contra 1.537 e 48 s do #2 (ainda recente). Regra do mundo tem que ser CONCRETA e dita em 1 frase (só 1 jogo na vida) e não abstrata (uma voz na cabeça).
+- Longos: "Maldição do Mundial" (13/12) 175 views, o melhor até agora (49 s médios); "Botafogo" (16/12) 3 views e saiu sem thumb; Endrick sem dados.
+- **Mudar esta semana:** (a) pelo menos 3 shorts Fla x Pal com SIM/NÃO ou A/B (a Supercopa 24/01 é o gancho); (b) nada de mercado nem de jogo de terceiros (PSG, Mamelodi) sem Palmeiras/Flamengo na 1ª frase; (c) "Nesse mundo" com regra concreta e objeto físico.
+
 **Semana 07–13/12 (13 shorts; 12/12 teve só 1 — faltou o das 19:30; YouTube com dados até 12/12):**
 - TikTok 6.060 views (+116%; média 466 vs 234), Instagram 16.452 (+49%; média 1.266 vs 919), YouTube shorts média 1.251 (11 shorts, vs ~1.040). Seguidores: YT +17 (774→791), TikTok +4, IG +1 (vs +13).
 - TOP: (1) Copa Rio 1951 "tomou 4x0 da Juventus e 14 dias depois tirou a taça" (13/12 12:30) IG 4.361 com **138 compartilhamentos** (resto da semana: 0–5) + TikTok 511, YT pendente; (2) Você prefere "MUNDIAL ou ABEL?" (09/12 12:30) 4.033 somando redes, YT 1.870 (melhor YT); (3) ICEBERG #2 Mamelodi (11/12 12:30) 3.247. **História do clube que vira briga de torcida ("conta SIM, discorda?") = o que mais se espalha.**

@@ -86,6 +86,12 @@ O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto pr�
 - Ideias B ainda não usadas: "Where your Netflix money goes", "Why your grocery bill went up", "How BNPL (Klarna/Affirm) makes money".
 
 ## O que funciona
+- **21/12/2026 (dados 14–20/12 vs 07–13/12)** (YouTube com dados só até ~17–18/12, atraso da API; posts do fim de semana ainda crescendo): YouTube seg–qui 2.321 views (vs 355). Shorts média 253 em 8 (vs 238 em 13). Inscritos 21→21 (0).
+- TOP: "Costco vs Sam's Club: The Great Hot Dog Price War" (14/12 22h) 1.197, 15 s médios, 21 curtidas; "Costco Raised One Price in 2024" (15/12 22h) 511; "Even Losing $1 per Hot Dog" (15/12 14h) 146. O recorde do canal segue sendo "Costco Will Never Raise This Hot Dog" (12/12 22h), 1.376.
+- PIOR: shorts de cartão/milhas aérea: "Every $100 You Swipe" 1, "71% of United's Miles Money" 1, "Amex Paid Delta" 52. **Costco (8 shorts): média 536. Milhas/cartão (3): média 18.** Produto físico que o americano compra toda semana + briga entre duas marcas ganha; finanças abstratas não são entregues.
+- Longos: Starbucks 19 views (2:11 médios), Costco 18 (2:02), Airlines 5 (3:14), Children's Place sem dados. Descoberta segue sendo o problema, não a retenção.
+- **Mudar esta semana:** (a) tema de marca de consumo com PRODUTO na mão (preço de prateleira) e, em 2 shorts do lote, um "X vs Y" no título; (b) nada de cartão, milhas, balanço ou termo financeiro no título.
+
 - 14/12/2026 (dados 07–13/12; YouTube só até 10/12): 399 views na semana (vs 93), inscritos 19→21. Longo Spirit (05/12) 119 views, 43 s médios; longo Starbucks (09/12, piloto v2) só 12 views, mas **3:06 médios (4x o Spirit)** — o v2 segura quem entra, falta descoberta (título/thumb). Longo Costco (12/12) sem dados ainda.
 - Shorts: melhor "How Spirit Made Money Selling the Cheapest Seats" 180 views (explica o modelo de negócio); "Spirit Said Yes to $33.50" 77. Shorts de notícia/queda ("Asked for $500 Million", "Lost 47% in One Day", "What's Left of Spirit") 0–2 views. **Short que ensina "como a empresa ganha dinheiro" > short de manchete.**
 - A partir da semana que vem, comparar o Costco (formato B) com o Starbucks.

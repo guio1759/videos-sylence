@@ -203,7 +203,16 @@ mais cortes por cena (2–3 imagens por fala longa), close-ups e zoom rápido no
 de verdade (lamparina, tela do celular), tremor de câmera de mão, transições criativas (glitch, apagão, tela de celular virando a cena).
 Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 
-## O que funciona (relatório semanal — atualizado 14/12/2026, dados 07–13/12 vs 30/11–06/12)
+## O que funciona (relatório semanal — atualizado 21/12/2026, dados 14–20/12 vs 07–13/12)
+**Semana 14–20/12 (14 shorts: 2 da Página 2, 6 do Romãozinho, 6 do Lobisomem + longos 14/12 e 17/12) (YouTube com dados só até ~17–18/12, atraso da API; posts do fim de semana ainda crescendo). A decisão de 15/12 (fim do Caderno da Vó) vale acima do que está aqui:**
+- YouTube shorts média 962 em 8 (vs 1.603, mas sem o viral do cuscuz, 9.950, a semana anterior dava 961: base ESTÁVEL). TikTok 3.033 (média 217 vs 312, −30%), Instagram 5.517 (média 394 vs 443). Seguidores: YT +43 (200→243; antes +64), IG +12, TikTok +8. Ainda é o canal que mais ganha inscritos.
+- TOP: (1) "Jogar o Dente no Telhado… NUNCA VAI BUSCAR" (15/12 19h) 2.635 somando redes, IG 1.300, YT 1.232; (2) "Puxar Pelos Pés… JOGA SAL GROSSO" (14/12 12h) 2.121, YT 1.446; (3) "Sua Vó Que Morreu Mandar uma Foto" (14/12 19h) 1.885. Lobisomem: "Dois Olhos Amarelos no Canavial… CORRE" (19/12 19h) IG 1.256 e 100 curtidas, o melhor do formato novo (YT pendente). **Crendice que toda família conhece + ordem curta ("NUNCA", "JOGA", "CORRE") = o que passa de 1.000.**
+- PIOR: "Sua Mãe Te Chamar Pra Subir no Telhado" (15/12 12h) 473, YT 89: 3ª semana de "mãe falsa", cansou.
+- Lobisomem x Romãozinho (6 shorts cada): TikTok 175 x 196, IG 440 x 353 de média. O formato novo ainda NÃO destravou o TikTok; avaliar o YT no próximo relatório.
+- Instagram por horário: 19h média 610 x 12h média 178 (semana anterior 510 x 376). O short mais forte do lote vai às 19h.
+- Longos: cama (10/12) chegou a 542 views, 3:11 médios; chinelo 270; telhado (14/12) 187, 3:39 médios; Lobisomem (17/12) 7 views em 1 dia, 4:55 médios (retenção boa, amostra mínima).
+- **Mudar esta semana:** (a) short mais forte às 19h; (b) descansar "mãe falsa/duplicada" e "vó morta no celular"; (c) título = crendice doméstica + ordem de 1–2 palavras; (d) 1º frame com a criatura/olhos, como no canavial.
+
 **Semana 07–13/12 (14 shorts, 10 do "Caderno da Vó" + 2 longos):**
 - YouTube explodiu: views de vídeos da semana 20.165 (vs 7.865, +156%), inscritos 136→200 (+64, vs +33). TikTok 3.762 (média 269 vs 279) com +14 seguidores; Instagram 4.978 (média 356 vs 555) com +13.
 - TOP: (1) "Sua Mãe NUNCA Fez Cuscuz… Então Quem É Essa?" (09/12 12:00) **YT 9.924 views / 3.494 min** + IG 894 + TikTok 379 = 11.197; (2) "Pés pra porta é posição de defunto" / virar a cama (12/12 19:00) 2.589 (IG 1.216, melhor IG); (3) "Se a Sua Mãe Virar a Sua Cama Pra Porta… NÃO DEITE" (11/12 12:00) 2.432 (YT 1.709). **Fórmula: "alguém da família faz algo normal que ela NUNCA faz" + regra da vó como saída.** Detalhe doméstico concreto (cuscuz, cama, chinelo) > sobrenatural explícito.

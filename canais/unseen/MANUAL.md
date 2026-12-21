@@ -57,7 +57,16 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 ## O QUE FICOU DE FORA / A MELHORAR
 - Ver métricas do Sudário (retenção do cold open, CTR da thumb "DNA TEST") antes do próximo longo.
 
-## O que funciona (relatório semanal — atualizado 14/12/2026, dados 07–13/12 vs 30/11–06/12)
+## O que funciona (relatório semanal — atualizado 21/12/2026, dados 14–20/12 vs 07–13/12)
+**Semana 14–20/12 (14 shorts + longos Halifax 15/12 e Violet Jessop 18/12) (YouTube com dados só até ~17–18/12, atraso da API; posts do fim de semana ainda crescendo):**
+- Melhor semana do canal: YouTube seg–qui 4.925 views vs 2.364 (+108%); shorts média 577 em 10 (vs 412). TikTok 3.725 (média 266 vs 122), destravou pela 1ª vez. Instagram 1.103 (média 79 vs 117), segue morto. Inscritos YT 7→10; IG 7; TikTok 1. Comentários: 1 no total.
+- TOP: (1) "Half a Ton of Iron Flew Over a City" (16/12 21h) 1.782 somando redes, YT 1.026, TikTok 670; (2) "His Last Message: Good-bye Boys" (16/12 13h) 1.485, YT 829 com 16 s médios (221 min); (3) "The Cursed Bomber?" (15/12 13h) 1.438, TikTok 855 (recorde). "One Man Is Still Out There" fez YT 1.026 e o do Titanic (18/12 21h) YT 929 em menos de 1 dia de dados.
+- **O que puxa: objeto físico absurdo, última frase de alguém, maldição ou mistério ainda aberto, navio/avião famoso.**
+- PIOR: "Why Boston Gets a Christmas Tree From Canada" (18/12 13h) 260, YT 53 com 3 s médios: curiosidade sem perigo e título que já responde. "December 6, 1917. 8:46 AM." YT 23: **só data e hora não basta** (April 5, 1943 fez 1.010 porque a 1ª frase já tinha gente pulando do avião). Data só com pessoa em perigo na mesma tela.
+- YouTube por horário nesta semana: 21h média 845 (5 shorts) x 13h média 309 (5). Na semana anterior empatavam (402 x 422): ainda é sinal fraco, mas não custa pôr o mais forte às 21h.
+- Longos: Halifax 1 view; Lady Be Good e Violet Jessop não aparecem com views no Metricool. O shorts-para-longo não está convertendo.
+- **Mudar esta semana (Andrée):** (a) o gancho mais forte do lote sempre às 21h; (b) título com objeto, última frase ou "still"; nunca só data, nunca "Why X"; (c) nos shorts, mostrar a thumb do longo na tela final e não só dizer "full story on the channel".
+
 **Semana 07–13/12 (14 shorts + longos Maine 08/12 e Lady Be Good 11/12 — os 2 longos foram publicados, mas o Metricool ainda não trouxe números deles):**
 - YouTube shorts média 271 views (9 com dados, vs ~90) — 3x; inscritos 4→7. TikTok parado: 1.698 (média 121 vs 120), 0 comentários, +1 seguidor. Instagram 2.103, mas 1.065 vieram do D.B. Cooper reciclado com 2,9 s médios (89% pulam) — sem ele, média 80.
 - TOP: (1) "Divers Found the Ship a Nazi Spy Sub Sank" (09/12 13h) 709 somando redes, YT 512; (2) "The 1898 Photo That Shocked the World" (08/12 21h) 683, YT 432 com 38 s médios (277 min, melhor retenção pela 2ª semana); (3) "The American Who Came Back as a Nazi Spy" (09/12 21h) 595. **Descoberta recente ("divers just found") e foto real impressionante > fato explicado.**
