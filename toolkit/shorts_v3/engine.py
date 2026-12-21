@@ -154,7 +154,7 @@ class Short:
         if not ch: return
         words = [re.sub(r"[.,!?:;…]+", "", self.caps[k]["w"]).upper() for k in ch]
         cur = max([k for k in ch if self.caps[k]["t0"] - 0.03 <= T] or [ch[0]])
-        f = font("blk", 86); sp = 22
+        f = font("blk", 86); sp = 32
         ws = [f.getlength(x) for x in words]; tot = sum(ws) + sp * (len(ws) - 1)
         if tot > W - 80: f = font("blk", int(86 * (W - 80) / tot)); ws = [f.getlength(x) for x in words]; tot = sum(ws) + sp * (len(ws) - 1)
         x = W / 2 - tot / 2; y = H * getattr(self, "CAPY", 0.80)

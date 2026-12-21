@@ -1,0 +1,10 @@
+QUIZ=[('Nove craques do Palmeiras já jogaram no Corinthians!', 1.14, 0.05),
+      ('E em cada rodada, só um é inocente. Valendo!', 1.14, 0.1),
+      ('Rodada um. Quem NUNCA vestiu a camisa do rival?', 1.12, 2.3),
+      ('Dudu! O Corinthians queria, mas o Palmeiras deu o chapéu.', 1.1, 0.15),
+      ('Rodada dois. Agora complicou.', 1.12, 2.3),
+      ('Denílson! No Corinthians, ele nunca pisou.', 1.08, 0.15),
+      ('Rodada três, só palmeirense raiz.', 1.08, 2.3),
+      ('Evair! O herói de noventa e três, em cima do Corinthians!', 1.1, 0.15),
+      ('E a que mais dói: o Palmeiras trocou o Neto pelo Ribamar, e no ano seguinte ele foi campeão brasileiro lá!', 1.12, 0.15),
+      ('Quantos inocentes você achou? Comenta de zero a três!', 1.12, 0.1)]
