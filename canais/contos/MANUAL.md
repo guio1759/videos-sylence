@@ -388,6 +388,14 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - Roteiro: tudo segue o capitão Hollanda; abre na praia, volta algumas semanas, cada cena vem por causa da anterior. 8:09. Vozes US$ ~0,65. Saldo Speko ~US$ 2,5.
 - Vídeo: contos/2026-12/Colares_v2_LONGO.mp4. Os rascunhos do Metricool AINDA apontam para a v1; se ele aprovar a v2, trocar a mídia do longo (uuid -1711307521277082748), os capítulos e a descrição, e perguntar dos shorts.
 
+### v3 (22/12, pedido do usuário: "o braço fica muito bugado em vários momentos, arrume isso") — PADRÃO DO BRAÇO
+- Causa: o braço era uma peça só que "derretia" ao dobrar, e os gestos passavam do limite do ombro.
+- Agora são 2 peças (rig.py: antebraco() + braco2pecas()): MANGA da ficha do boneco + ANTEBRAÇO COM MÃO rígido, com a ponta redonda girando dentro da manga. NÃO voltar para a peça única.
+- Mãos naturais (dedos fechados) vêm da ficha r_cor_34, usada como doadora para todos os de pele clara; a médica usa a própria (r_dra_34).
+- lim(): ombro de frente vai de 5 a 84 graus, de perfil de -38 a 98; o que passar vira dobra do cotovelo. De frente, cotovelo NEGATIVO = antebraço na frente do corpo (mão na cintura, braços cruzados), positivo = abre para fora/cima.
+- Antes de renderizar: folha com cada boneco em várias poses + 2 ou 3 quadros de TODA cena com ator, e olhar os braços em tamanho cheio.
+- Arquivo: contos/2026-12/Colares_v3_LONGO.mp4 (substitui a v2). Se aprovado, é ESTE que entra no longo do Metricool.
+
 ## 🎨 MOTOR NOVO "PINTURA VIVA" (22/12/2026, pedido do usuário: "desenho BEM melhor, cenários muito mais bonitos, animação bem melhor, tudo muito melhor") — PADRÃO PARA OS PRÓXIMOS VÍDEOS
 (vale ACIMA do motor vetorial/cairo dos vídeos anteriores)
 - Código em canais/contos/historias/colares (copiar para historias/<slug>). Ordem: script.py/sscript.py → mkgroups.py → vozes (Speko, getaudio.py, split.py/ssplit.py) → vox.py (linha do tempo, slots) → lips.py → plates.py (arte) → prep.py → boxes.py + bank.py + bank4.py (rostos) → film.py (tomadas) → mix.py → `film.py part 0 2` e `part 1 2` em paralelo → enc.sh → shorts.py render N → thumb.py.
