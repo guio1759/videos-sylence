@@ -3,6 +3,26 @@
 Terror e folclore brasileiro em pt-BR. YouTube, TikTok e Instagram. Marca Metricool **8387429**.
 Leia também CANAIS.md (grade, aprovação, regras gerais).
 
+## 🦴 PEDIDO DO USUÁRIO 22/12/2026 (depois de ver Colares) — VALE PARA TODOS OS PRÓXIMOS VÍDEOS, acima de tudo abaixo
+Gostou muito do visual ("ficou muito bom, de verdade"): manter a arte pintada, a luz e os rostos vivos do motor PINTURA VIVA. Melhorar 3 coisas:
+
+1. **PERSONAGEM COM ESQUELETO** ("atualmente vc só fica modificando as imagens pra fazer a animação; queria que vc pegasse o esqueleto dos personagens").
+   - Personagem NÃO pode mais ser parte da pintura do fundo só entortada (move/sway/breathe). Fundo pintado VAZIO + personagem em camada separada com ossos: cabeça, pescoço, tronco, quadril, braço, antebraço, mão, coxa, canela, pé.
+   - Caminho sugerido (AINDA NÃO TESTADO): ficha de cada personagem no FLUX (corpo inteiro, braços afastados do corpo, fundo liso; frente, 3/4, lado e costas, sempre com a mesma referência) → recorte (ISNet) → juntas por modelo de pose em ONNX, conferidas no olho → malha com pesos por osso (dobra suave no cotovelo e no joelho) → animação por osso com curvas e IK nos pés. Referência de método: Animated Drawings (Meta). Conferir a licença antes de usar código ou captura de movimento.
+   - Ações reais, com começo, meio e fim: andar, correr, virar, sentar, levantar da rede, apontar, levar a mão ao rosto, recuar, cair, segurar objeto. Pé preso no chão (sem patinar), peso, antecipação e parada suave. Sombra no chão e luz da cena no personagem.
+   - Em toda cena com gente, pelo menos uma ação de corpo que mostre o que a frase diz. Plano parado só em close de rosto (LivePortrait continua).
+   - Antes de produzir: fazer um teste de 5 a 10 s de um personagem andando e apontando, olhar quadro a quadro e só então fazer o resto.
+2. **CENÁRIO MUITO FODA E COM LÓGICA FÍSICA**. Erro em Colares: o raio passava por FORA da casa/na frente das telhas para chegar dentro ("meio ruim e burro").
+   - Causa: a pintura misturava o lado de fora do telhado com o interior e o facho era desenhado por cima de tudo.
+   - Regra: decidir se a câmera está DENTRO ou FORA. Dentro: vê-se o teto por baixo, e a luz só existe do buraco para baixo. Fora: a luz bate no telhado e some lá dentro. Todo facho tem origem visível, máscara do que está na frente (telha, viga, parede, pessoa) e ponto onde bate. Mostrar primeiro de fora, depois cortar para dentro com a luz saindo do mesmo lugar.
+   - Cenário em camadas (frente, meio, fundo, céu), planta do lugar definida antes (porta, janela, rede, buraco sempre no mesmo ponto em todas as cenas), plano geral de apresentação ao chegar em cada lugar.
+3. **HISTÓRIA BEM EXPLICADA, UMA SÓ LINHA** ("parecia que vc jogava várias histórias do nada, sem um sentido").
+   - Erro em Colares: uma fila de relatos soltos (mulher da rede, lavradora, homem da espingarda, casa azul, avó, médica) antes de o protagonista aparecer aos 3 min.
+   - Regra: protagonista com nome nos primeiros 60 s depois da abertura, e a história toda acompanha ELE. Cada cena acontece POR CAUSA da anterior ("por isso…", "mas…"), nunca "e também…". Testar escrevendo a lista de cenas ligadas por "por isso/mas"; se só couber "e aí teve outro caso", cortar ou fazer o protagonista encontrar/ouvir aquele caso.
+   - No máximo 2 casos secundários, sempre vistos pelo protagonista. Dizer claramente quem é, onde está, o que ele quer e o que pode perder. A cada mudança de lugar ou de tempo, uma frase situando. A abertura precisa ser explicada depois (quem era aquela pessoa).
+   - Antes de gravar a voz: ler o roteiro como quem nunca ouviu falar do caso e responder quem, onde, quando, por quê e como terminou.
+   - **Duração liberada**: pode passar de 12 min se for para explicar melhor. Não encher linguiça.
+
 ## 🚨 DECISÃO DO USUÁRIO 15/12/2026 — FIM DO "CADERNO DA VÓ" (vale ACIMA de tudo abaixo)
 "Não estão passando das 500 views. Quero mais chamativo e foda. Caderno da Vó é sempre a mesma coisa, essa continuação é chata.
 Cada vídeo tem que ser uma história ou conto diferente: 1 vez sobre crenças brasileiras e 1 sobre lenda, folclore ou caso real."
