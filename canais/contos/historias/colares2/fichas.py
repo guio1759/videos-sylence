@@ -1,0 +1,7 @@
+from gen import *
+BG=" Isolated on a plain flat uniform light grey background, no shadow, no floor, no other objects, full body from head to boots completely visible with margin around, even soft neutral lighting, clean crisp ink outlines, premium 2D animated film character model sheet, a single figure. No text."
+CAP="The same Brazilian air force captain of the reference image (short dark hair, thick mustache), plain olive green short field uniform shirt with sleeves rolled to the elbow, olive trousers, brown belt, black boots, realistic adult proportions"
+J=[((CAP+", exact side profile view facing right, frozen in a wide walking stride: front leg extended forward, back leg extended far behind, legs clearly separated, near arm swung backward away from the torso, far arm swung forward, relaxed hands."+BG,"ref/cap_lado.png",1024,1344),dict(refs=["ref/cap2.png"])),
+((CAP+", three quarter front view turned slightly to the right, standing in A pose: both arms straight and held clearly away from the body at 40 degrees, open relaxed hands, legs apart with a clear gap between them."+BG,"ref/cap_34.png",1024,1344),dict(refs=["ref/cap2.png"])),
+((CAP+", seen from behind, back view, standing in A pose: both arms straight and held clearly away from the body at 40 degrees, legs apart with a clear gap between them."+BG,"ref/cap_costas.png",1024,1344),dict(refs=["ref/cap2.png"]))]
+if __name__=="__main__": many(J,3)

@@ -8,7 +8,7 @@ Gostou muito do visual ("ficou muito bom, de verdade"): manter a arte pintada, a
 
 1. **PERSONAGEM COM ESQUELETO** ("atualmente vc só fica modificando as imagens pra fazer a animação; queria que vc pegasse o esqueleto dos personagens").
    - Personagem NÃO pode mais ser parte da pintura do fundo só entortada (move/sway/breathe). Fundo pintado VAZIO + personagem em camada separada com ossos: cabeça, pescoço, tronco, quadril, braço, antebraço, mão, coxa, canela, pé.
-   - Caminho sugerido (AINDA NÃO TESTADO): ficha de cada personagem no FLUX (corpo inteiro, braços afastados do corpo, fundo liso; frente, 3/4, lado e costas, sempre com a mesma referência) → recorte (ISNet) → juntas por modelo de pose em ONNX, conferidas no olho → malha com pesos por osso (dobra suave no cotovelo e no joelho) → animação por osso com curvas e IK nos pés. Referência de método: Animated Drawings (Meta). Conferir a licença antes de usar código ou captura de movimento.
+   - Caminho (TESTADO e funcionando em 22/12, ver COLARES v2): ficha de cada personagem no FLUX (corpo inteiro, braços afastados do corpo, fundo liso; frente, 3/4, lado e costas, sempre com a mesma referência) → recorte (ISNet) → juntas por modelo de pose em ONNX, conferidas no olho → malha com pesos por osso (dobra suave no cotovelo e no joelho) → animação por osso com curvas e IK nos pés. Referência de método: Animated Drawings (Meta). Conferir a licença antes de usar código ou captura de movimento.
    - Ações reais, com começo, meio e fim: andar, correr, virar, sentar, levantar da rede, apontar, levar a mão ao rosto, recuar, cair, segurar objeto. Pé preso no chão (sem patinar), peso, antecipação e parada suave. Sombra no chão e luz da cena no personagem.
    - Em toda cena com gente, pelo menos uma ação de corpo que mostre o que a frase diz. Plano parado só em close de rosto (LivePortrait continua).
    - Antes de produzir: fazer um teste de 5 a 10 s de um personagem andando e apontando, olhar quadro a quadro e só então fazer o resto.
@@ -375,6 +375,18 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   plano geral = todos em PRIMEIRO PLANO, corpo inteiro ocupando ~80% da altura do quadro, pés perto da borda de baixo (FGH=0,80 em shot()); conversa = plano médio/close
   com a pessoa perto da câmera. Silhueta pequena ao longe só em cena de clima (ex.: canavial), e mesmo assim com zoom. Arquivos _v3 (Lobisomem_LONGO_v3.mp4, Lobisomem_v3_shortN.mp4).
 - **APROVADO pelo usuário em 17/12 e AGENDADO (draft false)**: longo v3 (qui 17/12 21:00) + 8 shorts v3, mesmos uuids.
+
+## 🦴 MOTOR COM ESQUELETO — COLARES v2 (22/12/2026), feito a pedido do usuário ("refaz pra eu ver como ficaria"). AGUARDANDO A OPINIÃO DELE
+- Código: canais/contos/historias/colares2 (copiar para o próximo vídeo). Usa os modelos e as pinturas do colares (pre/ é um link para historias/colares/pre: refazer com prep.py).
+- **fichas.py/cen2.py/cen3.py**: ficha de corpo inteiro no FLUX (fundo cinza liso, braços e pernas afastados): frente 3/4, costas e perfil andando. A 1ª ficha vira referência das outras (mesma roupa e rosto). Cenários pintados VAZIOS.
+- **juntas.py**: DWPose (dw-ll_ucoco_384.onnx, HuggingFace yzd-v/DWPose) acha ombro, cotovelo, pulso, quadril, joelho, tornozelo. Acertou as 10 fichas sem ajuste manual.
+- **rig.py**: Sheet (separa membros em camadas, refaz o corpo atrás do braço), Lado (perfil: anda com o pé travado no chão, recua, agacha, aponta), Frente (frente/costas: gesticula, joga o peso, vira a cabeça). elenco.py monta cada boneco.
+- **film.py**: anda(), recua(), F_(), L_(), gest() (fala com as mãos), kf() (poses-chave). Passos no som sincronizados. par=.35 em cena com ator, para o pé não escorregar.
+- **Luz com lógica**: casa_fora e casa_dentro têm o MESMO buraco na telha; a luz para em cima, desce no buraco (fora), corta para dentro e o raio sai do buraco até o peito. Janela acende por fora quando a luz entra.
+- Rosto dos bonecos com esqueleto é fixo (não pisca nem mexe a boca): close de fala continua com LivePortrait. Mãos sempre abertas: próximo passo é ter ficha de mão fechada/apontando.
+- Memória: 2 renderizações em paralelo passam de 8 GB se o cache for grande (manter lru_cache 3 e 6 em pe.py).
+- Roteiro: tudo segue o capitão Hollanda; abre na praia, volta algumas semanas, cada cena vem por causa da anterior. 8:09. Vozes US$ ~0,65. Saldo Speko ~US$ 2,5.
+- Vídeo: contos/2026-12/Colares_v2_LONGO.mp4. Os rascunhos do Metricool AINDA apontam para a v1; se ele aprovar a v2, trocar a mídia do longo (uuid -1711307521277082748), os capítulos e a descrição, e perguntar dos shorts.
 
 ## 🎨 MOTOR NOVO "PINTURA VIVA" (22/12/2026, pedido do usuário: "desenho BEM melhor, cenários muito mais bonitos, animação bem melhor, tudo muito melhor") — PADRÃO PARA OS PRÓXIMOS VÍDEOS
 (vale ACIMA do motor vetorial/cairo dos vídeos anteriores)

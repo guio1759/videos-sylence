@@ -1,0 +1,7 @@
+from cen2 import *
+P="The same character of the reference image, same clothes and same art style, now drawn in exact side profile facing right, walking with a long step: one leg far forward, the other leg far back, a wide gap between the legs, one arm swung forward and the other arm swung back, both arms away from the body, boots on the ground."+BG
+K="The same character of the reference image, same clothes and same art style, now seen exactly from behind, back view, standing in A pose: both arms straight and clearly away from the body, legs apart with a clear gap."+BG
+J=[((P,"ref/sol_lado.png",1024,1344),dict(refs=["ref/sol_34.png"])),((K,"ref/sol_costas.png",1024,1344),dict(refs=["ref/sol_34.png"])),((P.replace("boots","shoes"),"ref/dra_lado.png",1024,1344),dict(refs=["ref/dra_34.png"])),
+((S+"a stern Brazilian air force colonel around sixty, short grey hair, clean shaven, heavier build, olive uniform shirt, olive trousers, brown belt, black shoes, three quarter front view turned slightly to the left, standing in A pose, both arms straight and clearly away from the body, open hands, legs apart with a clear gap."+BG,"ref/cor_34.png",1024,1344),dict(refs=["ref/cap_34.png"])),
+((ST+C2["posto_dentro"].replace("a metal examination bed","a metal examination bed with a clean white sheet, everything clean, no stains")+E,"art/posto_dentro.png"),dict(force=True))]
+if __name__=="__main__": many(J,3)
