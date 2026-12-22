@@ -7,12 +7,21 @@ REGRAS (valem para TODOS os canais):
 2. Dentro de um vídeo longo: uma faixa DIFERENTE por capítulo. Short: faixa que não está no longo do mesmo dia.
 3. Depois de usar, anote no musicas_usadas.txt: `AAAA-MM-DD HH:MM [Canal] Faixa (tema)` e faça commit.
 4. Crédito CC BY só na TELA (tela final do longo / últimos segundos do short), NUNCA no texto do post.
+0. VÍDEO NARRADO = trilha SUAVE (lofi_chill, suave_alegre, jazz_bossa, calmo_emocional). hype_esporte/epico só em trecho curto SEM narração
+   (bronca do usuário 21/12/2026: Exhilarate/Cut and Run/Clash Defiant/Heroic Age no longo dos países ficaram "horríveis").
 5. As faixas "cansadas" (Darkest Child, Lightless Dawn, Ghost Story, Dark Fog, Interloper, Hitman) ficam de molho:
    só voltam se não houver outra opção do clima.
 Baixar: `python3 musicas.py baixar [clima|todas]` → /home/claude/musica/<Nome_Com_Underscore>.mp3
 """
-import os, sys, re, subprocess, urllib.parse
+import os, sys, re, subprocess, urllib.parse, json, shutil
 from collections import Counter
+
+# ACERVO SUAVE (21/12/2026, pedido do usuário): fica SALVO no repo em assets/musicas (catalogo.json + CREDITOS.md),
+# já nivelado em -20 LUFS. É A PRIMEIRA OPÇÃO para vídeo narrado de qualquer canal.
+REPO_MUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "musicas")
+RAW = "https://raw.githubusercontent.com/guio1759/videos-sylence/videos/assets/musicas/"
+try: ACERVO = {x["nome"]: x for x in json.load(open(os.path.join(REPO_MUS, "catalogo.json"), encoding="utf-8"))}
+except FileNotFoundError: ACERVO = {}
 
 DEST = "/home/claude/musica/"
 LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "musicas_usadas.txt")
@@ -40,6 +49,15 @@ CATALOGO = {
     "tensao_conta": ["Hitman", "Malicious", "Night of Chaos", "Ouroboros", "Interloper"],
 }
 
+for _x in ACERVO.values():
+    CATALOGO.setdefault(_x["clima"], []).append(_x["nome"])
+
+
+def credito(nomes):
+    """texto da TELA FINAL (nunca do post): só as faixas CC BY precisam; CC0 não precisa."""
+    ns = [n for n in nomes if ACERVO.get(n, {"credito_na_tela": True})["credito_na_tela"]]
+    return f"Música: Kevin MacLeod (incompetech.com) — {', '.join(ns)} · CC BY 4.0" if ns else ""
+
 
 def arquivo(nome): return DEST + nome.replace(" ", "_") + ".mp3"
 
@@ -48,6 +66,10 @@ def baixar(nomes):
     os.makedirs(DEST, exist_ok=True); ok = []
     for n in nomes:
         f = arquivo(n)
+        if n in ACERVO and (not os.path.exists(f) or os.path.getsize(f) < 10000):
+            l = os.path.join(REPO_MUS, ACERVO[n]["arquivo"])
+            if os.path.exists(l): shutil.copy(l, f)
+            else: subprocess.run(["curl", "-s", "-f", "-o", f, RAW + ACERVO[n]["arquivo"]])
         if not os.path.exists(f) or os.path.getsize(f) < 10000:
             u = "https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + urllib.parse.quote(n) + ".mp3"
             subprocess.run(["curl", "-s", "-f", "-o", f, u])

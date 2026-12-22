@@ -2,13 +2,14 @@
 Aprendido do vídeo de referência de 29/11/2026 (tipo Earshot "critique", feito aqui só com numpy/ffmpeg).
 Uso: python3 sfx_ouvido.py final.mp4 [--limiar 0.22]
 Aponta:
-  - "corte seco sem som": troca de cena sem nenhum ataque de áudio a ±3 frames;
+  - "corte seco sem som" (só INFORMATIVO, não precisa pôr som em todo corte): troca de cena sem nenhum ataque de áudio a ±3 frames;
   - "efeito N frames atrasado/adiantado": ataque mais próximo fora do frame do corte (tolerância 2 frames);
   - "efeito fraco demais, subir X dB": ataque que sobe menos de 2,5 dB acima do que tocava antes;
   - "efeito alto demais": ataque mais de 6 dB acima do pico da voz em volta;
   - loudness integrado fora de -14 ±1 LUFS e true peak > -1 dBTP;
-  - trechos > 3 s sem nenhum evento sonoro novo (o vídeo "parou" no ouvido).
-Regra: rodar em TODO short antes do commit e corrigir até não sobrar aviso importante.
+  (21/12/2026: o aviso de "3 s sem efeito" foi REMOVIDO — fazia a gente entupir o vídeo de som. Trecho só com voz e trilha é bom.
+   Quantidade, volume e repetição de efeitos: toolkit/common/diretor_som.py.)
+Regra: rodar em TODO short antes do commit e corrigir atraso, volume alto e loudness; NÃO adicionar efeito só para zerar aviso.
 """
 import re, subprocess, sys, os
 import numpy as np
@@ -65,9 +66,6 @@ def criticar(video, limiar=0.22):
             if sobe < 2.5: out.append((c, f"efeito fraco demais: subir {5 - sobe:.0f} dB"))
             viz = rms[max(0, k - int(1.5 * SR)): k - int(0.05 * SR)]
             if len(viz) and db(depois.max()) - db(viz.max()) > 6: out.append((c, "efeito alto demais (abafa a voz): baixar 4 dB"))
-    marcas = np.sort(np.r_[ta[fa > np.percentile(fa, 70)] if len(fa) else [], cs])
-    for a, b in zip(np.r_[0, marcas], np.r_[marcas, dur]):
-        if b - a > 3.0: out.append((a, f"{b - a:.1f} s sem nenhum evento sonoro novo (até {b:.1f} s)"))
     I, P = loud(video)
     glob = []
     if I is not None and abs(I + 14) > 1: glob.append(f"loudness {I:.1f} LUFS (alvo -14)")

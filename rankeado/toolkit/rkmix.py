@@ -1,5 +1,6 @@
 import sys, json, numpy as np, subprocess
 sys.path.insert(0, "/home/claude/videos-sylence/assets/sfx"); import sfxlib
+sys.path.insert(0, "/home/claude/videos-sylence/toolkit/common"); from diretor_som import Diretor
 from scipy.io import wavfile
 SR = 44100
 def build(d, music, mgain=0.06, events=None):
@@ -11,18 +12,15 @@ def build(d, music, mgain=0.06, events=None):
     voz *= 0.9 / (np.abs(voz).max() + 1e-9)
     subprocess.run(f"ffmpeg -loglevel error -y -i {music} -ac 1 -ar {SR} /tmp/_m.wav", shell=True, check=True)
     _, m = wavfile.read("/tmp/_m.wav"); m = m.astype(np.float32) / 32768
-    m = np.tile(m, 3)[:N]; m = m / (np.sqrt((m ** 2).mean()) + 1e-9) * mgain
-    env = np.sqrt(np.convolve(voz ** 2, np.ones(4410) / 4410, "same"))
-    duck = np.convolve(np.where(env > 0.02, 0.5, 1.0).astype(np.float32), np.ones(4410) / 4410, "same")
-    m *= duck; fl = int(1.0 * SR); m[-fl:] *= np.linspace(1, 0, fl)
-    fx = np.zeros(N, np.float32)
-    def add(name, t, g, maxlen=None):
-        s = sfxlib.load(name) * g
-        if maxlen: s = s[:int(maxlen * SR)].copy(); f = min(len(s), int(0.4 * SR)); s[-f:] *= np.linspace(1, 0, f)
-        i = int(max(0, t) * SR); e = min(N, i + len(s)); fx[i:e] += s[:e - i]
+    m = np.tile(m, int(N / len(m)) + 2)[:N]
+    # 21/12/2026: volume/quantidade/repetição dos efeitos e nível da trilha são do diretor_som (mgain e ganhos antigos são ignorados)
+    D = Diretor(voz, N / SR, longo=N / SR > 180)
+    m = D.musica(m); fl = int(1.0 * SR); m[-fl:] *= np.linspace(1, 0, fl)
+    def add(name, t, g=None, maxlen=None, clima=False): D.add(name, t, clima=clima)
     for k in range(1, len(du)):
-        add("whoosh_grave", starts[k] - 0.23, 0.45); add("whoosh_2", starts[k] - 0.05, 0.3)
+        add("whoosh_2", starts[k] - 0.05)
     if events: events(add, starts)
+    fx = D.render(); print(D.relatorio())
     mix = voz + m + fx; mix /= max(1.0, np.abs(mix).max() / 0.98)
     wavfile.write(f"{d}/mix.wav", SR, (mix * 32767).astype(np.int16))
     subprocess.run(f"ffmpeg -loglevel error -y -i {d}/mix.wav -af loudnorm=I=-14:TP=-1.5 -ar 44100 {d}/mixn.wav", shell=True, check=True)

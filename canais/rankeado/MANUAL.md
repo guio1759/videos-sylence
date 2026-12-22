@@ -11,6 +11,13 @@ Canal de rankings e comparações em pt-BR. Marca Metricool 8387550 (Instagram r
 - CTA com pergunta de comentário (A ou B de preferência: rendeu mais).
 - Post: um post Instagram REEL + TikTok (texto curto, CTA, hashtags) e outro post YouTube short (EDUCATION) com créditos das fotos na descrição. Nunca crédito de música no texto.
 
+## SOM (bronca do usuário 21/12/2026 — ler antes de mixar QUALQUER vídeo)
+- Usuário sobre o longo dos países: "música horrível", "sons de gol repetitivos, muito altos, poluindo muito o vídeo", "nos próximos preste muito mais atenção". Já estava publicado: NÃO refazer.
+- NÃO copiar o mix.py de longo_copa1, longo_quiz1–3 nem dos rk* antigos (somam efeito em todo evento/corte). Shorts: rkmix.build (já usa o diretor de som). Longos: toolkit/common/diretor_som.py (exemplo no topo do arquivo).
+- Trilha: acervo suave em assets/musicas (lofi_chill, suave_alegre, jazz_bossa, calmo_emocional). Exhilarate, Cut and Run, Clash Defiant e Heroic Age: não usar mais em vídeo narrado.
+- Formato com gols/duelos: torcida só na abertura do mata-mata, na maior virada e no título (3 no vídeo). Gol comum = 1 toque discreto. Roleta = no máximo 4 tiques.
+- Ignorar os trechos antigos deste manual que mandam subir swish/whoosh para "zerar aviso" do sfx_ouvido.
+
 ## Código
 rankeado/toolkit: rkcommon.py (fontes em /home/claude/fonts: copie assets/fonts/Anton-Regular.ttf), rkmix.py (voz+trilha+efeitos, loudnorm), render_*.py (um por estilo), rk10/ (rios: voz.py, words.py com faster-whisper, render.py).
 rk13/ (ilhas) é o modelo mais novo (carimbos e efeitos casados com a palavra falada via WD.time_of; fotos escolhidas por busca no Commons e baixadas com baixa2.py por nome de arquivo 'File:…' — a foto principal da Wikipedia de ilhas/países costuma ser mapa ou bandeira; original menor que iiurlwidth dá 429, usar largura menor). rk12/ (montanhas) (fotos com baixa2.py do longo_quiz1: 1 lote, sem 429; voz.py já quantiza durs para frames). rk11/ (desertos): voz.py → words.py (pip install faster-whisper) → render.py stills/all → mix.py (antes do mix, quantizar durs.json para frames: round(d*30)/30, senão os efeitos de passagem saem 2–3 frames fora do corte no sfx_ouvido; swish_1 em cada corte resolve o "corte seco").
