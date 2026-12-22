@@ -32,7 +32,7 @@ def photo(t):
     if t>V1 and a<1: im=Image.blend(ph,im,a)
     w,h=W/z,H/z; cx,cy=960-120*(z-1)*4,748; return im.transform((W,H),Image.EXTENT,(cx-w/2,cy-h/2,cx+w/2,cy+h/2),Image.BICUBIC)
 bw=lambda im,k:Image.blend(im,ImageOps.colorize(im.convert("L"),*SEP),k)
-CR=["Photographs: Nils Strindberg, Gösta Florman, Alexis Machuron, G. V. E. Swedenborg, Holger Ellgaard, Tekniska museet, Grenna Museum","Map: Johan Elisson.  Wikimedia Commons (public domain, CC0, CC BY 2.0, CC BY-SA 3.0 and 4.0)","Music: Kevin MacLeod (incompetech.com), CC BY 4.0:  "+"  ·  ".join(["Ether Vox","Thinking Music","Constance","Prelude and Action","Healing","Night Vigil","Despair and Triumph","Oppressive Gloom","Ossuary 5 - Rest"]),"Sources: Svalbard Museum; History.com; Damn Interesting; Historic Mysteries; On This Date in Photography; Wikipedia","Scenes are illustrative miniatures.  Narration: AI voice."]
+CR=["Photographs: Nils Strindberg, Gösta Florman, Alexis Machuron, G. V. E. Swedenborg, Holger Ellgaard, Tekniska museet, Grenna Museum","Map: Johan Elisson.  Wikimedia Commons (public domain, CC0, CC BY 2.0, CC BY-SA 3.0 and 4.0)","Music: Kevin MacLeod (incompetech.com), CC BY 4.0:  "+"  ·  ".join(["Ether Vox","Thinking Music","Constance","Prelude and Action","Healing"]),"Night Vigil  ·  Despair and Triumph  ·  Oppressive Gloom  ·  Ossuary 5 - Rest","Sources: Svalbard Museum; History.com; Damn Interesting; Historic Mysteries; On This Date in Photography; Wikipedia","Scenes are illustrative miniatures.  Narration: AI voice."]
 def shot(i,t):
     s=S[i];n=s['n'];u=t-s['a'];d=s['b']-s['a']
     if n=='PHOTO': return photo(t)
@@ -43,7 +43,7 @@ def shot(i,t):
     if n=='END':
         im=Image.new("RGB",(W,H),(10,9,9)); a=sm(.2,.9,u); im=label(im,"The cold, the stove, or the bear?",a,(W/2,H*.36),104,"mm"); im=label(im,"Tell me in the comments",sm(1.2,1.9,u),(W/2,H*.47),56,"mm"); im=label(im,"THE UNSEEN STORY",sm(3.2,4,u),(W/2,H*.60),50,"mm")
         dd=ImageDraw.Draw(im); v=int(165*sm(4,5,u))+10
-        for k,l in enumerate(CR): dd.text((W/2,H*.76+k*36),l,font=ft(27),fill=(v,v-4,v-12),anchor="mm")
+        for k,l in enumerate(CR): dd.text((W/2,H*.74+k*36),l,font=ft(27),fill=(v,v-4,v-12),anchor="mm")
         return im
     im=fr(i,u)
     if n=='reveal':
@@ -55,6 +55,7 @@ def frame(t):
     if i and u<.42 and s['n'] not in('reveal','PHOTO','PORTRAIT') and s.get('x'): im=Image.blend(shot(i-1,s['a']-.02),im,sm(0,.42,u))
     lb=s['lb']
     if lb=='TITLE': im=label(im,"The Man Behind the Camera",sm(.5,1.3,u)*(1-sm(d-.8,d-.2,u)),(W/2,H*.80),128,"mm",13)
+    elif s['n']=='PORTRAIT': im=label(im,'Nils Strindberg\n1872 – 1897',sm(1.4,2.1,u),(262,H*.5),60,'mm')
     elif lb:
         r=lb.endswith('|R'); q=lb[:-2] if r else lb; a=sm(4.4 if r else .7,5.1 if r else 1.3,u)*(1-sm(min(d-.6,8 if r else 5.2),min(d-.1,8.6 if r else 5.8),u)); im=label(im,q,a,(W-96,H-92) if r else None,anchor="rs" if r else "ls")
     x=np.asarray(im).astype(np.float32)*vg+G[int(t*12)%8]; x*=sm(0,.35,t)*(1-sm(TOT-1,TOT-.1,t)); return np.clip(x,0,255).astype(np.uint8)
@@ -65,7 +66,7 @@ def st(n,after=0): return next(s['a'] for s in S if s['n']==n and s['a']>=after)
 def audio(out="mix.wav"):
     sr=44100;N=int(TOT*sr);v=np.zeros(N,np.float32)
     for q in TL['voice']:
-        if q['t']: _,x=wavfile.read(VF(q['t'])); x=x.astype(np.float32)/32768; a=int(q['at']*sr); x=x[:N-a]; v[a:a+len(x)]+=x
+        if q['t']: _,x=wavfile.read(VF(q['t'])); x=x.astype(np.float32)/32768; a=int(q['at']*sr); x=x[max(0,-a):]; a=max(0,a); x=x[:N-a]; v[a:a+len(x)]+=x
     r=np.random.default_rng(3); w=r.normal(0,1,N).astype(np.float32); bp=lambda a,b,x:sosfilt(butter(2,[a,b],'band',fs=sr,output='sos'),x).astype(np.float32); T=np.arange(N)/sr
     lo=bp(120,620,w);hi=bp(700,1500,w);sea=bp(200,2400,w);g=.55+.45*np.sin(T*.9)*np.sin(T*.37+1);sg=(.5+.5*np.sin(T*1.15))**2
     WIND=dict(PHOTO=.15,reveal=1,title=1,drift=.9,drag=1,build=.6,wrongflag=1.1,windturn=1.3,ask=.5,lift=1.2,lose=1.3,high=1.5,empty=1.3,landing30=.8,prow=.8,hook=.7,camp30=.9,cairn=1.1,open=.5,bounce=1.5,lookout=1,nothing=1.4,load=.8,pull=.9,treadmill=.8,back=.8,turn=.9,write=.9,birthday=.6,hut=.8,split=.9,land=1.4,lampout=1.5,props=.8,bear=1.3,cold=1.9,buried=1.5,ship=.6,bratvaag=.6,pigeon=.7,silver=.3,grave3=.4,final=.9,gas=.4,quit=.6,newman=.6,leak=.4,dip=1)
@@ -133,8 +134,11 @@ def audio(out="mix.wav"):
     mu=np.zeros(N,np.float32); bd=[st(n) for n,_,_ in SEC]+[TOT]
     for q,(n,nm,off) in enumerate(SEC):
         a,b=int(bd[q]*sr),min(N,int((bd[q+1]+2)*sr)); subprocess.run(f"ffmpeg -loglevel error -y -stream_loop 2 -ss {off} -i /home/claude/musica/{nm}.mp3 -t {(b-a)/sr} -ac 1 -ar {sr} /tmp/m.wav",shell=True,check=True); _,u=wavfile.read("/tmp/m.wav"); u=u.astype(np.float32)/32768; u=np.pad(u,(0,max(0,b-a-len(u))))[:b-a]; u*=.062/np.sqrt((u**2).mean()); u*=np.minimum(1,np.arange(len(u))/(1.6*sr))*np.minimum(1,(len(u)-np.arange(len(u)))/(2.2*sr)); mu[a:b]+=u
-    env=cs(np.concatenate([np.abs(v)])); mu*=np.where(env>.008,.5,1.05); lp=int(.25*sr)
-    x=v+m+mu; x/=np.abs(x).max()/.95; wavfile.write(out,sr,(x*32767).astype(np.int16))
+    env=cs(np.abs(v)); on=np.clip((env-.004)/.006,0,1); k2=int(.5*sr); on=np.maximum.reduce([on,np.roll(on,int(.2*sr))])
+    rv=np.sqrt((v[np.abs(v)>.01]**2).mean()); act=env>.008
+    bed=m*(1-.62*on)+mu*(1-.55*on); R=lambda y:np.sqrt((y**2).mean()+1e-12); vd=20*np.log10(R(v[act]))
+    q=10**((vd-15-20*np.log10(R(bed[act])))/20); bed*=q; pk=vd-7; lv=np.sqrt(cs(bed**2)+1e-12); lim=10**(pk/20); bed*=np.minimum(1,(lim/np.maximum(lv,1e-9))**.7)
+    x=v+bed; print('voz',round(vd,1),'fundo sob a voz',round(20*np.log10(R(bed[act])),1),'fundo sozinho',round(20*np.log10(R(bed[~act])),1)); x/=np.abs(x).max()/.95; wavfile.write(out,sr,(x*32767).astype(np.int16))
 if __name__=="__main__":
     if sys.argv[1]=="audio": audio()
     elif sys.argv[1]=="prev":
