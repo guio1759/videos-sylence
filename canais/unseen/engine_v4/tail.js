@@ -1,0 +1,4 @@
+const cam=new T.PerspectiveCamera(30,W/H,.05,300);
+const V=(a)=>new T.Vector3(...a);
+const rt=new T.WebGLRenderTarget(W,H,{type:T.HalfFloatType,samples:4}),cp=new EffectComposer(R,rt),rp0=new RenderPass(A.s,cam),ao=new GTAOPass(A.s,cam,W,H),bk=new BokehPass(A.s,cam,{focus:17,aperture:.0004,maxblur:.006}),op=new OutputPass();ao.updateGtaoMaterial({radius:.55,distanceExponent:1.4,thickness:1.2,scale:1.15,samples:12});ao.updatePdMaterial({lumaPhi:10,depthPhi:2,normalPhi:3,radius:5,rings:2,samples:10});cp.addPass(rp0);cp.addPass(ao);cp.addPass(bk);cp.addPass(op);cam.near=.3;cam.far=170;
+function post(S,f,ap,mb){rp0.scene=ao.scene=bk.scene=S;bk.uniforms.focus.value=f;bk.uniforms.aperture.value=ap;bk.uniforms.maxblur.value=mb;bk.uniforms.nearClip.value=cam.near;bk.uniforms.farClip.value=cam.far;cp.render()}

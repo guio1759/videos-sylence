@@ -1,0 +1,1 @@
+cd /home/claude/v4/sh; ln -sfn ../node_modules node_modules; cat base.js sets.js tail.js shots.js > all.js; npx esbuild all.js --bundle --format=iife --outfile=../bundle_v.js 2>&1 | grep -A6 -i error; sed 's/bundle.js/bundle_v.js/' ../index.html > ../v.html
