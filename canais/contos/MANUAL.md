@@ -231,6 +231,7 @@ Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 - Toda legenda termina com pergunta A/B ("Você obedeceria a regra? A sim / B não 👇").
 
 ## Lendas já usadas (NÃO repetir)
+- **Colares / Operação Prato / chupa-chupa** (quinta 24/12/2026, 1º CASO REAL do formato novo). Próxima quinta (31/12) = LENDA/FOLCLORE.
 - **Espelho coberto na tempestade** (segunda 21/12/2026, 1ª CRENÇA do formato novo).
 - **Lobisomem / sétimo filho homem** (quinta 17/12/2026, 1ª LENDA do formato novo). Próxima quinta (24/12) = CASO REAL.
 - O Gato Preto · Me Dá a Minha Perna · A Pata do Macaco · Loira do Banheiro · Pisadeira · Matinta Perera
@@ -354,6 +355,28 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   plano geral = todos em PRIMEIRO PLANO, corpo inteiro ocupando ~80% da altura do quadro, pés perto da borda de baixo (FGH=0,80 em shot()); conversa = plano médio/close
   com a pessoa perto da câmera. Silhueta pequena ao longe só em cena de clima (ex.: canavial), e mesmo assim com zoom. Arquivos _v3 (Lobisomem_LONGO_v3.mp4, Lobisomem_v3_shortN.mp4).
 - **APROVADO pelo usuário em 17/12 e AGENDADO (draft false)**: longo v3 (qui 17/12 21:00) + 8 shorts v3, mesmos uuids.
+
+## 🎨 MOTOR NOVO "PINTURA VIVA" (22/12/2026, pedido do usuário: "desenho BEM melhor, cenários muito mais bonitos, animação bem melhor, tudo muito melhor") — PADRÃO PARA OS PRÓXIMOS VÍDEOS
+(vale ACIMA do motor vetorial/cairo dos vídeos anteriores)
+- Código em canais/contos/historias/colares (copiar para historias/<slug>). Ordem: script.py/sscript.py → mkgroups.py → vozes (Speko, getaudio.py, split.py/ssplit.py) → vox.py (linha do tempo, slots) → lips.py → plates.py (arte) → prep.py → boxes.py + bank.py + bank4.py (rostos) → film.py (tomadas) → mix.py → `film.py part 0 2` e `part 1 2` em paralelo → enc.sh → shorts.py render N → thumb.py.
+- **Arte**: gen.py = FLUX.2 klein 4B no Cloudflare (multipart; até 4 imagens de referência 512 px para manter o MESMO personagem entre cenas; ~110 neurons por imagem 1344x768 ou 768x1344; cota grátis 10.000/dia, zera 21:00 BRT = ~90 imagens). Prefixo de estilo ST e "sem texto" E em plates.py. Fazer ~70 pinturas 16:9 + ~12 verticais. Editar uma pintura = mandar ela de referência e pedir "same scene, but…" (ex.: avó de olho aberto; tirar terceiro braço).
+- **Conferir cada pintura**: braço a mais, mesmo personagem com rosto diferente entre cenas, objeto fora de época (computador/micro-ondas em 1977), capacete errado, texto falso, lua confundida com a luz.
+- **prep.py**: 2x com Real-ESRGAN anime + profundidade (Depth Anything V2) + máscara (ISNet). Modelos em /home/claude/models (baixar de novo a cada sessão: HuggingFace/GitHub funcionam; torch CPU pelo índice do PyTorch).
+- **pe.py** (motor): câmera 3D por paralaxe de profundidade, deformações (balançar, respirar, girar, água, fogo), luz que ilumina a cena (ball, beam, light), poeira, brasas, neblina, vaga-lumes, estrelas; ~0,14 s por quadro 1080p. Coordenadas = as da pintura.
+- **Rostos vivos**: LivePortrait em ONNX (MIT) num banco de poses por rosto (piscar, olhar, virar, 12 aberturas de boca). Nunca misturar duas bocas por transparência (duplica o queixo): trocar a região inteira. ~9 s por pose na CPU; 41 rostos levaram ~1h20.
+- Granulado baixo (GRAO=1.3), senão o mp4 não cabe em 100 MB com boa qualidade; 2 passadas x264 a 1350k para ~8 min.
+- mix.py/level(): nivela cada fala e abaixa a cama só onde ela disputa com a voz (mínimo 9 dB).
+- Tempo total: ~4 h de máquina. Voz ~US$ 1.
+
+## COLARES / OPERAÇÃO PRATO — FEITO em 22/12/2026 (longo de quinta 24/12; tipo da semana: CASO REAL). Rascunhos no Metricool aguardando "aprovado"
+- História em 3 frases: (1) em 1977, em Colares (PA), o povo conta que uma luz desce de noite e ataca quem dorme, e o prefeito pede socorro à Força Aérea; (2) o capitão Hollanda vai para provar que não é nada, até a noite em que pede para ver de perto e a luz vem, dá a volta em cima deles e, outra noite, um disco para em cima da equipe; (3) vem a ordem de parar e tudo vai para o arquivo, mas o último registro é de quase um ano DEPOIS: a Força Aérea foi embora, a luz não.
+- Fatos conferidos em 2+ fontes: 130 registros de 02/09/1977 a 28/11/1978 (Arquivo Nacional), informe do SNI de 29/11/1977, entrevista do cap. Hollanda (1997), O Liberal, Diário do Pará, Portal Amazônia. O lado cético está no vídeo (Vênus, ilusão de ótica, medo, 4 x 80 pacientes). Morte do capitão: só "poucos meses depois, ele morreu".
+- Vozes: Brian (narrador), Israel b9WZGn6U6yGxqFJBqfPP (capitão), Joel 1CWqQZXgRzahz8DfQHYe (coronel).
+- Longo: "NÃO DURMA em Colares: a LUZ VAMPIRA Que a FAB Investigou", 8:09, qui 24/12 21:00 (contos/2026-12/Colares_LONGO.mp4 + Colares_thumb.jpg), uuid @@L
+- Shorts (contos/2026-12/Colares_shortN.mp4), IG Reel + TikTok + YT Short:
+@@S
+- Próxima segunda (28/12) = CRENÇA; próxima quinta (31/12) = **LENDA/FOLCLORE** (rodízio lenda ↔ caso real).
+- A tarefa automática de quarta 23/12 vai achar tudo já agendado e deve terminar sem notificar.
 
 ## O ESPELHO — FEITO em 21/12/2026 (longo de segunda; tipo da semana: CRENÇA). APROVADO pelo usuário em 21/12 e AGENDADO (draft false), mesmos uuids
 - Crendice: cobrir o espelho quando troveja ("espelho puxa raio"). Comentários do YouTube não tinham pedido (só "A").

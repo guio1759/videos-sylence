@@ -1,0 +1,17 @@
+pre/
+seg/
+raw/
+sraw/
+vox/
+svox/
+art/
+ref/
+rej/
+*.wav
+*.mp4
+*.npz
+*.log
+__pycache__/
+l.txt
+ffmpeg2pass*
+short*.mp4

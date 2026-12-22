@@ -1,0 +1,6 @@
+from regen import *
+W="the same man of the reference image (messy dark hair, short beard, grey button shirt)"
+a=[((ST+N+"High angle medium shot from the waist up: "+W+" lying on his back on the red dirt ground, paralyzed, eyes wide open staring up, mouth slightly open, arms at his sides, scene flooded by red light from above, nothing else on the ground, no weapon, no blood, no wounds"+E,"art/vermelho.png"),dict(refs=["art/espingarda.png"],force=True)),
+((ST+N+"Vertical medium shot from the knees up, low angle: "+W+" holding a long double barrel hunting shotgun with BOTH hands, wooden stock against his shoulder, long barrel aimed diagonally up at the empty dark sky toward the upper right corner, tense scared angry face in the center of the picture, cold cyan rim light from the upper right, wooden house and palm trees behind, no moon"+E,"art/v_esp.png",768,1344),dict(refs=["art/espingarda.png"],force=True)),
+((ST+N+"Vertical medium shot from the knees up, low angle: "+W+" aiming an old long hunting rifle with both hands diagonally up to the upper right corner, dark empty sky, wooden house behind, cyan rim light, no moon"+E,"art/v_esp3.png",768,1344),dict(refs=["art/espingarda.png"],force=True))]
+many(a,3)

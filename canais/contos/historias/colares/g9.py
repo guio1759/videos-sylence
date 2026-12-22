@@ -1,0 +1,4 @@
+from regen import *
+p="Edit the reference image: remove the third arm that hangs down at the left side of the man. He has exactly two arms, both raised and holding the long shotgun. Where the hanging arm was there is only dark night background with leaves. Keep everything else identical."
+q=N+"Vertical chest-up portrait, seen slightly from below: the same man of the reference image, exactly two arms, both hands raised gripping a long shotgun pointed up to the upper right corner, his face in the center, elbows visible, dark empty sky, wooden house roof behind, cyan rim light, no moon"
+many([((p,"art/v_e1.png",768,1344),dict(refs=["art_v_esp_bak.png"],force=True)),((ST+q+E,"art/v_e2.png",768,1344),dict(refs=["art/espingarda.png"],force=True)),((p,"art/v_e3.png",768,1344),dict(refs=["art/v_esp3.png"],force=True))],3)
