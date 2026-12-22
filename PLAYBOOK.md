@@ -350,3 +350,13 @@ O vídeo NÃO vai pro repo (é de outro criador). O que ele tem e nós não (apl
 - Escudos em alta (~960 px) em assets/logos_hd; os de assets/logos (150–400 px) ficam borrados em close. Taça = desenho genérico próprio, não imita troféu oficial. Não inventar comentário de torcedor na tela.
 - Para não ficar repetitivo: mesmo mundo e mesma linguagem, mas cenário/momento/objeto principal diferente por quadro (túnel, vestiário, sala de troféus, prancheta, telão).
 - 2º modelo 3D (22/12, quiz): shorts_src/ter22b_inocente_3d — cartões 3D 2x2 com nome (placa), escudo do rival "batendo" nos culpados, foto do Commons em placa com carimbo e crédito, relógio no lugar da legenda durante a contagem. O kit ganhou placa, cobre, silhueta, carimbo, faixa e relogio.
+
+## 22. ROTEIRO EXPLICADO E CONECTADO (bronca do usuário 22/12/2026: "deixa bem mais explicado, tá MUITO ruim… tá desconexo, do nada tá falando pra escolher, fala uma frase completamente aleatória"). VALE PARA TODO SHORT, acima de qualquer regra de duração ou gancho.
+1. **Quem nunca viu o canal tem que entender em 5 s**: o que é a brincadeira, sobre quem é e o que a pessoa tem que fazer. A regra é dita E fica escrita na tela desde o frame 0 ("QUEM NUNCA JOGOU NO CORINTHIANS?"). Proibido gancho que cita algo que ainda não foi apresentado ("a número dois você não aguenta").
+2. **Contexto → pergunta → tempo → resposta com o porquê.** Nunca pedir A ou B antes de explicar o que é A e o que é B (que campeonato, quando, contra quem, o que está em jogo).
+3. **Um fio só do começo ao fim**: todas as rodadas respondem à MESMA pergunta ou tema, e cada frase puxa a próxima. Curiosidade solta que não responde à pergunta sai do roteiro.
+4. **Explicar cada resposta**: no quiz, dizer o ano ou o fato de CADA nome e a história do certo em 2 frases.
+5. Frases completas, de conversa. Tirar qualquer frase que não faça sentido lida sozinha. Ler o roteiro inteiro em voz alta como se não soubesse nada do assunto antes de gerar a voz.
+6. Na tela, cada fato aparece escrito (ano, placar, campeonato) na hora em que é falado: tem que dar pra entender sem som.
+7. Duração: a que a explicação pedir, 45–80 s. Explicado > curto.
+- Modelos: shorts_src/ter22c_inocente_explicado (quiz) e qua23c_escolhas_2027 (você prefere). `prep.py` do estadio3d gera dados.json (legenda do roteiro + tempo por palavra) e o `roteiro(D).em(frase, palavra)` amarra a cena à palavra falada.

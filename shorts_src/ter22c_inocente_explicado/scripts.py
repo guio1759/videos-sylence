@@ -1,0 +1,12 @@
+QUIZ=[('Esses quatro craques jogaram no Palmeiras. E três deles também vestiram a camisa do Corinthians, o maior rival.', 1.08, 0.12),
+ ('Só um nunca jogou lá. A sua missão é descobrir quem é. São três rodadas.', 1.08, 0.15),
+ ('Rodada um, a fácil. Róger Guedes, Vágner Love, Dudu e Roberto Carlos. Qual deles nunca jogou no Corinthians?', 1.08, 2.7),
+ ('É o Dudu! O Róger Guedes jogou no Corinthians em dois mil e vinte e um, o Vágner Love em dois mil e quinze, e o Roberto Carlos em dois mil e dez.', 1.1, 0.12),
+ ('O Dudu quase foi. Em dois mil e quinze, o Corinthians já tinha acertado tudo com ele, mas não assinou. O Palmeiras passou na frente e contratou.', 1.08, 0.2),
+ ('Rodada dois, agora complica. Denílson, Rivaldo, Edmundo e Luizão. Qual deles nunca jogou no Corinthians?', 1.08, 2.7),
+ ('É o Denílson! O Rivaldo jogou no Corinthians antes de ir pro Palmeiras. O Edmundo passou por lá em noventa e seis, e o Luizão foi campeão do mundo pelo Corinthians no ano dois mil.', 1.1, 0.12),
+ ('Já o Denílson foi revelado pelo São Paulo, e jogou no Palmeiras em dois mil e oito. No Corinthians, nunca.', 1.08, 0.2),
+ ('Última rodada, só pra palmeirense raiz. Leão, César Sampaio, Neto e Evair. Quem nunca jogou no Corinthians?', 1.08, 2.7),
+ ('É o Evair! O Leão foi goleiro do Corinthians em oitenta e três, o César Sampaio jogou lá em dois mil e um, e o Neto virou ídolo deles.', 1.1, 0.12),
+ ('E o Evair fez o contrário. Na final do Paulista de noventa e três, ele fez dois gols no quatro a zero em cima do Corinthians. E acabou com dezesseis anos sem título do Palmeiras.', 1.08, 0.2),
+ ('E aí, das três rodadas, quantas você acertou? Comenta aqui embaixo.', 1.1, 0.1)]
