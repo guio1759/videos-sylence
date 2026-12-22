@@ -360,3 +360,9 @@ O vídeo NÃO vai pro repo (é de outro criador). O que ele tem e nós não (apl
 6. Na tela, cada fato aparece escrito (ano, placar, campeonato) na hora em que é falado: tem que dar pra entender sem som.
 7. Duração: a que a explicação pedir, 45–80 s. Explicado > curto.
 - Modelos: shorts_src/ter22c_inocente_explicado (quiz) e qua23c_escolhas_2027 (você prefere). `prep.py` do estadio3d gera dados.json (legenda do roteiro + tempo por palavra) e o `roteiro(D).em(frase, palavra)` amarra a cena à palavra falada.
+
+## 23. IMAGENS BOAS (pedido do usuário 22/12/2026: "pegue imagens melhores dos jogadores ou de outras coisas")
+- **Nunca silhueta quando existe foto livre.** Todo jogador citado aparece com o ROSTO (`rosto()` do estadio3d enquadra sem cortar a cabeça); estádio, taça e torcida citados aparecem em foto real no telão 3D. Escudo no CANTO do card, nunca em cima do rosto. Em quiz, enquadrar só o rosto se a camisa entregar a resposta.
+- **Como achar (funcionou em 22/12):** (1) WebSearch com allowed_domains commons.wikimedia.org ("File: Dudu Palmeiras 2022 jpg") acha o NOME do arquivo; o artigo da pessoa na Wikipédia (en e pt) também mostra a foto; (2) baixar em `https://en.wikipedia.org/wiki/Special:Redirect/file/<nome>?width=960`, um a cada ~10 s; 429 que insiste = largura maior que a do original: tentar 500, depois 330; (3) autor e licença em `https://en.wikipedia.org/wiki/File:<nome>` (a API do Commons e o Openverse estavam bloqueados por limite). Só CC0, domínio público, CC BY e CC BY-SA, com crédito na tela.
+- Preferir foto ≥ 900 px para a foto grande; as pequenas servem só nos cards.
+- Acervo pronto: assets/fotos_cc/quiz_pal_cor (12 jogadores), assets/fotos_cc/estadios_tacas (Bombonera, taças da Libertadores e do Brasileirão, torcida do Flamengo, Arena do Corinthians), com creditos.json.

@@ -1,0 +1,62 @@
+{
+ "dudu": {
+  "arquivo_commons": "dudu_b",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "domínio público"
+ },
+ "roger": {
+  "arquivo_commons": "roger_a",
+  "autor": "SOCCER DIGITAL",
+  "licenca": "CC0"
+ },
+ "love": {
+  "arquivo_commons": "love_b",
+  "autor": "Yulia Novikova / Soccer.ru",
+  "licenca": "CC BY-SA 3.0"
+ },
+ "rcarlos": {
+  "arquivo_commons": "rc_c",
+  "autor": "Alexander Melnikov / Soccer.ru",
+  "licenca": "CC BY-SA 3.0"
+ },
+ "denilson": {
+  "arquivo_commons": "denilson_a",
+  "autor": "Mengo (corte: tales.ebner)",
+  "licenca": "CC BY-SA 3.0"
+ },
+ "rivaldo": {
+  "arquivo_commons": "rivaldo_b",
+  "autor": "Laura Cortizo / Portal da Copa",
+  "licenca": "CC BY 3.0 BR"
+ },
+ "edmundo": {
+  "arquivo_commons": "edmundo_a",
+  "autor": "Sepguilherme",
+  "licenca": "CC BY-SA 3.0"
+ },
+ "luizao": {
+  "arquivo_commons": "luizao_a",
+  "autor": "Falcão 12 TV",
+  "licenca": "CC BY 3.0"
+ },
+ "leao": {
+  "arquivo_commons": "leao_c",
+  "autor": "Júnior Faria",
+  "licenca": "CC BY-SA 2.0"
+ },
+ "sampaio": {
+  "arquivo_commons": "sampaio_a",
+  "autor": "Governo do Estado de SP",
+  "licenca": "CC BY 2.0"
+ },
+ "neto": {
+  "arquivo_commons": "neto_c",
+  "autor": "Ricardo Stuckert/PR (corte: tales.ebner)",
+  "licenca": "CC BY 3.0 BR"
+ },
+ "evair": {
+  "arquivo_commons": "evair_b",
+  "autor": "TV Antena 10",
+  "licenca": "CC BY 3.0"
+ }
+}
