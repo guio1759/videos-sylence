@@ -156,7 +156,7 @@ class Short:
         cur = max([k for k in ch if self.caps[k]["t0"] - 0.03 <= T] or [ch[0]])
         f = font("blk", 86); sp = 32
         ws = [f.getlength(x) for x in words]; tot = sum(ws) + sp * (len(ws) - 1)
-        if tot > W - 80: f = font("blk", int(86 * (W - 80) / tot)); ws = [f.getlength(x) for x in words]; tot = sum(ws) + sp * (len(ws) - 1)
+        if tot > W - 220: f = font("blk", int(86 * (W - 220) / tot)); ws = [f.getlength(x) for x in words]; tot = sum(ws) + sp * (len(ws) - 1)
         x = W / 2 - tot / 2; y = H * getattr(self, "CAPY", 0.80)
         st = self.caps[ch[0]]["t0"]; sc = 0.85 + 0.15 * back((T - st) / 0.14)
         for k, wd, wl in zip(ch, words, ws):
@@ -193,12 +193,12 @@ class Short:
         if isinstance(pal, str) and pal.startswith("vid:"):  # fundo em vídeo real (bgvideo.py): "vid:arquivo.mp4[@t0[@dim[@blur]]]"
             img = _bgv(pal).frame(T)
         else: img = bg(W, H, pal, T)
-        self.scenes[i](img, t, T)
-        s0 = self.segs[i][0]
-        if getattr(self, "DRIFT", True):  # câmera sempre andando (zoom lento contínuo em cada cena), estilo da referência
-            dur = max(1.0, self.segs[i][1] - s0); z = 1.0 + 0.06 * min(1.0, t / dur); dx = 12 * math.sin(T * 0.7)
+        if getattr(self, "DRIFT", True):  # 22/12/2026: a câmera anda SÓ no fundo; o zoom na arte pronta cortava painéis e textos nas bordas
+            q0 = self.segs[i][0]; z = 1.03 + 0.06 * min(1.0, t / max(1.0, self.segs[i][1] - q0)); dx = 12 * math.sin(T * 0.7)
             cw, ch_ = W / z, H / z; x0 = (W - cw) / 2 + dx; y0 = (H - ch_) / 2
             img = img.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch_))).resize((W, H), Image.BILINEAR)
+        self.scenes[i](img, t, T)
+        s0 = self.segs[i][0]
         if i and 0 <= T - s0 < 0.12:
             img.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int((60 if self.soft else 140) * (1 - (T - s0) / 0.12)))))
         paste(img, tag_box(self.topic, 44, WHITE, INK), W / 2, 150, 1)
