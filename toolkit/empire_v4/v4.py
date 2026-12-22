@@ -119,7 +119,7 @@ def pick_tr(a, b):
     if kb_ in ("photo", "scene") or ka in ("photo", "scene"): return "circle"
     if kb_ == "doc": return "zoom"
     if kb_ == "big" and (str(b["spec"][1]).startswith(("BUT", "WAIT", "CLOSED", "NO ")) or b["spec"][1] in ("BUT", "WAIT")): return "flash"
-    return ("slide", "push_up")[hash(str(b["spec"][1])[:8]) % 2]
+    return ("slide", "push_up")[sum(map(ord, str(b["spec"][1:2])[:8])) % 2]
 
 
 def _zoom(im, z, cx=0.5, cy=0.5):

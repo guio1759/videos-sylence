@@ -315,7 +315,7 @@ def sc_bars3(img, t, dur, title, items, unit, hi):
         c = RED if i == hi else INK
         d.rectangle((x - bw / 2, bot - h, x + bw / 2, bot), fill=c + (235,))
         for yy in range(int(bot - h), int(bot), int(S(18))): d.line((x - bw / 2, yy, x + bw / 2, yy + S(6)), fill=(255, 255, 255, 25), width=2)
-        sv = unit.replace("#", f"{v * u:,.1f}" if float(v) != int(v) else f"{v * u:,.0f}")
+        sv = unit.replace("#", (f"{v * u:,.2f}" if round(v, 1) != v else f"{v * u:,.1f}") if float(v) != int(v) else f"{v * u:,.0f}")
         d.text((x, bot - h - S(60)), sv, font=an(S(110 if i == hi else 90)), fill=c, anchor="mm")
         d.text((x, bot + S(50)), lab, font=ib(S(40)), fill=INK, anchor="mm")
     if t > per * n + 0.6 and hi is not None and hi < n:

@@ -1,0 +1,27 @@
+A large popcorn is the most profitable thing in a movie theater. For every dollar you spend at the snack counter, the food costs the theater about 20 cents — while the studio takes more than half of every ticket. Here's who gets each cent of your movie night, how popcorn saved theaters in the Great Depression, and why AMC sells a half-price Popcorn Pass.
+
+Chapters
+0:00 The 20-cent bucket
+0:47 1. Where your ticket goes
+1:52 2. The 20-cent bucket
+3:48 3. How popcorn saved the movies
+5:18 4. The real customer
+7:02 5. The Popcorn Pass
+
+Our math (from the numbers below): a family of four at AMC, Q3 2026 averages = 4 x ($13.55 + $8.85) = $89.60 before fees. Cinemark U.S. 2025: theater keeps ~42% of a $10.52 ticket (~$4.42) vs ~81% of $8.30 in concessions (~$6.73), about 52% more. AMC food cost = $327.0M / $1,671.3M = 19.6%. AMC per-guest food & drink Q3 2019 → Q3 2026: $4.82 → $7.87 (+63%); ticket $9.15 → $12.73 (+39%). The Popcorn Pass break-even is an example with a hypothetical $10 large; prices vary by theater.
+
+This video explains how the business works. It is not financial advice.
+
+Sources
+- AMC Entertainment, Form 10-K for 2025 (food & beverage revenue $1,671.3M, food & beverage costs $327.0M, net loss $632.4M; U.S. F&B per patron and its drivers)
+- AMC Q3 2026 results (StockTitan, Nov 2026) and Daily Caller News Foundation analysis of AMC/Cinemark SEC filings (BizPac Review, Nov 19, 2026): U.S. ticket $13.55, U.S. food & drink $8.85, net earnings $109.3M, record revenue; BLS CPI
+- Cinemark Holdings, Q4/FY2025 results (Exhibit 99.1) and Form 10-K 2025: U.S. average ticket $10.52, concessions per patron $8.30, film rentals & advertising, concession supplies; sliding-scale film rental terms
+- Fox Business / Wall Street Journal (Nov 2017): Disney's terms for "Star Wars: The Last Jedi" (~65%), typical studio share ~55%, big hits ~60%
+- Stanford GSB (Dec 2009): Wesley Hartmann & Ricard Gil, "Why Does Popcorn Cost So Much at the Movies?"
+- Smithsonian Magazine (2013), "Why Do We Eat Popcorn at the Movies?" and AOL/history coverage: Depression prices, theater bans, the Dallas chain, 1945, "Let's All Go to the Lobby"
+- AMC Theatres press release (Nov 25, 2025): AMC Popcorn Pass
+
+Photos (Wikimedia Commons): Famartin (CC BY-SA 4.0); TaurusEmerald (CC BY-SA 4.0); Andreas Praefcke (CC BY 3.0); Tim Evanson (CC BY-SA 2.0); Jazmin Oteo (CC BY 2.0); Cutlass (CC0); Cretors steam popcorn machine c.1905 (public domain).
+Thumbnail: real photo of a large AMC popcorn by Famartin (CC BY-SA 4.0), color-graded.
+
+#popcorn #movietheater #AMC #business #howmoneyworks

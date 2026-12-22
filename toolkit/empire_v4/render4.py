@@ -99,47 +99,35 @@ def audio():
         while len(m) < L: m = np.concatenate([m, m])
         m = m[:L].copy(); fi_ = int(0.8 * SR); m[:fi_] *= np.linspace(0, 1, fi_); m[-fi_:] *= np.linspace(1, 0, fi_)
         e = min(N, s + L); mus[s:e] += m[:e - s]
-    mus /= (np.abs(mus).max() + 1e-6)
-    w = int(0.25 * SR); env = np.sqrt(np.convolve(voice ** 2, np.ones(w) / w, "same")); on = (env > 0.02).astype(np.float32)
-    on = np.convolve(on, np.ones(int(0.4 * SR)) / int(0.4 * SR), "same")
-    gdb = -23 * on + -15 * (1 - on)
-    # música "às vezes": abertura só com voz até o fim da 1ª cena; e um vão de silêncio musical antes de cada virada (flash)
-    gdb[: int(tl[0]["t1"] * SR)] = -60
+    # SOM LIMPO (CANAIS.md 21/12/2026): trilha nivelada e efeitos SÓ pelo diretor_som
+    sys.path.insert(0, "/home/claude/vs/toolkit/common"); from diretor_som import Diretor
+    D = Diretor(voice, N / SR, longo=True)
+    mus = D.musica(mus / (np.abs(mus).max() + 1e-6), db=-21)
+    gate = np.ones(N, np.float32); gate[: int(tl[0]["t1"] * SR)] = 0.0
     for sc in tl[1:]:
         if sc.get("tr") == "flash":
-            a = int(max(0, sc["t0"] - 1.3) * SR); b = int(sc["t0"] * SR); gdb[a:b] = np.minimum(gdb[a:b], np.linspace(-23, -48, b - a))
-    g = 10 ** (np.convolve(gdb, np.ones(int(0.15 * SR)) / int(0.15 * SR), "same") / 20); mus *= g
-    cache = {}
+            a_ = int(max(0, sc["t0"] - 1.3) * SR); b_ = int(sc["t0"] * SR); gate[a_:b_] = np.minimum(gate[a_:b_], np.linspace(1, 0.08, b_ - a_))
+    k_ = int(0.25 * SR); gate = np.convolve(gate, np.ones(k_) / k_, "same").astype(np.float32); mus *= gate
 
-    def put(name, t, gain_db):
-        if t < 0 or not os.path.exists(SFX + name + ".wav"): return
-        if name not in cache: cache[name] = load(SFX + name + ".wav")
-        a = cache[name]; w_ = int(0.01 * SR); pk = int(np.argmax(np.convolve(np.abs(a), np.ones(w_) / w_, "same")))
-        s = int(t * SR) - pk
-        if s < 0: a = a[-s:]; s = 0
-        a = a / (np.abs(a).max() + 1e-6) * 10 ** (gain_db / 20); e = min(N, s + len(a)); fx[s:e] += a[:e - s]
+    def put(name, t, gain_db=None, clima=False):
+        if t >= 0: D.add(name, t, clima=clima)
     for i, sc in enumerate(tl):
         sp = sc["spec"]; t0 = sc["t0"]; t1 = sc["t1"]; kind = sp[0]
         if i > 0:
-            nm, gd = v4.TR_SFX[sc["tr"]]; put(nm, t0, gd)
-            if sc["tr"] == "flash": put("riser", t0 - 0.05, -19)
-        if kind == "count": put("tambor_impacto", t0 + min(1.8, (t1 - t0) * 0.6), -15)
+            nm, gd = v4.TR_SFX[sc["tr"]]; put(nm, t0)
+            if sc["tr"] == "flash": put("riser", t0 - 0.05)
+        if kind == "count": put("tambor_impacto", t0 + min(1.8, (t1 - t0) * 0.6))
         if kind == "receipt2":
             n = len(sp[2]); per = max(0.5, (t1 - t0 - 1.6) / n)
-            for q in range(n): put("pop_1", t0 + 0.6 + q * per, -16)
-        if kind == "bars2":
-            n = len(sp[2]); per = max(0.35, ((t1 - t0) * 0.6) / n)
-            for q in range(n): put("swish_1", t0 + q * per + 0.1, -22)
+            for q in range(n): put("pop_1", t0 + 0.6 + q * per)
         if kind == "doc":
             n = len(sp[2]); per = max(0.35, ((t1 - t0) * 0.5) / max(1, n))
-            for q in range(n): put("digitando", t0 + 0.4 + q * per, -22)
-            if sp[3]: put("carimbo", t0 + 0.5 + n * per + 0.2 - T_OFF + 0.2, -11); put("bass_hit", t0 + 0.5 + n * per + 0.4 - T_OFF, -16)
-        if kind == "scene": put("obturador", t0 + 0.1, -24)
-        if kind == "vs": put("pop_1", t0 + 0.5, -18); put("pop_1", t0 + 0.9, -18)
-        if kind == "chain":
-            for q in range(len(sp[1])): put("pop_1", t0 + 0.35 + q * 0.42, -19)
-        if kind == "end": put("ding", t0 + 0.3, -16)
-    mix = voice * 0.95 + mus * 0.55 + fx
+            put("digitando", t0 + 0.4)
+            if sp[3]: put("carimbo", t0 + 0.5 + n * per + 0.4 - T_OFF)
+        if kind == "scene": put("obturador", t0 + 0.1)
+        if kind == "end": put("ding", t0 + 0.3)
+    fx = D.render(); print(D.relatorio())
+    mix = voice * 0.95 + mus + fx
     mix /= max(1.0, np.abs(mix).max() / 0.95)
     sf.write(f"{OUT}/mix_raw.wav", mix, SR)
     subprocess.run(f"ffmpeg -loglevel error -y -i {OUT}/mix_raw.wav -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a pcm_s16le {OUT}/mix.wav", shell=True, check=True)
