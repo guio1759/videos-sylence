@@ -376,7 +376,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   com a pessoa perto da câmera. Silhueta pequena ao longe só em cena de clima (ex.: canavial), e mesmo assim com zoom. Arquivos _v3 (Lobisomem_LONGO_v3.mp4, Lobisomem_v3_shortN.mp4).
 - **APROVADO pelo usuário em 17/12 e AGENDADO (draft false)**: longo v3 (qui 17/12 21:00) + 8 shorts v3, mesmos uuids.
 
-## 🦴 MOTOR COM ESQUELETO — COLARES v2 (22/12/2026), feito a pedido do usuário ("refaz pra eu ver como ficaria"). AGUARDANDO A OPINIÃO DELE
+## 🦴 MOTOR COM ESQUELETO — COLARES v2 (22/12/2026), feito a pedido do usuário ("refaz pra eu ver como ficaria"). APROVADO na v3 (22/12): este é o padrão dos próximos vídeos, inclusive dos shorts
 - Código: canais/contos/historias/colares2 (copiar para o próximo vídeo). Usa os modelos e as pinturas do colares (pre/ é um link para historias/colares/pre: refazer com prep.py).
 - **fichas.py/cen2.py/cen3.py**: ficha de corpo inteiro no FLUX (fundo cinza liso, braços e pernas afastados): frente 3/4, costas e perfil andando. A 1ª ficha vira referência das outras (mesma roupa e rosto). Cenários pintados VAZIOS.
 - **juntas.py**: DWPose (dw-ll_ucoco_384.onnx, HuggingFace yzd-v/DWPose) acha ombro, cotovelo, pulso, quadril, joelho, tornozelo. Acertou as 10 fichas sem ajuste manual.
@@ -386,7 +386,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - Rosto dos bonecos com esqueleto é fixo (não pisca nem mexe a boca): close de fala continua com LivePortrait. Mãos sempre abertas: próximo passo é ter ficha de mão fechada/apontando.
 - Memória: 2 renderizações em paralelo passam de 8 GB se o cache for grande (manter lru_cache 3 e 6 em pe.py).
 - Roteiro: tudo segue o capitão Hollanda; abre na praia, volta algumas semanas, cada cena vem por causa da anterior. 8:09. Vozes US$ ~0,65. Saldo Speko ~US$ 2,5.
-- Vídeo: contos/2026-12/Colares_v2_LONGO.mp4. Os rascunhos do Metricool AINDA apontam para a v1; se ele aprovar a v2, trocar a mídia do longo (uuid -1711307521277082748), os capítulos e a descrição, e perguntar dos shorts.
+- Vídeo: contos/2026-12/Colares_v2_LONGO.mp4. A mídia, os capítulos e a descrição do longo no Metricool já foram trocados pela v3.
 
 ### v3 (22/12, pedido do usuário: "o braço fica muito bugado em vários momentos, arrume isso") — PADRÃO DO BRAÇO
 - Causa: o braço era uma peça só que "derretia" ao dobrar, e os gestos passavam do limite do ombro.
@@ -408,7 +408,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - mix.py/level(): nivela cada fala e abaixa a cama só onde ela disputa com a voz (mínimo 9 dB).
 - Tempo total: ~4 h de máquina. Voz ~US$ 1.
 
-## COLARES / OPERAÇÃO PRATO — FEITO em 22/12/2026 (longo de quinta 24/12; tipo da semana: CASO REAL). Rascunhos no Metricool aguardando "aprovado"
+## COLARES / OPERAÇÃO PRATO — FEITO em 22/12/2026 (longo de quinta 24/12; tipo da semana: CASO REAL). APROVADO pelo usuário em 22/12 e AGENDADO (draft false), mesmos uuids. O longo no ar é a v3 (Colares_v3_LONGO.mp4, esqueleto + braços corrigidos); os 8 shorts são os da v1
 - História em 3 frases: (1) em 1977, em Colares (PA), o povo conta que uma luz desce de noite e ataca quem dorme, e o prefeito pede socorro à Força Aérea; (2) o capitão Hollanda vai para provar que não é nada, até a noite em que pede para ver de perto e a luz vem, dá a volta em cima deles e, outra noite, um disco para em cima da equipe; (3) vem a ordem de parar e tudo vai para o arquivo, mas o último registro é de quase um ano DEPOIS: a Força Aérea foi embora, a luz não.
 - Fatos conferidos em 2+ fontes: 130 registros de 02/09/1977 a 28/11/1978 (Arquivo Nacional), informe do SNI de 29/11/1977, entrevista do cap. Hollanda (1997), O Liberal, Diário do Pará, Portal Amazônia. O lado cético está no vídeo (Vênus, ilusão de ótica, medo, 4 x 80 pacientes). Morte do capitão: só "poucos meses depois, ele morreu".
 - Vozes: Brian (narrador), Israel b9WZGn6U6yGxqFJBqfPP (capitão), Joel 1CWqQZXgRzahz8DfQHYe (coronel).
