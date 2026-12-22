@@ -1,0 +1,2 @@
+Entrevista: TV Alviverde (YouTube oqCO7q7MSGk, 2022), CC BY (registrada no Commons). Trechos 207.55-212.50 e 230.12-234.84; quadros v/ gerados com ffmpeg (crop=664:830:1010:30, fps 30) e fora do git.
+Fotos: NullReason (Andreas), Sepguilherme (Veiga), SOCCER DIGITAL (Abel) CC BY-SA 4.0; Arthur Miranda (Gabigol) CC BY 3.0; Marcelo Campi (Centenário) CC BY-SA 2.0.

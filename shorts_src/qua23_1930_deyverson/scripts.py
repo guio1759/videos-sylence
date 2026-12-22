@@ -1,0 +1,12 @@
+NEWS=[('Muito torcedor do Palmeiras não gostava desse cara. Até o dia em que ele deu uma Libertadores pro Palmeiras, em cima do Flamengo.', 1.08, 0.15),
+ ('Esse é o Deyverson. E essa é a história do gol mais importante da vida dele.', 1.08, 0.15),
+ ('Novembro de dois mil e vinte e um. Final da Libertadores, em Montevidéu, no Uruguai. Palmeiras contra Flamengo.', 1.08, 0.12),
+ ('O Raphael Veiga fez um a zero pro Palmeiras. O Gabigol empatou. Um a um, e o jogo foi pra prorrogação.', 1.1, 0.15),
+ ('Aí, o Abel tirou o Veiga, e colocou o Deyverson, que tinha ficado no banco o jogo inteiro.', 1.08, 0.15),
+ ('Aos cinco minutos da prorrogação, o Andreas Pereira, do Flamengo, foi dominar a bola, escorregou, e perdeu.', 1.06, 0.1),
+ ('O Deyverson roubou, saiu sozinho, cara a cara com o Diego Alves, e tocou pro gol!', 1.12, 0.5),
+ ('Dois a um. Palmeiras campeão da América pela terceira vez.', 1.1, 0.2),
+ ('No ano seguinte, a TV Alviverde perguntou se ele se arrependia de alguma coisa no Palmeiras. Olha a resposta.', 1.08, 0.1),
+ ('E os torcedores que não gostavam dele?', 1.08, 0.1),
+ ('E sabe onde o Andreas Pereira, que errou aquela bola, joga hoje? No próprio Palmeiras!', 1.08, 0.2),
+ ('Agora eu quero saber de você. O Deyverson é ídolo do Palmeiras? Comenta: sim ou não.', 1.08, 0.1)]
