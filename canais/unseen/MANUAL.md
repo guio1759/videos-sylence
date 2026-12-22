@@ -145,3 +145,4 @@ Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuá
 - Som: fundo 15 dB abaixo da voz (comp.py já calcula). A 1ª mix saiu com o fundo só 2 dB abaixo.
 - Thumb: foto real azulada + bonecos numerados em círculo vermelho + boneco com a câmera em primeiro plano + pergunta de 3 palavras (thumb/mk.py). Título = o que há para procurar ("Only 2 Men Are in This Photo. There Were 3.").
 - Longo do Andrée refeito: "The Man Behind the Camera" 8:13 (unseen/2026-12/TheUnseenStory_ManBehindCamera.mp4) + andree3d_short1..6.
+- 22/12/2026: usuário disse "ficou fodaaa, aprovado" → longo (id 480232975, com thumb) e os 6 shorts novos AGENDADOS no lugar dos antigos (ids 480233030, 480233080, 480233134, 480233174, 480233211, 480233269; mesmos uuids). O v4 está aprovado como padrão.
