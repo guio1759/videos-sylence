@@ -3,6 +3,8 @@
 Tudo o que uma sessão nova precisa para criar, renderizar e agendar vídeos sem perguntar nada ao usuário.
 O usuário (pt-BR, palmeirense) quer: vídeos que gerem views e comentários, 3 por dia, sem ele salvar ou subir nada.
 
+**VISUAL DOS SHORTS (22/12/2026): o padrão é o SYLENCE 3D, seção 21 (toolkit/estadio3d). Não usar mais o shorts_v3 com painéis chapados, salvo se o 3D falhar.**
+
 **PAUTA (03/12/2026): antes de escolher o tema de QUALQUER vídeo, leia PAUTA.md (raiz do repo). Item PENDENTE para o Sylence nessa data/horário = siga; sem item = escolha sozinho como sempre. Depois marque FEITO.**
 
 ## 0. Preparar o ambiente
@@ -343,7 +345,7 @@ O vídeo NÃO vai pro repo (é de outro criador). O que ele tem e nós não (apl
 ## 21. PADRÃO "SYLENCE 3D" + ÁREA SEGURA (22/12/2026 — bronca do usuário: "os shorts do YouTube estão ficando meio cortados… e tá meio genérico, quero mais criativo, mais bonito, um padrão foda demais")
 - **ÁREA SEGURA (vale JÁ, para todo short, qualquer motor):** texto, escudo e painel só entre x 100–980 e y 210–1470 (de 1080x1920). Fora disso, só fundo. Causa do corte: o DRIFT do shorts_v3 dava zoom de 6% na arte PRONTA e comia ~40 px de cada lado; corrigido (agora só o fundo se move). Nunca dar zoom/crop no quadro final. toolkit/mundo e shorts_src/mundo1 ainda têm o zoom antigo: conferir as bordas no NESSE MUNDO de sábado. Preview com moldura: `GUIA=1`.
 - **Escudo vizinho cortado na borda, painel vazio esperando a fala e texto por cima de texto = refazer.**
-- **Motor novo: toolkit/estadio3d (kit.js + captura.js), three.js no Chromium** — PILOTO, só vira padrão com o "aprovado" do usuário. Estádio à noite com torcida nas cores dos times, refletores, gramado com reflexo, escudos reais com espessura de metal, números e taças 3D, fumaça, chuva, papel picado, câmera de cinema; legenda Anton com a palavra falada em VERDE; barra de progresso no topo. Cada bloco tem um clima próprio (azul / dourado / chuva vermelha).
+- **Motor novo: toolkit/estadio3d (kit.js + captura.js), three.js no Chromium** — **APROVADO pelo usuário em 22/12/2026 ("ficou bom, aprovado"): é o PADRÃO dos shorts daqui pra frente** (12:30 e notícia/polêmica das 19:30). Edit de lance (seção 12) e NESSE MUNDO seguem com o formato deles, respeitando a área segura. Estádio à noite com torcida nas cores dos times, refletores, gramado com reflexo, escudos reais com espessura de metal, números e taças 3D, fumaça, chuva, papel picado, câmera de cinema; legenda Anton com a palavra falada em VERDE; barra de progresso no topo. Cada bloco tem um clima próprio (azul / dourado / chuva vermelha).
 - Modelo: shorts_src/qua23b_supercopa_3d (cena.js, som.py, build.sh). Preparo: `mkdir -p /home/claude/e3d && cd /home/claude/e3d && npm init -y && npm i three@0.170 esbuild`; `bash build.sh`; `node captura.js pub frames 0,1.5,... fr/x`; vídeo em 2 processos (`video t0 t1 saida.mp4`), ~0,7 s de máquina por quadro = ~10 min para 29 s.
 - Escudos em alta (~960 px) em assets/logos_hd; os de assets/logos (150–400 px) ficam borrados em close. Taça = desenho genérico próprio, não imita troféu oficial. Não inventar comentário de torcedor na tela.
 - Para não ficar repetitivo: mesmo mundo e mesma linguagem, mas cenário/momento/objeto principal diferente por quadro (túnel, vestiário, sala de troféus, prancheta, telão).
