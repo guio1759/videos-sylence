@@ -1,0 +1,44 @@
+{
+ "algodao": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/cotton-cotton-field-white-farming-4649804/"
+ },
+ "celulose": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/eucalyptus-forest-dharwad-india-245072/"
+ },
+ "tabaco": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/tobacco-harvest-leaves-palatinate-5503978/"
+ },
+ "carne": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/flock-cowed-nelore-many-cows-930825/"
+ },
+ "cafe": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/farming-coffee-colombian-coffee-6959629/"
+ },
+ "frango": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/raw-chicken-chicken-fillet-raw-meat-6946604/"
+ },
+ "acucar": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/cannes-culture-agriculture-sugar-5388609/"
+ },
+ "soja": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/soy-combine-harvest-grains-brazil-1543071/"
+ },
+ "laranja": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/orange-juice-vitamin-c-healthy-1921548/"
+ },
+ "niobio": {
+  "artist": "Alchemist-hp",
+  "license": "Free Art License",
+  "file": "File:Niobium crystals and 1cm3 cube.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Niobium_crystals_and_1cm3_cube.jpg"
+ }
+}
