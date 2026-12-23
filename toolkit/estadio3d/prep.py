@@ -6,6 +6,7 @@ sp = importlib.util.spec_from_file_location("s", S + "/scripts.py"); m = importl
 d = json.load(open(A + "/words.json")); subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", A + "/narr.wav", "-af", f"atempo={K}", A + "/narr_k.wav"], check=True)
 n = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode())
 NUM = [("Djon Árias", "Jhon Arias"), ("Árias", "Arias"), ("dois mil e vinte e seis", "2026"), ("setenta e seis", "76"), ("cinquenta e sete", "57"), ("setenta e quatro", "74"), ("setenta e um", "71"), ("sessenta e oito", "68"), ("O Mauricio, setenta.", "O Mauricio, 70."), ("com seis jogos", "com 6 jogos"), ("Fez treze", "Fez 13"), ("doze gols e oito", "12 gols e 8"), ("dia seis de", "dia 6 de"), ("dia vinte e quatro", "dia 24"), ("dezoito dias", "18 dias"), ("Dos dez jogadores", "Dos 10 jogadores"), ("mundo, cinco são", "mundo, 5 são"), ("cada cinco dias", "cada 5 dias"), ("dois mil e vinte e sete", "2027"), ("dois mil e vinte e cinco", "2025"), ("dois mil e vinte e um", "2021"), ("dois mil e quinze", "2015"), ("dois mil e dez", "2010"), ("dois mil e oito", "2008"), ("dois mil e um", "2001"), ("ano dois mil", "ano 2000"), ("noventa e seis", "1996"), ("oitenta e três", "1983"), ("noventa e três", "1993"), ("dezesseis anos", "16 anos"), ("quatro a zero", "4 a 0"), ("dois gols", "2 gols")]
+NUM = list(getattr(m, "NUM", [])) + NUM  # números extras do roteiro (scripts.py: NUM=[(falado, escrito)])
 W = []
 for i, (tx, *_), in enumerate(L):
     a, b = d["segs"][i]

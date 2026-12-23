@@ -1,0 +1,69 @@
+// QUI 24/12 12:30 — TOP 5: os GRINGOS que mais fizeram gols pelo Palmeiras (contagem 5→1, o nº 1 escondido até o fim)
+// Fontes: palmeiras.com.br (lista oficial de estrangeiros: Echevarrieta 113, Ministro 106, Flaco 83, Arce 57, Bóvio 55; fichas de Echevarrieta e Ministro);
+// Soccerway nov/2025 e 90min mar/2025 (mesmos números dos antigos); Revista Oeste e ABC do ABC 21/12 (Flaco: 26 gols em 2026, artilheiro pelo 3º ano seguido).
+import { THREE, g, W, H, COL, cam, cl, lerp, prog, eo, back, estadio, clima, escudo, texto3d, OURO, PRATA, VERM, fontes, pose, particulas, fumaca, poeira, tremor, queda, tx, sobe, legenda, filma, flash, guia, proj, placa, imagem, cobre, silhueta, roteiro, etiqueta, faixa, carimbo, recorte, barras } from 'kit';
+import D from './caps.json'; const { S, caps, em, qual } = roteiro(D), FIM = D.total, PA = '#12d46a', SEP = '#d9a35a';
+const T = { n83: em(0, '83'), nao: em(0, 'nao'), top: em(1, 'top'), quase: em(1, 'quase'), b55: em(2, '55'), b73: em(2, '73'), anos: em(2, 'fim'), a57: em(3, '57'), lat: em(3, 'lateral'), lib: em(3, 'campeao'),
+  f83: em(4, '83'), f26: em(4, '26'), art: em(4, 'artilheiro'), dois: em(5, 'dois'), oit: em(5, '80'), m106: em(6, '106'), m17: em(6, '1917'), pal: em(6, 'palestra'), num1: em(7, '1'), ech: em(7, 'echevarrieta'),
+  e113: em(7, '113'), e128: em(7, '128'), arr: em(7, 'arrancada'), f31: em(8, '31'), rit: em(8, 'ritmo'), sim: em(9, 'sim'), nao2: em(9, 'nao') };
+const HITS = [[T.n83, 0, 4, 1], [T.b55, 2.6, 3, .7], [T.a57, 2.6, 3, .7], [T.f83, -2.6, 3, .9], [T.m106, 2.6, 3, .8], [T.e113, 0, 3, 1.3], [T.f31, 0, 3, .9]];
+const CAP = [['5º', 'BÓVIO'], ['4º', 'ARCE'], ['3º', 'FLACO'], ['2º', 'MINISTRO'], ['1º', '???']];
+let E, J, N, F, papel;
+const sil = (nome, pais, cor, k) => placa(6.6, 8.4, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, k ? '#3a2a14' : '#0f2a1c'); gr.addColorStop(1, '#05070a'); x.fillStyle = gr; x.fillRect(0, 0, w, h);
+  silhueta(x, w / 2, h * .12, h * .7, k ? 'rgba(0,0,0,.82)' : 'rgba(0,0,0,.8)'); x.fillStyle = cor; x.font = `${h * .3}px Anton`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('?', w / 2, h * .38);
+  x.fillStyle = 'rgba(5,8,10,.85)'; x.fillRect(0, h * .8, w, h * .2); x.fillStyle = '#fff'; x.font = `${h * .085}px Anton`; x.fillText(nome, w / 2, h * .865); x.fillStyle = cor; x.font = `${h * .05}px Anton`; x.fillText(pais, w / 2, h * .945); }, k ? 0xe0b070 : 0xd9dde4);
+(async () => { await fontes(); estadio(); E = { p: await escudo('logos/PAL.png', 8.6, 0xe4e9ee) }; J = { flaco: await recorte('fotos/flaco_cut.png', 11.5) };
+  N = {}; for (const [k, s, m] of [[83, 5.6, OURO], [55, 5, PRATA], [57, 5, PRATA], ['83b', 5.4, OURO], [106, 5, OURO], [113, 6.2, OURO], [31, 6, VERM], ['?', 7, OURO]]) N[k] = texto3d(String(k).replace('b', ''), s, m);
+  const im = {}; for (const k of ['arce', 'taca', 'pacaembu']) im[k] = await imagem(`fotos/${k}.jpg`);
+  F = { bovio: sil('BÓVIO', 'ARGENTINA • ANOS 40', '#7fd8ff', 0), min: sil('MINISTRO', 'ITÁLIA • 1917–1925', SEP, 1), ech: sil('???', 'O Nº 1', COL.amarelo, 1), ech2: sil('ECHEVARRIETA', 'ARGENTINA • 1939–1942', COL.amarelo, 1),
+    arce: placa(8.4, 5.6, (x, w, h) => cobre(x, im.arce, w, h, .45, .4), 0xd9dde4), taca: placa(5.4, 7.2, (x, w, h) => cobre(x, im.taca, w, h, .5, .42, .8), 0xe0b070),
+    pac: placa(8.4, 5.5, (x, w, h) => { x.filter = 'sepia(.5)'; cobre(x, im.pacaembu, w, h, .5, .5); }, 0xe0b070) };
+  papel = particulas(380, 'papel'); papel.cores([PA, '#fff', '#ffd54a']); window.ready = true; })();
+const all = () => [...Object.values(E), ...Object.values(J), ...Object.values(N), ...Object.values(F)].forEach(o => pose(o, { v: false })), bob = t => .1 * Math.sin(t * 2.1);
+const look = (t, p, q) => { const [sx, sy] = tremor(t, HITS, .4); cam.fov = 55; cam.updateProjectionMatrix(); cam.position.set(p[0] + sx, p[1] + sy * .6, p[2]); cam.lookAt(q[0] + sx * .4, q[1] + sy * .4, q[2]); };
+const cai = (o, t, t0, x, z, s, y1, ry = 0) => { const y = queda(t, t0, y1, 16 + y1); if (y !== null) pose(o, { x, y, z, s, ry: ry + .08 * Math.sin(t * 2) }); };
+const gira = (o, t, t0, x, y, s, z = 0) => { const e = eo(prog(t, t0 - .05, .4)); pose(o, { x, y: y + bob(t), z, s: s * (.7 + .3 * e), ry: .14 * Math.sin(t * .8) + 1.3 * (1 - e) }); };
+const arco = (t, a, u, d, y = 6) => { const e = eo(prog(t, a, .4)); look(t, [2 - 3.6 * u + 3 * (1 - e), 3.8, d + 3 * (1 - e) - 1.4 * u], [0, y, 0]); };
+const cred = s => tx(s, 540, 1530, 22, { font: 'Inter', a: .8 });
+window.renderAt = (t, dbg) => {
+  all(); E.p.userData.sm.uniforms.t.value = t; E.p.userData.sm.uniforms.k.value = 1; const i = qual(t), [a] = S[i], prox = S[i + 1] ? S[i + 1][0] - .06 : FIM, u = (t - a) / (prox - a); let fc = [PA, '#d6ffe6', .2], pp = false, hud = () => {}, cap = -1, capY;
+  if (i === 0) { // close no 83 dourado -> câmera abre e mostra o Flaco; "NÃO É O Nº 1" carimba
+    clima(PA, PA, '#bfffd9', '#04301a', 1); const ab = eo(prog(t, T.nao - .3, 1.2)); pose(N[83], { x: 2.6, y: 3.6 + bob(t), z: 3, s: .78, ry: -.25 + .15 * Math.sin(t) }); pose(J.flaco, { x: -2.2, y: 0, s: 1.02 + .04 * u });
+    if (t > T.nao) pose(F.ech, { x: 7.8, y: 6.8 + bob(t), z: -9, s: .9 * back(prog(t, T.nao + .25, .4)), ry: -.35 });
+    look(t, [lerp(3.2, 1.6, ab) - .8 * u, lerp(5, 4.2, ab), lerp(11.5, 27, ab) - 1.3 * eo(t / .5)], [lerp(2.6, 1.2, ab), lerp(5.4, 6.4, ab), 0]);
+    hud = () => { sobe('FLACO: 83 GOLS', 540, 330, 150, t, -1); if (t < T.nao) etiqueta('PELO PALMEIRAS', 540, 470, 62, t, T.n83 - .1, COL.verde, COL.noite); carimbo('NÃO É O Nº 1', 540, 500, 104, t, T.nao, COL.vermelho, -.06); }; }
+  else if (i === 1) { // apresenta o ranking oficial com 5 linhas; o 1º com "???"
+    clima(PA, PA, '#dfffe9', '#071a12', .75); fc = [PA, PA, .14]; look(t, [Math.sin(u * 2) * 2, 6, 31], [0, 7, 0]); pose(E.p, { x: 0, y: 7.2, z: -8, s: 1.3, ry: .2 * Math.sin(t) }); E.p.userData.sm.uniforms.k.value = .25;
+    hud = () => { sobe('TOP 5 GRINGOS', 540, 300, 130, t, a); sobe('QUE MAIS FIZERAM GOLS PELO PALMEIRAS', 540, 400, 54, t, a + .15, { col: COL.amarelo }); const on = t > T.quase;
+      [['1º', '???', '?'], ['2º', '?', ''], ['3º', '?', ''], ['4º', '?', ''], ['5º', '?', '']].forEach(([p, n], k) => { const t0 = a + .4 + .1 * k, e = eo((t - t0) / .3); if (t < t0) return; const y = 560 + 112 * k, dx = (1 - e) * 500, hl = k === 0 && on; g.save(); g.globalAlpha = e;
+        g.fillStyle = hl ? COL.amarelo : 'rgba(12,18,24,.86)'; g.beginPath(); g.roundRect(150 + dx, y - 46, 780, 92, 16); g.fill(); g.restore(); const c = hl ? COL.noite : '#fff'; tx(p, 190 + dx, y + 3, 54, { al: 'left', col: c, a: e, seco: 1 }); tx(n, 540 + dx, y + 3, 60, { col: hl ? COL.noite : 'rgba(255,255,255,.55)', a: e, seco: 1 }); });
+      if (on) etiqueta('QUASE NINGUÉM CONHECE', 540, 1180, 60, t, T.quase, COL.vermelho, '#fff', 760); tx('Fonte: lista oficial do Palmeiras (palmeiras.com.br)', 540, 1530, 24, { font: 'Inter', a: .8 }); }; }
+  else if (i === 2) { cap = 0; clima('#55b8ff', PA, '#d8f0ff', '#061a2a', 1); fc = ['#55b8ff', '#bfe6ff', .16]; gira(F.bovio, t, a, -2.3, 5.4, .92); cai(N[55], t, T.b55, 2.8, 3, .72, 4.4, -.12); arco(t, a, u, 25.5);
+    hud = () => { sobe('BÓVIO', 540, 330, 160, t, a + .2, { col: '#7fd8ff' }); const [px, py] = proj(2.8, 4.1, 3); etiqueta('GOLS', px, py + 36, 56, t, T.b55 + .1, '#fff', COL.noite, 300); etiqueta('EM SÓ 73 JOGOS', 540, 1180, 66, t, T.b73 - .1, COL.amarelo, COL.noite, 780); etiqueta('FIM DOS ANOS 40', 540, 1290, 52, t, T.anos, '#fff', COL.noite, 600); tx('Sem foto livre dele: silhueta', 540, 1530, 22, { font: 'Inter', a: .7 }); }; }
+  else if (i === 3) { cap = 1; clima('#ff3b3b', '#3b6bff', '#ffe0e0', '#1a0a14', 1); fc = ['#ff3b3b', '#3b6bff', .16]; gira(F.arce, t, a, -1.4, 7.6, .78, -1); cai(N[57], t, T.a57, 3.1, 3, .72, .4, -.12); arco(t, a, u, 26, 5.6);
+    hud = () => { sobe('ARCE', 540, 330, 160, t, a + .2, { col: '#ff6b6b' }); etiqueta('PARAGUAI', 540, 452, 46, t, a + .4, '#fff', COL.noite); etiqueta('LATERAL DAS BOLAS PARADAS', 540, 1180, 58, t, T.lat, '#fff', COL.noite, 800); etiqueta('CAMPEÃO DA LIBERTADORES 1999', 540, 1290, 58, t, T.lib, COL.verde, COL.noite, 800); cred('Arce em 2013, já técnico • Foto: Wikimedia Commons'); }; }
+  else if (i === 4) { cap = 2; clima(PA, '#ffd54a', '#fff1c4', '#13300a', 1); fc = [PA, '#ffd54a', .2]; pp = t > T.art; const e = eo(prog(t, a - .04, .35)); pose(J.flaco, { x: 2.3 + 10 * (1 - e), y: 0, s: .98 }); cai(N['83b'], t, T.f83, -2.6, 3, .7, 4.4, .12); arco(t, a, u, 25.5);
+    hud = () => { sobe('FLACO LÓPEZ', 540, 330, 150, t, a + .3, { col: COL.verde }); const [px, py] = proj(-2.6, 4.1, 3); etiqueta('GOLS', px, py + 36, 56, t, T.f83 + .1, COL.verde, COL.noite, 300); etiqueta('26 GOLS EM 2026', 540, 1180, 64, t, T.f26, COL.amarelo, COL.noite, 780); etiqueta('ARTILHEIRO PELO 3º ANO SEGUIDO', 540, 1290, 54, t, T.art, '#fff', COL.noite, 800); }; }
+  else if (i === 5) { // re-gancho: o mundo fica sépia, dois "?" aparecem
+    clima(SEP, '#8a6a3a', '#ffe9c4', '#1e140a', .7); fc = [SEP, '#6b4a22', .22]; gira(F.min, t, T.dois - .1, -3.4, 5.2, .8, 2); gira(F.ech, t, T.dois + .15, 3.4, 5.2, .8, 2); look(t, [Math.sin(u * 2) * 1.5, 5.4, 26 - 2 * u], [0, 6, 0]);
+    hud = () => { sobe('OS DOIS PRIMEIROS', 540, 330, 130, t, a + .2, { col: SEP }); etiqueta('JOGARAM HÁ MAIS DE 80 ANOS', 540, 1180, 62, t, T.oit - .3, '#fff', COL.noite, 800); }; }
+  else if (i === 6) { cap = 3; clima(SEP, '#b07a3a', '#ffe9c4', '#1e140a', .8); fc = [SEP, '#6b4a22', .2]; const fp = t > T.pal - .1;
+    if (!fp) { gira(F.min, t, a, -2.3, 5.4, .92); cai(N[106], t, T.m106, 2.9, 3, .62, 4.4, -.12); } else { const e = eo(prog(t, T.pal - .1, .4)); pose(E.p, { x: 0, y: 6.4 + bob(t), z: -1, s: .78 * e, ry: .25 * Math.sin(t) }); E.p.userData.sm.uniforms.k.value = .55; } arco(t, a, u, 26);
+    hud = () => { sobe('MINISTRO', 540, 330, 160, t, a + .2, { col: SEP }); if (!fp) { const [px, py] = proj(2.9, 4.1, 3); etiqueta('GOLS', px, py + 36, 56, t, T.m106 + .1, SEP, COL.noite, 300); etiqueta('ITÁLIA • 1917 A 1925', 540, 1180, 62, t, T.m17, '#fff', COL.noite, 780); }
+      else { etiqueta('O CLUBE AINDA ERA O PALESTRA ITÁLIA', 540, 1180, 54, t, T.pal, SEP, COL.noite, 820); } }; }
+  else if (i === 7) { cap = 4; // revelação do nº 1
+    const fa = t > T.arr - .1, rv = t > T.ech - .1; clima(rv ? COL.amarelo : SEP, rv ? PA : '#b07a3a', '#fff3c4', rv ? '#2a1e04' : '#1e140a', 1); fc = [COL.amarelo, PA, .22]; pp = rv && !fa;
+    if (!fa) { if (!rv) gira(F.ech, t, a, -2.3, 5.4, .92); else { gira(F.ech2, t, T.ech - .1, -2.3, 5.4, .96); } cai(N[113], t, T.e113, 2.9, 3, .62, 4.4, -.12); }
+    else { gira(F.taca, t, T.arr - .1, -2.9, 5.4, .86, -1); gira(F.pac, t, T.arr + .2, 2.6, 7.6, .74, -2); } arco(t, a, u, 26.5);
+    hud = () => { if (!fa) { sobe(rv ? 'ECHEVARRIETA' : 'O NÚMERO 1', 540, 330, rv ? 130 : 160, t, rv ? T.ech - .1 : a + .1, { col: COL.amarelo }); if (rv) etiqueta('ARGENTINA • 1939 A 1942', 540, 452, 46, t, T.ech + .2, '#fff', COL.noite); if (t > T.e113) { const [px, py] = proj(2.9, 4.1, 3); etiqueta('GOLS', px, py + 36, 56, t, T.e113 + .1, COL.amarelo, COL.noite, 300); } etiqueta('EM SÓ 128 JOGOS', 540, 1180, 66, t, T.e128, COL.amarelo, COL.noite, 780); tx('Sem foto livre dele: silhueta', 540, 1530, 22, { font: 'Inter', a: .7 }); }
+      else { sobe('ARRANCADA HEROICA', 540, 330, 120, t, T.arr - .1, { col: COL.amarelo }); etiqueta('1942: 1º JOGO COM O NOME PALMEIRAS', 540, 1180, 56, t, T.arr + .3, '#fff', COL.noite, 820); cred('Taça do Paulista de 1942 e Pacaembu em 1940 • Fotos: Wikimedia Commons'); } }; }
+  else if (i === 8) { // a conta: 83 x 113, faltam 31
+    clima(PA, COL.amarelo, '#fff', '#0d1f16', .9); fc = [PA, COL.amarelo, .16]; if (t > T.f31 - .2) cai(N[31], t, T.f31, 0, 3, .72, 4.6); look(t, [Math.sin(u * 2) * 1.6, 5.6, 25 - 1.5 * u], [0, 6.2, 0]);
+    hud = () => { sobe('A CONTA', 540, 300, 130, t, a + .1); const bar = (y, nm, v, c, t0) => { const e = eo(prog(t, t0, .7)); tx(nm, 150, y - 52, 46, { al: 'left', col: c, seco: 1 }); g.fillStyle = 'rgba(12,18,24,.86)'; g.beginPath(); g.roundRect(150, y - 22, 780, 52, 14); g.fill(); g.fillStyle = c; g.beginPath(); g.roundRect(150, y - 22, 780 * v / 113 * e, 52, 14); g.fill(); tx(String(Math.round(v * e)), 930, y - 52, 52, { al: 'right', col: c, seco: 1 }); };
+      bar(470, 'FLACO', 83, COL.verde, a + .2); bar(600, 'ECHEVARRIETA', 113, COL.amarelo, a + .5); if (t > T.f31) etiqueta('FALTAM 31', 540, 1180, 72, t, T.f31 + .1, COL.vermelho, '#fff', 700); etiqueta('NO RITMO DE 2026: 1 TEMPORADA E POUCO', 540, 1290, 50, t, T.rit, '#fff', COL.noite, 820); }; }
+  else { clima(PA, COL.amarelo, '#fff3d6', '#0d1f16', 1); pose(J.flaco, { x: -2.4, y: 0, z: -1, s: 1.04 }); gira(F.ech2, t, a, 3.1, 3.4, .74, -2); arco(t, a, u, 26);
+    hud = () => { sobe('O FLACO PASSA O', 540, 290, 100, t, a + .2); sobe('ECHEVARRIETA EM 2027?', 540, 400, 100, t, a + .3, { col: COL.amarelo }); etiqueta('A) SIM', 300, 1240, 84, t, T.sim - .1, COL.verde, COL.noite, 370); etiqueta('B) NÃO', 780, 1240, 84, t, T.nao2, COL.vermelho, '#fff', 370);
+      ['Fotos (Wikimedia Commons): Flaco: Bryan Berlin, CC BY-SA 4.0 • Arce, taça de 1942 e Pacaembu 1940 (dom. público): licenças livres do Commons', 'Música: Galactic Rap, Kevin MacLeod (incompetech.com) CC BY 4.0'].forEach((s, k) => tx(s, 540, 1560 + 32 * k, 20, { font: 'Inter', a: .75, max: 860 })); }; }
+  fumaca(t, ...fc); poeira(t, HITS); papel.upd(t, pp, 0, 0); filma(t); flash(t, S.slice(1).map(q => q[0] - .06).concat([T.pal - .1, T.arr - .1]), '255,255,255', .25, .1); flash(t, [T.nao, T.e113, T.ech - .1], '255,240,200', .55);
+  hud(); if (cap >= 0 && !(i === 7 && t > T.arr - .1)) { barras(5, cap, u, [ '#7fd8ff', '#ff6b6b', COL.verde, SEP, COL.amarelo][cap]); tx(CAP[cap][0], SAFE_X(), 272, 52, { al: 'left', col: '#fff', seco: 1 }); } legenda(caps, t, i === 1 ? 1430 : undefined); if (dbg) guia(); };
+const SAFE_X = () => 100;
