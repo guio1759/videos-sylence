@@ -1,0 +1,47 @@
+{
+ "recife": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/recife-pernambuco-march-zero-423709/",
+  "tags": "recife, pernambuco, brazil, marco-zero, square, landmark, historic, architecture, colonial, facade, building, night, cityscape, urban, illuminated, plaza, downtown, tourism, travel, waterfront"
+ },
+ "salvador": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/salvador-bahia-brazil-lift-lacerda-1197085/",
+  "tags": "salvador, bahia, brazil, elevador-lacerda, harbor, bay, ocean, city, coast, tourism, marina, cityscape, viewpoint, architecture, historic, sunny, blue-sky, postcard, waterfront, historic-center"
+ },
+ "vitoria": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/bridge-viaduct-sea-architecture-5437589/",
+  "tags": "bridge, viaduct, sea, architecture, urban, city, highway, vitória, espirito santo, terceira ponte, cityscape, nature, landscape, viaduct, espirito santo, espirito santo, espirito santo, espirito santo, espirito santo"
+ },
+ "saopaulo": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/city-building-architecture-urban-2278497/",
+  "tags": "cityscape, bridge, cable-stayed, skyline, skyscraper, urban, architecture, high-rise, road, traffic, river, waterfront, tower, downtown, metropolis, business-district, transportation, brazil, sao-paulo, blue"
+ },
+ "rio": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/rio-de-janeiro-brazil-city-urban-1963744/",
+  "tags": "rio de janeiro, brazil, sugarloaf, bay, harbor, coastline, cityscape, mountain, island, ocean, water, urban, tourism, travel, landmark, panorama, aerial, skyline, sunrise, summer"
+ },
+ "joaopessoa": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/john-person-science-space-sky-423721/",
+  "tags": "joão pessoa, science center, science center, museum, building, architecture, modern, futuristic, glass, reflective, facade, landmark, brazil, paraíba, sky, blue, outdoor, urban, travel, daytime"
+ },
+ "belem": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/home-11-window-house-bethlehem-for-50022/",
+  "tags": "casa-das-onze-janelas, belem, para, brazil, museum, colonial-architecture, facade, historic-building, landmark, heritage, night, lighting, exterior, window, balcony, sidewalk, street, tree, historic-center, culture"
+ },
+ "manaus": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/teatro-amazonas-manaus-brazil-3620571/",
+  "tags": "teatro amazonas, manaus, brazil, theater, architecture, pink, amazon, rain forest, building, travel, design, teatro amazonas, teatro amazonas, manaus, manaus, manaus, manaus, manaus"
+ },
+ "palmas": {
+  "src": "Pixabay",
+  "page": "https://pixabay.com/photos/seascape-sunset-silhouette-sea-5543922/",
+  "tags": "seascape, sunset, silhouette, nature, sea, ocean, beach, sun reflection, sunlight, sun, tocantins, palmas, brazil"
+ }
+}
