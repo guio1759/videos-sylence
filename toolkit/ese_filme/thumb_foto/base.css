@@ -1,0 +1,4 @@
+@font-face{font-family:IT;src:url(it.ttf);font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:IT;color:#fff;background:#0a1020}
+.bg{position:absolute;inset:-20px;background:url(bg.jpg) center/cover;filter:brightness(1.05) saturate(1.1)}
+.p{position:absolute}.t{position:absolute;font-weight:900;letter-spacing:-.045em;line-height:.88}
