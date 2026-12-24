@@ -71,7 +71,7 @@ export function estadio() {
   rimA = new THREE.PointLight(0xffffff, 900, 60, 1.8); rimA.position.set(-13, 9, -7); rimB = rimA.clone(); rimB.position.x = 13; scene.add(rimA, rimB); scene.add(new THREE.HemisphereLight(0xbfd8ff, 0x0c1c10, .4));
 }
 export function clima(a, b, beam, sky, power = 1) { mood.a.set(a); mood.b.set(b); mood.beam.set(beam); mood.sky.set(sky); mood.power = power; }
-function updEstadio(t) { const p = mood.power; crowdMat.uniforms.t.value = t; crowdMat.uniforms.k.value = .35 + .75 * p; key.intensity = 2.4 * p; rimA.color.copy(mood.a); rimB.color.copy(mood.b); rimA.intensity = rimB.intensity = 520 * (.35 + .65 * p);
+function updEstadio(t) { if (!crowdMat) return; const p = mood.power; crowdMat.uniforms.t.value = t; crowdMat.uniforms.k.value = .35 + .75 * p; key.intensity = 2.4 * p; rimA.color.copy(mood.a); rimB.color.copy(mood.b); rimA.intensity = rimB.intensity = 520 * (.35 + .65 * p);
   pitchMat.color.setScalar(.25 + .75 * p); beams.forEach((b, i) => { b.userData.m.uniforms.k.value = p; const u = b.userData; const tx = Math.sin(t * .55 + i * 1.7) * 14, tz = Math.cos(t * .45 + i) * 10; b.lookAt(tx, 0, tz); b.rotateX(-Math.PI / 2); });
   lamps.forEach(s => { s.material.opacity = .92 * p; s.material.color.copy(mood.beam).lerp(new THREE.Color(1, 1, 1), .6); }); }
 

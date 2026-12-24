@@ -3,7 +3,7 @@
 Tudo o que uma sessão nova precisa para criar, renderizar e agendar vídeos sem perguntar nada ao usuário.
 O usuário (pt-BR, palmeirense) quer: vídeos que gerem views e comentários, 3 por dia, sem ele salvar ou subir nada.
 
-**VISUAL DOS SHORTS (22/12/2026): o padrão é o SYLENCE 3D, seção 21 (toolkit/estadio3d). Não usar mais o shorts_v3 com painéis chapados, salvo se o 3D falhar.**
+**VISUAL DOS SHORTS (24/12/2026): um mundo visual DIFERENTE por dia da semana, tabela na seção 0.3-A. O motor 3D (toolkit/estadio3d) continua, mas o estádio à noite não é mais o cenário de todos. Não usar mais o shorts_v3 com painéis chapados, salvo se o 3D falhar.**
 
 **PAUTA (03/12/2026): antes de escolher o tema de QUALQUER vídeo, leia PAUTA.md (raiz do repo). Item PENDENTE para o Sylence nessa data/horário = siga; sem item = escolha sozinho como sempre. Depois marque FEITO.**
 
@@ -24,6 +24,25 @@ bash /home/claude/videos-sylence/toolkit/setup.sh
 **Impostor virado do avesso = "ACHE O INOCENTE"** (22/12, shorts_src/ter22_inocente_corinthians): todos jogaram no Palmeiras, 3 de cada 4 também no rival; parede de reconhecimento policial. Já usados no quadro de terça: Grêmio, PSG, Flamengo, Corinthians.
 
 ## 0.3 QUADROS FIXOS (decisão de 28/11/2026 — o usuário achou os vídeos "repetitivos e sem graça"; baseado em pesquisa de shorts virais do nicho)
+### 0.3-A UM VISUAL DIFERENTE POR DIA DA SEMANA (decisão do usuário 24/12/2026: "faz vídeos de mais jeitos, às vezes mostrando tática, fotos, coisas legais, animações fodas, faça sempre diferente, um jeito por dia da semana"). VALE ACIMA da seção 21: o estádio à noite deixou de ser o padrão de todo vídeo.
+Cada quadro tem um MUNDO próprio (cenário, paleta, transição, moldura de texto). Quem vê sem som tem que saber que dia/quadro é. Nunca usar o mundo de um dia no outro.
+| Dia | 12:30 (quadro) | Mundo visual |
+|---|---|---|
+| SEG | Adivinhe o jogador | **PROGRAMA DE QUIZ DE TV**: palco com luzes neon, telão, bancada, placar de pontos, relógio gigante. |
+| TER | Qual nunca jogou no X | **INVESTIGAÇÃO**: mural de detetive com fotos, barbante vermelho, lupa, fichas, carimbo CULPADO/INOCENTE. |
+| QUA | Você prefere | **DUELO**: tela rachada em dois mundos (fogo x gelo, dia x noite), cartaz de luta, balança. |
+| QUI | Tier list / Top 5 | **ELEVADOR/TORRE**: a câmera sobe um andar por posição e cada andar é uma sala do jogador (foto, número, objeto). |
+| SEX | Iceberg | **OCEANO CONGELANTE** (feito): toolkit/estadio3d/gelo.js + modelo shorts_src/sex25_iceberg4_gelo. Azul gelo, iceberg 3D inteiro no começo, mergulho contínuo com metros descendo, objetos presos no gelo, nível 5 em abismo vermelho, volta à superfície no fim. |
+| SÁB | Nesse mundo | **DESENHO 2D** de história (toolkit/mundo). |
+| DOM | História que ninguém conta | **ARQUIVO VIVO**: jornal antigo, fotos com paralaxe, mapa com rota, rolo de filme, sépia que ganha cor. |
+19:30 sem clipe também roda: seg PRANCHETA TÁTICA animada · ter JORNAL/manchete girando · qua RAIO-X do jogador (foto recortada + dados em volta) · qui SALA DO VAR (monitores, linhas) · sex DOSSIÊ de fotos · sáb LANCE RECRIADO EM 3D (seção 25) · dom NÚMEROS que viram objeto (gráfico físico).
+Regras:
+1. **QUIZ COMEÇA SEMPRE EXPLICANDO** (pedido direto do usuário): primeiros 4–6 s dizem e escrevem a regra ("Eu mostro os escudos, você tem 5 segundos pra dizer o jogador, são 4 rodadas, conta seus pontos"), e só depois vem a rodada 1. Vale para seg, ter e qua.
+2. Em todo vídeo, usar pelo menos 3 destas provas: campinho tático animado, foto real, escudo 3D, gráfico em que cada ponto é um jogo/gol, mapa, placar, objeto 3D. Nunca duas cenas seguidas com o mesmo layout.
+3. Dentro do mesmo mundo, cada edição muda pelo menos 2 coisas (hora do dia, objeto principal, movimento de câmera, clímax).
+4. Mundo novo ainda não construído = construir no dia dele, guardar em toolkit/ e anotar aqui o modelo. Mostrar ao usuário; se ele reprovar, trocar.
+5. Escudo tem que ser o da ÉPOCA do fato e estar certo: SCP.png agora é o do Sporting 2001–2026. Conferir recorte de foto por sobras de fundo.
+
 Referências BR que estão crescendo: Futcerto (quiz/rivalidade de torcida, jogo da velha do futebol), storable futebol (iceberg, tier list), Futebol Máximo (opinião polêmica com a torcida no título em CAIXA ALTA), FutParódias (séries "um craque por número/letra", "e se os jogadores fossem…"), FUTFLIX (polêmica do dia postada em minutos), GOAL (adivinhe o jogador pela carreira). Lá fora: quizzes "guess the player" (olhos, sorriso, carreira) com 60–160x a média da conta.
 **Grade semanal (12:30 = quadro interativo; 19:30 = edit de lance OU polêmica/notícia do dia em 13–20 s):**
 - SEG **"Adivinhe o jogador"**: escudos da carreira entrando um a um (whoosh), silhueta, timer de 3–5 s com tique, revelação com "ding" + flash; 3–5 jogadores do fácil ao difícil; CTA "comenta quantos acertou".
