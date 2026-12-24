@@ -18,9 +18,15 @@ def titulo(s, size, x, y, rot=0, a=(255, 247, 190), b=(255, 178, 0)):
     br = ext.filter(ImageFilter.MaxFilter(9 * S + 1)); sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sh.paste((0, 0, 0, 255), (0, 0), br); im.alpha_composite(halo(sh, (0, 0, 0), 14, 1.6)); im.alpha_composite(sh)
     d = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d.paste((140, 70, 0, 255), (0, 0), ext); im.alpha_composite(d)
     u = np.clip((np.arange(H) - bb[1]) / (bb[3] - bb[1]), 0, 1)[:, None, None]; g = (np.array(a) * (1 - u) + np.array(b) * u).repeat(W, 1).astype(np.uint8); gi = Image.fromarray(g).convert("RGBA"); gi.putalpha(m); im.alpha_composite(gi)
-# escudo do gigante nas costas da camisa; rivais com o escudo em cima
-crest("logos_hd/RMA.png", 150, 310, 178, 2, 3, (255, 225, 120), 12, 1.0)
-for k, c in enumerate(["PAL", "FLA", "COR", "SAO", "CRU", "SAN", "VAS"]): crest(f"logos/{c}.png", 78, 622 + k * 92, 424 - (10 if k % 2 else 0), 0, 3, (43, 255, 136), 9, 1.2)
-titulo("1 CONTRA 19", 168, 872, 150, 2.5)
-titulo("QUEM GANHA?", 82, 880, 292, 2.5, (255, 255, 255), (190, 255, 220))
+# LAYOUTS (3º argumento; uso: thumb_cena.py cena.jpg saida.jpg [muralha|bota|cabo]); cada cena nova ganha o seu: escudos (arq, h, x, y, rot) + títulos
+LEG = (43, 255, 136); OURO = (255, 225, 120); T1 = "1 CONTRA 19"; T2 = "QUEM GANHA?"
+L = {
+ "gigante": dict(real=(150, 310, 178, 2), riv=[(c, 78, 622 + k * 92, 424 - (10 if k % 2 else 0), 0) for k, c in enumerate(["PAL", "FLA", "COR", "SAO", "CRU", "SAN", "VAS"])], t=[(T1, 168, 872, 150, 2.5), (T2, 82, 880, 292, 2.5)]),
+ "muralha": dict(real=(112, 408, 246, 0), riv=[(c, 70, 580 + k * 92, 362 - (8 if k % 2 else 0), 0) for k, c in enumerate(["PAL", "FLA", "COR", "SAO", "CRU", "SAN", "VAS"])], t=[(T1, 158, 880, 120, 2.5), (T2, 78, 886, 254, 2.5)]),
+ "bota": dict(real=(104, 258, 150, 4), riv=[("PAL", 74, 690, 408, 0), ("FLA", 74, 800, 430, 0), ("COR", 74, 900, 432, 0), ("CRU", 70, 1034, 452, 0)], t=[(T1, 164, 858, 140, 2.5), (T2, 80, 866, 280, 2.5)]),
+ "cabo": dict(real=(96, 272, 352, 8), riv=[("PAL", 78, 880, 520, 18), ("FLA", 76, 948, 428, 14), ("COR", 74, 1070, 408, 24), ("CRU", 74, 1204, 462, 18)], t=[(T1, 196, 640, 118, 0), (T2, 72, 640, 262, 0)]),
+}[sys.argv[3] if len(sys.argv) > 3 else "gigante"]
+h, x, y, r = L["real"]; crest("logos_hd/RMA.png", h, x, y, r, 3, OURO, 12, 1.0)
+for c, h, x, y, r in L["riv"]: crest(f"logos/{c}.png", h, x, y, r, 3, LEG, 9, 1.2)
+for k, t in enumerate(L["t"]): titulo(*t, *(() if k == 0 else ((255, 255, 255), (190, 255, 220))))
 im = im.convert("RGB").resize((1280, 720), Image.LANCZOS); ImageEnhance.Sharpness(im).enhance(1.15).save(sys.argv[2], quality=94)
