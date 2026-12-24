@@ -81,7 +81,7 @@ def photo_cover(key, z, mode):
     if mode == "night":
         g = ImageOps.grayscale(im); im = ImageOps.colorize(g, (4, 8, 22), (150, 170, 210)); im = ImageEnhance.Brightness(im).enhance(0.8)
     elif mode == "dead": im = ImageEnhance.Brightness(ImageOps.grayscale(im).convert("RGB")).enhance(0.55)
-    elif mode == "blur": im = ImageEnhance.Brightness(im.filter(ImageFilter.GaussianBlur(S(3)))).enhance(0.36)  # piloto 09/12: fundo nítido e escuro, não borrado
+    elif mode == "blur": im = ImageEnhance.Brightness(im).enhance(0.36)  # piloto 09/12: fundo nítido e escuro, não borrado
     elif mode == "soft": im = ImageEnhance.Brightness(im.filter(ImageFilter.GaussianBlur(S(26)))).enhance(0.45)
     return im
 
@@ -93,15 +93,22 @@ def photo_full(key):
 
 def kb(img, key, t, dur, mode="color", z0=1.0, z1=1.12, fx=(0.5, 0.5), fy=(0.5, 0.45)):
     full = photo_full(key); ar = full.width / full.height
-    if mode == "color" and abs(ar - W / H) > 0.35:  # foto com outro formato: mostra INTEIRA num cartão, fundo da própria foto desfocado
-        u = min(1, t / max(dur, .1)); bgk = photo_cover(key, 1.18, "soft")
-        img.paste(bgk.crop((0, 0, W, H)), (0, 0))
-        mh, mw = H * 0.86, W * 0.86; ch_ = mh; cw_ = ch_ * ar
+    if mode == "color" and abs(ar - W / H) > 0.5:  # outro formato: foto INTEIRA impressa/colada sobre papel (usuário 24/12/2026: NUNCA fundo desfocado)
+        import gfx3 as _G
+        u = min(1, t / max(dur, .1)); _G.paper(img, t)
+        mh, mw = H * 0.80, W * 0.80; ch_ = mh; cw_ = ch_ * ar
         if cw_ > mw: cw_ = mw; ch_ = cw_ / ar
-        z = lerp(1.0, 1.05, u); card = full.resize((int(cw_ * z), int(ch_ * z)), Image.BILINEAR)
-        sh = Image.new("RGBA", (card.width + 60, card.height + 60), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((30, 40, card.width + 30, card.height + 40), fill=(0, 0, 0, 190))
-        sh = sh.filter(ImageFilter.GaussianBlur(14)); img.paste(sh, (int(W / 2 - sh.width / 2), int(H / 2 - sh.height / 2 + 8)), sh)
-        img.paste(card, (int(W / 2 - card.width / 2), int(H / 2 - card.height / 2)))
+        z = lerp(1.0, 1.04, u); pw_, ph_ = int(cw_ * z), int(ch_ * z); bd = int(S(18))
+        card = Image.new("RGBA", (pw_ + 2 * bd, ph_ + 2 * bd), (252, 250, 244, 255)); card.paste(full.resize((pw_, ph_), Image.BILINEAR), (bd, bd))
+        tp = Image.new("RGBA", (int(S(150)), int(S(46))), (240, 226, 170, 200))
+        for (tx, tr) in ((0.18, -14), (0.82, 12)):
+            tt = tp.rotate(tr, expand=True, resample=Image.BICUBIC); card.alpha_composite(tt, (int(card.width * tx - tt.width / 2), 0))
+        rot = -2.2 if (sum(map(ord, key)) % 2) else 2.0
+        card = card.rotate(rot, expand=True, resample=Image.BICUBIC)
+        sh = Image.new("RGBA", (card.width + 80, card.height + 80), (0, 0, 0, 0)); sh.paste((0, 0, 0, 120), (40 + int(S(10)), 40 + int(S(16))), card.split()[3])
+        sh = sh.filter(ImageFilter.GaussianBlur(S(14))); sh.alpha_composite(card, (40, 40))
+        dy = (1 - ease(min(1, t / 0.45))) * H * 0.05
+        img.paste(sh, (int(W / 2 - sh.width / 2), int(H / 2 - sh.height / 2 + dy)), sh)
         return credit(key)
     u = min(1, t / max(dur, .1)); big = photo_cover(key, 1.18, mode); z = lerp(z0, z1, u) / 1.18
     cw, ch = big.width * z, big.height * z
