@@ -43,7 +43,7 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 | Tarefa | Quando roda | O que faz |
 |---|---|---|
 | Sylence FC | todo dia 06:43 | 2 shorts de amanhã (+ hoje se faltar) |
-| Sylence longos | seg e sex 16:23 (mudado em 03/12 para não bater com o relatório de seg 10:17) | longo de qua / dom |
+| Sylence longos (sex → dom = "E SE…? O FILME"; seg → qua = história/em alta; PLAYBOOK seção 26) | seg e sex 16:23 (mudado em 03/12 para não bater com o relatório de seg 10:17) | longo de qua / dom |
 | Unseen Story longos | seg e qui 01:13 | longo de ter / sex + shorts cortados |
 | Contos Sombrosos longos | dom e qua 22:07 | longo de seg (crença brasileira com terror) / qui (lenda, folclore ou caso real), sempre história nova e fechada (decisão 15/12) + shorts completos de 40–60 s |
 | Rankeado longos | qui e sex 23:29 | longo de sáb / dom |
