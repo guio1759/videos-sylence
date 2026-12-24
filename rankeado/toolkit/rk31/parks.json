@@ -1,0 +1,79 @@
+{
+ "acari": {
+  "area": 8964.4,
+  "lat": -6.2425,
+  "lon": -59.35888888888889,
+  "uf": "Amazonas",
+  "criado": "11 de maio de 2016 (10 anos)"
+ },
+ "amazonia": {
+  "area": 10849.0,
+  "lat": -4.386388888888889,
+  "lon": -56.83388888888889,
+  "uf": "Pará",
+  "criado": "12 de fevereiro de 1974 (52 anos)"
+ },
+ "campos": {
+  "area": 9613.2,
+  "lat": -8.578055555555554,
+  "lon": -61.84111111111111,
+  "uf": "Amazonas Rondônia",
+  "criado": "21 de junho de 2006 (20 anos)"
+ },
+ "iguacu": {
+  "area": 1697.0,
+  "lat": -25.373333333333335,
+  "lon": -54.0425,
+  "uf": "Paraná",
+  "criado": "10 de janeiro de 1939 (87 anos)"
+ },
+ "jamanxim": {
+  "area": 8598.0,
+  "lat": -5.872222222222223,
+  "lon": -55.983333333333334,
+  "uf": "Pará",
+  "criado": "13 de fevereiro de 2006 (20 anos)"
+ },
+ "jau": {
+  "area": 23673.3,
+  "lat": -3.036388888888889,
+  "lon": -61.94944444444444,
+  "uf": "Amazonas",
+  "criado": "20 de setembro de 1980 (46 anos)"
+ },
+ "juruena": {
+  "area": 19582.0,
+  "lat": -7.599166666666666,
+  "lon": -58.90611111111111,
+  "uf": "Amazonas Mato Grosso",
+  "criado": "5 de junho de 2006 (20 anos)"
+ },
+ "mapinguari": {
+  "area": 17769.1,
+  "lat": -8.784166666666666,
+  "lon": -64.62444444444444,
+  "uf": "Amazonas Rondônia",
+  "criado": "5 de junho de 2008 (18 anos)"
+ },
+ "tumucumaque": {
+  "area": 38651.9,
+  "lat": 1.8330555555555554,
+  "lon": -53.04083333333333,
+  "uf": "Amapá",
+  "criado": "22 de agosto de 2002 (24 anos)"
+ },
+ "neblina": {
+  "area": 22526.2,
+  "lat": 0.8072222222222223,
+  "lon": -66.00416666666666,
+  "uf": "Amazonas",
+  "criado": "5 de junho de 1979 (47 anos)"
+ },
+ "divisor": {
+  "area": 8375.6,
+  "lat": -8.044166666666667,
+  "lon": -73.56527777777778,
+  "uf": "Acre",
+  "criado": "16 de junho de 1989 (37 anos)"
+ }
+}
