@@ -25,6 +25,8 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 - Contos: longo de seg → 6 shorts (ter 12:00 … qui 19:00); longo de qui → 8 shorts (sex 12:00 … seg 19:00). **Desde 04/12 os shorts do Contos NÃO são mais capítulos (Parte 1, 2…): cada um é uma história COMPLETA de 40–60 s. Desde 15/12 acabou a série "O Caderno da Vó": cada longo é uma história nova e fechada, seg = crença brasileira com terror, qui = lenda/folclore/caso real (canais/contos/MANUAL.md).**
 - Short cortado NÃO é recorte bruto do 16:9: é refeito em 9:16 nativo, com gancho próprio no 1º segundo e CTA "história completa no canal".
 
+- **Referências de animação (usuário, 25/12/2026)**: canais/REFERENCIAS_ANIMACAO.md reúne vídeos que ele achou legais, para INSPIRAR ritmo, luz e enquadramento (opcional; nunca copiar personagem ou história). Ler antes de criar animação do Contos ou do NESSE MUNDO.
+
 ## REGRAS DE FOTO E THUMB (pedido do usuário 09/12/2026 — vale para TODOS os canais, inclusive Sylence)
 - **NUNCA MAIS VÍDEO LONGO SEM THUMB (bronca do usuário 16/12/2026: "não faça mais isso", depois do longo do Botafogo sair sem capa).** Vale para TODOS os canais. No createScheduledPost/updateScheduledPost de qualquer longo do YouTube, passar `"videoThumbnailUrl"` com a URL raw do GitHub do _thumb.jpg (1280x720, < 2 MB). Depois, conferir no getScheduledPosts que a capa ficou salva. Sem thumb confirmada, o rascunho NÃO está pronto e não pode ir para "aprovado".
 - **Fotos: "muita foto cortada e sem sentido" — acabou.** Toda foto tem que ilustrar EXATAMENTE a frase em que aparece (falou "o avião" → o avião; falou "o fundador" → o rosto dele). Nada de foto aleatória de fundo em rodízio.
