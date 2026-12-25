@@ -1,0 +1,15 @@
+S = [
+ ("ini", "Bora descer até o fundo do mar? Quanto mais fundo, mais estranho fica!", 1.24, .1),
+ ("p10", "Décimo: a gente! Com cilindro, o recorde é trezentos e trinta e dois metros.", 1.26, .15),
+ ("p9", "Nono: o pinguim-imperador! Quinhentos e sessenta e quatro. Já ganhou da gente.", 1.26, .15),
+ ("p8", "Oitavo: tartaruga-de-couro, mil e duzentos! Aqui já não chega mais luz.", 1.26, .15),
+ ("p7", "Sétimo: o tubarão-baleia, quase dois mil!", 1.24, .2),
+ ("p6", "Sexto: o cachalote! Ele vem aqui caçar lula.", 1.24, .2),
+ ("p5", "Quinto: o elefante-marinho! Passou até o cachalote.", 1.24, .2),
+ ("p4", "Quarto: a baleia-bicuda. Quase três mil metros, numa respirada só!", 1.24, .2),
+ ("p3", "Terceiro: o Titanic. Ele descansa a três mil e oitocentos.", 1.2, .3),
+ ("p2", "Segundo: o polvo-dumbo, a quase sete mil! Olha as orelhinhas.", 1.22, 1.15),
+ ("p1", "E o número um... é esse peixinho molenga! Peixe-caracol: oito mil, trezentos e trinta e seis metros!", 1.2, .25),
+ ("sac", "Só que ainda mais fundo, a quase onze mil, já acharam... uma sacola plástica.", 1.2, .5),
+ ("fim", "Você desceria comigo? Comenta SIM ou NÃO!", 1.22, .9),
+]

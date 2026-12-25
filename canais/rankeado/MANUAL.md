@@ -2,7 +2,20 @@
 
 Canal de rankings e comparações em pt-BR. Marca Metricool 8387550 (Instagram rankeadobra, TikTok rankeadobr, YouTube UCHcC8D2Qr2h2HAOzuDQJdHg). Grade: 1 short por dia às 18:00 + longos sáb 15:00 e dom 18:00 (CANAIS.md).
 
-## Padrão aprovado pelo usuário
+## FORMATO NOVO DOS SHORTS (decisão do usuário 25/12/2026) — LER PRIMEIRO, VALE SOBRE O "PADRÃO APROVADO" ANTIGO
+Bronca do usuário: os shorts estavam "muito repetitivos e feios"; quer "mais animado, mais bem trabalhado, diferente dos genéricos", **um dia TOP 10 e um dia QUIZ**.
+- **Alternância:** sex 25/12 top 10 · sáb 26/12 QUIZ · dom 27/12 TOP 10 · seg 28/12 QUIZ · e assim por diante (dia sim, dia não). Conferir o último da lista abaixo e fazer o OUTRO tipo.
+- **PROIBIDO (o esqueleto velho):** título fixo no topo + foto numa moldura/card + painel de números embaixo + legenda Anton solta. Trocar só a "fantasia" (selo, presente, placa…) é repetir. Também não usar cartão "ILUSTRAÇÃO sem foto livre".
+- **Identidade:** LOROTA (o robô do quiz longo) apresenta, traço de contorno grosso, cores chapadas, fontes Bowlby One + Bricolage, tela CHEIA, personagens desenhados e animados por nós (tudo respira, pisca, olha pra onde interessa). Legenda dentro do mundo: balão do Lorota ou adesivo, em blocos curtos, palavra falada em laranja.
+- **TOP 10:** UMA ideia de viagem/ação contínua por vídeo, sem 10 telas iguais (ex.: descida sem corte até o fundo do mar num submarino). O número é um medidor que nunca para. Nº 1 com "?" antes de aparecer e uma virada depois dele.
+- **QUIZ (5 rodadas, ~45 s):** cada rodada muda a REGRA (normal, girando, de ponta-cabeça, no escuro com lanterna, A ou B), 3 s de pavio/bomba, resposta com transformação (o estado voa e encaixa no mapa, que vai enchendo). Última pergunta fica sem resposta, para o comentário.
+- **Código:** rankeado/toolkit/shorts2 — lor.py (kit: robot(), titulo(), balao(), olho(), liso()/corpo() para desenhar bicho, confete, rays, render em 2 processos, folha de contato), voz.py (roteiro.py → v/*.wav, tempo.json, words.json), quiz_estados/ e top10_fundo/ (filme.py + mix.py). Rodar: `python3 ../voz.py; python3 filme.py folha 0,1,5 x.png; python3 filme.py 0 2 & python3 filme.py 1 2; python3 mix.py`. `pip install skia-python faster-whisper`. ~1 min de render. São MODELO DE QUALIDADE, não molde: cenário, mecânica e personagens novos a cada vídeo.
+- **Som:** lo-fi HoliznaCC0 (Puppy Love, New Shoes, Families) baixinho + sons do Lorota pelo diretor_som.
+- **Revisão:** folha a cada 0,5 s; o título não pode tapar a silhueta/personagem; nome não pode entregar a resposta antes da fala; número parado = recorde exato.
+- **Feitos:** 26/12 QUIZ "Que estado é esse?" (SP, BA girando, RS de ponta-cabeça, MG na lanterna, AL × SE, e PB disfarçada sem resposta), 45,7 s · 27/12 TOP 10 "Até o fundo do mar" (10 mergulhador 332 m · 9 pinguim-imperador 564 · 8 tartaruga-de-couro 1.200 · 7 tubarão-baleia 1.928 · 6 cachalote 2.250 · 5 elefante-marinho 2.388 · 4 baleia-bicuda 2.992 · 3 Titanic 3.800 · 2 polvo-dumbo 6.957 · 1 peixe-caracol 8.336 · virada: sacola plástica a 10.927; fontes Guinness, CSIRO, IFLScience, NHM, Observador; foca-de-weddell fora porque as fontes divergem), 53,9 s.
+- **Ideias:** quiz da bandeira incompleta, que bicho é essa sombra, qual pesa mais (balança), que cidade pelo som/skyline; top 10 subindo do chão ao espaço, corrida dos mais rápidos numa pista só, do menor ao maior em zoom contínuo, tudo que cabe no estômago da baleia.
+
+## Padrão ANTIGO dos shorts (até 25/12/2026; visual substituído pelo formato novo acima, regras de post e dados seguem valendo)
 - Top 10, do 10º ao 1º, nº 1 surpreendente; 45–65 s; 9:16 nativo.
 - Fotos REAIS dos itens (Wikimedia Commons/Flickr CC com crédito na descrição do YouTube; Pixabay sem crédito obrigatório, mas citar "Fotos: Pixabay" na tela). Foto errada/genérica NÃO entra: se a foto não for do item, use gráfico.
 - Legenda palavra por palavra (rkcommon.Words), som de passagem entre itens (rkmix), voz Google Chirp 3 HD Sadaltager (~1,1 + atempo).
