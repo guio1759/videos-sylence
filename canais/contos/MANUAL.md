@@ -3,6 +3,16 @@
 Terror e folclore brasileiro em pt-BR. YouTube, TikTok e Instagram. Marca Metricool **8387429**.
 Leia também CANAIS.md (grade, aprovação, regras gerais).
 
+## 🎯 TESTE DA IDENTIFICAÇÃO (decisão do usuário 25/12/2026) — PRIMEIRO PASSO DE TODO VÍDEO, antes de roteiro, voz e arte
+Usuário, sobre o longo da luz vampira: "ngm sabe oq é Colares, então dificilmente vão clicar no vídeo, pq não tem uma identificação com o público (…) pros próximos não cometermos mais esse erro".
+1. **Tema**: a pessoa comum precisa reconhecer NA HORA pelo menos uma coisa: crendice que a família dela falava, lenda que aprendeu na escola, caso que todo brasileiro já ouviu falar, ou uma situação da casa dela (cama, porta, espelho, janela, banheiro, vó, mãe, rua de noite). Se precisa explicar o que é antes de dar medo, o tema NÃO serve.
+2. **Título e thumb**: PROIBIDO nome que o público não conhece (cidade pequena, operação, militar, sigla, pesquisador, apelido regional). O nome entra só DENTRO do vídeo e na descrição. O título fala do medo e da situação, de preferência com "você/sua".
+   - Errado: "NÃO DURMA em Colares: a LUZ VAMPIRA Que a FAB Investigou". Certo: "A Luz Que Atacava Quem DORMIA (Caso REAL no Brasil)".
+3. **Caso real (quinta)**: só (a) caso famoso no Brasil inteiro (ET de Varginha, Chupa-cabra, Edifício Joelma…) ou (b) caso pouco conhecido cujo medo é universal e cabe em 1 frase SEM nome próprio. Se não passar, trocar por lenda conhecida.
+4. **Lenda (quinta)**: as que todo mundo conhece primeiro. Criatura regional só com título de situação ("Se Alguém Assobiar…"), sem depender do nome dela.
+5. **Prova obrigatória**: antes de produzir, escrever 5 títulos e responder para cada um: "alguém de 15 anos em qualquer estado, sem contexto, entende em 2 segundos e sente que podia ser com ele?" Só segue com SIM claro; se nenhum passar, trocar o TEMA, não só o título. Registrar aqui no manual o título escolhido e o porquê, e pôr na mensagem final ao usuário a linha "Identificação: …".
+6. **Números (views dos longos até 25/12, Metricool; os mais novos ainda crescem)**: cama virada pra porta 623 · Pisadeira/dormir de barriga pra cima 475 · Loira do Banheiro 422 · tio na lua cheia 352 · chinelo virado 285 · telhado 220 · Matinta 163 · espelho 85 (3 dias) · O Chamado 44. Quem lidera é lenda ou hábito que todo mundo conhece. Identificação é condição para o clique, não garantia: gancho e thumb continuam contando.
+
 ## 🦴 PEDIDO DO USUÁRIO 22/12/2026 (depois de ver Colares) — VALE PARA TODOS OS PRÓXIMOS VÍDEOS, acima de tudo abaixo
 Gostou muito do visual ("ficou muito bom, de verdade"): manter a arte pintada, a luz e os rostos vivos do motor PINTURA VIVA. Melhorar 3 coisas:
 
