@@ -422,7 +422,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - História em 3 frases: (1) em 1977, em Colares (PA), o povo conta que uma luz desce de noite e ataca quem dorme, e o prefeito pede socorro à Força Aérea; (2) o capitão Hollanda vai para provar que não é nada, até a noite em que pede para ver de perto e a luz vem, dá a volta em cima deles e, outra noite, um disco para em cima da equipe; (3) vem a ordem de parar e tudo vai para o arquivo, mas o último registro é de quase um ano DEPOIS: a Força Aérea foi embora, a luz não.
 - Fatos conferidos em 2+ fontes: 130 registros de 02/09/1977 a 28/11/1978 (Arquivo Nacional), informe do SNI de 29/11/1977, entrevista do cap. Hollanda (1997), O Liberal, Diário do Pará, Portal Amazônia. O lado cético está no vídeo (Vênus, ilusão de ótica, medo, 4 x 80 pacientes). Morte do capitão: só "poucos meses depois, ele morreu".
 - Vozes: Brian (narrador), Israel b9WZGn6U6yGxqFJBqfPP (capitão), Joel 1CWqQZXgRzahz8DfQHYe (coronel).
-- Longo: "NÃO DURMA em Colares: a LUZ VAMPIRA Que a FAB Investigou", 8:09, qui 24/12 21:00 (contos/2026-12/Colares_LONGO.mp4 + Colares_thumb.jpg), uuid -1711307521277082748
+- Longo: "NÃO DURMA em Colares: a LUZ VAMPIRA Que a FAB Investigou", 8:09, qui 24/12 21:00 (contos/2026-12/Colares_LONGO.mp4 + Colares_thumb.jpg), uuid -1711307521277082748. TÍTULO TROCADO em 25/12 a pedido do usuário (tinha 8 views em ~12 h): "A Luz Que Atacava Quem DORMIA (Caso REAL no Brasil)" (vídeo 22dkV-xDS8U)
 - Shorts (contos/2026-12/Colares_shortN.mp4), IG Reel + TikTok + YT Short:
   1 sex 25/12 12:00 "Se uma Luz Entrar Pela Telha de Madrugada… NÃO FIQUE NA REDE" (-8050552520355591563)
   2 sex 19:00 "Ele Pediu Pra Luz Chegar Perto… E ELA VEIO" (-8805457224561113756)

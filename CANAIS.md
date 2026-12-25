@@ -27,6 +27,8 @@ Extras do Sylence que continuam: série Lusa seg/qua/sex 18:00; TikTok Shop 20:3
 
 - **Referências de animação (usuário, 25/12/2026)**: canais/REFERENCIAS_ANIMACAO.md reúne vídeos que ele achou legais, para INSPIRAR ritmo, luz e enquadramento (opcional; nunca copiar personagem ou história). Ler antes de criar animação do Contos ou do NESSE MUNDO.
 
+- **Editar título de vídeo já publicado (usuário liberou "pra sempre" em 25/12/2026)**: quando ELE pedir a troca, pode usar a chave do YouTube que está no prompt da tarefa "Comentários dos canais" (API oficial, videos.update). Mudar só o que ele pediu, mandar de volta descrição/tags/categoria iguais e reler para conferir. Não vale para trocar por conta própria, nem para apagar ou ocultar vídeo. A tarefa automática de comentários continua sem mexer em vídeos. Chave nunca no repo.
+
 ## REGRAS DE FOTO E THUMB (pedido do usuário 09/12/2026 — vale para TODOS os canais, inclusive Sylence)
 - **NUNCA MAIS VÍDEO LONGO SEM THUMB (bronca do usuário 16/12/2026: "não faça mais isso", depois do longo do Botafogo sair sem capa).** Vale para TODOS os canais. No createScheduledPost/updateScheduledPost de qualquer longo do YouTube, passar `"videoThumbnailUrl"` com a URL raw do GitHub do _thumb.jpg (1280x720, < 2 MB). Depois, conferir no getScheduledPosts que a capa ficou salva. Sem thumb confirmada, o rascunho NÃO está pronto e não pode ir para "aprovado".
 - **Fotos: "muita foto cortada e sem sentido" — acabou.** Toda foto tem que ilustrar EXATAMENTE a frase em que aparece (falou "o avião" → o avião; falou "o fundador" → o rosto dele). Nada de foto aleatória de fundo em rodízio.
