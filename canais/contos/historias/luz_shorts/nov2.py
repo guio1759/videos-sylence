@@ -1,0 +1,3 @@
+from gen import *; from fichas import BG
+P="Clean inked 2D comic cartoon drawing with bold black outlines and flat cel shading, exactly the art style of the reference images, not a photo. The man of image 1 (messy dark hair, stubble beard, olive green shirt with rolled sleeves, dark blue trousers, dark boots) drawn in exactly the pose and side view of the man in image 2: exact side profile facing right, wide walking stride, legs clearly separated, near arm swung backward away from the torso, far arm swung forward."+BG
+many([((P,"ref/hom_lado.png",1024,1344),dict(refs=["ref/hom_34.png","ref/sol_lado.png"],force=True)),((P,"ref/hom_lado_b.png",1024,1344),dict(refs=["ref/hom_34.png","ref/cl_a.png"],force=True))],2)

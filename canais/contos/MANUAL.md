@@ -3,6 +3,16 @@
 Terror e folclore brasileiro em pt-BR. YouTube, TikTok e Instagram. Marca Metricool **8387429**.
 Leia também CANAIS.md (grade, aprovação, regras gerais).
 
+## 🔁 LONGO E SHORTS SEMPRE NA MESMA VERSÃO (falha nossa, cobrada pelo usuário em 25/12/2026)
+Em 22/12 ele aprovou o esqueleto "inclusive nos shorts", mas só o longo foi trocado: os 8 shorts da luz vampira ficaram na v1 (imagem entortada), já agendados, e o short 1 foi ao ar assim.
+- Mudou o visual, o som ou o roteiro do longo? Os shorts daquela história são refeitos ANTES de dar a tarefa por pronta. Se não der tempo, avisar na hora.
+- Ao conferir a agenda, não basta existir post: abrir 3 quadros da mídia de cada um e ver se está no padrão atual (esqueleto, 9:16 nativo, sons novos).
+- **Shorts 2 a 8 da luz vampira REFEITOS em 25/12** (contos/2026-12/Luz_vampira_v3_shortN.mp4, mesmos uuids e horários).
+- **COMO FAZER SHORT COM ESQUELETO (modelo: canais/contos/historias/luz_shorts/shorts_esqueleto.py, usar junto com colares2/)**: mesma câmera do motor em 1080x1920 (janela de ~415 x 740 unidades de um cenário 1344x768). Bonecos com 400 a 540 de altura (o longo usa 350). Trio: x 505/650/795. Um ator: h 520 a 540. Paciente/interlocutor do lado para onde o outro OLHA. Cotovelo de frente: negativo = mão na frente do corpo; nunca os dois braços a -90 (vira um X); mão na cintura = (24,-81). Boca com bigode: abrir no máximo .25. Legenda y=1440; nada importante abaixo de y=1400.
+- Peças novas prontas: homem de camisa verde (hom, hom_f, hom_c), moradora (mul_f, só gestos leves: a manga deforma se dobrar muito), avó deitada dormindo/acordada, neta com braço que mexe, espingarda presa nas duas mãos (`atira`), `prop()` para prender objeto na mão, cenários `quintal` e `quarto` vazios. Fichas em luz_shorts/art_jpg.
+- **Voz sem gastar saldo**: para refazer visual ou som de um short pronto, separar a narração com `python3 -m demucs --two-stems vocals` (30 s por short) e silenciar as pausas (palavras_da_voz.py). Ficou limpa e custou zero.
+- Memória (8 GB): no máximo 2 renders ao mesmo tempo e NENHUM prep.py/bank.py junto. rend.sh faz 4 pedaços, 2 por vez, ~4 min por short.
+
 ## 🎯 TESTE DA IDENTIFICAÇÃO (decisão do usuário 25/12/2026) — PRIMEIRO PASSO DE TODO VÍDEO, antes de roteiro, voz e arte
 Usuário, sobre o longo da luz vampira: "ngm sabe oq é Colares, então dificilmente vão clicar no vídeo, pq não tem uma identificação com o público (…) pros próximos não cometermos mais esse erro".
 1. **Tema**: a pessoa comum precisa reconhecer NA HORA pelo menos uma coisa: crendice que a família dela falava, lenda que aprendeu na escola, caso que todo brasileiro já ouviu falar, ou uma situação da casa dela (cama, porta, espelho, janela, banheiro, vó, mãe, rua de noite). Se precisa explicar o que é antes de dar medo, o tema NÃO serve.
