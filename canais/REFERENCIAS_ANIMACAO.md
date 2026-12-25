@@ -5,6 +5,7 @@ Este repo é público: não subir aqui vídeo nem quadros de outros criadores, s
 
 ## 1. "Nesse mundo a gente vive com vampiros" (TikTok @orbita.curtas, marcado como feito por IA)
 Enviado pelo usuário em 25/12/2026: "achei essa animação bem legal, se quiser deixar guardado pra usar de inspiração em alguns vídeos". É opcional, não virou padrão obrigatório.
+Vídeo (versão leve) no Google Drive do usuário: pasta "Referências de animação", "Vampiros - orbita.curtas (referencia).mp4", id 14JLLHrxaT91YX37M7TBDxdYZmMiOZWbq.
 Vertical, 24 qps, ~2:50. Um caçador de vampiros conta em 1ª pessoa como caiu numa armadilha; metade é narração, metade é luta quase sem fala.
 
 **Por que funciona (observado quadro a quadro)**
