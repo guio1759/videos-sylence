@@ -1,7 +1,7 @@
 {
 "alerta_3_tons": {
 "arq": "alerta_3_tons.wav",
-"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 1.12,
 "pico": 0,
 "tipo": "aviso",
@@ -353,7 +353,7 @@
 },
 "estouro_curto": {
 "arq": "estouro_curto.wav",
-"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 0.71,
 "pico": 0.13,
 "tipo": "batida",
@@ -713,7 +713,7 @@
 },
 "pulso_distorcido": {
 "arq": "pulso_distorcido.wav",
-"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 2.11,
 "pico": 0,
 "tipo": "luz_ovni",
@@ -721,7 +721,7 @@
 },
 "rangido_tenso": {
 "arq": "rangido_tenso.wav",
-"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 2.54,
 "pico": 0,
 "tipo": "objeto",
@@ -769,7 +769,7 @@
 },
 "riser_suspense": {
 "arq": "riser_suspense.wav",
-"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 2.54,
 "pico": 2.28,
 "tipo": "sobe",
@@ -777,7 +777,7 @@
 },
 "sino_sombrio": {
 "arq": "sino_sombrio.ogg",
-"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 8.66,
 "pico": 0,
 "tipo": "clima",
@@ -849,7 +849,7 @@
 },
 "sopro_humano": {
 "arq": "sopro_humano.wav",
-"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 0.52,
 "pico": 0,
 "tipo": "voz_humana",
@@ -857,7 +857,7 @@
 },
 "stab_curto": {
 "arq": "stab_curto.wav",
-"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 1.61,
 "pico": 0.03,
 "tipo": "batida",
@@ -913,7 +913,7 @@
 },
 "swell_stinger": {
 "arq": "swell_stinger.wav",
-"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 1.81,
 "pico": 0.58,
 "tipo": "sobe",
@@ -921,7 +921,7 @@
 },
 "tadam_terror": {
 "arq": "tadam_terror.wav",
-"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 2.08,
 "pico": 0.18,
 "tipo": "batida",
@@ -937,7 +937,7 @@
 },
 "timpano_sobe": {
 "arq": "timpano_sobe.wav",
-"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 2.11,
 "pico": 0.82,
 "tipo": "sobe",
@@ -961,7 +961,7 @@
 },
 "tremor_cresce": {
 "arq": "tremor_cresce.wav",
-"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; grátis, confirmado pelo usuário em 25/12/2026",
 "dur": 7.63,
 "pico": 3.35,
 "tipo": "sobe",

@@ -20,7 +20,7 @@ Usuário: "vc só tem um de susto que é uma pessoa gritando, vc colocou isso at
 - **Usar a classe `Terror`** no mix.py novo no lugar de `("grito", …)` e `("stinger_3", …)` repetidos: ela põe o PICO do som no quadro do corte, recusa voz/risada/criatura sem `quem=`, recusa susto repetido e limita grito e susto grande. NÃO copiar a lista de efeitos do colares2/mix.py (tem 3 gritos sem ninguém gritando).
 - Variar: nunca o mesmo susto duas vezes no vídeo e não abrir dois vídeos seguidos com o mesmo som. Anotar aqui os sustos usados em cada história. Silêncio de 0,5 a 1 s antes do susto assusta mais que volume.
 - `assets/sfx/sussurros.wav` soa como fungada/ronco, não sussurro: não usar como sussurro. Continua valendo o SOM LIMPO do CANAIS.md (voz sempre na frente).
-- Clone parcial: incluir `/assets/sfx_terror/` no sparse-checkout. 12 sons vieram de dois vídeos do usuário (@doriangrowth e @anomal1ng, oferecidos como grátis, licença não confirmada; estão marcados no catálogo); os outros são CC0 do OpenGameArt ou montagem nossa.
+- Clone parcial: incluir `/assets/sfx_terror/` no sparse-checkout. 12 sons vieram de dois vídeos do usuário (@doriangrowth e @anomal1ng, grátis, confirmado pelo usuário em 25/12: pode usar à vontade); os outros são CC0 do OpenGameArt ou montagem nossa.
 
 ## 🦴 PEDIDO DO USUÁRIO 22/12/2026 (depois de ver Colares) — VALE PARA TODOS OS PRÓXIMOS VÍDEOS, acima de tudo abaixo
 Gostou muito do visual ("ficou muito bom, de verdade"): manter a arte pintada, a luz e os rostos vivos do motor PINTURA VIVA. Melhorar 3 coisas:
