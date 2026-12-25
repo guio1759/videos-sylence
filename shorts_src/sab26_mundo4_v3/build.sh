@@ -1,0 +1,2 @@
+R=/home/claude/videos-sylence; cd /home/claude/m6/js; mkdir -p pub/{fonts,logos,i}; cp $R/assets/fonts/{Anton-Regular,Caveat-Bold}.ttf pub/fonts/; cp $R/assets/logos/*.png pub/logos/; cp $R/assets/logos_hd/*.png pub/logos/; cp ../i/*.jpg pub/i/; cp /home/claude/e3d/captura.js .
+npx esbuild src/$1.js --bundle --outfile=pub/b.js --log-level=warning --loader:.json=json && echo '<!doctype html><meta charset=utf8><body><script src=b.js></script>' > pub/index.html

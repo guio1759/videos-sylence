@@ -421,10 +421,10 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 
 **Amostra (41 s): toolkit/ese_filme/piloto_real — o usuário gostou ("ficou bem legal essa prévia"), pediu só para tirar o spoiler.** Temporada escolhida (resultado só no fim do filme): nº 5.888 (índice 5887 com semente 2027): Palmeiras 81, Flamengo 73, Santos 66, Cruzeiro 60, Real 59 (5º). Nas 10.000: Real campeão em 6.519. Premissa: entra na vaga do Vila Nova-GO, com a tabela real da CBF 2027 dele.
 
-## 27. NESSE MUNDO ILUSTRADO (25/12/2026 — bronca do usuário na v1 do #4: "imagens nada a ver, o cara subiu pra fazer gol de cabeça na arquibancada? utilize escudos reais e faça bem mais bonito, daora e legal"; v2 AGUARDANDO APROVAÇÃO)
-- Não usar mais os bonecos chapados do toolkit/mundo/art.py. Modelo novo: shorts_src/sab26_mundo4_v2 (motor em motor_w4 -> copiar para /home/claude/w4).
-- Cenas = ilustrações de filme de animação feitas no Cloudflare com `@cf/black-forest-labs/flux-2-dev` (cf.py; aceita imagem de referência: gerar o personagem 1x e passar como referência em TODAS as cenas para manter o rosto). Pedir "full-bleed, no black bars, no logos, no text"; tela de TV/celular = "plain flat bright green" e projetar o conteúdo por cima.
-- **Toda ação acontece no LUGAR certo** (gol = grande área, trave, rede, bola chegando). Conferir a cena lendo a frase.
-- **Escudos REAIS** (assets/logos) colados na pele/camisa/ar; só o time inventado do personagem tem escudo desenhado. Nunca jogador real na ficção.
-- Câmera por cena + paralaxe (só com máscara boa: lista PARA), chuva, faíscas, papel, flash e tremida nos golpes.
-- Regra do mundo + piadas com rivalidade real + objeto que volta (caneta) + obstáculo que volta na hora do clímax (o VAR).
+## 27. NESSE MUNDO EM BONECO (25/12/2026). VALE ACIMA do que a seção 0.3 diz sobre o desenho do sábado.
+- Histórico do #4: v1 (bonecos chapados do toolkit/mundo/art.py) = "bem merda", gol na arquibancada; v2 (ilustração por IA estilo filme) = "não gostei, muito realista", mas o rosto/cena bonita não compensou; v3 = BONECO moderno. Pedido dele: "estilo de boneco, mas muito melhor, mais bonito, daora, atual, elegante". v3 AGUARDANDO APROVAÇÃO.
+- Motor v3: toolkit/boneco/rig.js (boneco(), bebe(), braco(), pen(), corre(), anda(): cabeção, olho de ponto, membros articulados, camisa com escudo real, expressões) + cenários lisos SEM gente feitos no FLUX.2 dev (bg.py, grátis) + shorts_src/sab26_mundo4_v3/src/cena.js como modelo. Build: build.sh (esbuild + captura.js), ~0,13 s por quadro.
+- História que ele prefere: a emocional da v1 (exemplos engraçados de gente comum, depois um personagem só, objeto que volta, clímax em dois lugares no mesmo segundo). **Muitos times, inclusive de fora** (Angola, Japão, Íbis...), sempre escudo real. Final contra time de Série D, NUNCA pular direto pro Flamengo.
+- **Ação no lugar certo:** gol = escanteio, bola no alto, salto na área, rede, goleiro caindo, comemoração.
+- **TRILHA VIRAL do usuário (25/12):** assets/musicas/Viral_Historia_usuario.mp3 (loop, o post dizia "free to use, no need to credit"; origem não confirmada). Usar em ALGUNS "Nesse mundo"/histórias, não em todos. MUSG ~.034 (acima disso cobre a voz).
+- 2ª sugestão dele = coletânea do @trendformusic (Fallen Down/Toby Fox, It's just a burning memory/The Caretaker, Homage/Mild High Club, Six Forty Seven, 7 Weeks & 3 Days, Numbers, Hey Kids, School Rooftop): músicas comerciais, NÃO embutir no arquivo; só pelo som oficial do TikTok/Instagram na hora de postar.
