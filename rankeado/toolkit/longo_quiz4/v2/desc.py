@@ -16,7 +16,7 @@ fo = list(dict.fromkeys(x[2:] for x in sp if x.startswith("f:"))); vi = list(dic
 cl = lambda a: re.sub(r"\.mw-parser-output.*$|©|Unknown author(?=Unknown)", "", a).replace("Unknown author", "autor desconhecido").strip()
 sn = lambda f: re.sub(r"\.(jpg|png|JPG|jpeg)$", "", f.replace("_", " "))[:42].strip()
 t = ("VERDADE ou LOROTA? São 30 frases sobre recordes do mundo, e o Lorota, o robô com o nariz que cresce quando a frase é mentira, vai tentar te enganar. Chama alguém pra jogar: quem perder, lava a louça.\n\nQuantos pontos você fez, de 33? Comenta o placar e qual lorota te pegou!\n\n" + "\n".join(cap) +
- "\n\nDados conferidos em: Guinness World Records, NASA, NOAA, UNESCO, ONU, WMO/Guinness, National Weather Service, National Geographic, Council on Vertical Urbanism, CIA World Factbook, AWF, Olympics.com, WorldAtlas, Geology.com, Scientific American, Prefeitura de São Paulo, Dicio e Wikipédia."
+ "\n\nDados conferidos em: Guinness World Records, NASA, NOAA, USGS, UNESCO, ONU, WMO/Guinness, National Weather Service, National Geographic, Council on Vertical Urbanism, CIA World Factbook, AWF, Olympics.com, WorldAtlas, Geology.com, Scientific American, Prefeitura de São Paulo, Dicio e Wikipédia."
  "\n\nFotos (Wikimedia Commons):\n" + "\n".join(f"• {sn(meta[k]['file'])}: {cl(meta[k]['artist'])[:38]} ({meta[k]['license'].strip()})" for k in fo) +
  "\n\nVídeos (Pixabay): " + ", ".join(dict.fromkeys(vc[v]["user"] for v in vi)) + ".\nLorota, animações e ilustrações: Rankeado BR. Alguns vídeos de espaço e animais são animações.\n\n#quiz #verdadeoumentira #conhecimentosgerais")
 open("descricao.txt", "w").write(t.replace("WMO/Guinness, ", "")); print(len(t)); print(t)
