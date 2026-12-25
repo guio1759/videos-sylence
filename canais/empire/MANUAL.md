@@ -5,6 +5,13 @@ Canal em INGLÊS sobre "pra onde vai o dinheiro", sem rosto. Decisão do usuári
 - **B) Como o dinheiro funciona (economia do dia a dia)**: 8–10 min. Ex.: "Why Your Groceries Cost 40% More", "How Airlines Actually Make Money", "Where Your Netflix Money Goes".
 - Alternar A e B toda semana (1 de cada). Nunca dois iguais seguidos.
 
+## ABERTURA ANIMADA EM TODO LONGO (decisão do usuário 24/12/2026: "faz do melhor jeito possível, só não faça com uma foto e o fundo desfocado transparente genérico") — VALE PARA TODO LONGO A PARTIR DE AGORA
+- Os primeiros 30–45 s (o cold open inteiro, frase por frase) são uma animação ILUSTRADA feita sob medida para o tema, no capricho máximo: cenário desenhado do assunto (a loja, o produto, a cidade), objetos que se mexem (cair quicando, desenrolar, encher/esvaziar, acender/apagar), uma METÁFORA VISUAL do número principal (ex.: pote de moedas drenado por um cano "INTEREST" até o cofre dos credores) e um elemento de jogo/brincadeira ligado ao tema para apresentar os capítulos (ex.: tabuleiro com peão).
+- Proibido na abertura (e em qualquer parte do vídeo): foto parada com fundo desfocado, fundo "transparente"/translúcido genérico, cartão de foto sobre a própria foto borrada, slide de número parado.
+- Cada animação é sincronizada pelas palavras (out/c0/segs.json → words) e o número do gancho aparece no frame 0.
+- Modelo e funções prontas: toolkit/empire_v4/opening_toysrus.py (blocos de brinquedo, cidade à noite com chuva, grade de ícones apagando em onda, contador, bonequinhos, régua do tempo, pote de moedas + cano + cofre, "?" de blocos caindo, tabuleiro com peão e carimbos, grão de filme). Copiar e REDESENHAR para o tema de cada episódio (nunca repetir a mesma abertura). Render: `python3 opening.py 0 <frames> op.mp4` (~5 min) e emendar com o resto (render4.py video <frames> ...), cortando no ponto em que termina a transição do 1º capítulo.
+- Conferir folha de contato da abertura (a cada ~1,5 s) antes do render final: nada cortado no topo, texto sem sobrepor, contraste dos carimbos.
+
 ## THUMBS E TÍTULOS v2 (pedido do usuário 17/12/2026: "tão muito genéricas e ruins, faça muito mais chamativas, veja o que está dando certo") — VALE PARA TODO LONGO
 Pesquisa feita em 17/12 (YouTube, canais Modern MBA, How Money Works, MagnatesMedia e buscas "rise and fall", "store closing", "bankruptcy" do último mês):
 - **Thumb = uma CENA dramática em tela cheia**, nunca foto num cartão sobre fundo liso nem gráfico de slide. Ex.: a loja real na "última noite" (faixas STORE CLOSING, fita amarela, placa CLOSED, rua molhada, neon), o produto em close, o CEO com emoção na frente do logo. Saturado, contraste alto, azul escuro + vermelho/amarelo.
