@@ -1,7 +1,8 @@
 # (id, fala, ritmo, pausa depois em s)
 T = 3.0   # tempo de pensar
 S = [
- ("q1", "Você conhece o Brasil? Então me diz: que estado é esse?", 1.22, T),
+ ("ini", "Você conhece o Brasil de verdade? São cinco estados, só pelo formato, e três segundos pra cada um. Valendo!", 1.24, .3),
+ ("q1", "Primeiro: que estado é esse?", 1.2, T),
  ("r1", "São Paulo! Essa era de graça.", 1.22, .35),
  ("q2", "Agora com ele rodando!", 1.2, T),
  ("r2", "Bahia! Ficou até zonza.", 1.2, .35),

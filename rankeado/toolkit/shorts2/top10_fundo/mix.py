@@ -8,6 +8,7 @@ b = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", "/home/claude
 D = Diretor(voz, DT, longo=False); nv = 0
 D.add("lorota_vinheta", .02, prio=2)
 P_ = lambda k, w: next(x[1] for x in WD[k] if x[0].startswith(w))
+D.add("lorota_bolha", P_("ini", "top"), prio=2); D.add("whoosh_grave", P_("ini", "Segura"), prio=2)
 for j, k in enumerate(IDS):
     s = I[k]
     if k[0] == "p" and k != "p1": D.add("lorota_vento" if j % 2 else "whoosh_grave", s, prio=1); D.add("lorota_bolha", s + .85, prio=2)

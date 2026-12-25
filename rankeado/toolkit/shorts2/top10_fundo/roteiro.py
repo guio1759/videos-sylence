@@ -1,5 +1,5 @@
 S = [
- ("ini", "Bora descer até o fundo do mar? Quanto mais fundo, mais estranho fica!", 1.24, .1),
+ ("ini", "Quem chega mais fundo no mar? Eu vou descer de submarino e te mostrar o top dez: do mais raso até o mais fundo. Segura aí!", 1.26, .15),
  ("p10", "Décimo: a gente! Com cilindro, o recorde é trezentos e trinta e dois metros.", 1.26, .15),
  ("p9", "Nono: o pinguim-imperador! Quinhentos e sessenta e quatro. Já ganhou da gente.", 1.26, .15),
  ("p8", "Oitavo: tartaruga-de-couro, mil e duzentos! Aqui já não chega mais luz.", 1.26, .15),

@@ -25,8 +25,9 @@ class Est:
         s.maos = []
         for sg_ in (-1, 1):
             row = np.where(m[int(np.clip(s.fy + 30 + 380, 0, 759))])[0]; s.maos.append(((row.min() + 14 if sg_ < 0 else row.max() - 14) - 380, s.fy + 30))
-E_ = {k: Est(k) for k in ("SP", "BA", "RS", "MG", "AL", "SE", "PB")}
-CORE = {"SP": "#F0413A", "BA": "#FFC629", "RS": "#14B866", "MG": "#46BEE8", "AL": "#FF8A3D", "SE": "#E83E8C", "PB": "#9A5BE0"}
+E_ = {k: Est(k) for k in ("SP", "BA", "RS", "MG", "AL", "SE", "PB", "AM", "PA", "MT", "GO", "PR")}
+CORE = {"SP": "#F0413A", "BA": "#FFC629", "RS": "#14B866", "MG": "#46BEE8", "AL": "#FF8A3D", "SE": "#E83E8C", "PB": "#9A5BE0", "AM": "#14B866", "PA": "#FF8A3D", "MT": "#9A5BE0", "GO": "#F0413A", "PR": "#E83E8C"}
+MIST = ("AM", "PA", "MT", "GO", "PR")   # os mascarados da abertura (não são as respostas)
 def olho(c, x, y, r, look, modo, t):
     if modo == "zonzo":
         c.drawCircle(x, y, r, pt("#FFFFFF")); c.drawCircle(x, y, r, pt(INK, 255, True, r * .22)); q = skia.Path(); q.moveTo(x, y)
@@ -72,7 +73,7 @@ def pers(c, sg, x, y, sc, t, rot=0., modo="normal", look=(0, 0), membros=1., ext
                 q = skia.Path(); q.moveTo(fx, my - R * .55); q.cubicTo(fx + R, my - R * 1.1, fx + R * 1.3, my, fx + R * 2, my - R * .7); q.cubicTo(fx + R * 1.7, my + R * .8, fx + R * .5, my + R * .5, fx, my - R * .05); q.cubicTo(fx - R * .5, my + R * .5, fx - R * 1.7, my + R * .8, fx - R * 2, my - R * .7); q.cubicTo(fx - R * 1.3, my, fx - R, my - R * 1.1, fx, my - R * .55)
                 with At(c, 0, 0, 1, math.sin(t * 6) * 1.2): c.drawPath(q, pt("#5B2B14")); c.drawPath(q, pt(INK, 255, True, 8))
 # ---------- cenário e interface ----------
-CEN = {"q1": ("#FF8A3D", "#FF9D59"), "q2": ("#0E9F92", "#22B3A5"), "q3": ("#7D2F92", "#9140A6"), "q4": ("#FFBE1A", "#FFCD4A"), "q5": ("#2F6BFF", "#4C80FF"), "fim": ("#E8483F", "#F25F55")}
+CEN = {"ini": ("#FFBE1A", "#FFCD4A"), "q1": ("#FF8A3D", "#FF9D59"), "q2": ("#0E9F92", "#22B3A5"), "q3": ("#7D2F92", "#9140A6"), "q4": ("#FFBE1A", "#FFCD4A"), "q5": ("#2F6BFF", "#4C80FF"), "fim": ("#E8483F", "#F25F55")}
 def chao(c, y, col="#21123B"):
     c.drawOval(skia.Rect.MakeXYWH(150, y - 34, 780, 74), pt(col, 60))
 def pinos(c, n, t, ok):
@@ -89,6 +90,8 @@ def balao(c, k, t, x=392, y=1262, w=610, h=196, quando=0):
         cur.append(a)
         if a[0][-1] in ".!?:" or len(" ".join(z[0] for z in cur)) > 21 or (a[0][-1] == "," and len(cur) > 2): bl.append(cur); cur = []
     if cur: bl.append(cur)
+    for i in range(len(bl) - 1, 0, -1):          # palavra órfã volta pro bloco anterior
+        if len(bl[i]) == 1 and bl[i - 1][-1][0][-1] not in ".!?:": bl[i - 1] = bl[i - 1] + bl.pop(i)
     at = [b for b in bl if b[0][1] - .05 <= t]
     if not at: return
     b = at[-1]; t0 = b[0][1] - .05
@@ -140,10 +143,10 @@ def onda(c, x, y, u, col="#FFFFFF"):
     if 0 < u < 1: c.drawCircle(x, y, 60 + 420 * ez(u), pt(col, 255 * (1 - u), True, 30 * (1 - u) + 2))
 # ---------- cenas ----------
 def pergunta(c, k, t, g):
-    n = IDS.index(k) // 2; cols = CEN[k]; r = t - VD[k] - .05; tot = FIM[k] - INI[k] - VD[k] - .05; think = r >= 0
+    n = int(k[1]) - 1; cols = CEN[k]; r = t - VD[k] - .05; tot = FIM[k] - INI[k] - VD[k] - .05; think = r >= 0
     rays(c, t * 2.2, cols, 540, 760); dots(c, t, INK, 26); sem = 1 if think and r > tot - 1 else 0
     if k == "q1":
-        e = bk((t + .22) / .5, 1.5); z = 1.22 - .22 * io((t - 1.5) / .6); chao(c, 1190); pers(c, "SP", 540, 800 + (1 - e) * 300, 1.12 * z * (.55 + .45 * e), g, 4 * math.sin(g * 2.4), "normal", (math.sin(g * 2), -.1 + .5 * math.cos(g * 1.3)), braco="aponta" if t < 2.4 else "solto"); titulo(c, "QUE ESTADO", 540, 296, 118, CREAM, t + 2, -3); titulo(c, "É ESSE?", 540, 418, 118, SUN, t + 2, -3)
+        e = bk((t + .22) / .5, 1.5); z = 1.22 - .22 * io((t - .35) / .5); chao(c, 1190); pers(c, "SP", 540, 800 + (1 - e) * 300, 1.12 * z * (.55 + .45 * e), g, 4 * math.sin(g * 2.4), "normal", (math.sin(g * 2), -.1 + .5 * math.cos(g * 1.3)), braco="aponta" if t < 1.6 else "solto"); titulo(c, "QUE ESTADO", 540, 296, 118, CREAM, t + 2, -3); titulo(c, "É ESSE?", 540, 418, 118, SUN, t + 2, -3)
     elif k == "q2":
         a = 40 * t + 330 * max(0, t - .5) ** 1.02; titulo(c, "RODANDO!", 540, 305, 140, CREAM, t, 3)
         for i in range(3): c.drawArc(skia.Rect.MakeXYWH(540 - 375 - i * 30, 795 - 375 - i * 30, 750 + i * 60, 750 + i * 60), a * 1.0 + i * 120, 70, False, pt(CREAM, 190 - 40 * i, True, 16 - 3 * i))
@@ -172,7 +175,7 @@ def pergunta(c, k, t, g):
     if think: pavio(c, r, tot)
     else: balao(c, k, t)
 def resposta(c, k, t, g):
-    n = IDS.index(k) // 2; D = FIM[k] - INI[k]; novos = NOVO[k]; ant = [s for q in ("r1", "r2", "r3", "r4", "r5") if q < k for s in NOVO[q]]; q0 = "q" + k[1]; cols = CEN[q0]; T1 = .62; T2 = 1.12; nm = NOME[k]
+    n = int(k[1]) - 1; D = FIM[k] - INI[k]; novos = NOVO[k]; ant = [s for q in ("r1", "r2", "r3", "r4", "r5") if q < k for s in NOVO[q]]; q0 = "q" + k[1]; cols = CEN[q0]; T1 = .62; T2 = 1.12; nm = NOME[k]
     u = io((t - T1) / .32)
     def palco():
         rays(c, t * 7 + 3, cols, 540, 760, 22); dots(c, t, INK, 26); chao(c, 1165)
@@ -207,10 +210,34 @@ def final(c, k, t, g):
         with At(c, 660, 1150, a, -2 + 1.5 * math.sin(t * 5)): rr(c, -350, -66, 700, 132, 40, CREAM, ow=9, sh=13); text(c, "ACERTOU", -170, 0, "b", 50, INK); text(c, "DE 5?", 218, 0, "b", 50, INK)
         with At(c, 660 + 62, 1150, a * (1 + .12 * abs(math.sin(t * 6))), 8): c.drawCircle(0, 0, 50, pt(SUN)); c.drawCircle(0, 0, 50, pt(INK, 255, True, 8)); text(c, "?", 0, 0, "b", 66, INK)
     pinos(c, -1, g, 5); robot(c, 200, 1640, .98, t, "sapeca", BOCA[k](t), 0, (.6, -.6), "tchau" if t > tc else "aponta", tg=g); balao(c, k, t)
+def abertura(c, k, t, g):
+    """explica o jogo: o que é, quantas rodadas, quanto tempo"""
+    ac = lambda w: next(x[1] for x in WD[k] if x[0].lower().startswith(w)); t5, tf, t3, tv = ac("cinco") - .12, ac("só") - .05, ac("três") - .1, ac("valendo") - .05
+    cols = CEN["ini"]; mx = 1.0
+    if t < t5:
+        z = 1.05 + .05 * math.sin(g * 2.2); mapa(c, g, list(MIST), [])
+        for sg in MIST: ax, ay, as_ = alvo(sg); pers(c, sg, ax, ay, as_ * (1 + .06 * abs(math.sin(g * 5 + ax))), g + ax, 3 * math.sin(g * 4 + ax), "normal", (math.sin(g * 1.8), .3), membros=0, contorno=15)
+        titulo(c, "VOCÊ CONHECE", 540, 250, 118, CREAM, t + 2, -3); titulo(c, "O BRASIL?", 540, 375, 150, SUN, t + 2, -3)
+    else:
+        rays(c, t * 3, cols, 540, 760); dots(c, t, INK, 26); u5 = t - t5
+        for i, sg in enumerate(MIST):      # saltam do mapa e viram silhueta misteriosa
+            x1, y1 = [(200, 660), (540, 660), (880, 660), (370, 965), (710, 965)][i]; ax, ay, as_ = alvo(sg); v = io((u5 - .05 * i) / .42); x, y = ax + (x1 - ax) * v, ay + (y1 - ay) * v - 200 * math.sin(math.pi * v); e = E_[sg]; sc = as_ + (.40 - as_) * v; pu = 1 + .10 * abs(math.sin(g * 6 + i))
+            cor = CORE[sg]; CORE[sg] = hexm(cor, "#3A2A66", v); pers(c, sg, x, y, sc, g + i, 5 * math.sin(g * 3 + i), "normal", (math.sin(g * 2 + i), 0), membros=v, braco="alto" if t > tv else "solto", contorno=16); CORE[sg] = cor
+        if t < t3: titulo(c, "5 ESTADOS", 540, 290, 160, CREAM, u5, -3); (titulo(c, "SÓ PELO FORMATO", 540, 430, 92, NO, t - tf, -3) if t > tf else None)
+        elif t < tv:
+            titulo(c, "3 SEGUNDOS", 540, 290, 150, CREAM, t - t3, -3); titulo(c, "PRA CADA UM", 540, 425, 100, NO, t - t3 - .3, -3); a = bk((t - t3) / .35, 2.4)
+            with At(c, 540, 830, a * (1 + .05 * math.sin(g * 16)), 4 * math.sin(g * 9)): bomba(c, "3", g)
+        else: titulo(c, "VALENDO!", 540, 330, 190, NO, t - tv, -4); confete(c, t - tv)
+    robot(c, 200, 1640, .98, t, "festa" if t > tv else ("sapeca" if t < t5 else "feliz"), BOCA[k](t), 0, (.7, -.6), "alto" if t > tv else ("tchau" if t < 1.2 else "aponta"), tg=g); balao(c, k, t)
+def hexm(a, b, u): f = lambda h: [int(h[i:i + 2], 16) for i in (1, 3, 5)]; return "#%02X%02X%02X" % tuple(int(x + (y - x) * u) for x, y in zip(f(a), f(b)))
+def bomba(c, s, g):
+    c.drawCircle(10, 24, 208, pt(INK)); q = skia.Path(); q.moveTo(90, -170); q.quadTo(150, -290, 250, -250); c.drawPath(q, pt(INK, 255, True, 44)); c.drawPath(q, pt("#E9C08A", 255, True, 22)); rg = random.Random(int(g * 30))
+    for i in range(12): a = rg.uniform(0, 6.28); L = rg.uniform(30, 92); c.drawLine(250, -250, 250 + L * math.cos(a), -250 + L * math.sin(a), pt(rg.choice(["#FFFFFF", SUN, "#FF6B2B"]), 255, True, 11))
+    c.drawCircle(0, 0, 204, pt("#2C2350")); c.drawCircle(0, 0, 204, pt(INK, 255, True, 16)); c.drawOval(skia.Rect.MakeXYWH(-130, -140, 80, 54), pt("#FFFFFF", 150)); text(c, s, 0, 0, "b", 250, "#FFFFFF")
 def fn(c, g):
-    k = [i for i in IDS if INI[i] <= g + 1e-6][-1]; t = g - INI[k]; (final if k == "fim" else pergunta if k[0] == "q" else resposta)(c, k, t, g)
-    if k[0] in "qf" and k != "q1" and t < .3: faixa_t(c, t / .3, CEN[k], False)
-    if k[0] == "r":
+    k = [i for i in IDS if INI[i] <= g + 1e-6][-1]; t = g - INI[k]; (final if k == "fim" else abertura if k == "ini" else pergunta if k[0] == "q" else resposta)(c, k, t, g)
+    if k[0] in "qf" and t < .3: faixa_t(c, t / .3, CEN[k], False)
+    if k[0] == "r" or k == "ini":
         f = FIM[k] - g; nx = IDS[IDS.index(k) + 1]
         if f < .26: faixa_t(c, 1 - f / .26, CEN[nx], True)
     if k[0] == "r" and t < .1: c.drawColor(C("#FFFFFF", 200 * (1 - t / .1)))

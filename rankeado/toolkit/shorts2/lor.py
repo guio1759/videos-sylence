@@ -172,6 +172,8 @@ def balao(c, ws, vd, t, x=392, y=1262, w=610, h=196, quando=0):
         cur.append(a)
         if a[0][-1] in ".!?:" or len(" ".join(z[0] for z in cur)) > 21 or (a[0][-1] == "," and len(cur) > 2): bl.append(cur); cur = []
     if cur: bl.append(cur)
+    for i in range(len(bl) - 1, 0, -1):          # palavra órfã volta pro bloco anterior
+        if len(bl[i]) == 1 and bl[i - 1][-1][0][-1] not in ".!?:": bl[i - 1] = bl[i - 1] + bl.pop(i)
     at = [b for b in bl if b[0][1] - .05 <= t]
     if not at: return
     b = at[-1]; t0 = b[0][1] - .05

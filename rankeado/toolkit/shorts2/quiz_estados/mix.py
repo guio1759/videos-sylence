@@ -5,7 +5,8 @@ SR = 44100; T = json.load(open("tempo.json")); I, V, DT = T["ini"], T["vd"], T["
 for k in I: _, v = wavfile.read(f"v/{k}.wav"); v = v.astype(np.float32) / 32768; a = int(I[k] * SR); e = min(N, a + len(v)); voz[a:e] += v[:e - a]
 voz *= .9 / np.abs(voz).max()
 b = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", "/home/claude/musica/Puppy_Love.mp3", "-af", "highpass=f=45,equalizer=f=2600:t=q:w=1.1:g=-3", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"]); m = np.frombuffer(b, np.float32).copy(); ok = np.where(np.abs(m) > .01)[0]; m = m[ok[0]:][:N]; m = np.pad(m, (0, N - len(m))); m[-SR:] *= np.linspace(1, 0, SR)
-D = Diretor(voz, DT, longo=False); nv = 0
+D = Diretor(voz, DT, longo=False); nv = 0; w_ = lambda w: I["ini"] + next(x[1] for x in WD["ini"] if x[0].lower().startswith(w))
+D.add("lorota_bolha", w_("cinco"), prio=2); D.add("lorota_nariz_2", w_("três") - .3, prio=1); D.add("lorota_verdade_1", w_("valendo"), prio=3)
 D.add("lorota_vinheta", .02, prio=2)
 for j, k in enumerate(IDS):
     s = I[k]

@@ -8,13 +8,14 @@ COR = [("#8FE3F2", "#46BEE8"), ("#46BEE8", "#2B9CD8"), ("#2B9CD8", "#1F78C2"), (
 IN2 = dict(INI); IN2["p1"] -= .95   # a câmera chega antes no nº 1, pra sobrar suspense no "?"
 PASSO = 1900.   # px de mundo entre uma parada e outra
 def hexmix(a, b, u): f = lambda h: [int(h[i:i + 2], 16) for i in (1, 3, 5)]; return "#%02X%02X%02X" % tuple(int(x + (y - x) * u) for x, y in zip(f(a), f(b)))
+ac0 = lambda w: next(x[1] for x in WD["ini"] if x[0].lower().startswith(w)); TT, TF, TS = ac0("top") - .12, ac0("fundo.") - .1, ac0("segura") - .12
 def onde(g):
     """posição contínua na lista de paradas (0 = superfície). A viagem nunca para de vez: só desacelera"""
     k = [i for i in IDS if IN2[i] <= g + 1e-6][-1]; j = min(IDS.index(k), 11)
     if k == "fim": return 11.035
     t = g - IN2[k]
-    if j == 0: return .16 * io(t / 3.4) + .02 * t
-    a = (.16 + .07) if j == 1 else j - 1 + .035; D = (IN2[IDS[j + 1]] - IN2[k]); u = io(t / (.85 if j < 10 else 1.1)); return a + (j - .02 - a) * u + .055 * cl(t / D)
+    if j == 0: return .23 * io((t - TS) / (IN2["p10"] - TS))
+    a = (.16 + .07) if j == 1 else j - 1 + .035; D = (IN2[IDS[j + 1]] - IN2[k]); u = io(t / (.85 if j < 10 else 1.1)) if j > 1 else 1 - (1 - cl(t / .9)) ** 2; return a + (j - .02 - a) * u + .055 * cl(t / D)
 def prof(p):
     ks = [DEP[i] for i in IDS[:12]]; j = int(cl(p, 0, 10.999)); u = cl(p - j); return ks[j] + (ks[j + 1] - ks[j]) * cl(u / .97)
 # ---------- moradores (olhando pra esquerda; ~700 px; t anima) ----------
@@ -157,7 +158,7 @@ def fn(c, g):
         for i in range(6): x = 100 + i * 190 + 40 * math.sin(g * .7 + i); al = 62 * (1 - p / 2.4); poly(c, [(x, -20), (x + 90, -20), (x - 200, H + 20), (x - 470, H + 20)], pt("#FFFFFF", al))
     if k == "ini":                  # uma sombra enorme passa lá embaixo
         c.saveLayer(None, skia.Paint(Alpha=70, ColorFilter=skia.ColorFilters.Blend(C(INK), skia.BlendMode.kSrcIn)))
-        with At(c, 1500 - 470 * t, 1560 + 30 * math.sin(t), 1.5): cachalote(c, t)
+        with At(c, 1650 - 330 * t, 1400 + 30 * math.sin(t), 1.5): cachalote(c, t)
         c.restore()
     # paredões do cânion em 2 camadas, com movimento diferente
     for cama, (f, cor, w0) in enumerate(((.55, .10, 90), (1.0, .32, 40))):
@@ -187,7 +188,7 @@ def fn(c, g):
         if y0 > -300:
             c.save(); q = skia.Path(); q.moveTo(-10, -10); q.lineTo(W + 10, -10); [q.lineTo(x, y0 + 22 * math.sin(x * .011 + g * 2.6)) for x in range(W + 10, -20, -20)]; q.close(); c.clipPath(q, True); rays(c, g * 2, ("#FF8A3D", "#FF9D59"), 800, y0 - 60); c.drawCircle(800, y0 - 60, 150, pt(SUN)); c.drawCircle(800, y0 - 60, 150, pt(INK, 255, True, 10)); c.restore(); q2 = liso([(x, y0 + 22 * math.sin(x * .011 + g * 2.6)) for x in range(-60, W + 90, 60)], False); c.drawPath(q2, pt("#FFFFFF", 255, True, 24)); c.drawPath(q2, pt(INK, 255, True, 0.1))
     sx, sy = 330 + 16 * math.sin(g * .9), 1400
-    if k == "ini": sx += 0; sy = 1130 + 270 * io((t - .4) / 2.4)
+    if k == "ini": v_ = io((t - TS) / 1.05); sx = 540 - 210 * v_ if t > TT - .4 else 540; sx = 540 + (300 - 540) * io((t - TT + .3) / .5) * 1. + (330 - 300) * v_; sy = 860 + 540 * v_
     al = cl((p - 2.2) / 1.2); jj = min(11, max(1, round(p))); ID = IDS[jj]; ty = 740 + (jj - p) * PASSO; e_ = cl(1 - abs(jj - p) * 5)
     hx, hy = sx + 292 * math.cos(math.radians(5 * math.sin(g * 1.7))), sy + 45 + 24 * math.sin(math.radians(5 * math.sin(g * 1.7))) ; farol(c, hx, hy, 560, 740, al * (.35 + .65 * e_))
     for n in (jj - 1, jj, jj + 1):
@@ -205,14 +206,25 @@ def fn(c, g):
     # escuridão em volta da luz
     if al > 0:
         c.drawRect(skia.Rect.MakeWH(W, H), skia.Paint(Shader=skia.GradientShader.MakeRadial((560, 860), 1250, [C("#050212", 0), C("#050212", 40 * al), C("#050212", 225 * al)], [0, .5, 1])))
-    fu = p; k == "fim" or sub(c, sx, sy, t, g, BOCA[k](t), "tenso" if p > 8.6 or (k == "p8" and t > 2.6) else ("sapeca" if k == "ini" else "feliz"), fu, cl(vel * .6, 0, 1))
+    fu = p; k == "fim" or sub(c, sx, sy, t, g, BOCA[k](t), "tenso" if p > 8.6 or (k == "p8" and t > 2.6) else ("sapeca" if k == "ini" and t < TT else "feliz"), fu, cl(vel * .6, 0, 1))
     for i in range(7):              # bolhas do submarino
         v = (g * .7 + i / 7) % 1; c.drawCircle(sx - 250 - 30 * math.sin(i * 3 + g * 2), sy - 10 - 520 * v - vel * 160 * v, 8 + 20 * v, pt("#FFFFFF", 190 * (1 - v), True, 6))
     if .02 < p < .45 and k == "ini": pass
     # placa de profundidade: um número só, gigante, que nunca para
     m = DEP[IDS[jj]] if abs(jj - p) < .06 and k != "ini" else prof(p); s = f"{int(round(m)):,}".replace(",", ".") + " m"; perto = k not in ("ini", "fim") and abs(jj - p) < .06 and not (k == "p2" and jj == 10); pu = 1 + .05 * abs(math.sin(g * 22)) * cl(vel)
     if k != "fim":
-        if k == "ini" and t < 2.6: titulo(c, "ATÉ O FUNDO", 540, 250, 128, CREAM, t + 2, -3); titulo(c, "DO MAR!", 540, 385, 150, SUN, t + 2, -3)
+        if k == "ini":
+            if t < TT: titulo(c, "QUEM CHEGA", 540, 240, 128, CREAM, t + 2, -3); titulo(c, "MAIS FUNDO?", 540, 380, 140, SUN, t + 2, -3)
+            elif t < TS: titulo(c, "TOP 10", 540, 290, 220, SUN, t - TT, -3)
+            else: titulo(c, "SEGURA!", 540, 290, 200, CREAM, t - TS, -3)
+            if TT < t < TS + .5:    # a régua do ranking: do 10º (raso) ao 1º (fundo)
+                sai = io((t - TS) / .4)
+                for i in range(10):
+                    a = bk((t - TT - .055 * i) / .28, 2.2); foco = cl(1 - abs((t - TT - .5) / max(.1, TF - TT) * 9 - i) / 1.2) if t < TF + .3 else 0; ult = i == 9; y = 515 + i * 112
+                    if a > .02:
+                        if i < 9: c.drawLine(830 + 400 * sai, y + 30, 830 + 400 * sai, y + 90, pt("#FFFFFF", 200, True, 10))
+                        with At(c, 830 + 400 * sai, y, a * (1 + .28 * foco + (.35 + .06 * math.sin(g * 9) if ult and t > TF else 0)), (6 if i % 2 else -6)): c.drawCircle(4, 9, 47, pt(INK)); c.drawCircle(0, 0, 46, pt(SUN if ult else hexmix("#7FD8EE", "#1B2A66", i / 9))); c.drawCircle(0, 0, 46, pt(INK, 255, True, 9)); text(c, str(10 - i), 0, 0, "b", 52, INK if ult or i < 3 else "#FFFFFF")
+                if not sai: text(c, "RASO", 690, 515, "b", 44, CREAM, out=INK, ow=8); (text(c, "FUNDO", 672, 1523, "b", 44, SUN, out=INK, ow=8) if t > TF else None)
         else:
             with At(c, 540, 262, pu): titulo(c, s, 0, 0, 176, SUN if perto else CREAM, 9, 0, onda=False, mw=900)
     if k in NOME and g < IN2[IDS[IDS.index(k) + 1]]:
@@ -240,6 +252,8 @@ def fala(c, k, t):
         cur.append(a)
         if a[0][-1] in ".!?:" or len(" ".join(z[0] for z in cur)) > 19 or (a[0][-1] == "," and len(cur) > 2): bl.append(cur); cur = []
     if cur: bl.append(cur)
+    for i in range(len(bl) - 1, 0, -1):          # palavra órfã volta pro bloco anterior
+        if len(bl[i]) == 1 and bl[i - 1][-1][0][-1] not in ".!?:": bl[i - 1] = bl[i - 1] + bl.pop(i)
     at = [b for b in bl if b[0][1] - .05 <= t]
     if not at or t > VD[k] + .4: return
     b = at[-1]; t0 = b[0][1] - .05; tx = " ".join(z[0] for z in b); sz = min(66, 66 * 760 / tw(tx, "t", 66)); w = tw(tx, "t", sz) + 76; e = .84 + .16 * bk((t - t0) / .18, 3)
