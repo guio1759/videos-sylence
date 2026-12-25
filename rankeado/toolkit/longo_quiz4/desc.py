@@ -14,7 +14,7 @@ used = []
 for p in P:
     for k in (p[1], p[2]):
         if k and k in meta and k not in used: used.append(k)
-def clean(a): return re.sub(r"\.mw-parser-output.*?\}|©", "", a).replace("Unknown authorUnknown author", "autor desconhecido").strip()
+def clean(a): return re.sub(r"\.mw-parser-output.*$|©", "", a).replace("Unknown authorUnknown author", "autor desconhecido").strip()
 txt = ("Chama um amigo e joga junto: 30 afirmações sobre RECORDES DO MUNDO. Verdade ou mentira? Cada um anota, quem acertar mais ganha. "
        "Tem guepardo, Maracanã, Muralha da China, o jogo que terminou 149 a 0 e a maior palavra do português.\n\n"
        "Quantos pontos você fez? Comenta o placar (eu 28 × 20 meu amigo)!\n\n"
