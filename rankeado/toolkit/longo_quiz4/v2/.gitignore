@@ -1,0 +1,11 @@
+v/
+sc/
+vid
+fotos
+__pycache__/
+*.wav
+*.mp4
+*.log
+*.mbtree
+list.txt
+w0.json

@@ -24,13 +24,15 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 SR = 44100
 # família: (dB abaixo do pico da voz, prioridade, intervalo mínimo do MESMO som em s, duração máx em s)
 FAM = {"clima": (-9, 9, 40, 2.2), "impacto": (-10, 7, 12, 1.5), "revela": (-13, 6, 5, 1.2), "passagem": (-17, 4, 3, 0.8),
-       "toque": (-19, 3, 2, 0.4), "contagem": (-23, 2, 0, 0.12), "ambiente": (-32, 1, 0, 12)}
+       "toque": (-19, 3, 2, 0.4), "contagem": (-23, 2, 0, 0.12), "ambiente": (-32, 1, 0, 12),
+       # família "melodia" (25/12/2026): sons afinados do mascote Lorota (marimba/bolha), tocam como notas da trilha, sem bater em teto de minuto
+       "melodia": (-18, 5, 0.5, 1.4), "mascote": (-15, 7, 8, 1.4)}
 DE = {}
 for f, ns in {"clima": "torcida_aww torcida_comemora torcida_grita_gol torcida_grito_homens torcida_reacao_gol explosao buzzer grito",
               "impacto": "bass_hit tambor_impacto whoosh_boom stinger_3 carimbo riser porta_chute apito_juiz",
-              "revela": "ding apito_curto glitch_1 chute_bola_1 chute_bola_2 camera_click obturador coracao_batida coracao_rapido",
-              "passagem": "whoosh_1 whoosh_2 whoosh_3 whoosh_grave swipe_rapido", "toque": "pop_1 swish_1 digitando sussurros",
-              "contagem": "tique tecla", "ambiente": "estadio_ambiente san_siro_derby"}.items():
+              "passagem": "whoosh_1 whoosh_2 whoosh_3 whoosh_grave swipe_rapido lorota_vento", "toque": "pop_1 swish_1 digitando sussurros",
+              "contagem": "tique tecla", "melodia": "lorota_tempo_1 lorota_tempo_2 lorota_tempo_3 lorota_tempo_4 lorota_tempo_5 lorota_bolha lorota_bipe",
+              "revela": "ding apito_curto glitch_1 chute_bola_1 chute_bola_2 camera_click obturador coracao_batida coracao_rapido", "mascote": "lorota_verdade_1 lorota_verdade_2 lorota_verdade_3 lorota_nariz_1 lorota_nariz_2 lorota_nariz_3 lorota_vinheta", "ambiente": "estadio_ambiente san_siro_derby"}.items():
     for n in ns.split(): DE[n] = f
 VAR = {"passagem": ["whoosh_2", "whoosh_1", "whoosh_3", "swipe_rapido"]}
 
@@ -62,8 +64,8 @@ class Diretor:
             if f in VAR: alvo = [n] + [v for v in VAR[f] if v != n]
             esc = next((a for a in alvo if all(abs(t - u) >= FAM[f][2] for u in ult.get(a, []))), None)
             if esc is None: self.cortes["repetido"] += 1; continue
-            if f != "contagem":
-                viz = sorted([x[0] for x in ok if x[2] not in ("contagem", "ambiente") and abs(t - x[0]) < 60] + [t])
+            if f not in ("contagem", "melodia"):
+                viz = sorted([x[0] for x in ok if x[2] not in ("contagem", "ambiente", "melodia") and abs(t - x[0]) < 60] + [t])
                 if any(sum(1 for y in viz if x0 <= y < x0 + 60) > self.teto for x0 in viz): self.cortes["teto por minuto"] += 1; continue
             if f == "clima": nc += 1
             e[1] = esc; ult.setdefault(esc, []).append(t); ok.append(e)
