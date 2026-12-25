@@ -13,6 +13,15 @@ Usuário, sobre o longo da luz vampira: "ngm sabe oq é Colares, então dificilm
 5. **Prova obrigatória**: antes de produzir, escrever 5 títulos e responder para cada um: "alguém de 15 anos em qualquer estado, sem contexto, entende em 2 segundos e sente que podia ser com ele?" Só segue com SIM claro; se nenhum passar, trocar o TEMA, não só o título. Registrar aqui no manual o título escolhido e o porquê, e pôr na mensagem final ao usuário a linha "Identificação: …".
 6. **Números (views dos longos até 25/12, Metricool; os mais novos ainda crescem)**: cama virada pra porta 623 · Pisadeira/dormir de barriga pra cima 475 · Loira do Banheiro 422 · tio na lua cheia 352 · chinelo virado 285 · telhado 220 · Matinta 163 · espelho 85 (3 dias) · O Chamado 44. Quem lidera é lenda ou hábito que todo mundo conhece. Identificação é condição para o clique, não garantia: gancho e thumb continuam contando.
 
+## 🔊 SOM DE TERROR (pedido do usuário 25/12/2026) — OBRIGATÓRIO em todo longo e short do Contos
+Usuário: "vc só tem um de susto que é uma pessoa gritando, vc colocou isso até quando a luz chegou, nada a ver".
+- **O som é da COISA que aparece, não um susto genérico.** Luz = som de luz/OVNI; porta = porta; bicho = bicho; aproximação = crescendo; aparição = batida/susto sem voz. Grito, risada e choro SÓ quando tem alguém em cena fazendo aquilo naquele instante. Se a frase diz "não conseguiu gritar", grito é proibido (erro do short 1 da luz vampira; corrigido no `_v2`).
+- **Biblioteca nova: assets/sfx_terror (125 sons)** + catalogo.json (tipo, uso, pico, crédito) + `toolkit/common/som_terror.py` (ler o cabeçalho). `python3 toolkit/common/som_terror.py luz_ovni` lista um tipo. Tipos: susto, batida, sobe, luz_ovni, fantasma, criatura, voz_humana, risada, objeto, coracao, clima, passagem, aviso.
+- **Usar a classe `Terror`** no mix.py novo no lugar de `("grito", …)` e `("stinger_3", …)` repetidos: ela põe o PICO do som no quadro do corte, recusa voz/risada/criatura sem `quem=`, recusa susto repetido e limita grito e susto grande. NÃO copiar a lista de efeitos do colares2/mix.py (tem 3 gritos sem ninguém gritando).
+- Variar: nunca o mesmo susto duas vezes no vídeo e não abrir dois vídeos seguidos com o mesmo som. Anotar aqui os sustos usados em cada história. Silêncio de 0,5 a 1 s antes do susto assusta mais que volume.
+- `assets/sfx/sussurros.wav` soa como fungada/ronco, não sussurro: não usar como sussurro. Continua valendo o SOM LIMPO do CANAIS.md (voz sempre na frente).
+- Clone parcial: incluir `/assets/sfx_terror/` no sparse-checkout. 12 sons vieram de dois vídeos do usuário (@doriangrowth e @anomal1ng, oferecidos como grátis, licença não confirmada; estão marcados no catálogo); os outros são CC0 do OpenGameArt ou montagem nossa.
+
 ## 🦴 PEDIDO DO USUÁRIO 22/12/2026 (depois de ver Colares) — VALE PARA TODOS OS PRÓXIMOS VÍDEOS, acima de tudo abaixo
 Gostou muito do visual ("ficou muito bom, de verdade"): manter a arte pintada, a luz e os rostos vivos do motor PINTURA VIVA. Melhorar 3 coisas:
 
@@ -424,7 +433,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - Vozes: Brian (narrador), Israel b9WZGn6U6yGxqFJBqfPP (capitão), Joel 1CWqQZXgRzahz8DfQHYe (coronel).
 - Longo: "NÃO DURMA em Colares: a LUZ VAMPIRA Que a FAB Investigou", 8:09, qui 24/12 21:00 (contos/2026-12/Colares_LONGO.mp4 + Colares_thumb.jpg), uuid -1711307521277082748. TÍTULO TROCADO em 25/12 a pedido do usuário (tinha 8 views em ~12 h): "A Luz Que Atacava Quem DORMIA (Caso REAL no Brasil)" (vídeo 22dkV-xDS8U)
 - Shorts (contos/2026-12/Colares_shortN.mp4), IG Reel + TikTok + YT Short:
-  1 sex 25/12 12:00 "Se uma Luz Entrar Pela Telha de Madrugada… NÃO FIQUE NA REDE" (-8050552520355591563)
+  1 sex 25/12 12:00 "Se uma Luz Entrar Pela Telha de Madrugada… NÃO FIQUE NA REDE" (-8050552520355591563) — trocado em 25/12 por Colares_short1_v2.mp4 (sem o grito), mesmo uuid
   2 sex 19:00 "Ele Pediu Pra Luz Chegar Perto… E ELA VEIO" (-8805457224561113756)
   3 sáb 26/12 12:00 "Se Ouvir um ZUMBIDO em Cima de Você… NÃO OLHE PRA CIMA" (-7301425105998361973)
   4 sáb 19:00 "A Médica Achou DOIS FURINHOS na Pele Deles" (5185881350719882237)

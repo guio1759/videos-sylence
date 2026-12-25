@@ -1,0 +1,1002 @@
+{
+"alerta_3_tons": {
+"arq": "alerta_3_tons.wav",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"dur": 1.12,
+"pico": 0,
+"tipo": "aviso",
+"uso": "aviso na TV/rádio/celular"
+},
+"arranha_1": {
+"arq": "arranha_1.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/scrapes",
+"dur": 1.14,
+"pico": 0,
+"tipo": "objeto",
+"uso": "unha/garra arranhando"
+},
+"arranha_2": {
+"arq": "arranha_2.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/scrapes",
+"dur": 1.28,
+"pico": 0,
+"tipo": "objeto",
+"uso": "unha/garra arranhando"
+},
+"batida_aguda_1": {
+"arq": "batida_aguda_1.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.27,
+"pico": 0.38,
+"tipo": "batida",
+"uso": "rosto/olhos aparecem de repente"
+},
+"batida_aguda_2": {
+"arq": "batida_aguda_2.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.14,
+"pico": 0.41,
+"tipo": "batida",
+"uso": "rosto/olhos aparecem de repente"
+},
+"batida_aguda_3": {
+"arq": "batida_aguda_3.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 3.09,
+"pico": 0.45,
+"tipo": "batida",
+"uso": "rosto/olhos aparecem de repente"
+},
+"batida_aguda_4": {
+"arq": "batida_aguda_4.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.13,
+"pico": 0.66,
+"tipo": "batida",
+"uso": "rosto/olhos aparecem de repente"
+},
+"batida_aguda_5": {
+"arq": "batida_aguda_5.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.23,
+"pico": 0.5,
+"tipo": "batida",
+"uso": "rosto/olhos aparecem de repente"
+},
+"batida_aguda_6": {
+"arq": "batida_aguda_6.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.14,
+"pico": 0.68,
+"tipo": "batida",
+"uso": "rosto/olhos aparecem de repente"
+},
+"batida_grave_1": {
+"arq": "batida_grave_1.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.42,
+"pico": 0.33,
+"tipo": "batida",
+"uso": "algo pesado aparece, porta bate, revelação séria"
+},
+"batida_grave_2": {
+"arq": "batida_grave_2.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.19,
+"pico": 0.49,
+"tipo": "batida",
+"uso": "algo pesado aparece, porta bate, revelação séria"
+},
+"batida_grave_3": {
+"arq": "batida_grave_3.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.38,
+"pico": 0.37,
+"tipo": "batida",
+"uso": "algo pesado aparece, porta bate, revelação séria"
+},
+"batida_grave_4": {
+"arq": "batida_grave_4.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.07,
+"pico": 0.37,
+"tipo": "batida",
+"uso": "algo pesado aparece, porta bate, revelação séria"
+},
+"batida_grave_5": {
+"arq": "batida_grave_5.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.24,
+"pico": 0.6,
+"tipo": "batida",
+"uso": "algo pesado aparece, porta bate, revelação séria"
+},
+"batida_grave_6": {
+"arq": "batida_grave_6.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 3.79,
+"pico": 0.6,
+"tipo": "batida",
+"uso": "algo pesado aparece, porta bate, revelação séria"
+},
+"batida_media_1": {
+"arq": "batida_media_1.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.6,
+"pico": 0.28,
+"tipo": "batida",
+"uso": "virada, corte para a coisa errada na cena"
+},
+"batida_media_2": {
+"arq": "batida_media_2.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 3.93,
+"pico": 0.26,
+"tipo": "batida",
+"uso": "virada, corte para a coisa errada na cena"
+},
+"batida_media_3": {
+"arq": "batida_media_3.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 3.66,
+"pico": 0.27,
+"tipo": "batida",
+"uso": "virada, corte para a coisa errada na cena"
+},
+"batida_media_4": {
+"arq": "batida_media_4.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 3.79,
+"pico": 0.54,
+"tipo": "batida",
+"uso": "virada, corte para a coisa errada na cena"
+},
+"batida_media_5": {
+"arq": "batida_media_5.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.0,
+"pico": 0.52,
+"tipo": "batida",
+"uso": "virada, corte para a coisa errada na cena"
+},
+"batida_media_6": {
+"arq": "batida_media_6.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.5,
+"pico": 0.57,
+"tipo": "batida",
+"uso": "virada, corte para a coisa errada na cena"
+},
+"cantarolar_macabro": {
+"arq": "cantarolar_macabro.ogg",
+"credito": "Nocturnal_Vanguard — CC0 — https://opengameart.org/content/ghostly-humming",
+"dur": 9.0,
+"pico": 0,
+"tipo": "voz_humana",
+"uso": "alguém cantarola fora de cena"
+},
+"choro_fraco": {
+"arq": "choro_fraco.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/undead-moans",
+"dur": 1.87,
+"pico": 0,
+"tipo": "voz_humana",
+"uso": "alguém choraminga"
+},
+"chuva_trovao": {
+"arq": "chuva_trovao.ogg",
+"credito": "WuxiaScrub — CC0 — https://opengameart.org/content/rain-long-thunder",
+"dur": 32.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "chuva com trovão longo"
+},
+"clima_baleia": {
+"arq": "clima_baleia.ogg",
+"credito": "Independent.nu — CC0 — https://opengameart.org/content/4-atmospheric-ghostly-loops",
+"dur": 20.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "mata/neblina, triste"
+},
+"clima_canto": {
+"arq": "clima_canto.ogg",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/background-voices",
+"dur": 32.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "ritual, reza estranha"
+},
+"clima_demonio": {
+"arq": "clima_demonio.ogg",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/monster-or-beast-sounds",
+"dur": 14.77,
+"pico": 0,
+"tipo": "clima",
+"uso": "possessão, ritual"
+},
+"clima_desespero": {
+"arq": "clima_desespero.ogg",
+"credito": "Tsorthan Grove — CC0 — https://opengameart.org/content/depth-of-despair",
+"dur": 32.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "solidão, pós-morte"
+},
+"clima_fera_longe": {
+"arq": "clima_fera_longe.ogg",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/background-voices",
+"dur": 15.62,
+"pico": 0,
+"tipo": "clima",
+"uso": "mata com criatura"
+},
+"clima_gongo_longe": {
+"arq": "clima_gongo_longe.ogg",
+"credito": "Independent.nu — CC0 — https://opengameart.org/content/4-atmospheric-ghostly-loops",
+"dur": 20.04,
+"pico": 0,
+"tipo": "clima",
+"uso": "cemitério, igreja"
+},
+"clima_masmorra": {
+"arq": "clima_masmorra.ogg",
+"credito": "JaggedStone — CC0 — https://opengameart.org/content/loopable-dungeon-ambience",
+"dur": 32.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "corredor, casarão"
+},
+"clima_sirene": {
+"arq": "clima_sirene.ogg",
+"credito": "TinyWorlds — CC0 — https://opengameart.org/content/horror-sfx",
+"dur": 23.42,
+"pico": 0,
+"tipo": "clima",
+"uso": "cidade em alerta"
+},
+"clima_subterraneo": {
+"arq": "clima_subterraneo.ogg",
+"credito": "Independent.nu — CC0 — https://opengameart.org/content/4-atmospheric-ghostly-loops",
+"dur": 20.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "porão, caverna"
+},
+"clima_tempo_reverso": {
+"arq": "clima_tempo_reverso.ogg",
+"credito": "isaiah658 — CC0 — https://opengameart.org/content/reversing-time-stuck-in-time",
+"dur": 21.33,
+"pico": 0,
+"tipo": "clima",
+"uso": "lembrança, sonho"
+},
+"clima_terror": {
+"arq": "clima_terror.ogg",
+"credito": "techiew — CC0 — https://opengameart.org/content/ambient-horror",
+"dur": 22.01,
+"pico": 0,
+"tipo": "clima",
+"uso": "fundo geral"
+},
+"clima_tremor": {
+"arq": "clima_tremor.ogg",
+"credito": "pacote \"Rumbling sound effects\" — CC0 — https://opengameart.org/content/rumbling-sound-effects",
+"dur": 32.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "grave constante, ameaça"
+},
+"coracao_lento": {
+"arq": "coracao_lento.wav",
+"credito": "bart — CC0 — https://opengameart.org/content/heartbeat-sounds",
+"dur": 1.8,
+"pico": 0,
+"tipo": "coracao",
+"uso": "medo do protagonista; emendar em loop"
+},
+"coracao_rapido_eco": {
+"arq": "coracao_rapido_eco.wav",
+"credito": "bart — CC0 — https://opengameart.org/content/heartbeat-sounds",
+"dur": 1.13,
+"pico": 0,
+"tipo": "coracao",
+"uso": "medo do protagonista; emendar em loop"
+},
+"coracao_som": {
+"arq": "coracao_som.wav",
+"credito": "Independent.nu — CC0 — https://opengameart.org/content/heartbeat-single-sound",
+"dur": 3.04,
+"pico": 0,
+"tipo": "coracao",
+"uso": "medo do protagonista; emendar em loop"
+},
+"corrente_puxa": {
+"arq": "corrente_puxa.wav",
+"credito": "bart — CC0 — https://opengameart.org/content/chain-winch-sounds",
+"dur": 2.51,
+"pico": 0,
+"tipo": "objeto",
+"uso": "corrente, poço, guincho"
+},
+"criatura_rosna_baixo": {
+"arq": "criatura_rosna_baixo.wav",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/silent-beast-growls4",
+"dur": 2.6,
+"pico": 0,
+"tipo": "criatura",
+"uso": "bicho escondido no escuro"
+},
+"criatura_rosna_perto": {
+"arq": "criatura_rosna_perto.wav",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/silent-beast-growls4",
+"dur": 1.84,
+"pico": 0,
+"tipo": "criatura",
+"uso": "bicho já perto"
+},
+"demonio_rosna": {
+"arq": "demonio_rosna.wav",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/monster-or-beast-sounds",
+"dur": 5.38,
+"pico": 0,
+"tipo": "criatura",
+"uso": "demônio, possessão"
+},
+"destranca": {
+"arq": "destranca.wav",
+"credito": "Cough-E — CC0 — https://opengameart.org/content/door-lock-sounds",
+"dur": 0.47,
+"pico": 0,
+"tipo": "objeto",
+"uso": "chave destranca"
+},
+"estouro_curto": {
+"arq": "estouro_curto.wav",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"dur": 0.71,
+"pico": 0.13,
+"tipo": "batida",
+"uso": "corte seco para o susto"
+},
+"fantasma_aaah": {
+"arq": "fantasma_aaah.wav",
+"credito": "Timopy — CC0 — https://opengameart.org/content/misc-sfx-pack",
+"dur": 2.36,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "aparição"
+},
+"fantasma_agudo": {
+"arq": "fantasma_agudo.ogg",
+"credito": "Fupi — CC0 — https://opengameart.org/content/scary-high-pitched-ghost",
+"dur": 12.0,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "lamento longo, fundo de assombração"
+},
+"fantasma_chamado": {
+"arq": "fantasma_chamado.wav",
+"credito": "Sorth — CC0 — https://opengameart.org/content/ghost-voice-pack",
+"dur": 4.51,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "voz do além sem palavra"
+},
+"fantasma_coro": {
+"arq": "fantasma_coro.wav",
+"credito": "Timopy — CC0 — https://opengameart.org/content/misc-sfx-pack",
+"dur": 2.51,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "várias almas"
+},
+"fantasma_espirito": {
+"arq": "fantasma_espirito.wav",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/monster-or-beast-sounds",
+"dur": 1.27,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "espírito ataca"
+},
+"fantasma_estatica": {
+"arq": "fantasma_estatica.wav",
+"credito": "Sorth — CC0 — https://opengameart.org/content/ghost-voice-pack",
+"dur": 3.6,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "voz no rádio/telefone"
+},
+"fantasma_gemido_1": {
+"arq": "fantasma_gemido_1.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/ghost-monster-voice-moaning-growling",
+"dur": 2.97,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "assombração por perto, sem corpo"
+},
+"fantasma_gemido_2": {
+"arq": "fantasma_gemido_2.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/ghost-monster-voice-moaning-growling",
+"dur": 4.94,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "assombração por perto, sem corpo"
+},
+"fantasma_gemido_3": {
+"arq": "fantasma_gemido_3.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/ghost-monster-voice-moaning-growling",
+"dur": 5.73,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "assombração por perto, sem corpo"
+},
+"fantasma_gemido_4": {
+"arq": "fantasma_gemido_4.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/ghost-monster-voice-moaning-growling",
+"dur": 4.87,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "assombração por perto, sem corpo"
+},
+"fantasma_respira": {
+"arq": "fantasma_respira.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/ghost-breath",
+"dur": 3.37,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "respiração atrás da pessoa"
+},
+"fantasma_sopro": {
+"arq": "fantasma_sopro.wav",
+"credito": "Ogrebane — CC0 — https://opengameart.org/content/ghost",
+"dur": 2.83,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "passa voando, arrepio"
+},
+"fantasma_susurro_grave": {
+"arq": "fantasma_susurro_grave.wav",
+"credito": "Sorth — CC0 — https://opengameart.org/content/ghost-voice-pack",
+"dur": 3.79,
+"pico": 0,
+"tipo": "fantasma",
+"uso": "presença respirando"
+},
+"fera_1": {
+"arq": "fera_1.wav",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/monster-or-beast-sounds",
+"dur": 2.28,
+"pico": 0,
+"tipo": "criatura",
+"uso": "criatura ameaça"
+},
+"fera_2": {
+"arq": "fera_2.wav",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/monster-or-beast-sounds",
+"dur": 2.77,
+"pico": 0,
+"tipo": "criatura",
+"uso": "criatura ameaça"
+},
+"fera_3": {
+"arq": "fera_3.wav",
+"credito": "pauliuw — CC0 — https://opengameart.org/content/monster-or-beast-sounds",
+"dur": 2.67,
+"pico": 0,
+"tipo": "criatura",
+"uso": "criatura ameaça"
+},
+"fera_ruge_1": {
+"arq": "fera_ruge_1.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/bear-growls",
+"dur": 1.07,
+"pico": 0,
+"tipo": "criatura",
+"uso": "ataque"
+},
+"fera_ruge_2": {
+"arq": "fera_ruge_2.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/bear-growls",
+"dur": 1.19,
+"pico": 0,
+"tipo": "criatura",
+"uso": "ataque"
+},
+"gemido_dor": {
+"arq": "gemido_dor.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/undead-moans",
+"dur": 1.51,
+"pico": 0,
+"tipo": "voz_humana",
+"uso": "pessoa ferida/fraca"
+},
+"gongo": {
+"arq": "gongo.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.69,
+"pico": 0.32,
+"tipo": "batida",
+"uso": "título, morte, revelação solene"
+},
+"grito_menina": {
+"arq": "grito_menina.wav",
+"credito": "Ferk — CC0 — https://opengameart.org/content/girly-scream",
+"dur": 0.66,
+"pico": 0,
+"tipo": "voz_humana",
+"uso": "menina/moça grita NA CENA"
+},
+"grito_mulher": {
+"arq": "grito_mulher.wav",
+"credito": "Nocturnal_Vanguard — CC0 — https://opengameart.org/content/female-scream-1",
+"dur": 0.96,
+"pico": 0,
+"tipo": "voz_humana",
+"uso": "mulher grita NA CENA"
+},
+"laje_tumulo": {
+"arq": "laje_tumulo.wav",
+"credito": "bonebrah — CC0 — https://opengameart.org/content/stone-door",
+"dur": 1.53,
+"pico": 0,
+"tipo": "objeto",
+"uso": "túmulo/pedra arrastando"
+},
+"lobo_rosnado": {
+"arq": "lobo_rosnado.wav",
+"credito": "CaveboyTup — CC0 — https://opengameart.org/content/wolf-monster-sound",
+"dur": 1.5,
+"pico": 0,
+"tipo": "criatura",
+"uso": "lobisomem, cachorro do mal"
+},
+"luz_ovni_1": {
+"arq": "luz_ovni_1.ogg",
+"credito": "FrogPog — CC0 — https://opengameart.org/content/inoplanetyane-strashilka",
+"dur": 15.36,
+"pico": 0,
+"tipo": "luz_ovni",
+"uso": "luz/OVNI pairando"
+},
+"luz_ovni_2": {
+"arq": "luz_ovni_2.ogg",
+"credito": "TinyWorlds — CC0 — https://opengameart.org/content/horror-sfx",
+"dur": 15.79,
+"pico": 0,
+"tipo": "luz_ovni",
+"uso": "luz/OVNI chegando, teremim"
+},
+"luz_vento_estranho": {
+"arq": "luz_vento_estranho.wav",
+"credito": "remaxim — CC0 — https://opengameart.org/content/short-wind-sound",
+"dur": 2.38,
+"pico": 0,
+"tipo": "luz_ovni",
+"uso": "luz passando rápido"
+},
+"macaneta": {
+"arq": "macaneta.wav",
+"credito": "Cough-E — CC0 — https://opengameart.org/content/door-lock-sounds",
+"dur": 0.8,
+"pico": 0,
+"tipo": "objeto",
+"uso": "alguém tenta abrir a porta trancada"
+},
+"madeira_geme": {
+"arq": "madeira_geme.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/tree-creaking",
+"dur": 6.58,
+"pico": 0,
+"tipo": "objeto",
+"uso": "árvore, telhado, casa velha"
+},
+"metal_tine_1": {
+"arq": "metal_tine_1.wav",
+"credito": "bart — CC0 — https://opengameart.org/content/31-pings-and-metal-filing-sounds",
+"dur": 2.2,
+"pico": 0,
+"tipo": "objeto",
+"uso": "faca, corrente, metal"
+},
+"metal_tine_2": {
+"arq": "metal_tine_2.wav",
+"credito": "bart — CC0 — https://opengameart.org/content/31-pings-and-metal-filing-sounds",
+"dur": 2.37,
+"pico": 0,
+"tipo": "objeto",
+"uso": "metal caindo longe"
+},
+"monstro_ataca": {
+"arq": "monstro_ataca.wav",
+"credito": "Darsycho — CC0 — https://opengameart.org/content/monster-snarls",
+"dur": 6.71,
+"pico": 0,
+"tipo": "criatura",
+"uso": "ataque longo"
+},
+"morto_vivo_fome": {
+"arq": "morto_vivo_fome.ogg",
+"credito": "Darsycho — CC0 — https://opengameart.org/content/hungry-ghoul",
+"dur": 9.0,
+"pico": 0,
+"tipo": "criatura",
+"uso": "corpo-seco comendo/andando"
+},
+"morto_vivo_geme": {
+"arq": "morto_vivo_geme.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/undead-moans",
+"dur": 2.09,
+"pico": 0,
+"tipo": "criatura",
+"uso": "corpo-seco, morto andando"
+},
+"nave_ameaca": {
+"arq": "nave_ameaca.ogg",
+"credito": "aquinn — CC0 — https://opengameart.org/content/space-impending-danger-sfx",
+"dur": 20.0,
+"pico": 0,
+"tipo": "luz_ovni",
+"uso": "máquina enorme no céu"
+},
+"ofego_morrendo": {
+"arq": "ofego_morrendo.wav",
+"credito": "Vinrax — CC0 — https://opengameart.org/content/radio-death-sound",
+"dur": 5.42,
+"pico": 0,
+"tipo": "voz_humana",
+"uso": "pessoa sem ar"
+},
+"passagem_sombria_1": {
+"arq": "passagem_sombria_1.wav",
+"credito": "Ogrebane — CC0 — https://opengameart.org/content/dark-ambiences",
+"dur": 3.36,
+"pico": 0.5,
+"tipo": "passagem",
+"uso": "transição com grave"
+},
+"passagem_sombria_2": {
+"arq": "passagem_sombria_2.wav",
+"credito": "Ogrebane — CC0 — https://opengameart.org/content/dark-ambiences",
+"dur": 1.59,
+"pico": 0.35,
+"tipo": "passagem",
+"uso": "sopro rápido entre cenas"
+},
+"passagem_sombria_3": {
+"arq": "passagem_sombria_3.wav",
+"credito": "Ogrebane — CC0 — https://opengameart.org/content/dark-ambiences",
+"dur": 1.32,
+"pico": 0.23,
+"tipo": "passagem",
+"uso": "sopro rápido entre cenas"
+},
+"porta_bate": {
+"arq": "porta_bate.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/door-open-door-close-set",
+"dur": 0.65,
+"pico": 0,
+"tipo": "objeto",
+"uso": "porta fecha com força"
+},
+"porta_elevador": {
+"arq": "porta_elevador.wav",
+"credito": "sinny — CC0 — https://opengameart.org/content/old-elevator-door",
+"dur": 3.08,
+"pico": 0,
+"tipo": "objeto",
+"uso": "portão/elevador velho"
+},
+"porta_fecha": {
+"arq": "porta_fecha.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/door-open-door-close-set",
+"dur": 0.73,
+"pico": 0,
+"tipo": "objeto",
+"uso": "porta fecha"
+},
+"porta_range_curto": {
+"arq": "porta_range_curto.wav",
+"credito": "StarNinjas — CC0 — https://opengameart.org/content/4-door-closes",
+"dur": 0.63,
+"pico": 0,
+"tipo": "objeto",
+"uso": "porta mexe sozinha"
+},
+"porta_range_longo": {
+"arq": "porta_range_longo.wav",
+"credito": "w.forster.1@gmail.com — CC0 — https://opengameart.org/content/creaky-door-hinge-spooky",
+"dur": 4.32,
+"pico": 0,
+"tipo": "objeto",
+"uso": "porta abrindo devagar"
+},
+"pulso_distorcido": {
+"arq": "pulso_distorcido.wav",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"dur": 2.11,
+"pico": 0,
+"tipo": "luz_ovni",
+"uso": "presença estranha, luz, aparelho falhando"
+},
+"rangido_tenso": {
+"arq": "rangido_tenso.wav",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"dur": 2.54,
+"pico": 0,
+"tipo": "objeto",
+"uso": "rangido musical, porta/casa velha"
+},
+"risada_bruxa": {
+"arq": "risada_bruxa.wav",
+"credito": "AntumDeluge — CC0 — https://opengameart.org/content/witch-cackle",
+"dur": 1.16,
+"pico": 0,
+"tipo": "risada",
+"uso": "quem ri tem que ser a criatura/vilão da cena"
+},
+"risada_curta": {
+"arq": "risada_curta.wav",
+"credito": "Nocturnal_Vanguard — CC0 — https://opengameart.org/content/evil-cackle-laugh-2",
+"dur": 2.34,
+"pico": 0,
+"tipo": "risada",
+"uso": "quem ri tem que ser a criatura/vilão da cena"
+},
+"risada_fantasma": {
+"arq": "risada_fantasma.wav",
+"credito": "Nocturnal_Vanguard — CC0 — https://opengameart.org/content/ghostly-cackle-laugh-1",
+"dur": 3.66,
+"pico": 0,
+"tipo": "risada",
+"uso": "quem ri tem que ser a criatura/vilão da cena"
+},
+"risada_longa": {
+"arq": "risada_longa.ogg",
+"credito": "Nocturnal_Vanguard — CC0 — https://opengameart.org/content/evil-cackle-laugh-1",
+"dur": 8.65,
+"pico": 0,
+"tipo": "risada",
+"uso": "quem ri tem que ser a criatura/vilão da cena"
+},
+"risada_vilao": {
+"arq": "risada_vilao.wav",
+"credito": "qubodup — CC0 — https://opengameart.org/content/evil-laughter",
+"dur": 4.23,
+"pico": 0,
+"tipo": "risada",
+"uso": "quem ri tem que ser a criatura/vilão da cena"
+},
+"riser_suspense": {
+"arq": "riser_suspense.wav",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"dur": 2.54,
+"pico": 2.28,
+"tipo": "sobe",
+"uso": "tensão crescendo até um corte (termina seco)"
+},
+"sino_sombrio": {
+"arq": "sino_sombrio.ogg",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"dur": 8.66,
+"pico": 0,
+"tipo": "clima",
+"uso": "descoberta triste ou macabra"
+},
+"sobe_e_bate_1": {
+"arq": "sobe_e_bate_1.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.19,
+"pico": 1.7,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sobe_e_bate_2": {
+"arq": "sobe_e_bate_2.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.21,
+"pico": 1.94,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sobe_e_bate_3": {
+"arq": "sobe_e_bate_3.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.3,
+"pico": 1.91,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sobe_e_bate_4": {
+"arq": "sobe_e_bate_4.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.21,
+"pico": 1.84,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sobe_e_bate_5": {
+"arq": "sobe_e_bate_5.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 5.64,
+"pico": 2.03,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sobe_e_bate_6": {
+"arq": "sobe_e_bate_6.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.85,
+"pico": 1.65,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sobe_e_bate_7": {
+"arq": "sobe_e_bate_7.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.87,
+"pico": 1.57,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sobe_e_bate_8": {
+"arq": "sobe_e_bate_8.wav",
+"credito": "psychhead_ — CC0 — https://opengameart.org/content/horror-hit-soundpack-1",
+"dur": 4.76,
+"pico": 2.15,
+"tipo": "sobe",
+"uso": "cresce ~1,5 s e estoura: aproximação que termina em susto"
+},
+"sopro_humano": {
+"arq": "sopro_humano.wav",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"dur": 0.52,
+"pico": 0,
+"tipo": "voz_humana",
+"uso": "alguém solta o ar, expira perto do ouvido"
+},
+"stab_curto": {
+"arq": "stab_curto.wav",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"dur": 1.61,
+"pico": 0.03,
+"tipo": "batida",
+"uso": "susto curto, detalhe revelado"
+},
+"susto_1": {
+"arq": "susto_1.wav",
+"credito": "montagem nossa: batida_grave_1 + batida_aguda_1 + estouro_curto",
+"dur": 4.46,
+"pico": 0.32,
+"tipo": "susto",
+"uso": "SUSTO GRANDE, sem voz humana: rosto na tela"
+},
+"susto_2": {
+"arq": "susto_2.wav",
+"credito": "montagem nossa: batida_grave_2 + batida_aguda_3 + arranha_1",
+"dur": 4.15,
+"pico": 0.49,
+"tipo": "susto",
+"uso": "SUSTO GRANDE, sem voz humana: garra/unha"
+},
+"susto_3": {
+"arq": "susto_3.wav",
+"credito": "montagem nossa: batida_grave_6 + batida_media_3 + vidro_quebra",
+"dur": 3.99,
+"pico": 0.6,
+"tipo": "susto",
+"uso": "SUSTO GRANDE, sem voz humana: janela/espelho"
+},
+"susto_4": {
+"arq": "susto_4.wav",
+"credito": "montagem nossa: batida_grave_3 + batida_aguda_5 + criatura_rosna_perto",
+"dur": 4.48,
+"pico": 0.4,
+"tipo": "susto",
+"uso": "SUSTO GRANDE, sem voz humana: criatura pula"
+},
+"susto_5": {
+"arq": "susto_5.wav",
+"credito": "montagem nossa: batida_grave_1 + batida_media_1 + porta_bate",
+"dur": 4.61,
+"pico": 0.32,
+"tipo": "susto",
+"uso": "SUSTO GRANDE, sem voz humana: porta abre/bate sozinha"
+},
+"susto_6": {
+"arq": "susto_6.wav",
+"credito": "montagem nossa: batida_grave_2 + batida_aguda_4 + fantasma_espirito",
+"dur": 4.32,
+"pico": 0.66,
+"tipo": "susto",
+"uso": "SUSTO GRANDE, sem voz humana: assombração surge"
+},
+"swell_stinger": {
+"arq": "swell_stinger.wav",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"dur": 1.81,
+"pico": 0.58,
+"tipo": "sobe",
+"uso": "virada elegante, percebe algo errado"
+},
+"tadam_terror": {
+"arq": "tadam_terror.wav",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"dur": 2.08,
+"pico": 0.18,
+"tipo": "batida",
+"uso": "fim de cena, revelação clássica"
+},
+"tempestade": {
+"arq": "tempestade.ogg",
+"credito": "TinyWorlds — CC0 — https://opengameart.org/content/storm-siren",
+"dur": 32.0,
+"pico": 0,
+"tipo": "clima",
+"uso": "chuva com trovão (tem sirene ao fundo)"
+},
+"timpano_sobe": {
+"arq": "timpano_sobe.wav",
+"credito": "vídeo enviado pelo usuário: @doriangrowth \"SFX gratuits #19\"; licença não confirmada",
+"dur": 2.11,
+"pico": 0.82,
+"tipo": "sobe",
+"uso": "tambor crescendo, perseguição"
+},
+"toque_madeira_1": {
+"arq": "toque_madeira_1.wav",
+"credito": "rubberduck — CC0 — https://opengameart.org/content/100-cc0-metal-and-wood-sfx",
+"dur": 0.13,
+"pico": 0,
+"tipo": "objeto",
+"uso": "UMA batida na porta (repetir 3x)"
+},
+"toque_madeira_2": {
+"arq": "toque_madeira_2.wav",
+"credito": "rubberduck — CC0 — https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx",
+"dur": 0.14,
+"pico": 0,
+"tipo": "objeto",
+"uso": "UMA batida na porta (alternar)"
+},
+"tremor_cresce": {
+"arq": "tremor_cresce.wav",
+"credito": "vídeo enviado pelo usuário: @anomal1ng \"liberando sons\"; licença não confirmada",
+"dur": 7.63,
+"pico": 3.35,
+"tipo": "sobe",
+"uso": "chão treme, algo enorme chegando"
+},
+"troll_ruge": {
+"arq": "troll_ruge.ogg",
+"credito": "Darsycho — CC0 — https://opengameart.org/content/big-scary-troll-sounds",
+"dur": 9.0,
+"pico": 0,
+"tipo": "criatura",
+"uso": "monstro grande"
+},
+"trovao_forte": {
+"arq": "trovao_forte.wav",
+"credito": "rubberduck — CC0 — https://opengameart.org/content/100-cc0-sfx-2",
+"dur": 4.48,
+"pico": 0,
+"tipo": "clima",
+"uso": "raio/trovão"
+},
+"vento_uiva": {
+"arq": "vento_uiva.wav",
+"credito": "IgnasD — CC0 — https://opengameart.org/content/wind",
+"dur": 6.45,
+"pico": 0,
+"tipo": "clima",
+"uso": "vento na casa"
+},
+"vidro_quebra": {
+"arq": "vidro_quebra.wav",
+"credito": "Till Behrend — CC0 — https://opengameart.org/content/glass-break",
+"dur": 1.15,
+"pico": 0,
+"tipo": "objeto",
+"uso": "janela/espelho quebra"
+}
+}
