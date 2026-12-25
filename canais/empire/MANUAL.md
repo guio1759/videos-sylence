@@ -5,6 +5,16 @@ Canal em INGLÊS sobre "pra onde vai o dinheiro", sem rosto. Decisão do usuári
 - **B) Como o dinheiro funciona (economia do dia a dia)**: 8–10 min. Ex.: "Why Your Groceries Cost 40% More", "How Airlines Actually Make Money", "Where Your Netflix Money Goes".
 - Alternar A e B toda semana (1 de cada). Nunca dois iguais seguidos.
 
+## O VÍDEO INTEIRO NO NÍVEL DA ABERTURA (usuário 24/12/2026: "não é só o começo que tem que ser legal assim, o vídeo inteiro bem foda e legal, mas o começo sempre com atenção maior porque é o que vai prender o público") — VALE PARA TODO LONGO E SHORT
+- O vídeo todo é ilustrado e animado no estilo da abertura (toolkit/empire_v4/opening_toysrus.py), não só os 45 s iniciais. Os cartões de papel do gfx3 (número + marca-texto, post-its, recibo, documento) viram apoio, nunca a maior parte do vídeo.
+- Cada capítulo tem pelo menos 2 cenas desenhadas sob medida que MOSTRAM o que a frase conta (ex.: o fundador abrindo a loja, o site rodando dentro de um armazém da Amazon, a pilha de dívida esmagando a loja, a fila de caminhões parando no Natal), com objetos se mexendo, câmera andando pelo cenário e uma metáfora visual para cada número importante (encher/esvaziar, crescer/cair, pesar numa balança, correr num tabuleiro).
+- Fio condutor visual do episódio do começo ao fim (ex.: o tabuleiro/peão da abertura volta na abertura de cada capítulo e anda até a próxima casa), paleta e personagens desenhados consistentes.
+- Foto real só quando ela é a prova (a loja de verdade, o documento, o produto): tela cheia nítida ou impressa sobre fundo desenhado. Nunca foto parada por mais de ~4 s; nunca fundo desfocado/translúcido.
+- Visual muda ou se mexe a cada 2–4 s; nada de tela parada esperando a frase acabar.
+- Shorts: o mesmo nível; o 1º segundo de cada short é uma cena animada própria (não um cartão de papel).
+- ABERTURA continua sendo a parte de MAIOR capricho (é o que prende o público): mais detalhe, mais movimento e a melhor ideia visual do episódio ficam nos primeiros 30–45 s.
+- Se o tempo de produção apertar, cortar a duração do vídeo antes de cortar a qualidade da animação.
+
 ## ABERTURA ANIMADA EM TODO LONGO (decisão do usuário 24/12/2026: "faz do melhor jeito possível, só não faça com uma foto e o fundo desfocado transparente genérico") — VALE PARA TODO LONGO A PARTIR DE AGORA
 - Os primeiros 30–45 s (o cold open inteiro, frase por frase) são uma animação ILUSTRADA feita sob medida para o tema, no capricho máximo: cenário desenhado do assunto (a loja, o produto, a cidade), objetos que se mexem (cair quicando, desenrolar, encher/esvaziar, acender/apagar), uma METÁFORA VISUAL do número principal (ex.: pote de moedas drenado por um cano "INTEREST" até o cofre dos credores) e um elemento de jogo/brincadeira ligado ao tema para apresentar os capítulos (ex.: tabuleiro com peão).
 - Proibido na abertura (e em qualquer parte do vídeo): foto parada com fundo desfocado, fundo "transparente"/translúcido genérico, cartão de foto sobre a própria foto borrada, slide de número parado.
