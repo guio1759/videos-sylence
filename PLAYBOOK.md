@@ -448,3 +448,11 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Clone que funcionou em 50 s: `git clone --depth 1 -b videos --filter=blob:limit=3m --no-checkout` + sparse sem *.mp4. `--filter=blob:none` com 2026-12 trava.
 - Commons (26/12): API e páginas deram 429/404; a página `en.wikipedia.org/wiki/File:<nome>` por curl traz autor e licença, e Special:Redirect baixou tudo com 14 s de pausa.
 - O short do Deyverson (23/12 19:30) ficou em rascunho e nunca saiu; foi reaproveitado como rascunho em sáb 26/12 19:30 (mundo do sábado = lance recriado em 3D).
+
+## 29. NESSE MUNDO 3x POR SEMANA (decisão do usuário 26/12/2026, sobre o #4 em boneco: "deu mto bom, vamos fazer mais vezes nesse estilo na semana"). VALE ACIMA da grade da 0.3 e do prompt da tarefa.
+- **TER 19:30, QUI 19:30 e SÁB 12:30** (os outros quadros das 12:30 continuam iguais). Sai no lugar da polêmica das 19:30 de terça e quinta. Dias/horários escolhidos pela sessão, o usuário só pediu "mais vezes na semana": se ele mudar, trocar aqui.
+- Estilo = seção 27 (boneco v3, toolkit/boneco + shorts_src/sab26_mundo4_v3). Numerar em sequência (#5 = ter 29/12, #6 = qui 31/12, #7 = sáb 02/01).
+- Fato grande do dia ou clipe mandado pelo usuário para terça/quinta: o fato/clipe fica com as 19:30 e o Nesse Mundo passa para o dia seguinte às 19:30, sem perder o episódio.
+- Para não cansar: regra do mundo CONCRETA, em 1 frase, com objeto físico (a abstrata do #3 fez IG 251; as concretas #1 e #2, 1.884 e 1.538 com 45–48 s médios). Trocar em cada episódio: a regra, o lugar principal, a idade do protagonista, a paleta e o tipo de final. Não repetir parto, escudo no pulso, cor que some, 1 jogo na vida, voz do gol.
+- Voz: Pedro eleven_v3 também na terça e na quinta (o "não use Speko fora do sábado" do prompt não vale para o Nesse Mundo). Antes, conferir credits_balance_get: se o saldo não der, usar Google Sadaltager e avisar o usuário. NUNCA auto top-up. O Contos usa o mesmo saldo.
+- Trilha: alternar entre as virais e emocionais do acervo; não repetir em episódios seguidos.
