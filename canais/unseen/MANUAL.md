@@ -4,6 +4,9 @@ Metricool: marca 8152680 (aparece como "Sylencefc", mas é o The Unseen Story). 
 Grade (03/12/2026): longos ter e sex 20:00 (só YouTube); shorts 13:00 e 21:00 cortados do longo (ver CANAIS.md).
 Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuário.
 
+## !!! AVISO PARA A TAREFA AUTOMÁTICA (26/12/2026)
+O longo de TER 29/12/2026 20:00 e os 6 shorts dele (ter 21:00 → sex 01/01 13:00) estão sendo feitos NO CHAT com o usuário (salto de qualidade: motor v5, personagens novos). **A execução de SEG 28/12 01:13 NÃO deve produzir nada: termine sem notificar.** A de QUI 31/12 segue normal e usa o padrão novo que estiver registrado neste manual.
+
 ## Temas já usados (não repetir)
 - D.B. Cooper (longo + 5 shorts, nov/2026)
 - Tsutomu Yamaguchi, sobreviveu às duas bombas (longo + 7 shorts, nov/2026)
