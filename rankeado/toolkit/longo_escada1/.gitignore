@@ -1,0 +1,12 @@
+sc/
+vid/
+cand/
+v/
+fotos/
+*.wav
+*.mp4
+*.log
+list.txt
+refaz.txt
+__pycache__/
+ffmpeg2pass*
