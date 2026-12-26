@@ -1,0 +1,1 @@
+cd /home/claude/m3d; N=$(python3 -c "import json;print(int(json.load(open('final/tempo.json'))['total']*24))"); seq 0 240 $((N-1)) | xargs -P 2 -I{} sh -c 'b=$(( {}+240 )); [ $b -gt '$N' ] && b='$N'; f=seg/$(printf %05d {}).mkv; [ -f $f ] || W=1920 H=1080 node cap2.js final video {} $b $f >> rend.log 2>&1'; echo FIM >> rend.log

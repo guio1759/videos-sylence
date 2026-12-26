@@ -3,6 +3,15 @@
 Terror e folclore brasileiro em pt-BR. YouTube, TikTok e Instagram. Marca Metricool **8387429**.
 Leia também CANAIS.md (grade, aprovação, regras gerais).
 
+## 🧱 PADRÃO VISUAL NOVO: FILME 3D EM PEÇAS (pedido do usuário 26/12/2026) — VALE PARA TODO LONGO E SHORT DAQUI EM DIANTE, acima dos motores antigos (pintura, esqueleto 2D, vetorial)
+Usuário, ao mandar um vídeo de criaturas 3D feitas de milhares de peças (@moldr.dev): "faz uns negócio foda assim nos próximos vídeos, vamo usar toda capacidade pra fazer algo genial". E: "bastante coisa acontecendo mas nada perdido, clímax, plot twist, bonecos com história e bem trabalhados, sons legais, cenários lindos que encaixem com os personagens, NUNCA taque os personagens aleatoriamente no cenário, fluidez, início muito forte", "não quero coisa feia nem bugada, já tô vendo os personagens atravessando a cadeira".
+- **Modelo: canais/contos/historias/mula/** (A MULA SEM CABEÇA). src/ = three.js: `pecas.js` (peças instanciadas, pelo, montagem/explosão em peças), `motor.js` (luz, brilho, cor de cinema, tela em pé), `gente.js` (boneco com esqueleto, rosto que atua, boca sincronizada, mãos com dedos, andar/correr, IK), `elenco.js`, `casas.js` (cozinha, quarto, igreja, encruzilhada), `vila.js` (rua colonial), `mula.js` (criatura + fogo), `filme.js` (as ~150 tomadas, uma função por tomada, tempo vindo de tempo.json).
+- **Fluxo**: roteiro.py (falas) → voz no Speko → alinha.py (whisper) → tempo.py (narração, tempos, boca) → filme.js → `node folha.js pasta 0 999` (3 quadros por tomada + DETECTOR DE COLISÃO) → corrigir → rend.sh (1080p, 24 q/s, 2 processos, ~2h30 para 8:40) → mix.py (casco no instante em que a pata toca o chão) → fim.sh. Setup: `npm i three esbuild`; copiar src/ para uma pasta com pub/index.html, tempo.json e titulo.ttf (Anton).
+- **Nova história = novos personagens, criatura e lugar**: trocar elenco.js/criatura/cenários; reaproveitar pecas, motor, gente.
+- **Checagem obrigatória antes do render final**: (1) detector sem avisos; (2) olhar a folha inteira e procurar rosto escondido, câmera dentro de alguém, mão que não encosta, objeto flutuando, rosto escuro, fogo/luz estourando o rosto; (3) tiras quadro a quadro das ações difíceis; (4) nenhuma tomada com mais de ~6 s sem corte ou ação nova; (5) sentar: quadril acima do assento, saia cobrindo a coxa, coxa fora da mesa.
+- **Tela em pé (shorts)**: abrir com W=1080 H=1920; `enquadra()` gira e abre a câmera sozinha para caber quem está em cena; `window.FOCO` para objeto.
+- SwiftShader: SEM antisserrilhado por hardware (deixa 2,4x mais lento), material Lambert, 4 luzes pontuais fixas.
+
 ## 🔁 LONGO E SHORTS SEMPRE NA MESMA VERSÃO (falha nossa, cobrada pelo usuário em 25/12/2026)
 Em 22/12 ele aprovou o esqueleto "inclusive nos shorts", mas só o longo foi trocado: os 8 shorts da luz vampira ficaram na v1 (imagem entortada), já agendados, e o short 1 foi ao ar assim.
 - Mudou o visual, o som ou o roteiro do longo? Os shorts daquela história são refeitos ANTES de dar a tarefa por pronta. Se não der tempo, avisar na hora.
@@ -280,6 +289,7 @@ Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 - Toda legenda termina com pergunta A/B ("Você obedeceria a regra? A sim / B não 👇").
 
 ## Lendas já usadas (NÃO repetir)
+- **Mula sem cabeça / padre sem cabeça** (segunda 28/12/2026, 1º filme 3D em peças). Próxima segunda (04/01) = CRENÇA; quinta 31/12 = LENDA/FOLCLORE (outra criatura).
 - **Colares / Operação Prato / chupa-chupa** (quinta 24/12/2026, 1º CASO REAL do formato novo). Próxima quinta (31/12) = LENDA/FOLCLORE.
 - **Espelho coberto na tempestade** (segunda 21/12/2026, 1ª CRENÇA do formato novo).
 - **Lobisomem / sétimo filho homem** (quinta 17/12/2026, 1ª LENDA do formato novo). Próxima quinta (24/12) = CASO REAL.
@@ -472,3 +482,11 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   5 qui 24/12 12:00 "NUNCA Encoste no Espelho na Hora do Raio" (-7369135618908992574)
   6 qui 19:00 "Se a Sua Vó Não Te Ouvir de Manhã… PROCURA O VIDRO" (-4468848403596621538)
 - Próxima quinta (24/12) = CASO REAL.
+
+## A MULA SEM CABEÇA — FEITO em 26/12/2026 no chat, a pedido do usuário (longo de segunda 28/12 + 6 shorts)
+- Crendice: "quem namora padre vira mula"; esconder olhos, dentes e unhas porque ela vai no que brilha; arrancar o freio de ferro quebra o encanto. Virada real do folclore: em versões da lenda quem perde a cabeça é o padre (Wikipedia "Headless Mule", citando Câmara Cascudo, Dicionário do Folclore Brasileiro; Portal São Francisco: o choro/soluço de gente, quinta para sexta).
+- História em 3 frases: (1) Davi, 12, vê a mãe se trancar em segredo toda quinta e aparecer com as mãos queimadas, e acha que ela é a mula; (2) ele a segue, é cercado e descobre pela fita vermelha que a mula é a irmã Rosa, que o padre disse que "foi pra cidade grande"; (3) ele grita o nome dela, mãe e filho arrancam o freio e libertam a Rosa, mas a maldição "procura outro dono": o padre.
+- Plantar e colher: fita da Rosa → fita na Bíblia do padre → fita no freio; "me chama pelo nome" → grito; "ela procura outro dono" → freio sobe a escada da igreja; "fecha a boca" abre e fecha o filme.
+- Identificação: mula sem cabeça todo brasileiro conhece da escola. 5 títulos testados: "Ouviu CASCOS de Madrugada? FECHE A BOCA" (escolhido: ordem + situação) · "E Se a MULA SEM CABEÇA Fosse a Sua MÃE?" (virou short) · "A Mula Sem Cabeça CHOROU na Minha Janela" · "Toda Quinta Minha Mãe Sumia de Madrugada" · "NUNCA Tire o Freio da Mula Sem Cabeça".
+- Vozes: Brian (narrador), Karine (mãe e Rosa), Aline (Davi), Igor `7BHDQqSJzFMoEVPlKFW8` (padre, novo, ótimo para vilão calmo). Custo total ~US$ 0,70. Saldo depois: ~US$ 0,70.
+- Sustos usados: susto_4, susto_1, susto_3, susto_6. Música: ver musicas_usadas.txt. Relincho e galope reais (CC BY, crédito na tela final).

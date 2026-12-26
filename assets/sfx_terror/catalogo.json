@@ -503,6 +503,14 @@
 "tipo": "criatura",
 "uso": "ataque"
 },
+"galope_pedra": {
+"arq": "galope_pedra.wav",
+"credito": "CC BY 3.0 Alan McKinney (OpenGameArt): CRÉDITO NA TELA FINAL",
+"dur": 6.03,
+"pico": 0.28,
+"tipo": "objeto",
+"uso": "galope em pedra; cortar batida por batida e casar com a pata (historias/mula/mix.py)"
+},
 "gemido_dor": {
 "arq": "gemido_dor.wav",
 "credito": "AntumDeluge — CC0 — https://opengameart.org/content/undead-moans",
@@ -726,6 +734,14 @@
 "pico": 0,
 "tipo": "objeto",
 "uso": "rangido musical, porta/casa velha"
+},
+"relincho": {
+"arq": "relincho.wav",
+"credito": "CC BY 3.0 Peet J van Eeden (OpenGameArt): CRÉDITO NA TELA FINAL",
+"dur": 2.23,
+"pico": 0.47,
+"tipo": "criatura",
+"uso": "cavalo/mula relincha (baixar o tom com pitch .8 fica assustador)"
 },
 "risada_bruxa": {
 "arq": "risada_bruxa.wav",
@@ -974,6 +990,14 @@
 "pico": 0,
 "tipo": "criatura",
 "uso": "monstro grande"
+},
+"trote": {
+"arq": "trote.wav",
+"credito": "CC0 EZduzziteh (OpenGameArt)",
+"dur": 12.45,
+"pico": 0.5,
+"tipo": "objeto",
+"uso": "trote, cavalo andando"
 },
 "trovao_forte": {
 "arq": "trovao_forte.wav",

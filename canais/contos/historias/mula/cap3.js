@@ -1,0 +1,2 @@
+// node cap3.js pub plano.json i0 i1 saida.mkv — quadros numa lista de tempos de filme (shorts)
+const fs = require('fs'); let s = fs.readFileSync(__dirname + '/cap2.js', 'utf8'); s = s.replace("const T0 = Date.now(), i0 = +a, i1 = +b;", "const PLANO = JSON.parse(fs.readFileSync(process.env.PLANO)).q; const T0 = Date.now(), i0 = +a, i1 = +b;").replace("await fr(i / FPS)", "await fr(PLANO[i])"); fs.writeFileSync(__dirname + '/cap3x.js', s);

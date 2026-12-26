@@ -29,3 +29,8 @@ Vertical, 24 qps, ~2:50. Um caçador de vampiros conta em 1ª pessoa como caiu n
 - **Qualquer canal**: regra na 1ª frase + objeto que funciona como cronômetro.
 
 **Checklist rápido**: uma luz quente por cena? contorno de luz no boneco? plano diferente do anterior? a frase é mostrada, não só dita? o objeto do começo volta no fim?
+
+## 2. Criaturas 3D em milhares de peças (@moldr.dev, TikTok, enviado pelo usuário em 26/12/2026: "faz uns negócio foda assim")
+- O que faz funcionar: criatura inteira montada de peças pequenas com variação de cor, peso e sombra de verdade, cenário simples que não disputa atenção, câmera que gira devagar mostrando detalhe, coisas vivas dentro da criatura.
+- Virou padrão do Contos: motor em canais/contos/historias/mula/src (three.js). Serve para outros canais: qualquer animal, casa, cidade ou objeto montado de peças (Rankeado, Unseen, Empire).
+- Só inspiração: não copiar personagem nem cena. O vídeo não fica no repositório (é de outro criador).
