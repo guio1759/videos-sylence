@@ -439,3 +439,12 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - **Ação no lugar certo:** gol = escanteio, bola no alto, salto na área, rede, goleiro caindo, comemoração.
 - **TRILHA VIRAL do usuário (25/12):** assets/musicas/Viral_Historia_usuario.mp3 (loop, o post dizia "free to use, no need to credit"; origem não confirmada). **Pedido dele em 25/12: nos próximos vídeos de HISTÓRIA, usar essa ou outra trilha com cara de viral que a gente tenha (vale acima de "Heartbreaking" no prompt).** Alternar, não repetir em semanas seguidas. MUSG ~.034 (acima disso cobre a voz).
 - 2ª sugestão dele = coletânea do @trendformusic (Fallen Down/Toby Fox, It's just a burning memory/The Caretaker, Homage/Mild High Club, Six Forty Seven, 7 Weeks & 3 Days, Numbers, Hey Kids, School Rooftop): músicas comerciais, NÃO embutir no arquivo; só pelo som oficial do TikTok/Instagram na hora de postar.
+
+## 28. MUNDOS NOVOS DO DOMINGO (feitos em 26/12/2026, aguardando a opinião do usuário)
+- **ARQUIVO VIVO (dom 12:30)** = shorts_src/dom27_1965_selecao: o vídeo é um ROLO DE FILME (furos nas bordas, troca de cena rolando o filme), sépia por cena (`sep`) que ganha cor na virada; jornal que rasga, mapa com rota, foto impressa com paralaxe, ficha datilografada, camisas, prancheta de gol com goleiro, bandeiras tremulando desenhadas em código. Tudo em 2D: 0,08 s por quadro (56 s de vídeo em ~1 min).
+- **NÚMEROS QUE VIRAM OBJETO (dom 19:30)** = shorts_src/dom27_1930_balanca: balança 3D em que cada título é uma taça que cai e inclina o prato (física de mola, ouro = Libertadores, prata = nacional/continental, bronze = estadual). Trocar a lista EV serve para qualquer comparação de dois times. ~0,7 s por quadro; sai com ~100 MB, recodificar (hqdn3d + crf 20, maxrate 9M) antes do push.
+- build.sh novo gera uma pasta por vídeo (/home/claude/pub_<nome>), dá para renderizar um e revisar outro.
+- `em(frase, '3')` casa com '35': para número curto, usar o 3º parâmetro (ocorrência) e olhar o quadro do evento.
+- Clone que funcionou em 50 s: `git clone --depth 1 -b videos --filter=blob:limit=3m --no-checkout` + sparse sem *.mp4. `--filter=blob:none` com 2026-12 trava.
+- Commons (26/12): API e páginas deram 429/404; a página `en.wikipedia.org/wiki/File:<nome>` por curl traz autor e licença, e Special:Redirect baixou tudo com 14 s de pausa.
+- O short do Deyverson (23/12 19:30) ficou em rascunho e nunca saiu; foi reaproveitado como rascunho em sáb 26/12 19:30 (mundo do sábado = lance recriado em 3D).
