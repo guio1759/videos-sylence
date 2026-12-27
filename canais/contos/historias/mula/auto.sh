@@ -1,0 +1,1 @@
+cd /home/claude/mula; rm -f sh*.ok; for i in 1 2 3 4 5 6; do n=$(python3 -c "import json;print(len(json.load(open('short$i.json'))['q'])-47)"); k=$(( (n+119)/120 )); while [ $(ls /home/claude/m3d/sseg/s${i}_*.mkv 2>/dev/null | grep -vc tmp) -lt $k ]; do sleep 8; done; python3 fshort.py junta $i >> auto.log 2>&1 && echo ok > sh$i.ok; done
