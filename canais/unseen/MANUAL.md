@@ -19,6 +19,7 @@ Feito no chat com o usuário em 26–28/12. Rascunhos no Metricool esperando o "
 - Pesquisa e lições de título: engine_v5/story/pesquisa.md. Pessoa sobrevivendo puxa mais do que mistério sem personagem. **Próximo tema: sair do gelo** (Andrée, Flannan e Ada foram 3 seguidas). Reserva: Robert Smalls, 1862.
 
 ## Temas já usados (não repetir)
+- **EXTRA de notícia, short avulso (pedido do usuário em 28/12/2026):** "U.S. attacks Cuba", versão em inglês do short do Rankeado com os PAÍSES VIVOS em 3D, sem o Brasil (pedido dele), 63 s; voz Brian americano (nPczCjzI2devNBz1zQrb, eleven_v3, Speko); código rankeado/toolkit/shorts2/noticia_cuba2_en.
 - D.B. Cooper (longo + 5 shorts, nov/2026)
 - Tsutomu Yamaguchi, sobreviveu às duas bombas (longo + 7 shorts, nov/2026)
 - **Sudário de Turim + o teste de DNA de 2026** (longo sex 04/12/2026 + 3 shorts seg 07/12 13:00 e 21:00, ter 08/12 13:00)
