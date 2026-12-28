@@ -1,0 +1,554 @@
+{
+ "wind_out": [
+  "407028 407025 432056 182919 45642 422859 180328",
+  ""
+ ],
+ "wind_tent": [
+  "407028 407025 432056 182919 45642 422859 180328",
+  "same winds filtered as heard through canvas"
+ ],
+ "wind_thin": [
+  "407011 407025 407021 182923 29530",
+  ""
+ ],
+ "gale": [
+  "182904 182919 182923 45642 407028 29530 422859",
+  ""
+ ],
+ "wind_howl_in": [
+  "256862",
+  ""
+ ],
+ "sea_shingle": [
+  "333923 391974 388408",
+  ""
+ ],
+ "sea_far": [
+  "333923 388408 77468",
+  ""
+ ],
+ "water_lap": [
+  "390287 364694 88169",
+  ""
+ ],
+ "harbour": [
+  "275617 179903",
+  ""
+ ],
+ "creek_melt": [
+  "395417 215709",
+  ""
+ ],
+ "stove": [
+  "325179 317832",
+  ""
+ ],
+ "stove_crackle": [
+  "418274 400409 410404",
+  ""
+ ],
+ "canvas": [
+  "280205",
+  ""
+ ],
+ "shore_birds": [
+  "104671 55060",
+  ""
+ ],
+ "gulls": [
+  "174885",
+  ""
+ ],
+ "canvas_flap1": [
+  "280205",
+  ""
+ ],
+ "canvas_flap2": [
+  "280205",
+  ""
+ ],
+ "canvas_flap3": [
+  "280205",
+  ""
+ ],
+ "canvas_flap4": [
+  "280205",
+  ""
+ ],
+ "halyard1": [
+  "179906",
+  ""
+ ],
+ "halyard2": [
+  "179906",
+  ""
+ ],
+ "halyard_cord": [
+  "181936",
+  ""
+ ],
+ "rifle_near": [
+  "431825 404561 431822",
+  ""
+ ],
+ "rifle_mid": [
+  "431822 431825",
+  ""
+ ],
+ "ping_can": [
+  "392070",
+  ""
+ ],
+ "splash_puddle": [
+  "391948 212143",
+  ""
+ ],
+ "bear_snuffle": [
+  "353107",
+  "dog sniffing the microphone, slowed to 62%"
+ ],
+ "bear_snuffle2": [
+  "233186",
+  ""
+ ],
+ "bear_exhale": [
+  "397236 233118",
+  "horse snort + pig breath at half speed"
+ ],
+ "kitten_mew": [
+  "110010",
+  ""
+ ],
+ "cat_trill": [
+  "415107",
+  ""
+ ],
+ "purr": [
+  "395918",
+  ""
+ ],
+ "step_snow1": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow2": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow3": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow4": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow5": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow6": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow7": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow8": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow9": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow10": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow11": [
+  "231852 262699",
+  ""
+ ],
+ "step_snow12": [
+  "231852 262699",
+  ""
+ ],
+ "step_shingle1": [
+  "398778",
+  ""
+ ],
+ "step_shingle2": [
+  "398778",
+  ""
+ ],
+ "step_shingle3": [
+  "398778",
+  ""
+ ],
+ "step_shingle4": [
+  "398778",
+  ""
+ ],
+ "step_shingle5": [
+  "398778",
+  ""
+ ],
+ "step_shingle6": [
+  "398778",
+  ""
+ ],
+ "step_shingle7": [
+  "398778",
+  ""
+ ],
+ "step_shingle8": [
+  "398778",
+  ""
+ ],
+ "step_shingle9": [
+  "398778",
+  ""
+ ],
+ "step_shingle10": [
+  "398778",
+  ""
+ ],
+ "step_wood1": [
+  "405112",
+  ""
+ ],
+ "step_wood2": [
+  "405112",
+  ""
+ ],
+ "step_wood3": [
+  "405112",
+  ""
+ ],
+ "step_wood4": [
+  "405112",
+  ""
+ ],
+ "step_wood5": [
+  "405112",
+  ""
+ ],
+ "step_wood6": [
+  "405112",
+  ""
+ ],
+ "fur1": [
+  "208689",
+  "heavy winter coat"
+ ],
+ "fur2": [
+  "208689",
+  "heavy winter coat"
+ ],
+ "fur3": [
+  "208689",
+  "heavy winter coat"
+ ],
+ "fur4": [
+  "208689",
+  "heavy winter coat"
+ ],
+ "cloth_grab": [
+  "264653",
+  ""
+ ],
+ "body_fall": [
+  "346694 405705",
+  ""
+ ],
+ "knee_snow": [
+  "231852 405705",
+  ""
+ ],
+ "boots_drop": [
+  "346692 346695",
+  ""
+ ],
+ "ice_crack": [
+  "262635",
+  ""
+ ],
+ "ice_tick": [
+  "177214",
+  ""
+ ],
+ "ice_boom1": [
+  "synthesis",
+  ""
+ ],
+ "ice_boom2": [
+  "synthesis",
+  ""
+ ],
+ "ice_groan": [
+  "265754",
+  "old wood at half speed, far away = pack ice under pressure"
+ ],
+ "trap_click": [
+  "67605 164573",
+  ""
+ ],
+ "snow_dig": [
+  "231852",
+  ""
+ ],
+ "snow_press": [
+  "231852",
+  ""
+ ],
+ "saw": [
+  "319640",
+  ""
+ ],
+ "saw_drop": [
+  "164573 346695",
+  ""
+ ],
+ "file_steel": [
+  "420107",
+  ""
+ ],
+ "hammer": [
+  "420054",
+  ""
+ ],
+ "rope_pull": [
+  "265754",
+  ""
+ ],
+ "knot_tight": [
+  "208689 265754",
+  ""
+ ],
+ "thread1": [
+  "387927",
+  "pencil friction shaped as thread pulled through hide"
+ ],
+ "thread2": [
+  "387927",
+  "pencil friction shaped as thread pulled through hide"
+ ],
+ "thread3": [
+  "387927",
+  "pencil friction shaped as thread pulled through hide"
+ ],
+ "thread4": [
+  "387927",
+  "pencil friction shaped as thread pulled through hide"
+ ],
+ "pencil1": [
+  "387927",
+  ""
+ ],
+ "pencil2": [
+  "387927",
+  ""
+ ],
+ "pencil_ring": [
+  "426376",
+  ""
+ ],
+ "pencil_ring2": [
+  "409788",
+  ""
+ ],
+ "type_key1": [
+  "360604",
+  ""
+ ],
+ "type_key2": [
+  "360604",
+  ""
+ ],
+ "type_key3": [
+  "360604",
+  ""
+ ],
+ "type_key4": [
+  "360604",
+  ""
+ ],
+ "type_key5": [
+  "360604",
+  ""
+ ],
+ "type_key6": [
+  "360604",
+  ""
+ ],
+ "type_bell": [
+  "204466",
+  ""
+ ],
+ "page_smooth": [
+  "382654",
+  ""
+ ],
+ "newsprint": [
+  "332112",
+  ""
+ ],
+ "newsprint2": [
+  "40953",
+  ""
+ ],
+ "paper_fold": [
+  "40953",
+  ""
+ ],
+ "scissors": [
+  "397609",
+  ""
+ ],
+ "scissors2": [
+  "426819",
+  ""
+ ],
+ "book_thump": [
+  "346695 382654",
+  ""
+ ],
+ "bible_down": [
+  "346692 382654",
+  ""
+ ],
+ "cups_clink": [
+  "33932 164573",
+  ""
+ ],
+ "spoon_tin": [
+  "406438 406428",
+  ""
+ ],
+ "spoon_bowl": [
+  "406438",
+  ""
+ ],
+ "bead_tin": [
+  "349277",
+  ""
+ ],
+ "water_cup": [
+  "413280",
+  ""
+ ],
+ "water_slosh": [
+  "165197",
+  ""
+ ],
+ "egg_crack": [
+  "250133",
+  ""
+ ],
+ "drip": [
+  "389693",
+  ""
+ ],
+ "sand_pour": [
+  "391752 + noise",
+  ""
+ ],
+ "shutter": [
+  "409093",
+  ""
+ ],
+ "clock_tick": [
+  "408741",
+  ""
+ ],
+ "bell_ship_far": [
+  "353233",
+  ""
+ ],
+ "harness_bells": [
+  "127552",
+  ""
+ ],
+ "ship_whistle": [
+  "394221",
+  "TSS Earnslaw, steamship of 1912"
+ ],
+ "ship_whistle_long": [
+  "394221",
+  ""
+ ],
+ "dogs_whine": [
+  "118967 208031",
+  ""
+ ],
+ "sled_pass": [
+  "348247",
+  ""
+ ],
+ "geese": [
+  "425488",
+  ""
+ ],
+ "men_laugh": [
+  "403058",
+  ""
+ ],
+ "men_chuckle": [
+  "242232",
+  ""
+ ],
+ "child_cough": [
+  "395199",
+  ""
+ ],
+ "child_cough2": [
+  "395199",
+  ""
+ ],
+ "child_laugh": [
+  "434108",
+  ""
+ ],
+ "knight_cough": [
+  "407839",
+  ""
+ ],
+ "breath_fast": [
+  "235586",
+  ""
+ ],
+ "breath_out": [
+  "318089",
+  ""
+ ],
+ "breath_in": [
+  "394732",
+  ""
+ ],
+ "gasp": [
+  "418396",
+  ""
+ ],
+ "breath_pant": [
+  "245596",
+  ""
+ ],
+ "sigh_long": [
+  "318086",
+  ""
+ ],
+ "nose_in": [
+  "219176",
+  ""
+ ],
+ "carriage": [
+  "53488",
+  ""
+ ],
+ "whistle_man": [
+  "synthesis",
+  ""
+ ]
+}
