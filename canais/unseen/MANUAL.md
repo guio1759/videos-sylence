@@ -5,7 +5,7 @@ Grade (03/12/2026): longos ter e sex 20:00 (só YouTube); shorts 13:00 e 21:00 c
 Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuário.
 
 ## FILME DE TER 29/12/2026: "The Seamstress" (Ada Blackjack), motor v5
-Feito no chat com o usuário em 26–28/12. Rascunhos no Metricool esperando o "aprovado" dele. A tarefa de SEG 28/12 não produz.
+Feito no chat com o usuário em 26–28/12. Rascunhos no Metricool esperando o "aprovado" dele: longo 489741157; shorts 489677796, 489677849, 489677920, 489677990, 489678061, 489678120 (o id muda a cada atualização; buscar com getScheduledPosts). A tarefa de SEG 28/12 não produz.
 
 ## MOTOR v5, PERSONAGENS 3D QUE ATUAM (pedido do usuário em 26/12/2026: qualidade muito maior em personagens, cenários, história, voz e som, com equipe de agentes)
 - É o padrão dos próximos longos, salvo se o usuário reprovar o filme da Ada (veja a resposta dele no chat antes de começar).
