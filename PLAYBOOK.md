@@ -464,3 +464,11 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Quem já foi resposta no quiz de segunda: G. Jesus, V. Roque, Scarpa, Weverton, M. Rocha, Zé Roberto, F. Melo, L. Barrios, Ganso, Danilo, Y. Alberto, C. Vinícius, Tevez, Cavani, Batistuta, Gareca, Paulo Nunes, Obina, Juninho Paulista.
 - Fotos do Commons (27/12): uma por vez, 15–25 s de pausa; 429 passa sozinho na 2ª ou 3ª tentativa. Fotos dos 11 titulares da final da Libertadores 2026 + Veiga: shorts_src/seg28_1930_prancheta_veiga/fotos. Escudos novos: MID, ATM, CEL.
 - Conferir a premissa antes do roteiro: "sem o Vitor Roque, quem joga?" foi descartado porque ele não é titular.
+
+## 31. MUNDO NOVO DA TERÇA + NESSE MUNDO #5 (feitos em 28/12/2026, aguardando a opinião do usuário)
+- **MURAL DE INVESTIGAÇÃO (ter 12:30)** = toolkit/estadio3d/mural.js + modelo shorts_src/ter29_suspeitos_1999: cortiça, polaroids com alfinete, barbante vermelho até o escudo, fichas, carimbo CULPADO/INOCENTE, lupa, luminária. Tudo 2D (~0,1 s por quadro). Formato novo: UM caso só com 6 suspeitos numerados, 5 s para escolher, eliminação um a um com prova, e "quer trocar a resposta?" no meio. Tema = um elenco só (Libertadores 1999), não nomes soltos. Já usados na terça: Grêmio, PSG, Flamengo, Corinthians, São Paulo.
+- **NESSE MUNDO em boneco**: toolkit/boneco/apoio.js junta textos, luz, legenda, casa() com pernas e olhos, globo() (d3-geo) e destino() (grande círculo). rig.js ganhou `chinelo` e `descalco`. Modelo: shorts_src/ter29_mundo5_casa (regra: 1 derrota = a casa anda 100 km; 400 derrotas = a volta na Terra; objeto: o chinelo). Para pôr alguém na cama: desenhar o boneco e redesenhar o fundo por cima abaixo do cobertor (cama()). Objeto na mão: usar o `pR` que o boneco() devolve.
+- Já usados no NESSE MUNDO, não repetir: cor que some, 1 jogo na vida, voz do gol, pulso/parto, casa que anda.
+- Voz: 3 trechos no Speko custaram ~US$ 0,14. O áudio volta salvo em arquivo .wav nos resultados da ferramenta. Saldo depois do #5: US$ 0,56.
+- Clone: `git fetch --depth 1 --filter=blob:none origin videos` + sparse-checkout --no-cone sem *.mp4 (~100 s). `git checkout` sem sparse trava.
+- voz.py: o whisper às vezes PULA a 1ª frase; conferir o texto impresso e, se faltar, transcrever só o 1º segmento de novo.
