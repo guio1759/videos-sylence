@@ -11,7 +11,7 @@ for t in (.5, 1.4): M.pulo(t)
 c = wt("ini", "cinco"); [M.aparece(c + i * .4) for i in range(3)]; M.susto(wt("ini", "três")); M.ev("riser", wt("ini", "valendo")); M.ev("boom", wt("ini", "valendo") + .02)
 for i, k in enumerate(["q1", "q2", "q3", "q4", "q5"]):
     r = f"r{i + 1}"; M.troca(I[k] - .1); M.pensar(I[r] - 3, 3); M.revela(I[r], forte=(i == 4)); M.aparece(I[r] + 1.15)
-M.troca(I["q2"] + .85); M.ev("glitch_1", I["q4"] + .1)
+M.ev("glitch_1", I["q4"] + .1)
 for w in ("feijão", "cebola", "dendê", "camarão"): M.aparece(wt("q3", w) + .2)
 M.aparece(wt("q5", "dessas")); M.carimba(wt("r4", "candidato")); M.troca(I["fim"] - .1); M.aparece(wt("fim", "biscoito")); M.pulo(wt("fim", "bolacha")); M.ev("ding", wt("fim", "comenta"))
 M.render("mixn.wav"); print(M.relatorio())
