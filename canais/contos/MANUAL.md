@@ -261,7 +261,17 @@ mais cortes por cena (2–3 imagens por fala longa), close-ups e zoom rápido no
 de verdade (lamparina, tela do celular), tremor de câmera de mão, transições criativas (glitch, apagão, tela de celular virando a cena).
 Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 
-## O que funciona (relatório semanal — atualizado 21/12/2026, dados 14–20/12 vs 07–13/12)
+## O que funciona (relatório semanal — atualizado 28/12/2026, dados 21–27/12 vs 14–20/12)
+**Semana 21–27/12 (14 shorts: 2 do Lobisomem, 6 do Espelho, 6 de Colares + longos 21 e 24/12) (YouTube completo só até ~24/12, atraso da API):**
+- Instagram dobrou: média 877 (vs 412), 12.330 views na conta (vs 6.688), seguidores 74→97. YouTube shorts média 973 nos 8 até 24/12 (vs 817). TikTok média 322 (vs 307), 56→63. Inscritos YT 243→287 (+44).
+- TOP, os 3 do ESPELHO: (1) "Se o Olho Cego da Sua Vó MUDAR DE LADO… NÃO É ELA" (23/12 12h) 3.461 somando redes, TikTok 813 (recorde recente), IG 1.436 com só 26% pulando, YT 1.212; (2) "Se a Sua Vó Não Te Ouvir de Manhã… PROCURA O VIDRO" (24/12 19h) 2.885; (3) "Se a Sua Vó Sorrir na Porta às 3 da Manhã… FINGE QUE DORME" (23/12 19h) 2.698.
+- **Fórmula: pessoa da família + UM detalhe do corpo que dá para conferir (olho cego do lado errado, sorriso, mão enfaixada) + ordem curta.** O espectador compara a imagem e fica.
+- **Crendice de casa ganhou do caso real: Espelho TikTok 437 e IG 932 de média; Colares TikTok 201 e IG 807.** Colares anda no IG quando a ação é de alguém ("O capitão pediu pra luz chegar perto" 1.282; "a cidade que parou de dormir" 1.190) e cai quando é só sensação ("ZUMBIDO", IG 254).
+- PIOR: "Se Ouvir um ZUMBIDO em Cima de Você" (26/12 12h) 435: ameaça que não se vê no 1º quadro.
+- Instagram por horário: 19h média 1.020 x 12h 735 (2ª semana seguida a favor das 19h).
+- Longos: Espelho 185 views, 3:11 médios; Colares 62, 2:01 (título atual: "A Luz Que Atacava Quem DORMIA"); Lobisomem já soma 465, 2:48; Telhado 6:26 médios nesta semana (32 views).
+- **Mudar esta semana:** (a) nos shorts da Mula e no de quinta, abrir pelo detalhe da MÃE/família (mãos queimadas) antes da criatura; (b) caso real só com uma pessoa fazendo uma escolha na 1ª frase; (c) o short mais forte do lote continua às 19h.
+
 **Semana 14–20/12 (14 shorts: 2 da Página 2, 6 do Romãozinho, 6 do Lobisomem + longos 14/12 e 17/12) (YouTube com dados só até ~17–18/12, atraso da API; posts do fim de semana ainda crescendo). A decisão de 15/12 (fim do Caderno da Vó) vale acima do que está aqui:**
 - YouTube shorts média 962 em 8 (vs 1.603, mas sem o viral do cuscuz, 9.950, a semana anterior dava 961: base ESTÁVEL). TikTok 3.033 (média 217 vs 312, −30%), Instagram 5.517 (média 394 vs 443). Seguidores: YT +43 (200→243; antes +64), IG +12, TikTok +8. Ainda é o canal que mais ganha inscritos.
 - TOP: (1) "Jogar o Dente no Telhado… NUNCA VAI BUSCAR" (15/12 19h) 2.635 somando redes, IG 1.300, YT 1.232; (2) "Puxar Pelos Pés… JOGA SAL GROSSO" (14/12 12h) 2.121, YT 1.446; (3) "Sua Vó Que Morreu Mandar uma Foto" (14/12 19h) 1.885. Lobisomem: "Dois Olhos Amarelos no Canavial… CORRE" (19/12 19h) IG 1.256 e 100 curtidas, o melhor do formato novo (YT pendente). **Crendice que toda família conhece + ordem curta ("NUNCA", "JOGA", "CORRE") = o que passa de 1.000.**

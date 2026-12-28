@@ -83,7 +83,16 @@ Antes de escrever qualquer roteiro, toda execução faz (WebSearch em modo exten
 ## O QUE FICOU DE FORA / A MELHORAR
 - Ver métricas do Sudário (retenção do cold open, CTR da thumb "DNA TEST") antes do próximo longo.
 
-## O que funciona (relatório semanal — atualizado 21/12/2026, dados 14–20/12 vs 07–13/12)
+## O que funciona (relatório semanal — atualizado 28/12/2026, dados 21–27/12 vs 14–20/12)
+**Semana 21–27/12 (14 shorts: 3 da Violet Jessop, 7 do balão de Andrée, 4 de Flannan já com números + longos 22 e 25/12) (YouTube só até ~24/12, atraso da API):**
+- Semana fraca. YouTube shorts média 146 em 8 (vs 498 em 12); TikTok média 316 (vs 334, mediana 368 vs 237); Instagram média 57 (vs 115). Inscritos YT 10→10, TikTok 1→3, IG 7. Zero comentário em todas as redes.
+- TOP: (1) "3 Ships. 3 Disasters. Lucky or Cursed?" (22/12 13h) 994 somando redes, YT 562; (2) "Too Pretty for the Job" (21/12 13h) 757, YT 311; (3) "This Film Was Frozen for 33 Years" (22/12 21h) 710, TikTok 484, YT 95.
+- **O tema pesou mais que o horário: shorts do Titanic/Violet no YT média 300 (3); Andrée média 54 (5: 95, 35, 57, 47, 36).** Nome que o americano já conhece abre a porta; expedição desconhecida não. O horário das 21h, que ganhava na semana passada (845 x 309), agora perdeu (54 x 239): parar de tratar 21h como vantagem.
+- PIOR com YT: "They Had Food, Fuel and Guns" (24/12 21h) 439, YT 36, noite de Natal. Flannan começou baixo no TikTok (90, 368, 96, 201), ainda sem YT.
+- Quem para vê só 6–11 s de ~37 s: a história demora a dizer quem é a pessoa e qual o perigo. Exceção: "Nobody Is Steering This Balloon", 32 s médios (57 views), com o perigo já no título e no 1º plano.
+- Longos: Andrée 1 view, Halifax 2 no total, Flannan sem dados. Short não está levando ninguém ao longo.
+- **Mudar esta semana:** (a) próximo tema com algo que o público já conhece (navio, avião, guerra, pessoa famosa) e sem gelo; (b) 1ª frase = pessoa + perigo ("Nobody is steering this balloon"), nunca contexto; (c) comparar os shorts da Ada (personagem 3D, conflito entre duas pessoas) com Andrée: se passarem de 300 no YT, o personagem é o caminho.
+
 **Semana 14–20/12 (14 shorts + longos Halifax 15/12 e Violet Jessop 18/12) (YouTube com dados só até ~17–18/12, atraso da API; posts do fim de semana ainda crescendo):**
 - Melhor semana do canal: YouTube seg–qui 4.925 views vs 2.364 (+108%); shorts média 577 em 10 (vs 412). TikTok 3.725 (média 266 vs 122), destravou pela 1ª vez. Instagram 1.103 (média 79 vs 117), segue morto. Inscritos YT 7→10; IG 7; TikTok 1. Comentários: 1 no total.
 - TOP: (1) "Half a Ton of Iron Flew Over a City" (16/12 21h) 1.782 somando redes, YT 1.026, TikTok 670; (2) "His Last Message: Good-bye Boys" (16/12 13h) 1.485, YT 829 com 16 s médios (221 min); (3) "The Cursed Bomber?" (15/12 13h) 1.438, TikTok 855 (recorde). "One Man Is Still Out There" fez YT 1.026 e o do Titanic (18/12 21h) YT 929 em menos de 1 dia de dados.

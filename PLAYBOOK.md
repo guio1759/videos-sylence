@@ -102,7 +102,18 @@ O usuário gostou porque é "bem fluido e prende". Manter NOSSO formato (gráfic
 8. Final com reviravolta + gancho para a próxima parte.
 O vídeo de referência NÃO vai para o repositório (é de outro criador e o repo é público); só estas notas.
 
-## 1. Escolher o tema (o que funciona) — atualizado 21/12/2026 (relatório semanal, dados 14–20/12 vs 07–13/12)
+## 1. Escolher o tema (o que funciona) — atualizado 28/12/2026 (relatório semanal, dados 21–27/12 vs 14–20/12)
+**Semana 21–27/12 (12 shorts, não 14: os das 19:30 de 21 e 23/12 ficaram em rascunho sem "aprovado"; longos 23 e 27/12) (YouTube sem dados dos posts de 27/12; posts do fim de semana ainda crescendo):**
+- **RECORDE DO CANAL: "NESSE MUNDO #4" (sáb 26/12 12:30, boneco v3, 105 s) 175.769 somando redes em ~2 dias: YT 116.549 (67 s médios, 1.541 curtidas), IG 58.608 (60,8 s médios, 4.410 curtidas, 149 compart., 146 salvos, só 18% pulam), TikTok 612.** Inscritos YT 798→~1.000, IG 132→162, TikTok 2.191→2.195.
+- Por que foi: regra concreta em 1 frase (nasce torcendo pro time do último gol), objeto físico (escudo no pulso), vários times e não só o Palmeiras, história com final emocional. O #3, de regra abstrata (voz na cabeça), fez 258 no IG e 1.034 no YT. O TikTok NÃO entregou o #4 (612): o sucesso é de IG e YT.
+- Sem contar o #4, a semana também subiu: IG média 1.477 em 11 Reels (vs 584), YT média 1.131 em 9 (vs 1.055), TikTok média 480 com ele (vs 484, parado).
+- TOP 2 e 3: "DANILO de volta? O PALMEIRAS paga MAIS do que vendeu" (25/12 19:30) 4.791, IG 3.053; "FLAMENGO campeão, mas o MELHOR TIME foi o PALMEIRAS?" (24/12 19:30) 4.769, YT 1.670 e IG 2.493.
+- **No IG, 8 dos 11 outros Reels tinham rival, dilema ou polêmica (Flamengo, Corinthians, Boca, Abel, "vale pagar mais caro?"): média 1.903. Os 3 de curiosidade só do Palmeiras (Flaco 431, Arias 370, Seleção de 1965 223): média 341.** Orgulho sem briga não anda.
+- Mercado deixa de ser proibido: Danilo com CONTA absurda (vendeu por 110, recompra por 129) + SIM/NÃO foi o 2º da semana; o mesmo assunto como notícia seca em 17/12 fez 160 no IG.
+- PIOR com dados completos: quiz "Craques do BOCA" (21/12 12:30) 1.969, YT só 11 (IG foi bem, 1.463: falha de entrega no YT). O mais fraco em alcance é a Seleção de 1965 (27/12) 604, ainda sem YT.
+- Longos: "FLAMENGO 3 x 2 PALMEIRAS?" (23/12) 226 views, o melhor longo até agora, mas só 28 s médios (clique bom, abertura fraca). "Real Madrid no Brasileirão" (27/12) sem dados.
+- **Mudar esta semana:** (a) NESSE MUNDO #5 e #6: manter regra em 1 frase nos primeiros segundos, vários times no meio e um personagem só no fim; não virar vídeo do Palmeiras; (b) curiosidade do clube só com rival ou pergunta que divide na 1ª frase; (c) longo: responder à promessa do título com imagem forte antes dos 20 s.
+
 **Semana 14–20/12 (14 shorts + longos Botafogo 16/12 e Endrick 20/12) (YouTube com dados só até ~17–18/12, atraso da API; posts do fim de semana ainda crescendo):**
 - TikTok 6.481 views (média 463 vs 478, estável); Instagram 8.019 (−55%; média 573 vs 1.377, a semana anterior tinha o Copa Rio 51, que chegou a 5.755 e 307 compart.); YouTube shorts média 1.122 em 8 (vs 1.163). Seguidores: YT +7 (791→798; antes +17), IG +2, TikTok −1.
 - TOP: (1) "Flamengo é DECA? A JUSTIÇA diz NOVE" (15/12 19:30) 3.024 somando redes, IG 1.235 e 11 coment., YT 1.370 (melhor YT); (2) "4 x 4: UM número desempata PALMEIRAS e FLAMENGO" (17/12 12:30) 3.014, IG 1.498; (3) Andreas "VILÃO ou HERÓI?" (20/12 12:30) 2.006 já sem YT, IG 1.573. Iceberg do Papa (18/12) teve o melhor IG: 1.596.
