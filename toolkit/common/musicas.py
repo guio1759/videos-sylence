@@ -46,6 +46,8 @@ CATALOGO = {
               "Eastern Thought", "Mesmerize", "Stay the Course", "Five Armies", "Impact Prelude", "Crossing the Chasm"],
     "hype_esporte": ["Hustle", "Pump", "Hyperfun", "Raving Energy", "Big Rock", "Rocket", "Volatile Reaction", "Killers", "Exhilarate",
                      "Movement Proposition", "Clash Defiant", "Rynos Theme", "Galactic Rap", "Take a Chance", "Rising Game"],
+    "viral": ["Monkeys Spinning Monkeys", "Sneaky Snitch", "Fluffing a Duck", "Hall of the Mountain King", "Scheming Weasel faster", "Carefree", "Run Amok", "Local Forecast - Elevator", "The Path of the Goblin King",
+              "Investigations", "Pixelland", "Itty Bitty 8 Bit", "Spazzmatica Polka", "Dance of the Sugar Plum Fairy", "Merry Go", "Hyperfun", "Hustle", "Quirky Dog"],   # 28/12/2026: virais e livres, para os shorts do Rankeado (som_rankeado.py)
     "tensao_conta": ["Hitman", "Malicious", "Night of Chaos", "Ouroboros", "Interloper"],
 }
 
