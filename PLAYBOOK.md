@@ -472,3 +472,4 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Voz: 3 trechos no Speko custaram ~US$ 0,14. O áudio volta salvo em arquivo .wav nos resultados da ferramenta. Saldo depois do #5: US$ 0,56.
 - Clone: `git fetch --depth 1 --filter=blob:none origin videos` + sparse-checkout --no-cone sem *.mp4 (~100 s). `git checkout` sem sparse trava.
 - voz.py: o whisper às vezes PULA a 1ª frase; conferir o texto impresso e, se faltar, transcrever só o 1º segmento de novo.
+- **TRILHA DO NESSE MUNDO #5 (usuário, 28/12/2026): "use uma das músicas que eu te mandei, essa tá ruim"** sobre Eternal Hope (Kevin MacLeod). Trocada por assets/musicas/Viral_Historia_usuario.mp3 (versão _v2). Única música dele guardada no repo.
