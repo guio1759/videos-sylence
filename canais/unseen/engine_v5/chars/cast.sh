@@ -1,0 +1,1 @@
+cd /home/claude/filme/chars; rm -f b.done; for k in ${IDS:-ada_nome ada_indoor ada_island knight_strong knight_beard knight_indoor_beard knight_weak knight_dying crawford_suit crawford_parka crawford_stubble bennett_small bennett_taller maurer galle noice master sailor}; do nice python3 build_char.py $k $@ | tail -1; done > b.log 2>&1; touch b.done

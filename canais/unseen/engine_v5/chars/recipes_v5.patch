@@ -1,0 +1,53 @@
+--- filme/shots/s05.js	2026-12-27 07:50:17.118997316 -0300
++++ filme/shots/s05.js	2026-12-27 11:31:33.704859941 -0300
+@@ -1,3 +1,4 @@
++import{pencilOn}from'../chars/char.js';
+ // Scene 5, the trap. Inside: she is LEFT / by the door, he is RIGHT / in the bed. Outside: she works facing right (+x), home is left.
+ import{T,V,rig,LENS,orb,off,lagged,curve,EASE,bump,kick,sm,mix,cl,h1,n1,PI,eyesOf,mixPose,POSES,plume,makeLine,walkTracks}from'./core.js';
+ const SICK={set:'tent',state:'winter_sick'},DAWN={set:'tent',state:'winter_dawn'},SNOW={set:'snowfield',state:'winter_dusk'};
+@@ -34,8 +35,8 @@
+  /** world point of the pencil tip */
+  const tip=t=>{const p=pen(t),px=p.x,py=yl(p.l)+off(p.x,p.l)-12+10*Math.sin(t*27)*(p.u<1);return V((px/cv.width-.5)*.15,.003+.004*(p.u>=1),(py/cv.height-.5)*.21).applyMatrix4(g.matrixWorld)};return{g,tip,n:y}}
+ const writing=(c,k,C)=>{const nb=notebook(c,C),pc=c.prop('pencil');const f=V(.42,.02,.90).normalize();
+- k.grab('R',{at:t=>{const p=nb.tip(t).addScaledVector(f,-.135).addScaledVector(nb.n,.030);return[p.x,p.y,p.z]},f:arr3(f),n:[.5,-.5,.48],curl:.62,index:.46,thumb:.75,w:[[0,1]]}).grab('L',{at:[C[0]+.20,C[1]-.16,C[2]-.10],f:[-.45,.55,.45],n:[-.55,.55,.5],curl:.30,thumb:.55,w:[[0,1]]});
+- c.after(t=>{const p=nb.tip(t),h=k.sock.Rp.getWorldPosition(V()),d=h.clone().add(V(0,.03,-.01)).sub(p).normalize();pc.position.copy(p).addScaledVector(d,PL);pc.quaternion.setFromUnitVectors(V(0,1,0),d)});return nb};
++ pencilOn(k,{at:t=>arr3(nb.tip(t)),u:[-1,0,0],n:arr3(nb.n),len:.034});k.grab('L',{at:[C[0]+.20,C[1]-.16,C[2]-.10],f:[-.45,.55,.45],n:[-.55,.55,.5],curl:.30,thumb:.55,w:[[0,1]]});
++ c.after(t=>{const p=nb.tip(t),h=k.sock.Rp;const m=new T.Matrix4();const S=k.sock.Rc;if(!S.children.length)S.add(new T.Object3D());k.update(t);const q=S.getWorldQuaternion(new T.Quaternion()),d=V(0,1,0).applyQuaternion(q);pc.position.copy(p).addScaledVector(d,PL);pc.quaternion.setFromUnitVectors(V(0,1,0),d)});return nb};
+ const arr3=v=>[v.x,v.y,v.z],PL=.0;
+ /* ---- the trap ---- */
+ const RING=.33,FOXPTS=[[4.4,-5.2],[2.2,-2.6],[1.0,-1.05],[.40,-.52],[.0,-.36],[-.33,-.12],[-.30,.20],[.02,.34],[.31,.17],[.30,-.10],[.12,-.03],[-.02,.02],[-.30,.16],[-.62,.44],[-1.5,1.0],[-3.4,2.3],[-7,4.4]];
+--- filme/shots/s08.js	2026-12-27 05:00:21.534347675 -0300
++++ filme/shots/s08.js	2026-12-27 11:31:33.705496239 -0300
+@@ -1,3 +1,4 @@
++import{holdHands}from'../chars/char.js';
+ // Scene 8. The goodbye. Very little moves. He is screen right, she is screen left, as in every scene by this bed.
+ import{T,V,rig,LENS,orb,off,lagged,curve,EASE,bump,kick,sm,mix,cl,h1,n1,PI,eyesOf,mixPose,POSES,plume,makeLine}from'./core.js';
+ import{furs,bedKnight,loc,put,ride,page,braids,cupHand}from'./kit_bed.js';
+@@ -55,7 +56,7 @@
+ {id:'s08_08',beats:['s08b04'],t0:324.1,t1:328.412,...JUNE,relight:F(-35,.9),step:24,ok:['EYES'],
+  async setup(c){const k=await c.actor('knight_dying'),a=await c.actor('ada_indoor');const f=bed(c,k,.32);braids(a).wear(.75);a.place(.50,-.42,1.65).pose('kneelBoth').look([.95,.62,-.22]).look(k,{t:326.4,blend:.7}).emotion('sad',.6);k.eyes(.15).look(a);c.speak(k,'s08b04',{accents:.2,mouth:.6});k.eyes(.75,{t:327.2,blend:1.0});
+   const H=[1.01,.695,-.20],go=t=>.55*sm(324.5,325.15,t)+.45*sm(325.35,325.85,t);k.grab('R',{at:t=>[H[0]-.085*go(t),H[1]+.004*Math.sin(go(t)*PI),H[2]+.03*go(t)],f:[-.72,-.10,.62],n:[-.05,-1,.05],curl:t=>.34-.16*go(t),thumb:.3,w:[[0,1]]});
+-  const q=t=>EASE.ss(cl((t-326.05)/.55));a.grab('R',{at:t=>{const u=q(t);return[mix(.66,.825,u),mix(.58,.728,u)+.03*Math.sin(u*PI),mix(-.08,-.085,u)]},f:t=>[.80,-.10-.18*q(t),mix(.30,.10,q(t))],n:[.05,-1,.1],curl:t=>mix(.22,.26,sm(326.5,326.9,t)),thumb:.2,w:[[0,1]]}).grab('L',{at:[.72,.60,-.46],f:[.85,-.1,.3],n:[0,-1,0],curl:.25,w:[[0,1]]})},
++  const q=t=>EASE.ss(cl((t-326.05)/.55));holdHands(a,k,{a:'R',b:'R',w:[[326.05,0],[326.45,1]]});a.grab('L',{at:[.72,.60,-.46],f:[.85,-.1,.3],n:[0,-1,0],curl:.25,w:[[0,1]]})},
+  camera:rig([{t:324.1,pos:[.50,.98,.42],target:[.93,.66,-.17],fov:24,focus:[.95,.68,-.17],aperture:.35},{t:326.55,pos:[.48,.99,.45],target:[.93,.66,-.17],fov:24,focus:[.95,.68,-.17],aperture:.35},{t:328.4,pos:[-1.25,1.25,1.82],target:[.42,.80,-.35],fov:44,focus:[.95,.68,-.17],aperture:.05,ease:'s'}],{hand:.04}),post:{shadow:[.6,.5,-.3,3]}},
+ /* 09 outside. One frame, no move. A double knot, a forehead, a cat on a foot */
+ {id:'s08_09',beats:['s08b05'],t0:328.412,t1:333.445,set:'beach_camp',state:'june_morning',step:24,relight:{sun:[-24,24],rimI:.8,rimC:[.90,.92,1],rimD:[70,18],grade:{exposure:.88,sat:.92}},
+--- filme/shots/s12.js	2026-12-27 08:48:57.180553583 -0300
++++ filme/shots/s12.js	2026-12-27 11:31:33.706505918 -0300
+@@ -1,3 +1,4 @@
++import{handOnShoulder}from'../chars/char.js';
+ // Scene 12. The same porch, the same frame, the same step, two years later. She keeps a promise; nobody says a word.
+ // Harbour = screen left (where she comes from), home = screen right. He is one step up, she kneels on the ground, exactly as in s02_17/18.
+ import{T,V,rig,LENS,orb,off,curve,EASE,bump,kick,sm,mix,cl,h1,n1,PI,eyesOf,mixPose,POSES,makeLine,plume,pairHug}from'./core.js';
+@@ -27,9 +28,9 @@
+  b.look(a).look([.29,.24,.62],{t:476.95,blend:.35}).look(a,{t:477.95,blend:.35}).look([0,.9,3],{t:479.0,blend:.4}).emotion('worried',.5).emotion('surprised',.3,{t:477.05,blend:.3}).emotion('sad',.75,{t:477.95,blend:.45}).emotion('relieved',.8,{t:479.3,blend:.6});b.stare(477.2,477.9).stare(478.1,479).eyes(0).eyes(1,{t:479.35,blend:.35}).cry(.6,{t:478.2});
+  b.lungs([[477.0,.2],[477.5,.8],[477.95,.6],[478.45,1],[479.1,.9],[480.4,0]]);b.key('sp',[[478.30,[0,0,0]],[478.5,[-.04,0,0]],[478.8,[.20,0,0]],[479.2,[0,0,0]]]);b.face_('stretch',[[478.0,0],[478.4,.22],[479,.1]])}
+ /* the pose of the 1923 photograph: her on the left, one arm round him, both looking into the lens */
+-function photo(c,a,b){a.wear(.35);a.mittens(true);b.hat(true);a.place(-.10,1.20,.10);b.place(.15,1.33,-.10);b.mountY=-.10;const LENS_=[PH.x,1.10,3.9];
++function photo(c,a,b){a.wear(.35);b.hat(true);a.place(-.10,1.20,.10);b.place(.15,1.33,-.10);b.mountY=-.10;const LENS_=[PH.x,1.10,3.9];
+  a.look([.12,1.05,1.5]).look(LENS_,{t:485.55,blend:.45}).emotion('happy',.45).emotion('neutral',1,{t:486.2,blend:.6}).face_('smile',[[485,.12],[486.6,.12]]).stare(486.4,489);b.look(a).look(LENS_,{t:485.85,blend:.4}).emotion('happy',.7).emotion('neutral',1,{t:486.4,blend:.6}).face_('smile',[[486,.0],[487,.14]]).stare(486.5,489);
+- a.grab('L',{at:t=>[mix(.32,.36,sm(484.9,485.7,t)),mix(.95,.70,EASE.a(cl((t-484.9)/.85))),1.36],f:[.05,-.80,.45],n:[-1,0,-.1],curl:.2,w:[[0,1]]});a.key('hR',[[0,[-.02,0,.03]]]);
++ handOnShoulder(a,b,{side:'L',on:'far'});a.key('hR',[[0,[-.02,0,.03]]]);
+  b.key('sp',[[0,[0,0,.05]],[486,[0,0,.05]],[486.7,[0,0,.09]]]).key('hd',[[485,[0,0,0]],[486.6,[0,0,.12]]]);a.holdBreath(486.6,490);b.holdBreath(486.6,490)}
+ const PH={x:.0,y:.93,f:18},PR={x:.002,z:-.0235,h:.193};
+ const sepia=u=>({exposure:mix(1,1.02,u),sat:mix(1.12,.10,u),contrast:mix(1.07,1.0,u),highTint:[mix(.012,.060,u),mix(.005,.028,u),mix(-.010,-.045,u)],shadowTint:[mix(-.004,.035,u),mix(-.001,.015,u),mix(.014,-.020,u)]});

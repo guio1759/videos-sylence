@@ -1,0 +1,2929 @@
+{
+ "s01b01.0": {
+  "file": "/home/claude/work/takes/bc281921c44e83.wav",
+  "text": "June, 1923. An Arctic island, north of Siberia.",
+  "rate": 1.051,
+  "cost": 3.81,
+  "f0": 95.10227632489382,
+  "rng": 11.246464240027905,
+  "wps": 2.2222222222222223,
+  "sp": 4.5,
+  "gaps": [],
+  "worst": -0.10196077823638916,
+  "asr": "June, 1923, an arctic island north of Siberia.",
+  "lp": -0.3665228247642517,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.87,
+    "/home/claude/work/takes/e45154ad56e439.wav"
+   ],
+   [
+    4.34,
+    "/home/claude/work/takes/d1eaaffe7ba3e5.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s01b01.1": {
+  "file": "/home/claude/work/takes/614c754a1ca659.wav",
+  "text": "Something... is breathing, outside this woman's tent.",
+  "rate": 1.017,
+  "cost": 3.74,
+  "f0": 100.79839115694693,
+  "rng": 18.017085900460543,
+  "wps": 2.19435736677116,
+  "sp": 3.19,
+  "gaps": [],
+  "worst": -0.08633220195770264,
+  "asr": "Something is breathing outside this woman's tent.",
+  "lp": -0.25526638825734455,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.96,
+    "/home/claude/work/takes/23ae2589ce6b72.wav"
+   ],
+   [
+    4.48,
+    "/home/claude/work/takes/ecc9961d9648e4.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s01b03.0": {
+  "file": "/home/claude/work/takes/30411eacba6560.wav",
+  "text": "If I shoot the mother, and only wound her, she will get me.",
+  "rate": 1.08,
+  "cost": 1.96,
+  "f0": 211.68149824850494,
+  "rng": 10.898011236713739,
+  "wps": 3.4120734908136483,
+  "sp": 3.81,
+  "gaps": [],
+  "worst": -0.18603730201721191,
+  "asr": "If I shoot the mother and only wound her, she will get me.",
+  "lp": -0.2163800224661827,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.96,
+    "/home/claude/work/takes/75d5619f1c6053.wav"
+   ],
+   [
+    9.46,
+    "/home/claude/work/takes/91ccf885920731.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s01b03.1": {
+  "file": "/home/claude/work/takes/305092f0c5feea.wav",
+  "text": "If I shoot the cub... she will be angry! And eat me up.",
+  "rate": 1.0,
+  "cost": 0.7,
+  "f0": 187.33239613016985,
+  "rng": 9.551276945942412,
+  "wps": 3.430079155672823,
+  "sp": 3.79,
+  "gaps": [],
+  "worst": -0.4161849021911621,
+  "asr": "If I shoot the cub, she will be angry and eat me up.",
+  "lp": -0.19083161486519706,
+  "wer": 0.0,
+  "alts": [
+   [
+    0.81,
+    "/home/claude/work/takes/4443d275054597.wav"
+   ],
+   [
+    2.05,
+    "/home/claude/work/takes/4ae4e0d15af171.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s01b05.0": {
+  "file": "/home/claude/work/takes/2ece4d5bd781fd.wav",
+  "text": "Her name is Ada Blackjack. She's a seamstress. Four explorers brought her here to sew their clothes.",
+  "rate": 1.149,
+  "cost": 1.26,
+  "f0": 118.61009583881436,
+  "rng": 17.089993219821245,
+  "wps": 3.4482758620689657,
+  "sp": 4.93,
+  "gaps": [],
+  "worst": -0.6293656229972839,
+  "asr": "Her name is Ada Blackjack, she's a seamstress. Four explorers brought her here to sew their clothes.",
+  "lp": -0.23669662113700593,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.55,
+    "/home/claude/work/takes/ca1bc0822048dd.wav"
+   ],
+   [
+    4.55,
+    "/home/claude/work/takes/ddee6c9d78c461.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s01b06.0": {
+  "file": "/home/claude/work/takes/95eba124930085.wav",
+  "text": "All four are gone. And the rifle belonged to a man who wrote... that she couldn't be trusted with it.",
+  "rate": 1.125,
+  "cost": 2.96,
+  "f0": 102.79550612305734,
+  "rng": 15.640211783881494,
+  "wps": 3.571428571428571,
+  "sp": 5.6000000000000005,
+  "gaps": [
+   0.21,
+   0.14
+  ],
+  "worst": -0.2368927001953125,
+  "asr": "All four are gone, and the rifle belonged to a man who wrote that she couldn't be trusted with it.",
+  "lp": -0.19411068090370723,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.02,
+    "/home/claude/work/takes/66a7899980875e.wav"
+   ],
+   [
+    10.61,
+    "/home/claude/work/takes/f582de6cb27d1b.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s01b07.0": {
+  "file": "/home/claude/work/takes/297a1a86bb8308.wav",
+  "text": "So... how is the seamstress, the one who's still alive?",
+  "rate": 1.017,
+  "cost": 2.09,
+  "f0": 118.28923762677246,
+  "rng": 17.95243996592057,
+  "wps": 3.41296928327645,
+  "sp": 2.93,
+  "gaps": [],
+  "worst": -1.4114888906478882,
+  "asr": "So how is the seamstress, the one who's still alive?",
+  "lp": -0.27241431965547447,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.46,
+    "/home/claude/work/takes/10e53087df2a13.wav"
+   ],
+   [
+    3.87,
+    "/home/claude/work/takes/e3ffdbc18b7b8c.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s02b01.0": {
+  "file": "/home/claude/work/takes/8878c5deea2c0f.wav",
+  "text": "Two years earlier. Nome, Alaska. Ada is twenty three, Iñupiat, and she sews furs for the miners.",
+  "rate": 1.21,
+  "cost": 4.81,
+  "f0": 113.40130888707563,
+  "rng": 17.323719000870913,
+  "wps": 2.5835866261398177,
+  "sp": 6.58,
+  "gaps": [],
+  "worst": -2.1151673793792725,
+  "asr": "Two years earlier, Nome, Alaska, Ada is 23, in Upeat, and she sows furs for the miners.",
+  "lp": -0.32697861233065206,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.96,
+    "/home/claude/work/takes/cb6467d7a13e3c.wav"
+   ],
+   [
+    5.12,
+    "/home/claude/work/takes/43c25a65bbdfc7.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s02b02.0": {
+  "file": "/home/claude/work/takes/e986118510a49c.wav",
+  "text": "Her little boy, Bennett, has tuberculosis. She can't pay for treatment, so he lives here, in a children's home.",
+  "rate": 1.113,
+  "cost": 14.1,
+  "f0": 102.41072138668818,
+  "rng": 16.502713182905147,
+  "wps": 3.9014373716632442,
+  "sp": 4.87,
+  "gaps": [
+   0.13,
+   0.22
+  ],
+  "worst": -0.6041135787963867,
+  "asr": "Her little boy Bennett has tuberculosis. She can't pay for treatment so he lives here, in a children's home.",
+  "lp": -0.16577595883402332,
+  "wer": 0.0,
+  "alts": [
+   [
+    15.9,
+    "/home/claude/work/takes/8f3c98fa4562a5.wav"
+   ],
+   [
+    19.04,
+    "/home/claude/work/takes/738b51ecd28871.wav"
+   ],
+   [
+    21.47,
+    "/home/claude/work/takes/291ad9a3501e33.wav"
+   ],
+   [
+    21.47,
+    "/home/claude/work/takes/e2c19498a36f68.wav"
+   ],
+   [
+    22.44,
+    "/home/claude/work/takes/6ef5117476b2c7.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s02b03.0": {
+  "file": "/home/claude/work/takes/949c3d84ced04d.wav",
+  "text": "Fifty dollars a month. We need someone to sew for us. Fur coats. Boots.",
+  "rate": 1.1,
+  "cost": 0.94,
+  "f0": 154.62597335722634,
+  "rng": 12.882406432987707,
+  "wps": 2.9411764705882355,
+  "sp": 4.76,
+  "gaps": [
+   0.15,
+   0.16,
+   0.14
+  ],
+  "worst": -0.06512028723955154,
+  "asr": "$50 a month, we need someone to sew for us. Fur coats, boots.",
+  "lp": -0.32916980204374896,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.39,
+    "/home/claude/work/takes/9f2e2d8a849b03.wav"
+   ],
+   [
+    2.09,
+    "/home/claude/work/takes/98871c3657a462.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s02b04.0": {
+  "file": "/home/claude/work/takes/fdef705c0fd1b6.wav",
+  "text": "The other families? Are coming too?",
+  "rate": 0.8,
+  "cost": 10.5,
+  "f0": 236.0686197979834,
+  "rng": 10.282408585942516,
+  "wps": 2.027027027027027,
+  "sp": 2.96,
+  "gaps": [],
+  "worst": -4.1236748695373535,
+  "asr": "The other families are coming, too?",
+  "lp": -0.4241187464107167,
+  "wer": 0.0,
+  "alts": [
+   [
+    13.15,
+    "/home/claude/work/takes/19f05df1228bbd.wav"
+   ],
+   [
+    13.15,
+    "/home/claude/work/takes/2d4f85d6688348.wav"
+   ],
+   [
+    14.49,
+    "/home/claude/work/takes/09d75522c2ad42.wav"
+   ],
+   [
+    14.49,
+    "/home/claude/work/takes/f4ac0d3b754ade.wav"
+   ],
+   [
+    14.66,
+    "/home/claude/work/takes/1052f4339d1adf.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s02b05.0": {
+  "file": "/home/claude/work/takes/c8d43800c790cd.wav",
+  "text": "They said they would.",
+  "rate": 0.93,
+  "cost": 3.03,
+  "f0": 141.55831583134102,
+  "rng": 21.430408965854017,
+  "wps": 4.081632653061225,
+  "sp": 0.98,
+  "gaps": [],
+  "worst": -0.0028578441124409437,
+  "asr": "They said they would.",
+  "lp": -0.23063546791672707,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.07,
+    "/home/claude/work/takes/0179d8482db6b3.wav"
+   ],
+   [
+    3.82,
+    "/home/claude/work/takes/389ca36726062f.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s02b06.0": {
+  "file": "/home/claude/work/takes/89df8eb0cf0916.wav",
+  "text": "Allan Crawford is twenty, and he's leading an expedition to an island where nobody lives.",
+  "rate": 1.174,
+  "cost": 5.45,
+  "f0": 104.09490312778755,
+  "rng": 19.035484251077815,
+  "wps": 4.032258064516129,
+  "sp": 3.72,
+  "gaps": [],
+  "worst": -2.1582729816436768,
+  "asr": "Alan Crawford is 20 and he's leading an expedition to an island where nobody lives.",
+  "lp": -0.1761344254016876,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.2,
+    "/home/claude/work/takes/3bc65580cbcddd.wav"
+   ],
+   [
+    7.2,
+    "/home/claude/work/takes/ac8ef9d1c405c7.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s02b06.1": {
+  "file": "/home/claude/work/takes/8b78f8b8333750.wav",
+  "text": "On sailing day, no other family shows up.",
+  "rate": 1.125,
+  "cost": 2.36,
+  "f0": 110.56487807358688,
+  "rng": 15.954650439092948,
+  "wps": 3.4482758620689657,
+  "sp": 2.32,
+  "gaps": [],
+  "worst": -0.1210082396864891,
+  "asr": "On Sailing Day, no other family shows up.",
+  "lp": -0.2913836730378015,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.65,
+    "/home/claude/work/takes/02afb373da36cf.wav"
+   ],
+   [
+    2.65,
+    "/home/claude/work/takes/c36837bd9159b5.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s02b06.2": {
+  "file": "/home/claude/work/takes/c1140ea2d330b4.wav",
+  "text": "Ada nearly walks away. But that money could take Bennett to a real hospital.",
+  "rate": 1.017,
+  "cost": 2.57,
+  "f0": 122.00366829773681,
+  "rng": 14.814968080963752,
+  "wps": 3.8781163434903045,
+  "sp": 3.6100000000000003,
+  "gaps": [
+   0.13,
+   0.17
+  ],
+  "worst": -0.21140706539154053,
+  "asr": "Ada nearly walks away, but that money could take Bennett to a real hospital.",
+  "lp": -0.15654536454301132,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.68,
+    "/home/claude/work/takes/0399153b353367.wav"
+   ],
+   [
+    11.69,
+    "/home/claude/work/takes/38a0fcce9c80e7.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s02b07.0": {
+  "file": "/home/claude/work/takes/6c8cd332697daa.wav",
+  "text": "Be good. I will come back for you.",
+  "rate": 0.88,
+  "cost": 6.03,
+  "f0": 188.63424762066143,
+  "rng": 7.915874162493575,
+  "wps": 2.73972602739726,
+  "sp": 2.92,
+  "gaps": [],
+  "worst": -6.208073616027832,
+  "asr": "Be good. I will come back for you",
+  "lp": -0.17212463915348053,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.03,
+    "/home/claude/work/takes/8ed18aeaafdb79.wav"
+   ],
+   [
+    6.98,
+    "/home/claude/work/takes/70712f23934f8e.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s03b01.0": {
+  "file": "/home/claude/work/takes/1f71c0b046acf8.wav",
+  "text": "The land looked very large to me. I thought at first that I would turn back.",
+  "rate": 0.987,
+  "cost": 1.99,
+  "f0": 191.34909121206485,
+  "rng": 9.75779381781621,
+  "wps": 3.4334763948497855,
+  "sp": 4.66,
+  "gaps": [],
+  "worst": -0.6330776214599609,
+  "asr": "The land looked very large to me. I thought at first that I would turn back.",
+  "lp": -0.18317021074749174,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.99,
+    "/home/claude/work/takes/7753735741f88f.wav"
+   ],
+   [
+    2.12,
+    "/home/claude/work/takes/9a777c877604f8.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s03b01.1": {
+  "file": "/home/claude/work/takes/8a58fc68aea07e.wav",
+  "text": "But I decided it wouldn't be fair to the boys.",
+  "rate": 0.903,
+  "cost": 1.71,
+  "f0": 222.1932180832095,
+  "rng": 12.858330767290429,
+  "wps": 3.134796238244514,
+  "sp": 3.19,
+  "gaps": [],
+  "worst": -0.11951933056116104,
+  "asr": "But I decided it wouldn't be fair to the boys.",
+  "lp": -0.2773553133010864,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.06,
+    "/home/claude/work/takes/df7538cc4b68b5.wav"
+   ],
+   [
+    4.22,
+    "/home/claude/work/takes/7b89cab4233916.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b02.0": {
+  "file": "/home/claude/work/takes/5275d26cefae4e.wav",
+  "text": "The explorers want to claim this island for Britain. A ship will come for them next summer.",
+  "rate": 1.186,
+  "cost": 4.49,
+  "f0": 107.73734817118729,
+  "rng": 17.22586772233417,
+  "wps": 4.336734693877551,
+  "sp": 3.9200000000000004,
+  "gaps": [
+   0.19
+  ],
+  "worst": -0.132877916097641,
+  "asr": "The explorers want to claim this island for Britain. A ship will come for them next summer.",
+  "lp": -0.25541459396481514,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.49,
+    "/home/claude/work/takes/fa1b2cba121468.wav"
+   ],
+   [
+    5.19,
+    "/home/claude/work/takes/9d0146f0652c68.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b03.0": {
+  "file": "/home/claude/work/takes/3a864421a1be2a.wav",
+  "text": "Ada's job is to keep four men from freezing. But she's homesick, and terrified of polar bears. Some days she can't work at all.",
+  "rate": 1.149,
+  "cost": 2.11,
+  "f0": 114.1738343323684,
+  "rng": 16.21804693160095,
+  "wps": 3.35195530726257,
+  "sp": 7.16,
+  "gaps": [
+   0.17,
+   0.26
+  ],
+  "worst": -2.25039005279541,
+  "asr": "Ada's job is to keep four men from freezing, but she's homesick and terrified of polar bears. Some days, she can't work at all.",
+  "lp": -0.17996584222866938,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.22,
+    "/home/claude/work/takes/4f8255f45cfc34.wav"
+   ],
+   [
+    2.81,
+    "/home/claude/work/takes/151161ddbb01d4.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b04.0": {
+  "file": "/home/claude/work/takes/a2508b97187b13.wav",
+  "text": "The seamstress refused, to patch a pair of boots today.",
+  "rate": 0.903,
+  "cost": 3.03,
+  "f0": 98.72781273245592,
+  "rng": 17.20257340543791,
+  "wps": 3.322259136212624,
+  "sp": 3.0100000000000002,
+  "gaps": [
+   0.27
+  ],
+  "worst": -0.319307416677475,
+  "asr": "The seamstress refused to patch a pair of boots today.",
+  "lp": -0.1942939301331838,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.03,
+    "/home/claude/work/takes/a40fed09faffb8.wav"
+   ],
+   [
+    3.5,
+    "/home/claude/work/takes/b79847974edc0a.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s03b04.1": {
+  "file": "/home/claude/work/takes/8cc13bc9f9dc3a.wav",
+  "text": "So I tied her to the flagpole until she promised to repair them.",
+  "rate": 0.861,
+  "cost": 7.47,
+  "f0": 88.07835939338975,
+  "rng": 12.201380322196266,
+  "wps": 3.6211699164345403,
+  "sp": 3.59,
+  "gaps": [],
+  "worst": -0.12699851393699646,
+  "asr": "So I tied her to the flagpole until she promised to repair them.",
+  "lp": -0.21879116197427115,
+  "wer": 0.0,
+  "alts": [
+   [
+    8.0,
+    "/home/claude/work/takes/34b66668b29208.wav"
+   ],
+   [
+    8.02,
+    "/home/claude/work/takes/79160458dff136.wav"
+   ],
+   [
+    8.39,
+    "/home/claude/work/takes/27bcd65fa9cfc1.wav"
+   ],
+   [
+    11.38,
+    "/home/claude/work/takes/79e9d815486018.wav"
+   ],
+   [
+    12.08,
+    "/home/claude/work/takes/509a063f2ebbce.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b05.0": {
+  "file": "/home/claude/work/takes/0772459303f800.wav",
+  "text": "That's Lorne Knight. Remember the flagpole.",
+  "rate": 1.162,
+  "cost": 3.54,
+  "f0": 116.83698688278477,
+  "rng": 18.355558846541925,
+  "wps": 2.4390243902439024,
+  "sp": 2.46,
+  "gaps": [],
+  "worst": -0.9861930012702942,
+  "asr": "That's Lorne Knight. Remember the flagpole.",
+  "lp": -0.40058884237493786,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.6,
+    "/home/claude/work/takes/dd449ce0f107a8.wav"
+   ],
+   [
+    12.75,
+    "/home/claude/work/takes/0acf286361058d.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b05.1": {
+  "file": "/home/claude/work/takes/63f3d18587206d.wav",
+  "text": "Before this is over... he's going to need her.",
+  "rate": 1.017,
+  "cost": 4.16,
+  "f0": 107.73517871826485,
+  "rng": 17.63738096118911,
+  "wps": 2.2332506203473943,
+  "sp": 4.03,
+  "gaps": [
+   0.18
+  ],
+  "worst": -0.0840766429901123,
+  "asr": "Before this is over, he's going to need her.",
+  "lp": -0.4001575509707133,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.98,
+    "/home/claude/work/takes/089cede80fb696.wav"
+   ],
+   [
+    19.7,
+    "/home/claude/work/takes/a1531b3c9d744b.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s04b01.0": {
+  "file": "/home/claude/work/takes/d1def45456ac99.wav",
+  "text": "The next summer, they watch the sea every day. A ship does set out. The ice turns it back.",
+  "rate": 1.21,
+  "cost": 3.37,
+  "f0": 103.83489572124003,
+  "rng": 19.103351613130943,
+  "wps": 3.4050179211469533,
+  "sp": 5.58,
+  "gaps": [
+   0.13
+  ],
+  "worst": -0.3529491424560547,
+  "asr": "The next summer, they watch the sea every day. A ship does set out. The ice turns it back.",
+  "lp": -0.21464752671974047,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.78,
+    "/home/claude/work/takes/f86e8629294984.wav"
+   ],
+   [
+    4.15,
+    "/home/claude/work/takes/e9c7abda0a3f84.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s04b01.1": {
+  "file": "/home/claude/work/takes/b7d8828de80045.wav",
+  "text": "Nobody on the island knows that.",
+  "rate": 0.801,
+  "cost": 3.72,
+  "f0": 102.40901944036591,
+  "rng": 18.121314126380405,
+  "wps": 2.7522935779816513,
+  "sp": 2.18,
+  "gaps": [],
+  "worst": -0.0647428035736084,
+  "asr": "Nobody on the island knows that.",
+  "lp": -0.31414670348167417,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.11,
+    "/home/claude/work/takes/4debaf5c4297b3.wav"
+   ],
+   [
+    7.69,
+    "/home/claude/work/takes/794009c6930a44.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s04b02.0": {
+  "file": "/home/claude/work/takes/03eff2d794665b.wav",
+  "text": "That Christmas, I wondered where I would be, if I lived until next Christmas.",
+  "rate": 0.966,
+  "cost": 1.25,
+  "f0": 190.97197363106338,
+  "rng": 7.178404983880201,
+  "wps": 2.8,
+  "sp": 5.0,
+  "gaps": [],
+  "worst": -1.7165491580963135,
+  "asr": "That Christmas, I wondered where I would be, if I lived until next Christmas.",
+  "lp": -0.21129811480641364,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.41,
+    "/home/claude/work/takes/42b6d5f7c114a7.wav"
+   ],
+   [
+    1.41,
+    "/home/claude/work/takes/63cef4fadf80e7.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s04b03.0": {
+  "file": "/home/claude/work/takes/8b7425ad7dce15.wav",
+  "text": "In January, Crawford goes for help. Siberia is a hundred miles away, across a frozen sea. Knight has already tried, and come back sick.",
+  "rate": 1.21,
+  "cost": 1.21,
+  "f0": 118.58563605598889,
+  "rng": 17.42627612393221,
+  "wps": 3.3057851239669422,
+  "sp": 7.26,
+  "gaps": [
+   0.16,
+   0.13
+  ],
+  "worst": -1.020843267440796,
+  "asr": "In January, Crawford goes for help. Siberia is a hundred miles away, across a frozen sea. Knight has already tried and come back sick.",
+  "lp": -0.2639335228337182,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.21,
+    "/home/claude/work/takes/f3a0bd12549a2d.wav"
+   ],
+   [
+    1.65,
+    "/home/claude/work/takes/1f8415cae0c187.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s04b04.0": {
+  "file": "/home/claude/work/takes/35caf605664444.wav",
+  "text": "We'll be back! With a ship.",
+  "rate": 0.86,
+  "cost": 3.03,
+  "f0": 182.52381915705652,
+  "rng": 13.925291185873313,
+  "wps": 3.5928143712574854,
+  "sp": 1.67,
+  "gaps": [],
+  "worst": -0.1133144348859787,
+  "asr": "We'll be back with a ship.",
+  "lp": -0.3836063905195756,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.03,
+    "/home/claude/work/takes/3fd48b09e38e39.wav"
+   ],
+   [
+    12.77,
+    "/home/claude/work/takes/711fdef6dcbf3c.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s04b05.0": {
+  "file": "/home/claude/work/takes/d45dfd06e8c598.wav",
+  "text": "They're off. A nice, clear day.",
+  "rate": 0.88,
+  "cost": 0.99,
+  "f0": 105.4414257083411,
+  "rng": 11.470106880342092,
+  "wps": 2.7649769585253456,
+  "sp": 2.17,
+  "gaps": [
+   0.3,
+   0.19
+  ],
+  "worst": -0.14902687072753906,
+  "asr": "They're off. A nice, clear day.",
+  "lp": -0.3556786592190082,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.59,
+    "/home/claude/work/takes/c945f25a9f1011.wav"
+   ],
+   [
+    9.17,
+    "/home/claude/work/takes/7fc355c69f8ebe.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s04b06.0": {
+  "file": "/home/claude/work/takes/b9a1a7a641af0e.wav",
+  "text": "The next day, a storm hits. It blows for three days.",
+  "rate": 1.073,
+  "cost": 2.72,
+  "f0": 119.51134522235363,
+  "rng": 15.516975401228256,
+  "wps": 2.7027027027027026,
+  "sp": 4.07,
+  "gaps": [],
+  "worst": -2.2135586738586426,
+  "asr": "The next day, a storm hits. It blows for three days.",
+  "lp": -0.29473504580949483,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.18,
+    "/home/claude/work/takes/8a3e6bce198908.wav"
+   ],
+   [
+    4.71,
+    "/home/claude/work/takes/bd30b106e9aa1c.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s04b06.1": {
+  "file": "/home/claude/work/takes/8224ac90122f47.wav",
+  "text": "Crawford, Maurer and Galle were never seen again.",
+  "rate": 1.04,
+  "cost": 3.89,
+  "f0": 113.49466209945759,
+  "rng": 16.95520551826646,
+  "wps": 2.807017543859649,
+  "sp": 2.85,
+  "gaps": [],
+  "worst": -2.40623140335083,
+  "asr": "Crawford, Maurer, and Galli were never seen again.",
+  "lp": -0.26615423150360584,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.16,
+    "/home/claude/work/takes/1b627522ae4c09.wav"
+   ],
+   [
+    4.75,
+    "/home/claude/work/takes/6856ca7aa47240.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s05b02.0": {
+  "file": "/home/claude/work/takes/18017cd90a98e4.wav",
+  "text": "You stay in bed! I can chop the wood.",
+  "rate": 1.06,
+  "cost": 1.59,
+  "f0": 222.1434927229963,
+  "rng": 17.849724895301247,
+  "wps": 3.0716723549488054,
+  "sp": 2.93,
+  "gaps": [],
+  "worst": -0.16443204879760742,
+  "asr": "You stay in bed, I can chop the wood.",
+  "lp": -0.2251578782285963,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.59,
+    "/home/claude/work/takes/b24b7bae6a5eff.wav"
+   ],
+   [
+    3.42,
+    "/home/claude/work/takes/50233343ac51a1.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s05b03.0": {
+  "file": "/home/claude/work/takes/769fa06721ee7d.wav",
+  "text": "It's probably scurvy. He needs fresh meat. There's one rifle. This is what he writes about it.",
+  "rate": 0.949,
+  "cost": 3.26,
+  "f0": 114.1155245535766,
+  "rng": 20.010207688600133,
+  "wps": 3.624733475479744,
+  "sp": 4.69,
+  "gaps": [],
+  "worst": -0.2727653980255127,
+  "asr": "It's probably scurvy, he needs fresh meat. There's one rifle, this is what he writes about it.",
+  "lp": -0.2063478484749794,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.57,
+    "/home/claude/work/takes/a2362a55257eda.wav"
+   ],
+   [
+    13.09,
+    "/home/claude/work/takes/ac1ddfaa5ec78d.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s05b04.0": {
+  "file": "/home/claude/work/takes/02fe0c17f0072f.wav",
+  "text": "The woman... cannot be trusted, with my rifle.",
+  "rate": 0.9,
+  "cost": 2.7,
+  "f0": 92.14404614391512,
+  "rng": 17.952232077828896,
+  "wps": 2.952029520295203,
+  "sp": 2.71,
+  "gaps": [
+   0.21,
+   0.32
+  ],
+  "worst": -0.15181796252727509,
+  "asr": "The woman cannot be trusted with my rifle.",
+  "lp": -0.1810620240867138,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.44,
+    "/home/claude/work/takes/0728ea0956dcfb.wav"
+   ],
+   [
+    4.24,
+    "/home/claude/work/takes/a0a2d0bcb0f0be.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s05b04.1": {
+  "file": "/home/claude/work/takes/ce9488b121d09d.wav",
+  "text": "She is easily excited... and knows nothing, about a gun.",
+  "rate": 0.95,
+  "cost": 2.87,
+  "f0": 90.25593394470296,
+  "rng": 10.01732378451666,
+  "wps": 3.484320557491289,
+  "sp": 2.87,
+  "gaps": [
+   0.17
+  ],
+  "worst": -0.17986170947551727,
+  "asr": "She is easily excited and knows nothing about a gun.",
+  "lp": -0.2358092474085944,
+  "wer": 0.0,
+  "alts": [
+   [
+    8.62,
+    "/home/claude/work/takes/76f2e961a290b1.wav"
+   ],
+   [
+    8.62,
+    "/home/claude/work/takes/9064ce77340f46.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s05b05.0": {
+  "file": "/home/claude/work/takes/a6d36e1b250cd9.wav",
+  "text": "So she goes out to the fox traps with a snow knife. Day after day, every trap is empty.",
+  "rate": 0.994,
+  "cost": 3.02,
+  "f0": 101.99494939943298,
+  "rng": 12.01026256265201,
+  "wps": 3.298611111111111,
+  "sp": 5.76,
+  "gaps": [
+   0.2
+  ],
+  "worst": -0.1551124006509781,
+  "asr": "so she goes out to the fox traps with a snow knife. Day after day, every trap is empty.",
+  "lp": -0.23055382348872996,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.99,
+    "/home/claude/work/takes/b20317eb28302b.wav"
+   ],
+   [
+    7.99,
+    "/home/claude/work/takes/b8ebd7143537b8.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s05b06.0": {
+  "file": "/home/claude/work/takes/45e0ba3ab36e26.wav",
+  "text": "Then one day, she looks at the snow. There are tracks all around the trap.",
+  "rate": 1.017,
+  "cost": 1.83,
+  "f0": 128.97373307119364,
+  "rng": 12.842789042788581,
+  "wps": 2.7573529411764706,
+  "sp": 5.44,
+  "gaps": [],
+  "worst": -0.1119852066040039,
+  "asr": "Then one day, she looks at the snow. There are tracks all around the trap.",
+  "lp": -0.28911490803179535,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.86,
+    "/home/claude/work/takes/4f194303ec4eca.wav"
+   ],
+   [
+    3.86,
+    "/home/claude/work/takes/d2261ef5b06eb0.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s05b06.1": {
+  "file": "/home/claude/work/takes/c1794d7010bc74.wav",
+  "text": "The fox was here. It walked right over it.",
+  "rate": 0.949,
+  "cost": 6.35,
+  "f0": 121.14497746933696,
+  "rng": 16.288491633224766,
+  "wps": 2.4390243902439024,
+  "sp": 3.69,
+  "gaps": [
+   0.18
+  ],
+  "worst": -4.328190326690674,
+  "asr": "The fox was here. It walked right over it.",
+  "lp": -0.33318174523966654,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.47,
+    "/home/claude/work/takes/6372a8b0236f60.wav"
+   ],
+   [
+    6.62,
+    "/home/claude/work/takes/498820149deba8.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s05b07.0": {
+  "file": "/home/claude/work/takes/130aed311547f1.wav",
+  "text": "I covered them too much.",
+  "rate": 0.9,
+  "cost": 1.68,
+  "f0": 170.56592032085024,
+  "rng": 5.823764473041172,
+  "wps": 2.6595744680851063,
+  "sp": 1.8800000000000001,
+  "gaps": [],
+  "worst": -0.05865776538848877,
+  "asr": "I covered them too much.",
+  "lp": -0.30861899587843156,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.68,
+    "/home/claude/work/takes/6a3334de49f3b7.wav"
+   ],
+   [
+    1.68,
+    "/home/claude/work/takes/e4b33d4d9439be.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s05b08.0": {
+  "file": "/home/claude/work/takes/e36ff1f3adc1bf.wav",
+  "text": "In the morning... there's a white fox. It's the first one she's ever caught.",
+  "rate": 1.137,
+  "cost": 3.63,
+  "f0": 122.36254467139804,
+  "rng": 18.550941126861954,
+  "wps": 4.294478527607362,
+  "sp": 3.2600000000000002,
+  "gaps": [],
+  "worst": -1.557919979095459,
+  "asr": "In the morning, there's a white fox, it's the first one she's ever caught.",
+  "lp": -0.23571328106133835,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.65,
+    "/home/claude/work/takes/8233f4b1998034.wav"
+   ],
+   [
+    3.65,
+    "/home/claude/work/takes/a1990bfb416295.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s05b08.1": {
+  "file": "/home/claude/work/takes/0699ce518b142f.wav",
+  "text": "She eats the head... and gives the rest, to Knight.",
+  "rate": 1.174,
+  "cost": 5.18,
+  "f0": 117.52814989053525,
+  "rng": 15.8606194127841,
+  "wps": 3.875968992248062,
+  "sp": 2.58,
+  "gaps": [],
+  "worst": -3.7786312103271484,
+  "asr": "She eats the head and gives the rest tonight.",
+  "lp": -0.20548952084321243,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.18,
+    "/home/claude/work/takes/3ea55fe8487987.wav"
+   ],
+   [
+    8.78,
+    "/home/claude/work/takes/a2e0635ead401e.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s06b01.0": {
+  "file": "/home/claude/work/takes/c143dd54c1354d.wav",
+  "text": "Every night she heats sand, pours it into a bag, and puts it against his feet to keep him warm.",
+  "rate": 0.832,
+  "cost": 2.4,
+  "f0": 113.94894858711197,
+  "rng": 19.823976506325764,
+  "wps": 2.849002849002849,
+  "sp": 7.0200000000000005,
+  "gaps": [
+   0.25
+  ],
+  "worst": -0.09950120002031326,
+  "asr": "Every night she heats sand, pours it into a bag, and puts it against his feet to keep him warm.",
+  "lp": -0.17718961945286504,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.07,
+    "/home/claude/work/takes/126823f079cba8.wav"
+   ],
+   [
+    3.07,
+    "/home/claude/work/takes/721f6a90f8feed.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s06b02.0": {
+  "file": "/home/claude/work/takes/cd85379a4d1559.wav",
+  "text": "He's in pain, he can't get up, and he takes it out on her.",
+  "rate": 1.017,
+  "cost": 3.92,
+  "f0": 108.85451031612129,
+  "rng": 15.724805957650027,
+  "wps": 4.093567251461988,
+  "sp": 3.42,
+  "gaps": [],
+  "worst": -0.3248419761657715,
+  "asr": "He's in pain, he can't get up, and he takes it out on her.",
+  "lp": -0.1369181586937471,
+  "wer": 0.0,
+  "alts": [
+   [
+    8.88,
+    "/home/claude/work/takes/e3979ff735d033.wav"
+   ],
+   [
+    11.98,
+    "/home/claude/work/takes/508325e77ad9df.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s06b02.1": {
+  "file": "/home/claude/work/takes/b69ae9a7d91f22.wav",
+  "text": "In April he throws a book at her.",
+  "rate": 0.949,
+  "cost": 4.88,
+  "f0": 130.46480556029496,
+  "rng": 14.856461878869457,
+  "wps": 4.0201005025125625,
+  "sp": 1.99,
+  "gaps": [],
+  "worst": -0.08043155819177628,
+  "asr": "In April, he throws a book at her.",
+  "lp": -0.28103517569028413,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.55,
+    "/home/claude/work/takes/b480641e1b2fe9.wav"
+   ],
+   [
+    11.38,
+    "/home/claude/work/takes/323d6f5c80bdb2.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s06b02.2": {
+  "file": "/home/claude/work/takes/a90d6bd5e18042.wav",
+  "text": "For the second time.",
+  "rate": 0.972,
+  "cost": 3.95,
+  "f0": 106.61188767519661,
+  "rng": 16.702655988529354,
+  "wps": 2.6143790849673203,
+  "sp": 1.53,
+  "gaps": [],
+  "worst": -2.5037996768951416,
+  "asr": "for the second time.",
+  "lp": -0.49160097539424896,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.95,
+    "/home/claude/work/takes/d6b5c71d5921fa.wav"
+   ],
+   [
+    4.56,
+    "/home/claude/work/takes/8bf5abdd6fdc2d.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s06b04.0": {
+  "file": "/home/claude/work/takes/3ea7a5ae489d82.wav",
+  "text": "It is hard for a woman to take four men's place.",
+  "rate": 0.88,
+  "cost": 1.27,
+  "f0": 190.02702666327426,
+  "rng": 8.914031529426312,
+  "wps": 2.5345622119815667,
+  "sp": 4.34,
+  "gaps": [],
+  "worst": -0.1634533405303955,
+  "asr": "It is hard for a woman to take four men's place.",
+  "lp": -0.2172223012894392,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.27,
+    "/home/claude/work/takes/d15a920320797f.wav"
+   ],
+   [
+    11.33,
+    "/home/claude/work/takes/6c9b3592c155a9.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s06b05.0": {
+  "file": "/home/claude/work/takes/f403f572dfd917.wav",
+  "text": "If she dies, she writes, her sister should raise Bennett.",
+  "rate": 0.994,
+  "cost": 2.65,
+  "f0": 107.15127942420646,
+  "rng": 12.039626809571278,
+  "wps": 3.1746031746031744,
+  "sp": 3.1500000000000004,
+  "gaps": [
+   0.17
+  ],
+  "worst": -1.8706505298614502,
+  "asr": "If she dies, she writes, her sister should raise Bennett.",
+  "lp": -0.2155144326388836,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.69,
+    "/home/claude/work/takes/d2b295906ab4bf.wav"
+   ],
+   [
+    3.94,
+    "/home/claude/work/takes/fb777b6a787acc.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s06b06.0": {
+  "file": "/home/claude/work/takes/9c61a09d6e517c.wav",
+  "text": "I said to myself... I must stay alive.",
+  "rate": 0.93,
+  "cost": 1.83,
+  "f0": 178.1388848208477,
+  "rng": 7.997372967684661,
+  "wps": 2.484472049689441,
+  "sp": 3.22,
+  "gaps": [],
+  "worst": -2.6817243099212646,
+  "asr": "I said to myself, I must stay alive.",
+  "lp": -0.2969268377010639,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.81,
+    "/home/claude/work/takes/33a952e3f49f01.wav"
+   ],
+   [
+    2.81,
+    "/home/claude/work/takes/d34259ddbbc790.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s06b06.1": {
+  "file": "/home/claude/work/takes/93c610b6996cb4.wav",
+  "text": "I will live.",
+  "rate": 0.94,
+  "cost": 4.12,
+  "f0": 187.08711502706873,
+  "rng": 6.4965191464564604,
+  "wps": 2.479338842975207,
+  "sp": 1.21,
+  "gaps": [],
+  "worst": -3.8668839931488037,
+  "asr": "I will live.",
+  "lp": -0.542169622012547,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.59,
+    "/home/claude/work/takes/c2cade6e7fdf2d.wav"
+   ],
+   [
+    6.27,
+    "/home/claude/work/takes/52f435f7f43d7e.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s07b02.0": {
+  "file": "/home/claude/work/takes/5a72bc94210c66.wav",
+  "text": "I shot better than I thought I would do.",
+  "rate": 0.924,
+  "cost": 7.31,
+  "f0": 189.14894938414906,
+  "rng": 10.383598619691165,
+  "wps": 3.3834586466165413,
+  "sp": 2.66,
+  "gaps": [],
+  "worst": -4.835880756378174,
+  "asr": "I shot better than I thought I would do.",
+  "lp": -0.2764308544305655,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.31,
+    "/home/claude/work/takes/b27cdaed01e308.wav"
+   ],
+   [
+    12.08,
+    "/home/claude/work/takes/5688eb7254b661.wav"
+   ],
+   [
+    12.08,
+    "/home/claude/work/takes/b58ad783b3383a.wav"
+   ],
+   [
+    18.67,
+    "/home/claude/work/takes/358b673c43631c.wav"
+   ],
+   [
+    18.67,
+    "/home/claude/work/takes/40f279bb1062b5.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s07b03.0": {
+  "file": "/home/claude/work/takes/8791a99ca8b1ce.wav",
+  "text": "Look! What I got!",
+  "rate": 0.95,
+  "cost": 2.36,
+  "f0": 239.95112591994769,
+  "rng": 7.084126223654238,
+  "wps": 3.6697247706422025,
+  "sp": 1.0899999999999999,
+  "gaps": [
+   0.39,
+   0.24
+  ],
+  "worst": -0.10046275705099106,
+  "asr": "Look, what I got.",
+  "lp": -0.42962731255425346,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.36,
+    "/home/claude/work/takes/bf142801c061de.wav"
+   ],
+   [
+    13.01,
+    "/home/claude/work/takes/5916d2075c0b6e.wav"
+   ]
+  ],
+  "ntakes": 30
+ },
+ "s07b04.0": {
+  "file": "/home/claude/work/takes/5d95e33abc4c5b.wav",
+  "text": "What is that... a seagull?",
+  "rate": 0.88,
+  "cost": 2.99,
+  "f0": 101.76740478005728,
+  "rng": 17.583821563809728,
+  "wps": 2.8089887640449436,
+  "sp": 1.7800000000000002,
+  "gaps": [
+   0.23
+  ],
+  "worst": -1.4843847751617432,
+  "asr": "What is that? A seagull?",
+  "lp": -0.2936278507113457,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.59,
+    "/home/claude/work/takes/c9b7d5051c4f74.wav"
+   ],
+   [
+    4.59,
+    "/home/claude/work/takes/e9242d718842b6.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s07b05.0": {
+  "file": "/home/claude/work/takes/016bd30bd4f929.wav",
+  "text": "No. It is a white goose. And one seagull egg.",
+  "rate": 0.977,
+  "cost": 2.83,
+  "f0": 218.4724526622017,
+  "rng": 8.410050714574755,
+  "wps": 2.4752475247524752,
+  "sp": 4.04,
+  "gaps": [
+   0.22,
+   0.16,
+   0.13
+  ],
+  "worst": -1.032810091972351,
+  "asr": "No, it is a white goose. And one seagull egg.",
+  "lp": -0.3065651640295982,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.83,
+    "/home/claude/work/takes/6bc30594992904.wav"
+   ],
+   [
+    2.99,
+    "/home/claude/work/takes/3d48d83ce56c0a.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s07b06.0": {
+  "file": "/home/claude/work/takes/7d3518535e1403.wav",
+  "text": "Is it fresh?",
+  "rate": 0.88,
+  "cost": 3.49,
+  "f0": 100.63453343297199,
+  "rng": 21.359528078188262,
+  "wps": 2.8846153846153846,
+  "sp": 1.04,
+  "gaps": [],
+  "worst": -0.13804395496845245,
+  "asr": "Is it fresh?",
+  "lp": -0.39345216751098633,
+  "wer": 0.0,
+  "alts": [
+   [
+    8.77,
+    "/home/claude/work/takes/644ac8a2942abb.wav"
+   ],
+   [
+    8.77,
+    "/home/claude/work/takes/a61584fbc0a663.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s07b07.0": {
+  "file": "/home/claude/work/takes/36a4a7ba290408.wav",
+  "text": "It was warm when I found it.",
+  "rate": 0.93,
+  "cost": 2.8,
+  "f0": 186.7215718248563,
+  "rng": 7.819090500348075,
+  "wps": 3.2407407407407405,
+  "sp": 2.16,
+  "gaps": [],
+  "worst": -3.091176986694336,
+  "asr": "It was warm when I found it.",
+  "lp": -0.2977001125162298,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.8,
+    "/home/claude/work/takes/65f39dd34e6d84.wav"
+   ],
+   [
+    5.9,
+    "/home/claude/work/takes/2cf54f12055dc9.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s08b01.0": {
+  "file": "/home/claude/work/takes/10572c6374fe2b.wav",
+  "text": "It isn't enough.",
+  "rate": 0.972,
+  "cost": 4.04,
+  "f0": 105.29313321681684,
+  "rng": 19.794026177301376,
+  "wps": 2.8571428571428577,
+  "sp": 1.0499999999999998,
+  "gaps": [
+   0.21,
+   0.18
+  ],
+  "worst": -0.02529321424663067,
+  "asr": "It isn't enough.",
+  "lp": -0.45101624727249146,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.04,
+    "/home/claude/work/takes/6292e317b6c6eb.wav"
+   ],
+   [
+    5.24,
+    "/home/claude/work/takes/f0c41167161821.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s08b01.1": {
+  "file": "/home/claude/work/takes/24039427dd5b69.wav",
+  "text": "By late June, she has to hold up his head so he can drink. In his diary, she's nearly always \"the woman\".",
+  "rate": 1.113,
+  "cost": 3.2,
+  "f0": 103.73466216458736,
+  "rng": 10.040208212034372,
+  "wps": 3.8260869565217392,
+  "sp": 5.75,
+  "gaps": [
+   0.12
+  ],
+  "worst": -0.4190065860748291,
+  "asr": "By late June, she has to hold up his head so he can drink. In his diary, she's nearly always the woman.",
+  "lp": -0.18372578965499997,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.48,
+    "/home/claude/work/takes/d31e823c072175.wav"
+   ],
+   [
+    3.79,
+    "/home/claude/work/takes/728edb5517696e.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s08b02.0": {
+  "file": "/home/claude/work/takes/1e4ce516d32e67.wav",
+  "text": "What is the matter... Ada?",
+  "rate": 0.86,
+  "cost": 1.79,
+  "f0": 91.13229503276796,
+  "rng": 18.21704363161533,
+  "wps": 2.0408163265306123,
+  "sp": 2.45,
+  "gaps": [
+   0.18,
+   0.48
+  ],
+  "worst": -0.41459178924560547,
+  "asr": "What is the matter, Ada?",
+  "lp": -0.29198881387710574,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.79,
+    "/home/claude/work/takes/21ed672a32b64e.wav"
+   ],
+   [
+    2.1,
+    "/home/claude/work/takes/b5e141d24f4c41.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s08b03.0": {
+  "file": "/home/claude/work/takes/2cf37c270a6628.wav",
+  "text": "I think you are going... to leave me.",
+  "rate": 0.78,
+  "cost": 2.21,
+  "f0": 210.88367945652996,
+  "rng": 10.03661106659855,
+  "wps": 2.476780185758514,
+  "sp": 3.23,
+  "gaps": [],
+  "worst": -0.10331344604492188,
+  "asr": "I think you are going to leave me.",
+  "lp": -0.26056937625010806,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.96,
+    "/home/claude/work/takes/355654c422bc01.wav"
+   ],
+   [
+    11.36,
+    "/home/claude/work/takes/024964658eb12f.wav"
+   ],
+   [
+    11.36,
+    "/home/claude/work/takes/172670e572ecb5.wav"
+   ],
+   [
+    11.87,
+    "/home/claude/work/takes/c6483dd08e3605.wav"
+   ],
+   [
+    17.65,
+    "/home/claude/work/takes/850484f83c0905.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s08b04.0": {
+  "file": "/home/claude/work/takes/8f6baa60456871.wav",
+  "text": "Try and get along... some way.",
+  "rate": 0.8,
+  "cost": 6.54,
+  "f0": 81.51941697392071,
+  "rng": 12.928745430839095,
+  "wps": 2.197802197802198,
+  "sp": 2.73,
+  "gaps": [
+   0.14
+  ],
+  "worst": -4.2152419090271,
+  "asr": "Try and get along, some way.",
+  "lp": -0.42768036777322943,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.39,
+    "/home/claude/work/takes/0e42be5b7092f1.wav"
+   ],
+   [
+    7.39,
+    "/home/claude/work/takes/5d72750d9b1fea.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s08b04.1": {
+  "file": "/home/claude/work/takes/440043cfb83868.wav",
+  "text": "Until... the boat comes.",
+  "rate": 0.84,
+  "cost": 3.56,
+  "f0": 83.36583018005439,
+  "rng": 15.254735059810802,
+  "wps": 2.2099447513812156,
+  "sp": 1.81,
+  "gaps": [
+   0.37
+  ],
+  "worst": -0.12154102325439453,
+  "asr": "until the boat comes.",
+  "lp": -0.4136131778359413,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.35,
+    "/home/claude/work/takes/4a36deed132973.wav"
+   ],
+   [
+    7.65,
+    "/home/claude/work/takes/7dfcb7e61a3e76.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s08b05.0": {
+  "file": "/home/claude/work/takes/7455ca04f239b8.wav",
+  "text": "In the morning... he's gone.",
+  "rate": 0.79,
+  "cost": 3.92,
+  "f0": 108.55861920245894,
+  "rng": 16.17611983018978,
+  "wps": 2.252252252252252,
+  "sp": 2.22,
+  "gaps": [],
+  "worst": -2.450392723083496,
+  "asr": "In the morning, he's gone.",
+  "lp": -0.2845148064873435,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.39,
+    "/home/claude/work/takes/398f19105f2dd2.wav"
+   ],
+   [
+    7.1,
+    "/home/claude/work/takes/752d50ec8c0eec.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s08b06.0": {
+  "file": "/home/claude/work/takes/8f1d6bc4114bea.wav",
+  "text": "I don't know what time he died.",
+  "rate": 0.78,
+  "cost": 4.79,
+  "f0": 193.0270608012737,
+  "rng": 9.133846482200136,
+  "wps": 2.9535864978902953,
+  "sp": 2.37,
+  "gaps": [],
+  "worst": -3.2892918586730957,
+  "asr": "I don't know what time he died.",
+  "lp": -0.3394053280353546,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.75,
+    "/home/claude/work/takes/e890aa0107667f.wav"
+   ],
+   [
+    6.09,
+    "/home/claude/work/takes/820a13818b5175.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s08b06.1": {
+  "file": "/home/claude/work/takes/d7935855515472.wav",
+  "text": "Anyway... I write the date.",
+  "rate": 0.86,
+  "cost": 2.04,
+  "f0": 206.20813984033964,
+  "rng": 8.251218229289798,
+  "wps": 2.4038461538461537,
+  "sp": 2.08,
+  "gaps": [],
+  "worst": -0.1556020975112915,
+  "asr": "Anyway, I write the date.",
+  "lp": -0.27328614592552186,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.04,
+    "/home/claude/work/takes/e43fdaf5633923.wav"
+   ],
+   [
+    2.61,
+    "/home/claude/work/takes/8db9c10d2e2ba7.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s09b01.0": {
+  "file": "/home/claude/work/takes/a34482e2d0c9ef.wav",
+  "text": "Five days later... the bears come. You've seen that part.",
+  "rate": 1.258,
+  "cost": 0.52,
+  "f0": 125.87283073354511,
+  "rng": 15.121515588056255,
+  "wps": 3.3333333333333335,
+  "sp": 3.0,
+  "gaps": [],
+  "worst": -0.09213914722204208,
+  "asr": "Five days later, the bears come. You've seen that part.",
+  "lp": -0.2753739011915107,
+  "wer": 0.0,
+  "alts": [
+   [
+    0.9,
+    "/home/claude/work/takes/6474008bf22fae.wav"
+   ],
+   [
+    0.9,
+    "/home/claude/work/takes/ed12471f06772f.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s09b02.0": {
+  "file": "/home/claude/work/takes/5751b7e8d4d5e8.wav",
+  "text": "In early July, she shoots a seal.",
+  "rate": 1.246,
+  "cost": 1.04,
+  "f0": 127.38846195050093,
+  "rng": 17.37539781530134,
+  "wps": 3.888888888888889,
+  "sp": 1.8,
+  "gaps": [
+   0.24
+  ],
+  "worst": -0.09746626019477844,
+  "asr": "In early July, she shoots a seal.",
+  "lp": -0.32055191695690155,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.35,
+    "/home/claude/work/takes/a592319c83aaa9.wav"
+   ],
+   [
+    2.44,
+    "/home/claude/work/takes/a214bc38683463.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s09b02.1": {
+  "file": "/home/claude/work/takes/75bee4a6ea3fce.wav",
+  "text": "She's walking out to fetch it, when she sees... a yellow ball, coming towards her.",
+  "rate": 1.174,
+  "cost": 2.05,
+  "f0": 128.21563053972332,
+  "rng": 16.20827034107393,
+  "wps": 4.0650406504065035,
+  "sp": 3.6900000000000004,
+  "gaps": [
+   0.12,
+   0.34,
+   0.46
+  ],
+  "worst": -0.17856311798095703,
+  "asr": "She's walking out to fetch it when she sees a yellow ball coming towards her.",
+  "lp": -0.26738500595092773,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.19,
+    "/home/claude/work/takes/5ee9dddd9d326e.wav"
+   ],
+   [
+    2.19,
+    "/home/claude/work/takes/b58ac7093e0f2a.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s09b03.0": {
+  "file": "/home/claude/work/takes/863b2ba4187b70.wav",
+  "text": "I am glad it is not me polar bear eats.",
+  "rate": 1.02,
+  "cost": 3.37,
+  "f0": 208.67730152523504,
+  "rng": 9.080152512429494,
+  "wps": 3.41296928327645,
+  "sp": 2.93,
+  "gaps": [],
+  "worst": -2.1423397064208984,
+  "asr": "I am glad it is not me Polar Bear eats.",
+  "lp": -0.2882669355188097,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.29,
+    "/home/claude/work/takes/197afb972328fa.wav"
+   ],
+   [
+    9.07,
+    "/home/claude/work/takes/e5eb7b15332920.wav"
+   ],
+   [
+    10.51,
+    "/home/claude/work/takes/657d3c184a29a6.wav"
+   ],
+   [
+    10.51,
+    "/home/claude/work/takes/91ade9b2482380.wav"
+   ],
+   [
+    10.51,
+    "/home/claude/work/takes/ccdb184d83b39f.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s09b04.0": {
+  "file": "/home/claude/work/takes/0b703acf61d43f.wav",
+  "text": "She cuts a calendar out of typing paper.",
+  "rate": 1.246,
+  "cost": 1.93,
+  "f0": 126.28772395044079,
+  "rng": 22.147522995951917,
+  "wps": 3.9215686274509802,
+  "sp": 2.04,
+  "gaps": [],
+  "worst": -0.1864093840122223,
+  "asr": "She cuts a calendar out of typing paper.",
+  "lp": -0.2518127461274465,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.85,
+    "/home/claude/work/takes/ae28dd592197fe.wav"
+   ],
+   [
+    6.85,
+    "/home/claude/work/takes/fecf0e707370d3.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s09b04.1": {
+  "file": "/home/claude/work/takes/51a72414d66e97.wav",
+  "text": "She sews a boat out of canvas.",
+  "rate": 1.21,
+  "cost": 1.58,
+  "f0": 128.68125291677296,
+  "rng": 18.931099518830123,
+  "wps": 3.8674033149171274,
+  "sp": 1.8099999999999998,
+  "gaps": [
+   0.16,
+   0.12
+  ],
+  "worst": -1.2146449089050293,
+  "asr": "She sews a boat out of canvas.",
+  "lp": -0.3213523030281067,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.58,
+    "/home/claude/work/takes/83f2b904b73ffd.wav"
+   ],
+   [
+    1.58,
+    "/home/claude/work/takes/dd81af78b1a424.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s09b04.2": {
+  "file": "/home/claude/work/takes/38f85e1df60bdb.wav",
+  "text": "Then... a better one.",
+  "rate": 1.21,
+  "cost": 6.68,
+  "f0": 108.38690778711805,
+  "rng": 14.553432435137363,
+  "wps": 3.4482758620689657,
+  "sp": 1.16,
+  "gaps": [],
+  "worst": -4.39719295501709,
+  "asr": "than a better one.",
+  "lp": -0.4067985713481903,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.68,
+    "/home/claude/work/takes/c4e08434628bd4.wav"
+   ],
+   [
+    8.11,
+    "/home/claude/work/takes/50005ce3d3047f.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s09b04.3": {
+  "file": "/home/claude/work/takes/ba0ab7c71a675b.wav",
+  "text": "She sets up the camera, and takes her own picture.",
+  "rate": 1.174,
+  "cost": 1.56,
+  "f0": 123.42436781035819,
+  "rng": 16.341706479042116,
+  "wps": 3.831417624521073,
+  "sp": 2.61,
+  "gaps": [],
+  "worst": -0.46710067987442017,
+  "asr": "She sets up the camera and takes her own picture.",
+  "lp": -0.251809367111751,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.86,
+    "/home/claude/work/takes/f9b7bc88b11cd5.wav"
+   ],
+   [
+    2.18,
+    "/home/claude/work/takes/adb6388c50d318.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s09b05.0": {
+  "file": "/home/claude/work/takes/697835e6b22a92.wav",
+  "text": "On the first of August, a man in London writes to The Times.",
+  "rate": 1.162,
+  "cost": 3.49,
+  "f0": 111.25823988061211,
+  "rng": 18.499805945449342,
+  "wps": 4.126984126984127,
+  "sp": 3.15,
+  "gaps": [],
+  "worst": -0.049890995025634766,
+  "asr": "On the 1st of August, a man in London writes to The Times.",
+  "lp": -0.23618082780587046,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.78,
+    "/home/claude/work/takes/53b948720bb3df.wav"
+   ],
+   [
+    3.79,
+    "/home/claude/work/takes/3ffb91a6ee18e6.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s09b05.1": {
+  "file": "/home/claude/work/takes/8f14b189cd99c5.wav",
+  "text": "He needs money for a ship, to save \"these lonely men\".",
+  "rate": 1.125,
+  "cost": 4.41,
+  "f0": 115.33654526405263,
+  "rng": 16.743996570125457,
+  "wps": 3.2934131736526946,
+  "sp": 3.34,
+  "gaps": [],
+  "worst": -4.128561973571777,
+  "asr": "he needs money for a ship to save these lonely men.",
+  "lp": -0.24049824476242065,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.62,
+    "/home/claude/work/takes/4d3cf58eaa1e69.wav"
+   ],
+   [
+    12.24,
+    "/home/claude/work/takes/8de525dc97f5ff.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s09b06.0": {
+  "file": "/home/claude/work/takes/419e5def21896a.wav",
+  "text": "There are no men left to save.",
+  "rate": 0.972,
+  "cost": 3.82,
+  "f0": 112.82731417097887,
+  "rng": 15.541022625633795,
+  "wps": 3.255813953488372,
+  "sp": 2.15,
+  "gaps": [],
+  "worst": -0.07979456335306168,
+  "asr": "There are no men left to save.",
+  "lp": -0.3136172890663147,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.36,
+    "/home/claude/work/takes/1e213e2dfdba9b.wav"
+   ],
+   [
+    4.97,
+    "/home/claude/work/takes/f0c2a51d05d502.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s09b06.1": {
+  "file": "/home/claude/work/takes/370834ff8a166a.wav",
+  "text": "On that same day, Ada is sewing beads onto a pair of slippers.",
+  "rate": 1.017,
+  "cost": 1.02,
+  "f0": 114.50936517401387,
+  "rng": 16.21558299447539,
+  "wps": 2.857142857142857,
+  "sp": 4.55,
+  "gaps": [
+   0.17
+  ],
+  "worst": -0.1559392213821411,
+  "asr": "On that same day, ADA is sewing beads onto a pair of slippers.",
+  "lp": -0.26939904062371506,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.76,
+    "/home/claude/work/takes/2cbad7fc215193.wav"
+   ],
+   [
+    3.15,
+    "/home/claude/work/takes/3af36c45ff9da7.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s09b06.2": {
+  "file": "/home/claude/work/takes/531c0e882e6e00.wav",
+  "text": "They're for Bennett.",
+  "rate": 0.972,
+  "cost": 4.65,
+  "f0": 113.14399263957922,
+  "rng": 16.018350364211766,
+  "wps": 2.521008403361344,
+  "sp": 1.1900000000000002,
+  "gaps": [
+   0.18
+  ],
+  "worst": -3.617478609085083,
+  "asr": "They're for Bennett.",
+  "lp": -0.5203073024749756,
+  "wer": 0.0,
+  "alts": [
+   [
+    17.98,
+    "/home/claude/work/takes/0a270c1e5f07f2.wav"
+   ],
+   [
+    17.98,
+    "/home/claude/work/takes/acda3ec2072bb8.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s10b01.0": {
+  "file": "/home/claude/work/takes/b71000e9fc96ac.wav",
+  "text": "August nineteenth. Fog.",
+  "rate": 1.062,
+  "cost": 11.89,
+  "f0": 93.04591693311085,
+  "rng": 12.134449002300268,
+  "wps": 1.0526315789473684,
+  "sp": 2.85,
+  "gaps": [],
+  "worst": -0.03843278810381889,
+  "asr": "August 19th, FOG.",
+  "lp": -0.7602805674076081,
+  "wer": 0.0,
+  "alts": [
+   [
+    11.95,
+    "/home/claude/work/takes/2f45edbe2004e1.wav"
+   ],
+   [
+    12.11,
+    "/home/claude/work/takes/c3736231e211d7.wav"
+   ],
+   [
+    12.91,
+    "/home/claude/work/takes/4926b78922f9fe.wav"
+   ],
+   [
+    14.7,
+    "/home/claude/work/takes/d66e5413b32d88.wav"
+   ],
+   [
+    14.78,
+    "/home/claude/work/takes/ab4bee7723046c.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s10b01.1": {
+  "file": "/home/claude/work/takes/1e9296fab957c4.wav",
+  "text": "She's making supper... when she hears something.",
+  "rate": 1.113,
+  "cost": 2.47,
+  "f0": 114.22496018192136,
+  "rng": 22.508664847286113,
+  "wps": 3.286384976525822,
+  "sp": 2.13,
+  "gaps": [],
+  "worst": -0.9986220002174377,
+  "asr": "She's making supper when she hears something.",
+  "lp": -0.221597570925951,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.47,
+    "/home/claude/work/takes/dcd3a4b1dd4a17.wav"
+   ],
+   [
+    3.51,
+    "/home/claude/work/takes/1c39b3d0f629e6.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s10b02.0": {
+  "file": "/home/claude/work/takes/4b5d487573711b.wav",
+  "text": "A duck.",
+  "rate": 0.92,
+  "cost": 3.95,
+  "f0": 180.44195770781548,
+  "rng": 3.608573004748327,
+  "wps": 1.6666666666666667,
+  "sp": 1.2,
+  "gaps": [],
+  "worst": -1.8117730617523193,
+  "asr": "A duck.",
+  "lp": -0.6888055801391602,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.95,
+    "/home/claude/work/takes/a74fdfdae9c8a8.wav"
+   ],
+   [
+    5.32,
+    "/home/claude/work/takes/ce6b98ecb60603.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s10b03.0": {
+  "file": "/home/claude/work/takes/838994c7e9c345.wav",
+  "text": "She goes to sleep.",
+  "rate": 1.017,
+  "cost": 2.39,
+  "f0": 121.43681676605786,
+  "rng": 13.895333810351863,
+  "wps": 2.8776978417266186,
+  "sp": 1.3900000000000001,
+  "gaps": [],
+  "worst": -0.13631026446819305,
+  "asr": "She goes to sleep.",
+  "lp": -0.31907353177666664,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.4,
+    "/home/claude/work/takes/2b38bca5d2320a.wav"
+   ],
+   [
+    3.4,
+    "/home/claude/work/takes/d90ea356b1b4fc.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s10b03.1": {
+  "file": "/home/claude/work/takes/3d3e4fead387a1.wav",
+  "text": "At six in the morning, she hears it again.",
+  "rate": 1.174,
+  "cost": 1.95,
+  "f0": 119.62611202574688,
+  "rng": 18.980069649207614,
+  "wps": 3.734439834024896,
+  "sp": 2.41,
+  "gaps": [
+   0.13,
+   0.15
+  ],
+  "worst": -0.08261919021606445,
+  "asr": "At 6 in the morning, she hears it again.",
+  "lp": -0.29102325226579395,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.83,
+    "/home/claude/work/takes/fb9ac5d92cea5e.wav"
+   ],
+   [
+    5.37,
+    "/home/claude/work/takes/43cf264fd56797.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s10b05.0": {
+  "file": "/home/claude/work/takes/67e46343370358.wav",
+  "text": "There are no more.",
+  "rate": 0.86,
+  "cost": 5.26,
+  "f0": 182.67412839158715,
+  "rng": 8.292549928509086,
+  "wps": 2.5974025974025974,
+  "sp": 1.54,
+  "gaps": [],
+  "worst": -5.070051670074463,
+  "asr": "There are no more.",
+  "lp": -0.31242115050554276,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.26,
+    "/home/claude/work/takes/8ef1e0bba2dbb2.wav"
+   ],
+   [
+    5.26,
+    "/home/claude/work/takes/f0f0d5cebcde83.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s10b05.1": {
+  "file": "/home/claude/work/takes/3c7c6ea8036032.wav",
+  "text": "I am the only one left.",
+  "rate": 0.92,
+  "cost": 3.26,
+  "f0": 208.96722913071238,
+  "rng": 6.3545843390560055,
+  "wps": 2.643171806167401,
+  "sp": 2.27,
+  "gaps": [],
+  "worst": -1.0305644273757935,
+  "asr": "I am the only one left.",
+  "lp": -0.3734029769897461,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.77,
+    "/home/claude/work/takes/44d2c77bada631.wav"
+   ],
+   [
+    4.77,
+    "/home/claude/work/takes/d3f99afbf311d0.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s10b06.0": {
+  "file": "/home/claude/work/takes/e4b1c3d2ac1a41.wav",
+  "text": "She asks where Crawford is, and the others.",
+  "rate": 1.174,
+  "cost": 3.88,
+  "f0": 119.00877575219853,
+  "rng": 21.4277092548734,
+  "wps": 3.149606299212598,
+  "sp": 2.54,
+  "gaps": [],
+  "worst": -3.146821975708008,
+  "asr": "She asks where Crawford is and the others.",
+  "lp": -0.2431891585389773,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.35,
+    "/home/claude/work/takes/806db729131df4.wav"
+   ],
+   [
+    4.65,
+    "/home/claude/work/takes/67fcfd6dce6851.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s10b06.1": {
+  "file": "/home/claude/work/takes/48ccffdb51a144.wav",
+  "text": "All this time... she's believed they made it.",
+  "rate": 0.994,
+  "cost": 4.04,
+  "f0": 103.61915251259843,
+  "rng": 13.058778779055228,
+  "wps": 2.941176470588235,
+  "sp": 2.72,
+  "gaps": [],
+  "worst": -2.8544156551361084,
+  "asr": "All this time, she's believed they made it.",
+  "lp": -0.24124403510774886,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.04,
+    "/home/claude/work/takes/840187b37907da.wav"
+   ],
+   [
+    5.99,
+    "/home/claude/work/takes/4d948bfa2ce56a.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s10b07.0": {
+  "file": "/home/claude/work/takes/9e54a64c382b25.wav",
+  "text": "And... Bennett?",
+  "rate": 0.94,
+  "cost": 3.06,
+  "f0": 223.11334931093012,
+  "rng": 14.37928823913943,
+  "wps": 1.9607843137254901,
+  "sp": 1.02,
+  "gaps": [],
+  "worst": -1.1473418474197388,
+  "asr": "and Bennett?",
+  "lp": -0.470160444577535,
+  "wer": 0.0,
+  "alts": [
+   [
+    38.2,
+    "/home/claude/work/takes/b133e7d791f177.wav"
+   ],
+   [
+    38.2,
+    "/home/claude/work/takes/cc7b812ca28011.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s10b07.1": {
+  "file": "/home/claude/work/takes/68a8f0ca6f0620.wav",
+  "text": "How... is my little boy?",
+  "rate": 0.92,
+  "cost": 8.68,
+  "f0": 229.32747353241334,
+  "rng": 9.192178454823134,
+  "wps": 2.1645021645021645,
+  "sp": 2.31,
+  "gaps": [],
+  "worst": -4.977369785308838,
+  "asr": "How is my little boy?",
+  "lp": -0.3341282208760579,
+  "wer": 0.0,
+  "alts": [
+   [
+    8.68,
+    "/home/claude/work/takes/ed58e89cc6db29.wav"
+   ],
+   [
+    15.86,
+    "/home/claude/work/takes/8400f4f917c871.wav"
+   ],
+   [
+    16.81,
+    "/home/claude/work/takes/0bda7c1d985ba8.wav"
+   ],
+   [
+    16.81,
+    "/home/claude/work/takes/1c5cd7d6cf0af4.wav"
+   ],
+   [
+    18.15,
+    "/home/claude/work/takes/5588b645f87942.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s10b08.0": {
+  "file": "/home/claude/work/takes/2d2859d4eaef66.wav",
+  "text": "He's fine, they tell her.",
+  "rate": 1.062,
+  "cost": 9.33,
+  "f0": 72.85296475827076,
+  "rng": 9.061468007695565,
+  "wps": 2.840909090909091,
+  "sp": 1.76,
+  "gaps": [],
+  "worst": -1.6170965433120728,
+  "asr": "He's fine, they tell her.",
+  "lp": -0.33235861496491864,
+  "wer": 0.0,
+  "alts": [
+   [
+    9.33,
+    "/home/claude/work/takes/5901f5900e7e7b.wav"
+   ],
+   [
+    11.5,
+    "/home/claude/work/takes/3d0b13dbe6d52e.wav"
+   ],
+   [
+    11.5,
+    "/home/claude/work/takes/c38acd2f806374.wav"
+   ],
+   [
+    12.91,
+    "/home/claude/work/takes/0feb88d96966e7.wav"
+   ],
+   [
+    13.71,
+    "/home/claude/work/takes/1041367645280b.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s11b01.0": {
+  "file": "/home/claude/work/takes/f3d3c5f6123855.wav",
+  "text": "Later, Harold Noice, who led the rescue, told the papers she hadn't taken proper care of Knight.",
+  "rate": 1.162,
+  "cost": 2.14,
+  "f0": 114.01248250307056,
+  "rng": 19.386614738621844,
+  "wps": 3.5940803382663846,
+  "sp": 4.73,
+  "gaps": [],
+  "worst": -1.3461850881576538,
+  "asr": "Later, Harold Noyce, who led the rescue, told the papers she hadn't taken proper care of night.",
+  "lp": -0.21087690879558696,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.95,
+    "/home/claude/work/takes/636f91ec9f6666.wav"
+   ],
+   [
+    5.95,
+    "/home/claude/work/takes/a251b32feb100b.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b02.0": {
+  "file": "/home/claude/work/takes/57a68b9b46a402.wav",
+  "text": "I did all... I know how to do.",
+  "rate": 0.94,
+  "cost": 2.57,
+  "f0": 208.54004599852513,
+  "rng": 7.180780316108677,
+  "wps": 2.73037542662116,
+  "sp": 2.93,
+  "gaps": [],
+  "worst": -0.37336063385009766,
+  "asr": "I did all I know how to do.",
+  "lp": -0.21486242239673933,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.57,
+    "/home/claude/work/takes/9a23f03499832f.wav"
+   ],
+   [
+    13.61,
+    "/home/claude/work/takes/e3bb7e25ad6866.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s11b03.0": {
+  "file": "/home/claude/work/takes/5c915d921e946e.wav",
+  "text": "Knight's own father answered him. He wrote, \"Ada Blackjack was a real heroine.\"",
+  "rate": 1.137,
+  "cost": 1.86,
+  "f0": 119.14793592441346,
+  "rng": 18.403641025158088,
+  "wps": 2.8824833702882486,
+  "sp": 4.51,
+  "gaps": [],
+  "worst": -0.3050190210342407,
+  "asr": "Knight's own father answered him. He wrote, Ada Blackjack was a real heroine.",
+  "lp": -0.27931334495544435,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.09,
+    "/home/claude/work/takes/b4d9d7b2d55b52.wav"
+   ],
+   [
+    16.05,
+    "/home/claude/work/takes/b0e090b297a9d1.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b03.1": {
+  "file": "/home/claude/work/takes/ac1e7d9dbb20b8.wav",
+  "text": "And Knight's mother gave her Lorne's Bible.",
+  "rate": 1.062,
+  "cost": 3.7,
+  "f0": 102.54583046279825,
+  "rng": 10.60760638490576,
+  "wps": 2.916666666666667,
+  "sp": 2.4,
+  "gaps": [],
+  "worst": -2.4055237770080566,
+  "asr": "and Knight's mother gave her Lorne's Bible.",
+  "lp": -0.4652358038084848,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.91,
+    "/home/claude/work/takes/97740359364828.wav"
+   ],
+   [
+    4.61,
+    "/home/claude/work/takes/c9630afbd2cdd1.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b04.0": {
+  "file": "/home/claude/work/takes/48e4f12bfb161f.wav",
+  "text": "So how did the seamstress outlive the explorers?",
+  "rate": 1.186,
+  "cost": 2.26,
+  "f0": 133.19536626255803,
+  "rng": 23.011307040722173,
+  "wps": 3.3057851239669422,
+  "sp": 2.42,
+  "gaps": [],
+  "worst": -0.11472463607788086,
+  "asr": "So how did the Seamstress outlive the Explorers?",
+  "lp": -0.292326333001256,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.93,
+    "/home/claude/work/takes/bf526dedea91c9.wav"
+   ],
+   [
+    3.09,
+    "/home/claude/work/takes/51bf73f2ee8a3e.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b04.1": {
+  "file": "/home/claude/work/takes/7d03856fa99e0b.wav",
+  "text": "When a trap didn't work, she looked, and set it... again.",
+  "rate": 0.994,
+  "cost": 11.65,
+  "f0": 117.94130369770149,
+  "rng": 17.246910371236453,
+  "wps": 2.9177718832891246,
+  "sp": 3.77,
+  "gaps": [],
+  "worst": -2.705186128616333,
+  "asr": "When a trap didn't work, she looked and said it again.",
+  "lp": -0.23871991213630228,
+  "wer": 0.09090909090909091,
+  "alts": [
+   [
+    13.33,
+    "/home/claude/work/takes/57f2d9d1999453.wav"
+   ],
+   [
+    13.33,
+    "/home/claude/work/takes/b371b0fd572a5d.wav"
+   ],
+   [
+    15.15,
+    "/home/claude/work/takes/62c0f1f63f9382.wav"
+   ],
+   [
+    15.96,
+    "/home/claude/work/takes/9943f5efd61930.wav"
+   ],
+   [
+    16.01,
+    "/home/claude/work/takes/996f9473e73e66.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s11b04.2": {
+  "file": "/home/claude/work/takes/310a2fe88ed028.wav",
+  "text": "When she couldn't shoot, she practiced.",
+  "rate": 1.149,
+  "cost": 6.24,
+  "f0": 155.05046142411,
+  "rng": 12.403683330522629,
+  "wps": 2.5,
+  "sp": 2.4,
+  "gaps": [],
+  "worst": -0.10840034484863281,
+  "asr": "When she couldn't shoot, she practiced.",
+  "lp": -0.29676224539677304,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.24,
+    "/home/claude/work/takes/48944bfe9b5811.wav"
+   ],
+   [
+    6.49,
+    "/home/claude/work/takes/065db99cd9610c.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s11b04.3": {
+  "file": "/home/claude/work/takes/3aa0fb3be11a02.wav",
+  "text": "And somebody was waiting for her.",
+  "rate": 0.994,
+  "cost": 3.71,
+  "f0": 108.75382422068368,
+  "rng": 19.245736523096767,
+  "wps": 3.278688524590164,
+  "sp": 1.83,
+  "gaps": [
+   0.13
+  ],
+  "worst": -0.22358989715576172,
+  "asr": "And somebody was waiting for her.",
+  "lp": -0.3160227745771408,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.87,
+    "/home/claude/work/takes/5d55cf404f7f09.wav"
+   ],
+   [
+    3.92,
+    "/home/claude/work/takes/bf442e4660f210.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s12b01.0": {
+  "file": "/home/claude/work/takes/20f06e6df25992.wav",
+  "text": "But first, there was a porch in Nome.",
+  "rate": 1.113,
+  "cost": 2.77,
+  "f0": 128.0115153425882,
+  "rng": 17.291472882970535,
+  "wps": 3.4482758620689657,
+  "sp": 2.32,
+  "gaps": [
+   0.35000000000000003
+  ],
+  "worst": -2.4320380687713623,
+  "asr": "But first, there was a porch in Nome.",
+  "lp": -0.34932122911725727,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.95,
+    "/home/claude/work/takes/035d96cb8482ad.wav"
+   ],
+   [
+    4.95,
+    "/home/claude/work/takes/fbd08540705cc5.wav"
+   ],
+   [
+    17.42,
+    "/home/claude/work/takes/10d6b3d94a73cd.wav"
+   ],
+   [
+    17.42,
+    "/home/claude/work/takes/5e20ac882ef168.wav"
+   ],
+   [
+    17.42,
+    "/home/claude/work/takes/7c5d1f459779d3.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s12b03.0": {
+  "file": "/home/claude/work/takes/13931b67790476.wav",
+  "text": "Nobody wrote down whether the slippers fit.",
+  "rate": 1.073,
+  "cost": 3.09,
+  "f0": 118.2480004106693,
+  "rng": 12.07910102573286,
+  "wps": 3.6082474226804124,
+  "sp": 1.94,
+  "gaps": [],
+  "worst": -0.07967458665370941,
+  "asr": "nobody wrote down whether the slippers fit.",
+  "lp": -0.29454374065001804,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.09,
+    "/home/claude/work/takes/823ad9acb306d7.wav"
+   ],
+   [
+    3.35,
+    "/home/claude/work/takes/7df2d2e1e2ac6b.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s12b04.0": {
+  "file": "/home/claude/work/takes/1d0f79c4d95e8d.wav",
+  "text": "With her pay, she took him to a hospital in Seattle. She lived to be eighty five.",
+  "rate": 1.149,
+  "cost": 3.34,
+  "f0": 128.2429918530555,
+  "rng": 19.206746591148388,
+  "wps": 3.4979423868312756,
+  "sp": 4.86,
+  "gaps": [
+   0.22
+  ],
+  "worst": -1.0856072902679443,
+  "asr": "With her pay, she took him to a hospital in Seattle. She lived to be 85.",
+  "lp": -0.2515880788366,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.34,
+    "/home/claude/work/takes/4f7ed7478e302d.wav"
+   ],
+   [
+    3.75,
+    "/home/claude/work/takes/e14e8f4e261b3b.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s12b04.1": {
+  "file": "/home/claude/work/takes/fd19e0aaf16499.wav",
+  "text": "She's buried next to her son.",
+  "rate": 0.983,
+  "cost": 3.97,
+  "f0": 108.67536619445053,
+  "rng": 14.727612959747184,
+  "wps": 3.468208092485549,
+  "sp": 1.73,
+  "gaps": [
+   0.13
+  ],
+  "worst": -0.2649259567260742,
+  "asr": "She's buried next to her son.",
+  "lp": -0.25467758828943426,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.59,
+    "/home/claude/work/takes/efb3dfa2b9854a.wav"
+   ],
+   [
+    8.16,
+    "/home/claude/work/takes/176613f687ce83.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s12b05.0": {
+  "file": "/home/claude/work/takes/e0d8fbc7dfa723.wav",
+  "text": "He tied her to a flagpole. She nursed him for months.",
+  "rate": 1.174,
+  "cost": 1.62,
+  "f0": 111.38119362673305,
+  "rng": 14.705979129894994,
+  "wps": 3.3536585365853657,
+  "sp": 3.2800000000000002,
+  "gaps": [],
+  "worst": -0.15342426300048828,
+  "asr": "He tied her to a flagpole. She nursed him for months.",
+  "lp": -0.23788266049491036,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.64,
+    "/home/claude/work/takes/7b61a706bf69a4.wav"
+   ],
+   [
+    1.64,
+    "/home/claude/work/takes/e743d74c1adf8e.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s12b05.1": {
+  "file": "/home/claude/work/takes/25e539ddaf207d.wav",
+  "text": "Would you? Yes, or no?",
+  "rate": 1.149,
+  "cost": 1.39,
+  "f0": 122.61200772478861,
+  "rng": 14.875474264436404,
+  "wps": 3.0120481927710845,
+  "sp": 1.66,
+  "gaps": [
+   0.17,
+   0.12
+  ],
+  "worst": -0.03516829013824463,
+  "asr": "Would you yes or no?",
+  "lp": -0.2667134602864583,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.92,
+    "/home/claude/work/takes/1174a7e6ec48d8.wav"
+   ],
+   [
+    10.74,
+    "/home/claude/work/takes/34a9faaefec069.wav"
+   ]
+  ],
+  "ntakes": 20
+ }
+}

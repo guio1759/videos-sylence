@@ -1,0 +1,1 @@
+cd /home/claude/filme/chars && npx esbuild demo.js --bundle --format=iife --outfile=demo.bundle.js --log-level=error && npx esbuild lookdev.js --bundle --format=iife --outfile=look.js --log-level=error

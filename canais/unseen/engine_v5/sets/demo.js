@@ -1,0 +1,16 @@
+import{makeLine}from'./sets.js';
+import{createStage}from'./post.js';import{loadSet,setBase,T,G}from'./sets.js';import{loadChar,LOOK}from'../chars/char.js';import{loadAnimal}from'../chars/animals.js';
+const q=new URLSearchParams(location.search);const st=createStage({w:+(q.get('w')||960),h:+(q.get('h')||540)});document.body.appendChild(st.renderer.domElement);window.st=st;window.T=T;window.G=G;window.LOOK=LOOK;const C=window.C={};
+const AN=['vic','kitten','bear','cub','dog','fox'];
+window.use=async(id,state)=>{const s=window.S=await loadSet(id);st.use(s);if(state)s.setState(state);return s.states};
+window.clearC=()=>{for(const k in C){const g=C[k].group;if(g.userData.holder)g.parent?.removeFromParent();g.removeFromParent();delete C[k]}};
+window.add=async(key,id,js='')=>{const c=C[key]=await(AN.includes(id)?loadAnimal:loadChar)(id,{base:'../chars/out/'});st.scene.add(c.group);if(js)await(new Function('c','T','C','S','st','return (async()=>{'+js+'})()'))(c,T,C,window.S,st)};
+window.run=js=>(new Function('T','C','S','st','G','return (async()=>{'+js+'})()'))(T,C,window.S,st,G);
+window.shot=(t,o)=>{const a=performance.now();if(window.S)window.S.update(t);for(const k in C)C[k].update(t);window.pre?.(t);const u=st.snap(o);window.ms=performance.now()-a;return u};window.ready=true;
+import{loadProps}from'./props.js';import{loadFonts}from'./docs.js';import{ready}from'./lib.js';import*as W from'./world.js';import{SetBase}from'./sets.js';import{lib}from'./lib.js';
+window.propStage=async()=>{await loadFonts();const P=window.P=await loadProps();const s=new SetBase('props');s.S={a:{sky:'veil',sun:[-35,42],sunC:[1,.93,.84],sunI:3.2,ambI:1.5,skyGain:1,skySat:.4,top:[.9,.95,1.05],hor:[1,1,1],ground:[.3,.28,.26],fog:{c:[.2,.2,.21],s:[.2,.2,.21],d:.0001},grade:{exposure:1,ao:1,aoR:.06},rimI:1.2,rimC:[.8,.9,1],rimD:[150,30]}};const fl=new T.Mesh(new T.CircleGeometry(30,40).rotateX(-Math.PI/2),new T.MeshStandardMaterial({color:0x5d5a55,roughness:.95}));fl.receiveShadow=true;s.group.add(fl,W.makeSky());window.PS=s;s.fl=fl;st.use(s);s.setState('a');await ready();s.envC={};s.ambient();window.S=s;return P.names()};
+window.propShot=async n=>{if(window.cur)PS.group.remove(window.cur);const o=window.cur=P.get(n);PS.group.add(o);await ready();o.updateMatrixWorld(true);const b=new T.Box3().setFromObject(o),c=b.getCenter(new T.Vector3()),r=b.getSize(new T.Vector3()).length()/2;PS.fl.position.y=b.min.y-.001;const flat=(b.max.y-b.min.y)<r*.12;const d=r*3.1;return st.snap({pos:[c.x+d*(flat?.05:.62),c.y+d*(flat?.98:.42),c.z+d*(flat?.25:.68)],target:[c.x,c.y,c.z],fov:36,near:.01,aoR:r*.25,shadow:[c.x,c.y,c.z,r*1.5]})};
+
+/* autodemo: demo.html?set=tent&state=winter_sick&hint=nursing&char=mary&at=ada_stove_sit */
+if(q.get('set'))(async()=>{const s=await loadSet(q.get('set'));st.use(s);s.setState(q.get('state')||s.states[0]);const c=await loadChar(q.get('char')||'mary',{base:'../chars/out/'});st.scene.add(c.group);window.S=s;const a=s.anchors[q.get('at')]||Object.values(s.anchors)[0];c.place(a[0],a[2],a[3]);if(a[1])s.mount(c,a[1]);const h=s.camHints[q.get('hint')]||Object.values(s.camHints)[0];const t0=performance.now();const l=()=>{const t=(performance.now()-t0)/1e3;s.update(t);c.update(t);st.render({...h});window.frames_=(window.frames_||0)+1;setTimeout(l,30)};l()})();
+window.makeLine=makeLine;window.loadProps=loadProps;

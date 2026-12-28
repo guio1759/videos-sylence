@@ -4,8 +4,18 @@ Metricool: marca 8152680 (aparece como "Sylencefc", mas é o The Unseen Story). 
 Grade (03/12/2026): longos ter e sex 20:00 (só YouTube); shorts 13:00 e 21:00 cortados do longo (ver CANAIS.md).
 Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuário.
 
-## !!! AVISO PARA A TAREFA AUTOMÁTICA (26/12/2026)
-O longo de TER 29/12/2026 20:00 e os 6 shorts dele (ter 21:00 → sex 01/01 13:00) estão sendo feitos NO CHAT com o usuário (salto de qualidade: motor v5, personagens novos). **A execução de SEG 28/12 01:13 NÃO deve produzir nada: termine sem notificar.** A de QUI 31/12 segue normal e usa o padrão novo que estiver registrado neste manual.
+## FILME DE TER 29/12/2026: "The Seamstress" (Ada Blackjack), motor v5
+Feito no chat com o usuário em 26–28/12. Rascunhos no Metricool esperando o "aprovado" dele. A tarefa de SEG 28/12 não produz.
+
+## MOTOR v5, PERSONAGENS 3D QUE ATUAM (pedido do usuário em 26/12/2026: qualidade muito maior em personagens, cenários, história, voz e som, com equipe de agentes)
+- É o padrão dos próximos longos, salvo se o usuário reprovar o filme da Ada (veja a resposta dele no chat antes de começar).
+- Código: canais/unseen/engine_v5 (CONTRATO.md, shots/GUIDE.md, chars/README.md, sets/README.md). Peças pesadas (personagens .glb, cenários, texturas, sons CC0): branch **motor3d-assets**. Montagem no README desse branch. three 0.170 + esbuild 0.24 em /home/claude/v5 (npm install). Os caminhos do código são fixos em /home/claude/filme.
+- Caminho: Blender por código cria personagem e cenário → three.js anima (rosto, olhos, boca sincronizada) → render 1920x1080 a 24 quadros/s → join.py junta com o som → dev/up.sh faz o arquivo de envio (<100 MB).
+- Tempo real da Ada: cerca de 2 dias com vários agentes, sendo ~4 h só do render final de 8:24. **Numa noite só não dá para repetir isso do zero**: reaproveite personagens, roupas, cenários e poses, faça 6–8 min e comece pelo que demora. Se não der com qualidade, avise o usuário em vez de entregar fraco.
+- Créditos de música: sempre com o nome das faixas na TELA FINAL (Kevin MacLeod, incompetech.com, CC BY 4.0), nunca no texto do post. Não escreva "créditos na descrição".
+- Thumb: rosto grande com emoção, tirado de quadro do próprio filme (shots/thumb_final.py). Os rostos posados só para a thumb ficaram sem vida. 2–3 palavras que NÃO repetem o título. Conferir em 160 px.
+- Defeitos conhecidos para corrigir no próximo: saia ajoelhada abre como tapete, barba de perto parece escama, dedão do Bennett parece bola, mãos de perto. Notas da conferência independente (antes das últimas correções): história 8,5, fatos 9, som 8,5, retenção 7, título/thumb 7, personagens 6,5, atuação 7, fotografia 7,5, cenários 7,5, limpeza técnica 6,5.
+- Pesquisa e lições de título: engine_v5/story/pesquisa.md. Pessoa sobrevivendo puxa mais do que mistério sem personagem. **Próximo tema: sair do gelo** (Andrée, Flannan e Ada foram 3 seguidas). Reserva: Robert Smalls, 1862.
 
 ## Temas já usados (não repetir)
 - D.B. Cooper (longo + 5 shorts, nov/2026)
@@ -16,6 +26,7 @@ O longo de TER 29/12/2026 20:00 e os 6 shorts dele (ter 21:00 → sex 01/01 13:0
 - **Violet Jessop, "Miss Unsinkable"** (Olympic × Hawke 1911, Titanic 1912, Britannic 1916, telefonema "I was that baby") — longo sex 18/12/2026 20:00 + 8 shorts sex 21:00 → ter 22/12 13:00
 - **Expedição do balão de Andrée, 1897** (Strindberg, Anna Charlier, filme revelado em 1930) — longo ter 22/12/2026 20:00 + 6 shorts ter 21:00 → sex 25/12 13:00
 - **Faroleiros das Ilhas Flannan, 1900** (Ducat, Marshall, MacArthur; Hesperus no Boxing Day; casaco que ficou no gancho; log falso) — longo sex 25/12/2026 20:00 + 8 shorts sex 21:00 → ter 29/12 13:00
+- **Ada Blackjack, ilha Wrangel, 1921–23** (Knight, o mastro, o rifle, ursos, gata Vic) — longo ter 29/12/2026 20:00 + 6 shorts ter 21:00 → sex 01/01 13:00
 - **Operation Magpie / espiões nazistas em Maine (U-1230, Colepaugh e Gimpel, 1944) + naufrágio do SS Cornwallis achado em 2026** (longo ter 08/12/2026 20:00 + 6 shorts ter 21:00 → sex 11/12 13:00). Gancho atual: Nomad Exploration Team achou o Cornwallis (11/07/2026, anunciado out–nov/2026).
 
 ## DECISÃO DO USUÁRIO (24/12/2026) — PESQUISA PROFUNDA ANTES DE TODO TEMA
