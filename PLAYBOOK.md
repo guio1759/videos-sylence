@@ -484,3 +484,13 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Clone: `git fetch --depth 1 --filter=blob:none origin videos` + sparse-checkout --no-cone sem *.mp4 (~100 s). `git checkout` sem sparse trava.
 - voz.py: o whisper às vezes PULA a 1ª frase; conferir o texto impresso e, se faltar, transcrever só o 1º segmento de novo.
 - **TRILHA DO NESSE MUNDO #5 (usuário, 28/12/2026): "use uma das músicas que eu te mandei, essa tá ruim"** sobre Eternal Hope (Kevin MacLeod). Trocada por assets/musicas/Viral_Historia_usuario.mp3 (versão _v2). Única música dele guardada no repo.
+
+## 32. LONGO DE HISTÓRIA "BRASILEIRÃO DE 1979" (qua 30/12/2026, primeiro longo de quarta no formato novo; feito em 28/12/2026, aguardando o aprovado do usuário)
+- Código: toolkit/doc_1979. Ordem: roteiro.py → voz_run.py (nohup, ~5 min) → cidades.py → monta_cena.py + build.sh → previa.sh (1 quadro por frase, olhar TUDO antes do render) → render.sh (blocos de 30 s) → mix.py → remendo.sh (só os trechos de trechos.txt) → junta.sh (2 passadas, < 100 MB + versão leve).
+- Trocar fala depois da voz pronta: ajuste.json mantém os tempos das outras frases, então só o trecho trocado é refeito. Não rodar remendo.sh inteiro para 1 trecho novo (ele apaga a pasta p/).
+- Checador de fatos independente ANTES do render: pegou 5 erros (ordem de gol, "único invicto", motivo do W.O.). Vale repetir em todo longo de história.
+- Conferir CADA detalhe de lance na fonte antes de animar: a revisão do vídeo pronto ainda achou placar parcial errado (Cruzeiro x Inter foi 1x3 antes do 2x3), chuva sem fonte na final e "nenhum título" onde era "nenhum Brasileirão". O que o checador marcar como NÃO CONFIRMEI sai do roteiro ou ganha fonte ANTES do render.
+- junta.sh passa de 25 min: rodar com `setsid nohup`, senão o limite de tempo do comando mata o ffmpeg no meio das 2 passadas.
+- Ideia que amarra o vídeo: um ESPELHO entre o passado e a notícia da semana, plantado no cold open ("guarda esse placar") e pago no fim.
+- Fundos sem gente: fal, 5 imagens, ~US$ 0,21. Foto livre do Falcão com a taça: Commons, domínio público.
+- Já usado no longo de quarta, não repetir: Brasileirão de 1979.

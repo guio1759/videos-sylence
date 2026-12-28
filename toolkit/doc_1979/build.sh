@@ -1,0 +1,7 @@
+#!/bin/bash
+# monta /home/claude/e3d (npm i three@0.170 esbuild world-atlas topojson-client). Antes: roteiro.py -> voz_run.py, cidades.py, monta_cena.py
+D="$(cd "$(dirname "$0")" && pwd)"; R="$(cd "$D/../.." && pwd)"; Q=/home/claude/e3d; P=$Q/pub; mkdir -p $P/fonts $P/logos $P/fotos $P/abertura
+cp $R/assets/fonts/{Anton-Regular,Caveat-Bold}.ttf /usr/share/fonts/opentype/inter/Inter-Black.otf $P/fonts/; cp /usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf $P/fonts/serif.ttf
+cp $R/assets/logos/*.png $P/logos/; cp $R/assets/logos_hd/{COR,FLA,PAL,SAO}.png $P/logos/; cp $D/fotos/*.jpg $P/fotos/; cp $D/abertura/*.jpg $P/abertura/
+sed -e 's/W = 1080, H = 1920, SAFE = {[^}]*}/W = 1920, H = 1080, SAFE = { x0: 96, x1: 1824, y0: 54, y1: 1026, capY: 960, capW: 1300 }/' -e "s/y = SAFE.capY, size = 84/y = SAFE.capY, size = 74/" -e 's/createLinearGradient(0, 0, 0, 620)/createLinearGradient(0, 0, 0, 300)/; s/fillRect(0, 0, W, 620)/fillRect(0, 0, W, 300)/' -e 's/st: 15, a: u, max: 900/st: 14, a: u, max: 1300/' -e 's/R.userData = { q, tr, B, P }/R.userData = { q, tr, B, P, cm, ca, me }/' $R/toolkit/estadio3d/kit.js > $Q/kit.js
+python3 $D/monta_cena.py; cp $D/{cena.js,dados.json,clubes.json,cred.json} $Q/; sed 's/width: 1080, height: 1920/width: 1920, height: 1080/' $R/toolkit/estadio3d/captura.js > $Q/captura.js; cd $Q && npx esbuild cena.js --bundle --alias:kit=./kit.js --outfile=pub/b.js --log-level=warning && echo '<!doctype html><meta charset=utf8><body><script src=b.js></script>' > pub/index.html
