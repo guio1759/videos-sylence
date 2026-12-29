@@ -495,7 +495,7 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Fundos sem gente: fal, 5 imagens, ~US$ 0,21. Foto livre do Falcão com a taça: Commons, domínio público.
 - Já usado no longo de quarta, não repetir: Brasileirão de 1979.
 
-## 33. MUNDOS NOVOS DA QUARTA (feitos em 29/12/2026, aguardando a opinião do usuário)
+## 33. MUNDOS NOVOS DA QUARTA (feitos em 29/12/2026; os 2 vídeos APROVADOS pelo usuário no mesmo dia)
 - **DUELO FOGO x GELO (qua 12:30, Você prefere)** = toolkit/estadio3d/duelo.js + modelo shorts_src/qua30_pactos: tela rachada ao meio (a rachadura anda para o lado da opção falada: `mundos(t, pos)`), contrato de pergaminho com cláusulas e carimbo, lacre de cera com escudo real, cartas de opção, placar, relógio de 3 s. Fundos e cartas: FLUX.2 dev grátis (bg.py, sem gente). 2D: ~0,1 s por quadro. Formato: 3 "pactos" que valem para QUALQUER torcida e já aconteceram de verdade (contrato → prova com ano e placar → fogo ou gelo). CTA em emoji: time + 🔥🧊🔥. Próxima edição: trocar o par (dia x noite, ouro x lama), não repetir fogo x gelo em semanas seguidas.
 - Já usados no Você prefere: Mundial ou Abel, final do PSG, Supercopa/Recopa 2027, gol de mão do Jô 2017, Botafogo 2024/2026, fila de 1993.
 - **RAIO-X DO JOGADOR (qua 19:30 sem clipe)** = toolkit/estadio3d/raiox.js + modelo shorts_src/qua30_1930_raiox_flaco: foto de corpo inteiro do Commons recortada (rembg isnet-general-use) vira chapa de raio-x (prep_raiox.py: ossos desenhados por coordenada da pose + destaque por perna/cabeça), linha de varredura, chamadas com o número de gols por parte do corpo, colunas de bolas (esperado x feito), etiqueta de preço. Jogador novo = acertar no prep_raiox.py as coordenadas das juntas.
