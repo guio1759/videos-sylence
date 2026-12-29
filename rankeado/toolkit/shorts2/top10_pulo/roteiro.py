@@ -1,0 +1,16 @@
+S = [
+ ("ini", "Quem pula mais alto? Eu, a pulga, te mostro dez atletas, do mais baixo ao mais alto. Só vale saindo do chão. Valendo!", 1.3, .15),
+ ("p10", "Décimo: o porquinho-da-índia! Quase vinte e sete centímetros. Recorde!", 1.26, .2),
+ ("p9", "Nono: o porco! Setenta centímetros. E ele treinou pra isso.", 1.26, .2),
+ ("p8", "Oitavo: o coelho! Cerca de um metro.", 1.24, .25),
+ ("p7", "Sétimo: a lhama! Um metro e trinta, sem encostar na barra.", 1.26, .2),
+ ("p6", "Sexto: o cachorro! Um e noventa e um. Passa por cima de muita gente.", 1.26, .2),
+ ("p5", "Quinto: a gente! Dois e quarenta e cinco. Mais alto que a trave do gol!", 1.26, .2),
+ ("p4", "Quarto: o cavalo! Ganhou da gente por dois centímetros.", 1.24, .25),
+ ("p3", "Terceiro: a impala! Três metros, quase uma cesta de basquete.", 1.24, .2),
+ ("p2", "Segundo: o canguru! Três e dez. Achou que ele ia ganhar, né?", 1.24, .25),
+ ("chu", "Então quem é o número um? Chuta aí!", 1.22, 2.8),
+ ("p1", "É a onça-parda! Cinco metros e meio, num pulo só. E ela vive aqui no Brasil!", 1.22, .3),
+ ("vir", "Só que eu pulo mais de cinquenta vezes a minha altura. Igual você pular um prédio de vinte e cinco andares!", 1.28, .25),
+ ("fim", "Então, quem é que ganha: a onça ou a pulga? Comenta aí!", 1.22, .7),
+]
