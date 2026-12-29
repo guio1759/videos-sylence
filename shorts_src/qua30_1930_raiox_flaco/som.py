@@ -1,0 +1,4 @@
+import sys, json, os; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H + "/../ter22c_inocente_explicado"); from som import mixa, em
+d = json.load(open(H + "/dados.json")); s = d["segs"]; e = lambda i, w: em(d, i, w); d["total"] += .3
+ev = [("carimbo", e(0, "nao"), 3), ("whoosh_2", s[1][0] - .05, 0), ("carimbo", e(1, "recusou") - .05, 1), ("whoosh_grave", e(1, "vamos") + .4, 2), ("ding", e(2, "26"), 1), ("pop_1", e(3, "20") - .05, 1), ("pop_1", e(3, "4") - .1, 1), ("bass_hit", e(4, "9") - .08, 3), ("stinger_3", e(5, "rei") - .1, 2), ("whoosh_3", e(6, "manchester") - .15, 0), ("whoosh_2", e(6, "palmeiras") - .1, 0), ("tambor_impacto", e(6, "da") - .1, 2), ("whoosh_1", s[7][0] - .05, 0), ("carimbo", e(7, "da") + .25, 1), ("pop_1", e(8, "vende"), 1), ("pop_1", e(8, "segura"), 1)]
+mixa("/home/claude/a_f/narr_k.wav", d, sys.argv[1], float(sys.argv[2]), ev, [], nome="mix_raiox.wav")
