@@ -1,0 +1,32 @@
+In November 2019, a 12-pack of soda averaged $4.13. In November 2026 it averaged $6.85. We follow the extra $2.72 past four suspects (inflation, the can, the bottler and the company with the secret recipe) and find the contract line that changed who gets paid when the price goes up.
+
+Chapters
+0:00 Who got the $2.72?
+0:41 Suspect 1: Inflation
+1:45 Suspect 2: The can
+2:58 Suspect 3: The trucks
+3:40 Suspect 4: The recipe
+4:52 The 70-year nickel
+6:13 The line in the contract
+
+Our math (from the numbers below)
+- $4.13 x (336.040 / 257.208) = about $5.40, so about $1.27 of the $2.72 tracks overall inflation and about $1.45 does not.
+- Bottler: input costs excluding concentrate are about 20% of cost of sales, and cost of sales is about 60% of net sales, so about 12 cents per dollar. Operating profit: 13.2 cents in 2025 vs 3.7 cents in 2019.
+- Coca-Cola North America price/mix: +12%, +8%, +10%, +5% (2022 to 2025) compounds to about +40%. "Mix" includes a shift to pricier products. Unit case volume: +2%, -1%, 0%, -1%.
+- Mini cans vs 12-pack: 9.3 vs 5.3 cents per fl oz (Walmart.com, October 2026, 12-pack on sale). Prices vary by store.
+
+The soda price is a U.S. average for all brands. Retailers' margins on soda are not published, so the video does not assign them a share. This video explains how the business works. It is not financial advice.
+
+Sources
+- U.S. Bureau of Labor Statistics via FRED: average price, soft drinks, 12-pack cans (APU0000FN1102); CPI-U, Nov 2019 and Nov 2026; producer price index for aluminum cans (via CPG Scout)
+- Coca-Cola Consolidated, Form 10-K for 2025 and fiscal 2019 results
+- The Coca-Cola Company, Form 10-K for 2025 and 2022, Q4 2023 and Q4 2024 results, Q3 2026 earnings call (Oct 27, 2026)
+- PepsiCo, Form 10-K for 2025; The Boston Globe (Oct 8, 2026)
+- Daniel Levy and Andrew Young, "The Real Thing: Nominal Price Rigidity of the Nickel Coke, 1886-1959" (JMCB); NPR Planet Money (2012)
+- FinanceBuzz soda price study; TheStreet (Dec 2026); Walmart.com and Kroger listings
+
+Images: Coca-Cola ad, c. 1900 (public domain) and Coca-Cola syrup jug by Zitiiam77 (public domain), via Wikimedia Commons. Everything else is original animation.
+Thumbnail photo: Tom Coates (CC BY 2.0), via Wikimedia Commons, cut out and color-adjusted.
+Coca-Cola, Pepsi and other names belong to their owners. This channel is not affiliated with them.
+
+#soda #cocacola #business #inflation #howmoneyworks

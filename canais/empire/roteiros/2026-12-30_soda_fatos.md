@@ -1,0 +1,15 @@
+# Fatos e fontes (30/12/2026, longo refrigerante) — conferidos em 29/12/2026
+- Pacote 12 latas (média EUA, todas as marcas): nov/2019 US$0,344/lata = 4,13; nov/2026 0,571 = 6,85 (+66%). jan/2021 0,411 = 4,93; jan/2024 0,613 = 7,36; desde então 6,49–7,36. Fonte: BLS/FRED APU0000FN1102 (https://fred.stlouisfed.org/data/APU0000FN1102); TheStreet dez/2026.
+- CPI-U: nov/2019 257,208 → nov/2026 336,040 = +30,7% → 4,13×1,307 = 5,40 → 1,27 inflação, 1,45 além (cálculo nosso). CPI 12 meses nov/2026 +3,7%; refrigerante 12 meses 0,549→0,571 = +4,0%.
+- 1 pacote/semana: 2,72×52 = US$141. FinanceBuzz: marcas famosas, preço cheio, 4 redes: 5,18 (2020) → 9,79 (2025).
+- PPI latas de alumínio: +43% desde jan/2020 (ago/2026, preliminar; cpgscout citando BLS WPU103103).
+- Coca-Cola Consolidated (maior engarrafadora dos EUA; 14 estados + DC, ~60 mi pessoas, ~17 mil funcionários; Walmart 21% + Kroger 15% = 36% do volume). 10-K 2025: vendas 7.228,1 mi; custo 4.355,7 (60,3%); SD&A 26,6%; lucro operacional 950,7 (13,2%); insumos exceto concentrado ≈20% do custo = ~12¢/US$1 (cálculo nosso); insumos +135 mi; preço +215 mi. 2019: lucro op. 180,8 / vendas 4.826,5 = 3,7%. Vendas +50% 2019→2025.
+- The Coca-Cola Co 10-K 2025: margem operacional 28,7%; publicidade 5,4 bi; América do Norte price/mix +12% (2022), +8% (2023), +10% (2024), +5% (2025) = +39,7% composto; volume +2, -1, 0, -1 = ~0%. Concentrado = 85% do volume.
+- CEO Henrique Braun, call 27/10/2026: "the brands have the equity and the right to take price"; América do Norte "got pricing in line with inflation".
+- Níquel: Levy & Young (JMCB 2004) + NPR 2012: 1886–1959 a 5¢; contrato 1899 por US$1 (nunca cobrado), xarope US$0,92/galão perpétuo; contrato novo 1921; ~400 mil máquinas em 1950, maioria só níquel; 1953 moeda de 7,5¢ via Eisenhower, Tesouro não quis; plano 1951: 1 em 9 vazio (8 por 45¢ = 5,6¢).
+- Preço do concentrado hoje: "incidence-based pricing" — depende do preço e vendas da engarrafadora, canal, embalagem (10-K Consolidated).
+- Walmart.com 22/10/2026: 12 latas 12 oz US$7,68 em promoção (5,3¢/oz); 10 mini 7,5 oz US$6,94 (9,3¢/oz) = +75%; 75 oz x 144 oz = 52%.
+- Kroger: "buy 2, get 3 free" (nov/2024, ~US$20 por 5).
+- PepsiCo Beverages North America 2025: preço +5, volume orgânico -3,5. CEO Laguarta 08/10/2026: "we don't feel good about the beverage business"; alta de um dígito em alguns refrigerantes (Boston Globe).
+- NPR 2012: o preço resistiu a guerras, Depressão e centenas de concorrentes; Woodruff e Eisenhower eram parceiros de caça (NPR e Levy & Young).
+- Pressão de custo no fim do níquel: NPR 2012 (inflação e ingredientes mais caros acabaram com o preço de 5¢).
