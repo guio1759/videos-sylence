@@ -511,3 +511,9 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - VOZ DO #6 = Google Sadaltager: o prompt da tarefa proíbe Speko fora do sábado e a seção 29 (escrita por uma sessão) diz o contrário. Até o usuário confirmar ou o prompt mudar, terça e quinta saem com a voz grátis.
 - Alinhamento da voz: toolkit/common/alinha.py transcreve cada frase isolada e resolve o problema do whisper pular a 1ª frase.
 - Vídeo com grão passa de 100 MB: recodificar com hqdn3d=2:2:6:6, crf 21, maxrate 5M.
+- **#6 REFEITO (usuário, 30/12): "coloque a música, faça uma animação melhor e uma história mais legal e mais emocionante".** A v1 ("A segunda luz") NÃO vai ao ar. A v2 = shorts_src/qui31_mundo6_v2 ("Aí eu fico": quem desiste apaga a luz; no pênalti do último minuto o estádio fica escuro e só a luz do vô continua). Aguardando a opinião dele. O que mudou:
+  1. **Trilha = Viral_Historia_usuario.mp3**, 13 dB abaixo da voz (antes 17), some no apagão e sobe na defesa e no final. É a 2ª vez que ele pede a música dele: usar em NESSE MUNDO até ele mandar outra.
+  2. **Estádio 3D com câmera livre** = toolkit/boneco/estadio_luz.js (arquibancada de 1.300 lugares, gol, gramado, escuro com furos de luz, facho). Começa num torcedor e abre até o estádio inteiro. ~0,2 s por quadro.
+  3. **História com JOGO e clímax**: frase plantada cedo ("Aí eu fico") e um hábito (a luz pisca 2 vezes a cada defesa) que voltam no fim. Personagens com voz própria (Leda = menina, Algenib = avô).
+  4. Som: loudnorm de 1 passada achata silêncio e subida; usar ganho fixo + limitador (som.py da v2).
+- **YOUTUBE NÃO POSTOU O #5 (29/12 19:30):** o Metricool deu "Quota exceeded... Video Uploads per day" (cota do projeto deles no Google, zera às 05:00 de Brasília). TikTok e IG saíram. Remarcado só no YouTube para 30/12 10:00. Depois de cada post, conferir providers[].status no getScheduledPosts; se der ERROR no YouTube, recriar só o YouTube na manhã seguinte.
