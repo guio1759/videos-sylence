@@ -517,7 +517,7 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
   3. **História com JOGO e clímax**: frase plantada cedo ("Aí eu fico") e um hábito (a luz pisca 2 vezes a cada defesa) que voltam no fim. Personagens com voz própria (Leda = menina, Algenib = avô).
   4. Som: loudnorm de 1 passada achata silêncio e subida; usar ganho fixo + limitador (som.py da v2).
 - **YOUTUBE NÃO POSTOU O #5 (29/12 19:30):** o Metricool deu "Quota exceeded... Video Uploads per day" (cota do projeto deles no Google, zera às 05:00 de Brasília). TikTok e IG saíram. Remarcado só no YouTube para 30/12 10:00. Depois de cada post, conferir providers[].status no getScheduledPosts; se der ERROR no YouTube, recriar só o YouTube na manhã seguinte.
-- **#6 v3 = shorts_src/qui31_mundo6_v3 ("Ninguém jogou no escuro"), 1min52, aguardando o aprovado.** Lições de HISTÓRIA (valem para todo NESSE MUNDO):
+- **#6 v3 = shorts_src/qui31_mundo6_v3 ("Ninguém jogou no escuro"), 1min52, APROVADO em 30/12 = MODELO do NESSE MUNDO.** Lições de HISTÓRIA (valem para todo NESSE MUNDO):
   1. UMA regra, UM objeto, UM motivo. A v2 tinha luz + piscada + frase solta e ficou confusa. Agora tudo sai da mesma ideia: "se eu desistir, eles jogam no escuro" → o escuro da final → "hoje, ninguém jogou no escuro".
   2. Cada piada do começo ENSINA a regra (muita gente = muita luz; desistiu = apagou). Piada que não ensina sai.
   3. O narrador EXPLICA a virada em uma frase ("Ele tinha morrido. Mas nunca tinha desistido."). Não deixar para o espectador deduzir.
