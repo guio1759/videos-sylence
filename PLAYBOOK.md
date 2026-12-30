@@ -503,3 +503,11 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Commons: User-Agent genérico, 1 download por minuto; escudo novo CSK.png (CSKA Moscou).
 - voz.py: a 1ª frase sumiu de novo da transcrição; re-transcrever só o 1º segmento e juntar no words.json antes do prep.py.
 - Clone: `git fetch --depth 1 origin videos` + checkout inteiro levou ~3 min e 26 GB (cabe).
+
+## 34. MUNDO NOVO DA QUINTA + NESSE MUNDO #6 (feitos em 30/12/2026, aguardando a opinião do usuário)
+- **ELEVADOR/TORRE (qui 12:30, Top 5)** = toolkit/estadio3d/torre.js + modelo shorts_src/qui31_torre_2026: portas art déco que abrem, torre com 5 janelas, laje entre andares, visor 5º→1º com o 1º escondido em "?", salas temáticas por andar (FLUX.2 dev, bg.py; deixam um painel claro no centro que serve de telão), placar, quadro com foto, taças em pedestais, SUBSOLO para quem ficou de fora, painel final de botões para votar de 1 a 5. Tudo 2D: ~0,15 s por quadro (58 s de vídeo em ~4 min). Próxima edição: salas novas e outro tipo de prédio.
+- Já usados na quinta: título à Série B, vexames no Mundial, Libertadores, gringos artilheiros, 5 fatos improváveis de 2026.
+- **NESSE MUNDO #6 "A segunda luz"** = shorts_src/qui31_mundo6_lampada (regra: cada torcedor é uma lâmpada no estádio, só apaga se trocar de time; na virada, estádio sem luz some do mapa; objeto: a lâmpada com o nome do dono). cena.js exporta estadio() com lâmpadas, lampada(), fogos(), relogio(), placaNome(). A cam() local prende a câmera dentro do fundo (sem faixa vazia na borda). Já usados, não repetir: + lâmpada/luz do torcedor, avô falecido.
+- VOZ DO #6 = Google Sadaltager: o prompt da tarefa proíbe Speko fora do sábado e a seção 29 (escrita por uma sessão) diz o contrário. Até o usuário confirmar ou o prompt mudar, terça e quinta saem com a voz grátis.
+- Alinhamento da voz: toolkit/common/alinha.py transcreve cada frase isolada e resolve o problema do whisper pular a 1ª frase.
+- Vídeo com grão passa de 100 MB: recodificar com hqdn3d=2:2:6:6, crf 21, maxrate 5M.
