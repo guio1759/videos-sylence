@@ -1,0 +1,16 @@
+S = [
+ ("ini", "Quem vira o ano primeiro? Bora ver as dez primeiras viradas do mundo, da décima à primeira, na hora de Brasília. Acende o pavio!", 1.32, .15),
+ ("p10", "Décima: Eucla, na Austrália! Meio-dia e quinze. O vilarejo criou o próprio fuso!", 1.3, .2),
+ ("p9", "Nona: o Japão! Meio-dia. O sino bate cento e oito vezes!", 1.28, .2),
+ ("p8", "Oitava: Darwin! Onze e meia. Terra de crocodilo, Austrália de novo.", 1.3, .2),
+ ("p7", "Sétima: Brisbane! Onze horas. Austrália, outra vez!", 1.24, .2),
+ ("p6", "Sexta: Adelaide! Dez e meia. Adivinha o país?", 1.24, .2),
+ ("p5", "Quinta: Sydney! Dez da manhã. A Austrália vira o ano em pedacinhos!", 1.3, .2),
+ ("p4", "Quarta: Fiji! Nove da manhã. A linha da data entorta só pra não cortar o país.", 1.3, .2),
+ ("p3", "Terceira: Nova Zelândia! Oito da manhã, com fogos na torre de Auckland.", 1.3, .2),
+ ("p2", "Segunda: as ilhas Chatham! Sete e quinze.", 1.22, .25),
+ ("chu", "E a primeira de todas? Chuta aí!", 1.24, 2.5),
+ ("p1", "É Kiritimati, no Kiribati! Sete da manhã. E esse nome quer dizer Natal! O ano novo começa na ilha do Natal.", 1.28, .3),
+ ("vir", "E o Brasil vira quatro vezes! Noronha às onze da noite, e o Acre só às duas da manhã.", 1.28, .25),
+ ("fim", "E você, vai virar o ano em que estado? Comenta aí!", 1.24, .9),
+]
