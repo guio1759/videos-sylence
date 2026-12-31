@@ -532,7 +532,7 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - User-Agent dos downloads: genérico ("SylenceFC-video/1.0"), sem e-mail.
 - YouTube do FLACO (30/12 19:30) deu "Quota exceeded": rascunho só de YouTube recriado para 31/12 16:00, aprovado e agendado.
 
-## 36. NESSE MUNDO #7 "A CASA QUE CAIU DA TERRA" (feito em 31/12/2026 para sáb 02/01/2027 12:30; ideia do usuário; aguardando o aprovado)
+## 36. NESSE MUNDO #7 "A CASA QUE CAIU DA TERRA" (feito em 31/12/2026 para sáb 02/01/2027 12:30; ideia do usuário; APROVADO no mesmo dia)
 - Código: shorts_src/sab02_mundo7_marte. Continuação do #5 (mesmo Nilo, mesma regra): o vizinho terraplanista chega na borda, cai pra Lua e vê o jogo de Marte. Peças novas em cena.js: nivel(), xandao() (clipe real dentro da TV, quadro a quadro), laje() + placa() da borda, planeta(), luneta(), antena(), tela dividida Terra/Marte. rig.js ganhou `capacete`.
 - **Participação de pessoa real = só o vídeo que ela liberou, com o áudio original, um trecho por vez.** build.py encaixa clipes entre as frases da narração (dados.json ganha `clips`) e deixa a voz do clipe no mesmo nível da narração.
 - Mão no rosto do boneco adulto: aL [-150, 100], aR [150, -100].
