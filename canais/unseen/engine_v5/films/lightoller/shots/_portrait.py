@@ -1,0 +1,5 @@
+"""renders our own character brian as a studio print for the frame in the hall (tool, run once): -> shots/brian_print.jpg"""
+from lib import *;from PIL import ImageOps,ImageFilter,ImageEnhance
+open(S+'s96.js','w').write("""import{T}from'./core.js';export const shots=[{id:'s96_01',beats:[],t0:0,t1:1,set:'home',state:'inquiry',relight:{rimI:1.0,rimD:[38,22],rimC:[1,.95,.88],keyDir:[-50,32],sunI:2.2},async setup(c){for(const o of c.set.inq.children)c.hide(o);const b=await c.actor('brian');b.place(0,0,.28).pose('idle').emotion('happy',.55).look([-.5,1.62,4]);b.stare(0,1);const m=c.add(new T.Mesh(new T.PlaneGeometry(9,9),new T.MeshStandardMaterial({color:0x7d776d,roughness:1})));m.position.set(0,1.6,-1.6)},camera:()=>({pos:[.0,1.52,2.6],target:[0,1.58,0],fov:13.5,fovV:1,aperture:.1,focus:[0,1.6,.1]}),post:{shadow:[0,1.4,0,1]}}];""")
+P=Page('s96',750,1000);I=P.img('s96_01',[.4])[0];P.close();os.remove(S+'s96.js')
+g=ImageOps.autocontrast(I.convert('L'),cutoff=(1,.1));g=ImageOps.colorize(g,(26,20,15),(238,228,208),mid=(132,118,100));g.save(S+'brian_print.jpg',quality=92)

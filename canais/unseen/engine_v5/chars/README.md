@@ -133,3 +133,65 @@ Copy a dict in `cfgs.py`:
 
 ## Source and licence
 Base mesh, morph targets, rig weights and UV masks: MakeHuman / MPFB2 (https://github.com/makehumancommunity/mpfb2, `src/mpfb/data`), **CC0 1.0** (`cc0/LICENSE.ASSETS.md`). No MPFB code (GPL) is used. Everything else (warp, textures, hair, clothes, hats, runtime) was generated here. ducat, mary and muirhead are generic. The film cast is modelled by eye on the public-domain photos in story/ref (Ada, Bennett, Knight, Crawford, Maurer); no photo is used as a texture. master, sailor, galle and noice are invented or loosely based on the script text.
+
+# Lightoller film
+Rebuild: `IDS="light12 roger" bash cast_l.sh` (60-130 s each; log `bl.log`, end marker `bl.done`; a build needs about 2 GB). Bundle/demo: `bash lk.sh`, `python3 -m http.server 8131`. Tools: `fl.py out.jpg ids ["js"]` faces, `bl.py out.jpg ids ["js"]` bodies, `pl.py` pose sheets, `ev_l.py` all evidence, stills in `evidence_l/`.
+New modules: `crowd.js`, `props_l.js`. Rebuild your scene bundle: GLBs, char.js, poses.js belong together.
+
+## Ids
+| id | who | switches (plain, not keyed) |
+|---|---|---|
+| light12 | 1912: navy sweater, striped pyjama collar, wet hair | `.lifebelt(bool)` |
+| light12_suit | same head, dry hair, dark three-piece suit | |
+| light40 | 66, grey, reefer jacket over roll-neck | `.hat(bool)` white-topped yachting cap |
+| wilde | navy greatcoat, collar and tie, painted moustache; also the destroyer officer | `.hat` peaked cap |
+| roger | cream roll-neck | |
+| gerald | 18, big ears, navy sweater | `.hat` knitted cap |
+| brian | 21, fair, RAF tunic with belt and wings | |
+| sylvia | printed dress, rust cardigan, bun | |
+| petty | navy jacket, tie | `.hat` peaked cap |
+| soldier1 (hero mesh), soldier2 older, soldier3 very young, soldier4 thin with moustache | battledress, gaiters, sooty faces | `.hat` Brodie helmet with strap, `.webbing(bool)` |
+| crew1 (hero mesh, stoker), crew2 officer, crew3 older in a long coat, crew4 young in a sweater | wet hair | `.hat`, `.lifebelt` |
+
+Everything switchable is OFF after loading. petty, soldier2-4, crew2-4 are light meshes (27 000 triangles, 1024 px skin): medium shots, not full-face close-ups. The hero meshes have about 50 000 triangles.
+
+## New poses (all have loops on absolute t; `f(t)` = number or function of t)
+| pose | options |
+|---|---|
+| `balance` | `lean` f(t) -1..1: **+1 = to his own RIGHT**, -1 = to his LEFT. `hands:'free'\|'front'\|'down'`; 'front' = on the shoulders of the man `dist` (.50) metres ahead who leans the same, or exactly on `front:otherChar`. `crouch` f(t) .35, `wob` .5 |
+| `lieDeck` | on the back, head towards -z, hips at the root. `side:'L'\|'R'` = on that side; `knees` 0..1; `raise` f(t) 0..1 head and chest up; `hands:'chest'\|'helmet'\|'side'`; `h` deck height |
+| `sitDeck` | knees up. `hands:'knees'\|'helmet'\|'lap'`, `bend` f(t) 0..1, `h` |
+| `helm` | `turn` f(t) radians, + = clockwise seen by him; hands hold the rim, then re-grip by themselves (a hand is in the air for about a fifth of its cycle: end a turn on 0 or test the angle). `hub` 1.08 height, `z` .47 in front (or `at:[x,y,z]` in his space), `r` .28, `tilt`. The wheel object facing him needs `rotation.z = +turn` when he faces +z |
+| `swimUp` | `period` 1.5, `power`; the body stays at its root, move it with mountY |
+| `pinned` | mesh plane about .15 m behind the root. `push` f(t) 0..1, `slack` f(t) 0..1 right hand lets go and floats, `tilt` radians he and the mesh lie back |
+| `whistle` | `side`, `up` f(t) 0 chest .. 1 mouth, `blow` f(t) breath. `c.hold('Rc',makeWhistle())` |
+| `phone` | `up` f(t). `c.hold('R',makeHandset())`; `userData.cord` = where the cord starts |
+| `pipe` | `mode:'smoke'` with `u` f(t) 1 mouth .. 0 chest, or `mode:'fill'` (bowl in L, right index tamps). Pipe in the teeth: `c.sock.mouth.add(makePipe())` works with any pose; in the hand: `c.hold('R',makePipe('hand'))`. `userData.ember`, `userData.bowlTop` (smoke) |
+| `planeHand` | `target` world point or function (palm), `dir` nose direction (default: along the path), `nose` f(t) extra pitch up, `bank` f(t) + = right wing down, `side`. Keep the nose pointing away from or across his chest, never at it |
+| `climbDown` | faces the ladder, which stands `dist` .36 ahead. `speed` .45 m/s, `rung` .30, `width` .17; body height = `climbY(t,{speed,y0,t0})` from char.js as mount height |
+
+Upper-body poses combine as before: `c.pose('point',{on:'lieDeck',target:[..]})`. The finger shapes of these poses are keyed by `pose()` itself, so declare the poses of one character in time order. `c.shape` still wins if you call it afterwards.
+`balance`: the body leans, the feet stay on the plane y=0 of the group: tilt the hull under them by mounting the group on the hull (then counter it with `lean`).
+New socket `c.sock.mouth` (+z out of the mouth). With no look target, lying and sitting heads now look straight ahead of the face instead of showing the whites.
+
+## Crowd
+```js
+import{makeCrowd}from'../chars/crowd.js';
+const k=await makeCrowd(['crew1','crew2','crew3','crew4'],14,{base:'../chars/out/',seed:3,mood:['worried','afraid','determined'],moodAmt:.9,hat:i=>i%5==1,lifebelt:i=>i%3==0,tint:.12,sizes:.035,eyes:.1,shadow:'light'});
+scene.add(k.group); k.two({x,z,yaw,dx:.56,dz:.54,lean:t=>...,gap:[7]});   // two abreast on the hull; gap = empty places
+k.each((c,i,h)=>{c.place(...);c.setPose('lieDeck',{raise:.1+.3*h(4)})});   // h(k) = stable random 0..1
+k.update(t);
+```
+Members are real Chars (pose, look, place, path, hat), but the expression is baked: no `emotion`, `speak`, `cry` on them. Blinks work. Use a normal `loadChar` for whoever speaks. `shadow:false` is the cheapest.
+Measured 1080p, SwiftShader, demo page with a plain ground, one shadow light, no GTAO (other jobs running on the machine): 14 men on the hull 1.2-2.4 s, 16 soldiers on a deck 1.6-1.7 s, first picture +1.5 s, `update` 4-6 ms for everybody, creation .6-.8 s.
+
+## New cfgs.py keys
+`hair.style:'swept'` (combed back; `part, side, vol, len, fine, wet, drop` = locks on the forehead, `sv` = volume at the sides), `folds` nose-mouth lines, `dirt`/`dirtSeed`, `mpaint`+`mpH` painted moustache and its height. Outfits: `kind:'battledress'`(+`web`), `suit`+`tunic`, `coat`+`short,length,flare,tie`, `sweater`+`pyjama=(base,stripe)`, `dress`+`cardigan,print,stockings,hem`; `lifebelt:1` on coat and sweater. Hats: `yacht`, `brodie`. Skin textures of `lod` characters are 1024 px. `man(fit,face,skin,...)` is the template for a new man.
+
+## Known defects
+* Polish round: hero heads have lower foreheads (`fit.fore` .315-.34), sweaters of light12 and roger end at the hip, so a raised thigh only touches the hem. Cap peaks now sit nearer the brows: with a high key light the eyes fall in shadow, so add a face light (`rimI`) or lower the key.
+* lieDeck/sitDeck with `hands:'helmet'`: the sleeve stretches under the armpit and shows dark inside. Not in close-up from the side of the armpit.
+* Small dark notches where lapel meets collar (coats). Sweater hems and trouser cuffs are slightly ragged at 1080p close-up.
+* Hair and lifebelt do not stream in water; for the grating shots move loose things (straps, bubbles) in the set.
+* `helm`: during fast spinning the hands swap about every 1.45 rad; the wheel must use the same angle function.
+* Half-closed lids for one or two frames of a blink are normal: choose stills with `a.stare`.

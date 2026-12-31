@@ -22,6 +22,7 @@ def raster(uv,tri,n,attrs):
 def _h(i,j,k,s):
     n=(i*73856093)^(j*19349663)^(k*83492791)^(s*2654435761);n=(n^(n>>13))*1274126177&0x7fffffff;return ((n^(n>>16))&0xffff).astype(np.float32)/65535
 def noise(P,f,s=0):
+    if P.ndim==3 and P.shape[0]>300:return np.concatenate([noise(P[i:i+256],f,s) for i in range(0,P.shape[0],256)]) # memory: 2048 px maps in slabs
     Q=(P*f).astype(np.float32)+1000.;I=np.floor(Q).astype(np.int64);u=Q-I;u=u*u*(3-2*u);r=0
     for a in(0,1):
         for b in(0,1):
@@ -30,7 +31,7 @@ def noise(P,f,s=0):
     return r
 def fbm(P,f,o=4,s=0):
     r=0;a=.5
-    for i in range(o):r=r+a*noise(P,f*2.03**i,s+i*7);a*=.5
+    for i in range(o):q=noise(P,f*2.03**i,s+i*7).astype(np.float32);q*=a;r=r+q;a*=.5
     return r/(1-.5**o)
 def normal_from_height(H,strength):
     gx=ni.sobel(H,1)/8;gy=ni.sobel(H,0)/8;n=np.stack([-gx*strength,gy*strength,np.ones_like(H)],-1);n/=np.linalg.norm(n,axis=-1,keepdims=True);return np.clip(n*127.5+127.5,0,255).astype(np.uint8)

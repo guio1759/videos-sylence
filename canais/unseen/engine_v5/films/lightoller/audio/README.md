@@ -1,0 +1,17 @@
+# audio/
+Pipeline (one film at a time; Ada's data are in ../old_shots): `tts.py` (Google Chirp 3 HD, cached in /home/claude/work/takes) -> `lines.py` (direction) -> `takes.py [beat ..]` (rolls, measures, picks -> pick.json) -> `voice.py` (edit, lines/*.wav, timeline.json, voice.wav) -> `make_cues_l.py` (cues.json) -> `mix.py` (mix.wav, stems/, report.md) -> `verify.py mix.wav`, `srt.py`.
+Needs: scipy soundfile praat-parselmouth pyworld pyloudnorm onnxruntime cmudict faster-whisper; models in /home/claude/work/models (`fws` = Systran/faster-whisper-small.en, `w2v` = Xenova/wav2vec2-base-960h quantized). `lines_r2.py takes_r2.py r2.py r2_cues.py make_cues.py build_lib.py` belong to Ada.
+
+## Lightoller film
+**For animators.** `timeline.json`: same format as Ada, plus `offscreen:true` on voice-over beats. `speech.t0`, `words` are absolute film seconds; `visemes[].t` counts from `speech.t0`. Line audio: `lines/<beat>.wav` (dry). Never type absolute seconds in a shot: read the beat.
+- To move an effect: change `offset` (seconds from the start of its `beat`) in cues.json, run `python3 mix.py`. Running `make_cues_l.py` rewrites cues.json from scratch, so hand moves must also go there. `anchor` says which visible event the cue belongs to.
+- To give a beat more room: `SILENT` (length of silent beats) or `POST` (air after a line) in voice.py, then voice.py --unlock, make_cues_l.py, mix.py.
+- Sync points inside files: air_blast peak 2.15 s; funnel_fall hits the water at 2.55 s; plane_pass closest at 5.6 s, plane_pass2 at 4.4 s; bullets_water runs 0.03-1.3 s; officer_whistle calls at 0 / 0.85 / 1.75 s; telephone_one rings at 0 and 0.6 s.
+- Where they land now: blast on the body s03b06 +0.6 | funnel in the water s03b08 at the word "It" | fighter: guns s09b08 +0.28, line of splashes +0.40 to +1.7, overhead +1.5 | second pass: guns 0.28 s after "Hard a-starboard!", overhead 1.25 s after it | cheer s10b02 as "They stand up" ends | mugs s10b03 +0.75, rail under +0.9.
+- PICTURE LOCKED: `voice.py <beat ..>` re-records beats inside their own window (`AT` in lines.py pins later pieces). A full rebuild needs `--unlock` and moves every beat.
+**Voices** (en-GB unless noted): narrator en-US Algenib; light12 and light40 Charon (light40 = `age`: lower, darker, rougher, slower); roger Orus; brian Puck; gerald Zubenelgenubi (`young`); wilde Alnilam; navy Schedar; crew1 Umbriel; crew2 Algieba; soldier1 Sadachbia; petty Fenrir; senator en-US Alnilam. In lines.py write `en-GB:Name` for a British voice. Options per line: age, young, shout, breath, weak, lvl.
+**Pronunciation** in tts.py: en-US and en-GB need different IPA (en-GB refuses a final r). `PINS` in lines.py = takes chosen by transcribing all of them.
+**Rooms** of the voices: `SPACE`, `SPACE_BEAT` in mix.py. **Film-specific tables** now empty or beat-based: SILENT, POST (voice.py); MWIN, LOUDER, SPACE* (mix.py).
+**Music** (Kevin MacLeod, CC BY 4.0): Deep Haze (under water, 1 and 3), Nerves (2), Carpe Diem (5-6), Moorland (7-8), Eternal Hope (after the fighter; from s11b04 to the end). None in scene 4 nor from s09b01 to s09b11.
+**Sounds**: `build_lib_l.py [beds steel water funnel planes things crowds]`.
+**Shorts**: `shorts/script.py` -> `shorts/takes.py` -> `shorts/build.py voice` (sN_voice.wav, sN_words.json). `shorts/plan.py` is empty until the shots exist; `build.py mix` also needs shot_limits.json and the effect buses written by `python3 mix.py --bus`. Voices of the film lines come from `lines/`: rebuild the shorts after voice.py changes.

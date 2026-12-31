@@ -1,7 +1,7 @@
 import base64,io,time
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageDraw
-S='/tmp/claude-0/-home-claude-videos-sylence/6bca67b5-9811-5569-bb70-708049af6317/scratchpad/'
+import os;S=os.environ.get('CHOUT','/tmp/claude-0/-home-claude-videos-sylence/7c4eed9b-3914-5a9d-a719-b3ffc3fb4bd8/scratchpad/ch/')
 class Stage:
     def __enter__(s):
         s.p=sync_playwright().start();s.b=s.p.chromium.launch(args=["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader","--ignore-gpu-blocklist"]);g=s.g=s.b.new_page();g.on("console",lambda m:None if 'GL Driver' in m.text or 'GPU' in m.text else print(m.text[:400]));g.on("pageerror",lambda e:print("ERR",e));g.goto("http://127.0.0.1:8131/index.html?auto=0");g.wait_for_function("window.ready");return s

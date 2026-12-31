@@ -331,7 +331,14 @@ def skin_texture(o,vi,uv,t,ao,n=2048):
     for i in range(4):# crow's feet
         a=np.radians(-22+16*i);dx,dy=ax-.046,y-.7495;u=dx*np.cos(a)+dy*np.sin(a);v=-dx*np.sin(a)+dy*np.cos(a)+u*u*4*(i-1.5)*.3;Hh-=.8*np.exp(-(v/.00075)**2)*pt.ss(.0015,.004,u)*pt.ss(.017,.008,u)*fr
     for s in(-1,1):Hh-=.7*np.exp(-((x-s*.0055-.12*(y-.772))/.0009)**2)*pt.ss(.764,.769,y)*pt.ss(.786,.779,y)*fr # frown lines
+    # folds from the nose wing to the mouth corner, and from the mouth corner to the chin
+    fo=cfg.get('folds',0)
+    if fo:
+        fx=np.interp(y,[.655,.668,.682,.695,.708,.7185],[.0255,.0268,.0292,.0272,.0218,.0150]);fw=np.interp(y,[.652,.664,.676,.684,.705,.717,.7205],[0,.35,.45,.75,1,.8,0]);dd=ax-fx;Hh-=.85*fo*fw*np.exp(-(dd/.00115)**2)*fr;bl(base*[.60,.43,.40],.42*fo*fw*np.where(dd>0,np.exp(-(dd/.0030)**2),np.exp(-(dd/.0016)**2))*fr)
+        bl(base*[.62,.46,.43],.40*fo*np.exp(-((y-.7385+.10*(ax-.028)+3.*(ax-.030)**2)/.0011)**2)*pt.ss(.016,.021,ax)*pt.ss(.043,.036,ax)*fr) # fold under the bag
     Hh*=wr*1.1;bl(base*[.52,.38,.36],np.clip(-Hh,0,1)*.20)
+    if cfg.get('dirt'):# salt, oil and smoke: patches, never on lips, eyes or ears' inside
+        dk=cfg['dirt'];q=pt.fbm(P,34,4,int(cfg.get('dirtSeed',91)));q2=pt.fbm(P,120,3,93);w=pt.ss(.40,.80,q)*(.75+.6*(q2-.4))*(1+.5*g(.045,.70,.10,.035)+.5*pt.ss(.785,.81,y)*fr);w*=(1-lip)*pt.ss(.008,.022,ed)*(1-pt.ss(.4,.8,I));bl(np.array([.20,.165,.14]),np.clip(dk*w*(.8+.4*n3)*1.1,0,.55))
     # cavity + AO
     cvt=np.clip(-cv*900,-1,1);bl(base*[.55,.38,.36],np.clip(cvt,0,1)*.0);M*=(1-.30*np.clip(cv*1100,0,1))[...,None]
     aow=.42+.58*np.clip(A,0,1);M*=(np.array([.66,.55,.52])+(1-np.array([.66,.55,.52]))*(aow[...,None]**.9))
@@ -349,7 +356,7 @@ def skin_texture(o,vi,uv,t,ao,n=2048):
     ang=np.radians(np.interp(bx,[0,.12,.35,.7,1],[70,48,22,-4,-20]));U_=(ax-.0125)*np.cos(ang)+(y-by)*np.sin(ang);W_=-(ax-.0125)*np.sin(ang)+(y-by)*np.cos(ang);st=pt.noise(np.stack([U_*150,W_*1500,(x>0)*7.],-1),1.,71)*.6+pt.noise(np.stack([U_*230,W_*2300,(x>0)*7.],-1),1.,73)*.4
     env=np.exp(-np.abs(bv)**2.6)*pt.ss(-.10,.16,bs+.05*(st-.5))*pt.ss(1.08,.80,bs)*fr*(z>.07);bl(bc,np.clip(env*(.58+.50*pt.ss(.36,.62,st)),0,1)*cfg.get('browAmt',.80))
     mp=cfg.get('mpaint')
-    if mp:sm_=pt.noise(np.stack([ax*900,y*160,(x>0)*5.],-1),1.,81);e_=ax/.0225;cx_=np.interp(ax,[0,.004,.012,.0185,.0232],[.6968,.6972,.6952,.6912,.6866]);ht=np.interp(ax,[0,.0025,.006,.014,.0232],[.0003,.0011,.0018,.0014,.0005]);mm=np.exp(-np.abs((y-cx_-.0003*(sm_-.5))/ht)**2.2)*pt.ss(.0008,.0030,ax)*pt.ss(.0238,.0195,ax)*(z>.12);bl(pt.lin(mp),mm*(.42+.34*sm_))
+    if mp:sm_=pt.noise(np.stack([ax*900,y*160,(x>0)*5.],-1),1.,81);e_=ax/.0225;cx_=np.interp(ax,[0,.004,.012,.0185,.0232],[.6968,.6972,.6952,.6912,.6866]);ht=np.interp(ax,[0,.0025,.006,.014,.0232],[.0003,.0011,.0018,.0014,.0005])*cfg.get('mpH',1);cx_=cx_-.0008*(cfg.get('mpH',1)-1);mm=np.exp(-np.abs((y-cx_-.0003*(sm_-.5))/ht)**2.2)*pt.ss(.0008,.0030,ax)*pt.ss(.0238,.0195,ax)*(z>.12);bl(pt.lin(mp),np.clip(mm*(.42+.34*sm_)*(1+.22*(cfg.get('mpH',1)-1)),0,.95))
     nz_=np.exp(-((ax-.0070)/.0062)**2-((y-.7070)/.0052)**2)*(z>.135)*pt.ss(.05,-.45,No[...,1]);M*=(1-.55*nz_)[...,None];A=np.clip(A,0,1)*(1-.93*np.clip(nz_*1.5,0,1))
     # height: pores, skin tooth, lip creases
     H=1.15*Hk+.50*pt.fbm(P,1100,2,77)*(1-lip)+.10*n2+Hh*1.6+lip*.6*pt.noise(P*[1,.12,.12],1500,88)

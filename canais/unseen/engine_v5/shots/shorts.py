@@ -3,7 +3,7 @@
    python3 shorts.py solve            automatic 9:16 framing of every segment -> v916.json (camera position, movement and light of the film; own aim and lens)
    python3 shorts.py look [s1 ..]     one low-res picture per segment -> boards/v_<short>.jpg
    python3 shorts.py render [-p 2]    1080x1920 pictures of all segments -> frames/v916/ (resumable, shared between shorts)
-   python3 shorts.py make s1 ..       pictures + hook + captions + end card + audio -> /home/claude/filme/shorts/ada_sN.mp4
+   python3 shorts.py make s1 ..       pictures + hook + captions + end card + audio -> /home/claude/filme/shorts/lightoller_sN.mp4
    Corrections by hand: v916_hand.json {"s03_13" or "s03_13@s1":{who:[actor keys],hv:head height in the frame,y:height of the face 0..1,x:0..1,fov,who:[] = no face: cx,cy point of the film frame in the middle, k height of the crop in film frame heights; span:margin}}"""
 from lib import *
 from multiprocessing import Process
@@ -11,7 +11,7 @@ A=R+'audio/shorts/';OUT=R+'shorts/';FR=S+'frames/v916/';W,H=1080,1920
 def J(f,d=None):
     try:return json.load(open(f))
     except FileNotFoundError:return d
-def shorts():return {f's{i}':json.load(open(f'{A}s{i}.json')) for i in range(1,7)}
+def shorts():return {f's{i}':json.load(open(f'{A}s{i}.json')) for i in range(1,9)}
 def segs():
     """every picture segment: (short, index, shot, film time of its first frame, number of 24 fps frames)"""
     o=[]
@@ -53,7 +53,7 @@ def solve(only=None):
             h={**hand.get(sh,{}),**hand.get(f'{sh}@{k}',{}),**hand.get(f'{sh}@{k}.{i}',{})};K=[];info=None
             if h.get('film') is not None:h['who']=[]
             T=[t+(n-1)/24*u for u in((0,.5,1) if n>30 else (0,1))]
-            for q in T:info=P.ev(SOLVE,[sh,q,h]);K.append([q,info['target'],info['fov']])
+            for u,q in zip((0,.5,1) if len(T)>2 else (0,1),T):info=P.ev(SOLVE,[sh,q,{a:(b[0]+(b[1]-b[0])*u if isinstance(b,list) and a!='who' else b) for a,b in h.items()}]);K.append([q,info['target'],info['fov']])
             if h.get('lock'):K=[[a[0],K[0][1],K[0][2]] for a in K]
             V[f'{k}.{i}']=dict(k=K,shot=sh,**{x:h[x] for x in('pos','roll') if x in h});print(f'{k}.{i}',sh,'fov',[round(x[2],1) for x in K],'used',info.get('used'),'in view',info['vis'],flush=True)
         P.close()

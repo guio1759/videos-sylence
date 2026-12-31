@@ -45,7 +45,7 @@ class Groom:
             hh=np.sqrt(max(0,1-j*j*.98));X.append(pts+b*(w*j)[:,None]+nn*(w*thick*2*hh+w*th*j*.6)[:,None]);NN.append(nn*(hh+.25)+b*j*.95)
         X=np.array(X);NN=np.array(NN);NN/=np.linalg.norm(NN,axis=2,keepdims=True);m=seg+1
         s.P.append(X.reshape(-1,3));s.N.append(NN.reshape(-1,3));s.UV.append(np.stack(np.meshgrid(U*length*9+u0,u0+np.linspace(0,1,rows)*.22),-1)[...,::-1].reshape(-1,2))
-        sh=np.interp(U,[0,.3,1],[.55,.95,1.12]);s.K.append(np.repeat((np.asarray(col)*s.r.uniform(.86,1.14))[None],rows*m,0)*np.tile(sh,rows)[:,None])
+        sh=np.interp(U,[0,.3,1],[.55,.95,1.12]);s.K.append(np.repeat((np.asarray(col)*(1+(.4 if s.o['cfg']['hair'].get('style')=='swept' else 1)*s.r.uniform(-.14,.14)))[None],rows*m,0)*np.tile(sh,rows)[:,None])
         q=[(j*m+i,j*m+i+1,(j+1)*m+i+1,(j+1)*m+i) for j in range(rows-1) for i in range(seg)];q=np.array(q)+s.n
         s.T.append(np.concatenate([q[:,[0,2,1]],q[:,[0,3,2]]]));s.R.append(np.full(rows*m,root));s.n+=rows*m
     def wisp(s,p0,flow,length,width,lift,col,seg=3,snap=lambda u:1,grav=(0,0,0),colm=None,root=None):
@@ -66,7 +66,8 @@ class Groom:
         s.alpha=al;return P,N,np.concatenate(s.UV),T,np.concatenate(s.K),np.concatenate(s.R),al
 def groom(o):
     cfg=o['cfg'];h=cfg['hair'];G=Groom(o,h.get('seed',3));r=G.r;col=pt.lin(h['color']);k=G.k;st=h.get('style','sidepart');tipc=1
-    var=lambda c:np.clip(c*(1+r.normal(0,.07)+np.array([.02,0,-.02])*r.normal()),0,1)
+    vk=.45 if st=='swept' else .5 if st=='gibson' and cfg.get('fit') else 1.
+    var=lambda c:np.clip(c*(1+vk*r.normal(0,.07)+np.array([.02,0,-.02])*r.normal()),0,1)
     grey=h.get('grey',0);gc=lambda:col+(pt.lin(0xa9a49a)-col)*(r.uniform(.2,.75) if r.random()<grey*1.5 else r.uniform(0,.15) if grey else 0)
     if st in('sidepart','short'):
         px=h.get('part',.024);bk=h.get('back',0);ms=h.get('messy',0)
@@ -76,6 +77,19 @@ def groom(o):
         for a in np.argsort(c[:,1]):
             t=pt.ss(.79,.825,c[a,1]);fr=pt.ss(.09,.125,c[a,2])*t;hat=.6 if h.get('underHat') else 1
             G.clump(p[a],fl,(.040+.022*t+.008*fr)*r.uniform(.8,1.25),(.0066+.0054*t)*(1.25 if cfg.get('lod') else 1)*r.uniform(.75,1.25),(.0028+.0075*t*hat+.007*fr*hat)*h.get('vol',1)*r.uniform(.8,1.25),var(gc()),seg=6,rows=3 if t<.5 else 4,tip=.05,wpow=1.35,thick=.22+.10*t)
+    if st=='swept':# combed straight back; wet=1: heavy flat strands, a few fall on the forehead
+        px=h.get('part',.018);wet=h.get('wet',0);ln=h.get('len',1.);Lo=cfg.get('lod');side_=h.get('side',.35)
+        def fl(c,u):
+            top=pt.ss(.785,.815,c[1]);sd=1 if c[0]>px else -1;fr=pt.ss(.085,.118,c[2]);nape=pt.ss(.752,.722,c[1])
+            tp=np.array([sd*side_*(1+.6*fr),.15*fr-.1,-1.25]);sideb=np.array([.06*np.sign(c[0]),-.38-.9*nape-.35*pt.ss(.03,-.02,c[2]),-1.])
+            v=tp*top+sideb*(1-top);w_=.10+.10*wet;return v+np.array([np.sin(c[1]*170+c[2]*60),np.sin(c[2]*150+c[0]*90)*.7,0])*w_
+        p,c=G.roots(lambda c:bd.scalp(c,cfg)+.0012,h.get('dist',.0088)*(1.35 if Lo else 1),14000)
+        for a in np.argsort(c[:,1]):
+            t=pt.ss(.785,.82,c[a,1]);fr=pt.ss(.085,.118,c[a,2])*t;hat=.55 if h.get('underHat') else 1;edge=pt.ss(.012,.0,bd.scalp(c[a],cfg))
+            sbn=pt.ss(.772,.758,c[a,1])*pt.ss(.030,.045,c[a,2])# side-whiskers: short, no spike along the jaw
+            G.clump(p[a],fl,(.034+.026*t+.006*fr)*ln*r.uniform(.8,1.25)*(1-.72*sbn),(.0052+.0034*t)*(1.35 if Lo else 1)*r.uniform(.7,1.3)*(1-.35*edge),(.0020*(1+(h.get('sv',1)-1)*(1-t)*(1-.6*edge)*pt.ss(.735,.765,c[a,1]))+.0042*t*hat+.0058*fr*hat)*h.get('vol',1)*(1-.45*wet)*r.uniform(.75,1.25),var(gc()),seg=7 if not Lo else 5,rows=3,tip=.06,wpow=1.6,thick=.20+.08*t,hprof=lambda u,fr=fr:np.interp(u,[0,.18,.65,1],[-.25,.75+.25*fr,1,.45]))
+        for a in range(h.get('drop',0)):# wet locks over the forehead
+            x=[-.018,.010,-.030,.024,-.004,.034,-.040][a%7]+r.normal(0,.0015);q,_,_,_=G.S.fromC([x,.828,.122]);G.clump(q,lambda c,u,x=x:np.array([.35*np.sign(x)+.25*np.sin(u*5+x*200),-1.,.10]),(.030+.014*r.random()),.0030*r.uniform(.7,1.2),.0014,var(gc())*.9,seg=6,rows=3,tip=.02,wpow=1.2,thick=.22,hprof=lambda u:np.interp(u,[0,.2,1],[0,1,.7]))
     if st=='balding':
         def fl(c,u):return np.array([.15*np.sign(c[0]),-.8,-.9])
         p,c=G.roots(lambda c:np.minimum(bd.scalp(c,cfg)-.0005,(.806-.018*(c[:,2]>.075))-c[:,1]),.0095)
@@ -110,7 +124,7 @@ def groom(o):
         for layer,(lo,d) in enumerate([(-.001,.0066),(.012,.0125),(.026,.016)]):
             p,c=G.roots(lambda c:np.minimum(bd.scalp(c,cfg)-lo,lo+(.010 if layer==0 else .014)-bd.scalp(c,cfg)+.004*np.sin(c[:,0]*330+layer*2)),d)
             for a in range(len(p)):
-                L=np.linalg.norm((c[a]-bun))*1.12;lum=r.uniform(.8,1.25);fr=pt.ss(.03,.11,c[a,2]);nape=pt.ss(.74,.70,c[a,1])
+                L=np.linalg.norm((c[a]-bun))*1.12;lum=r.uniform(.92,1.10) if cfg.get('fit') else r.uniform(.8,1.25);fr=pt.ss(.03,.11,c[a,2]);nape=pt.ss(.74,.70,c[a,1])
                 G.clump(p[a],fl,L,(.0062 if layer==0 else .0085)*r.uniform(.7,1.3),(.019+.015*fr-.010*nape)*H*r.uniform(.86,1.12),np.clip(var(gc())*lum,0,1),seg=10,rows=4,tip=.45,wpow=2.2,hprof=lambda u:np.sin(np.pi*min(1,u*.80+.02))**(1.5 if layer==0 else .9) if u>0 else -.05)
         # coiled bun
         up=bn;e1=np.cross(up,[1,0,0]);e1/=np.linalg.norm(e1);e2=np.cross(up,e1);cen=bw+up*.018*k;R0=.024*k*h.get('bun',1)
@@ -169,6 +183,7 @@ def groom(o):
             if st=='centrepart':fl_=lambda c,u,sg=sg:np.array([sg*1.0,-.62-.5*u-.9*pt.ss(.03,.06,abs(c[0])),-.10-.9*pt.ss(.035,.065,abs(c[0]))])
             elif st=='gibson':fl_=lambda c,u:np.array([c[0]*2,1.,-1.2])
             elif st=='fringe':fl_=lambda c,u:np.array([c[0]*2,-1.,.1])
+            elif st=='swept':fl_=lambda c,u:np.array([.25*np.sign(c[0]),.75*pt.ss(.785,.80,c[1])-.35*pt.ss(.05,.065,abs(c[0])),-1.])
             else:
                 px_=h.get('part',.024);fl_=lambda c,u,px_=px_:np.array([.9*(1 if c[0]>px_ else -1)*(1-.8*pt.ss(.05,.065,abs(c[0]))),.55*pt.ss(.79,.80,c[1])-.8*pt.ss(.05,.065,abs(c[0])),-1.])
             G.wisp(cand[a],fl_,r.uniform(.020,.038),.0044,.0012,var(col)*.92,seg=3,colm=(3 if a%3==0 else None))

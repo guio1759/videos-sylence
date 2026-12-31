@@ -1,0 +1,3575 @@
+{
+ "s01b01.0": {
+  "file": "/home/claude/work/takes/4b52360b5a89bc.wav",
+  "text": "Charles Lightoller is underwater, pinned to the sinking Titanic.",
+  "rate": 1.1,
+  "cost": 2.77,
+  "f0": 95.66609204147045,
+  "rng": 16.175640974534424,
+  "wps": 2.4324324324324325,
+  "sp": 3.7,
+  "gaps": [],
+  "worst": -0.766021728515625,
+  "asr": "Charles Lightholler is underwater, pinned to the sinking Titanic.",
+  "lp": -0.36630875431001186,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.3,
+    "/home/claude/work/takes/70cf28885484b8.wav"
+   ],
+   [
+    3.3,
+    "/home/claude/work/takes/fd5eb72c19d791.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s01b03.0": {
+  "file": "/home/claude/work/takes/e640f176d66178.wav",
+  "text": "If he gets loose, thirty men will live or die tonight, by what he tells them to do.",
+  "rate": 1.04,
+  "cost": 1.09,
+  "f0": 102.48916477749914,
+  "rng": 16.424906648941743,
+  "wps": 3.8626609442060085,
+  "sp": 4.66,
+  "gaps": [
+   0.13
+  ],
+  "worst": -0.08622201532125473,
+  "asr": "If he gets loose, 30 men will live or die tonight by what he tells them to do.",
+  "lp": -0.15633400238078574,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.59,
+    "/home/claude/work/takes/b836f0437750a1.wav"
+   ],
+   [
+    3.59,
+    "/home/claude/work/takes/e5551a3b24ffb4.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s01b04.0": {
+  "file": "/home/claude/work/takes/737bed315f7181.wav",
+  "text": "And twenty eight years later, he'll do it again. In a war. On his own small yacht, with a hundred and thirty people aboard.",
+  "rate": 1.16,
+  "cost": 1.38,
+  "f0": 102.02781110808152,
+  "rng": 17.161587770186273,
+  "wps": 3.7914691943127963,
+  "sp": 6.33,
+  "gaps": [
+   0.14
+  ],
+  "worst": -1.120735764503479,
+  "asr": "And 28 years later, he'll do it again, in a war, on his own small yacht, with 130 people aboard.",
+  "lp": -0.25398229399035055,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.67,
+    "/home/claude/work/takes/3cd2f06cb63987.wav"
+   ],
+   [
+    1.67,
+    "/home/claude/work/takes/d925c69bd0477e.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s01b05.0": {
+  "file": "/home/claude/work/takes/c39b87ae0d6a6d.wav",
+  "text": "Two boats. The same danger.",
+  "rate": 1.04,
+  "cost": 3.3,
+  "f0": 86.49561983856015,
+  "rng": 14.036377478581652,
+  "wps": 2.5380710659898473,
+  "sp": 1.9700000000000002,
+  "gaps": [
+   0.17
+  ],
+  "worst": -0.1322939693927765,
+  "asr": "Two boats, the same danger.",
+  "lp": -0.41353569030761717,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.54,
+    "/home/claude/work/takes/3d4a8df0f93379.wav"
+   ],
+   [
+    3.54,
+    "/home/claude/work/takes/5ce5e466919f82.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s01b05.1": {
+  "file": "/home/claude/work/takes/51fd0b37aa2f8e.wav",
+  "text": "If the men move... everybody drowns.",
+  "rate": 1.0,
+  "cost": 4.0,
+  "f0": 110.14577648266781,
+  "rng": 18.022988732375616,
+  "wps": 2.6086956521739126,
+  "sp": 2.3000000000000003,
+  "gaps": [],
+  "worst": -2.0673410892486572,
+  "asr": "If the men move, everybody drowns.",
+  "lp": -0.31224943449099857,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.1,
+    "/home/claude/work/takes/348de71e3012f9.wav"
+   ],
+   [
+    7.03,
+    "/home/claude/work/takes/458bbb87ea280e.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s02b01.0": {
+  "file": "/home/claude/work/takes/5411a8c421d5dd.wav",
+  "text": "Twenty minutes earlier. Lightoller is thirty eight, the Titanic's second officer, loading lifeboats in a sweater he pulled on over his pyjamas.",
+  "rate": 1.16,
+  "cost": 1.78,
+  "f0": 113.1683950241223,
+  "rng": 15.668479638907456,
+  "wps": 3.017832647462277,
+  "sp": 7.29,
+  "gaps": [],
+  "worst": -1.6021267175674438,
+  "asr": "20 minutes earlier, Lytolar is 38, the Titanic's second officer, loading lifeboats in a sweater he pulled on over his pajamas.",
+  "lp": -0.23714974522590637,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.78,
+    "/home/claude/work/takes/58d0b60b910eda.wav"
+   ],
+   [
+    1.78,
+    "/home/claude/work/takes/93fb0199dcb643.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s02b02.0": {
+  "file": "/home/claude/work/takes/085710b23c12cc.wav",
+  "text": "His rule is women and children only.",
+  "rate": 1.1,
+  "cost": 3.46,
+  "f0": 123.01614453431561,
+  "rng": 19.015275155178752,
+  "wps": 3.333333333333333,
+  "sp": 2.1,
+  "gaps": [
+   0.14
+  ],
+  "worst": -1.7684177160263062,
+  "asr": "His rule is women and children only.",
+  "lp": -0.3092516010457819,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.44,
+    "/home/claude/work/takes/7754dbf327dbc5.wav"
+   ],
+   [
+    6.62,
+    "/home/claude/work/takes/dd03c16e5a3ee5.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s02b02.1": {
+  "file": "/home/claude/work/takes/272ef85e093f25.wav",
+  "text": "He holds to it, even when seats go down empty.",
+  "rate": 1.04,
+  "cost": 1.54,
+  "f0": 106.91144442454097,
+  "rng": 14.465603771967356,
+  "wps": 3.4482758620689653,
+  "sp": 2.9000000000000004,
+  "gaps": [
+   0.18,
+   0.12,
+   0.15
+  ],
+  "worst": -0.15316899120807648,
+  "asr": "He holds to it, even when seats go down empty.",
+  "lp": -0.2543395717938741,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.3,
+    "/home/claude/work/takes/555c194cd4b8cc.wav"
+   ],
+   [
+    5.3,
+    "/home/claude/work/takes/e736845fcc1c6e.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s02b03.0": {
+  "file": "/home/claude/work/takes/1d9589cc77eb97.wav",
+  "text": "You go with her... Lightoller!",
+  "rate": 1.0,
+  "cost": 21.77,
+  "f0": 152.75582985830988,
+  "rng": 21.073129541718096,
+  "wps": 3.875968992248062,
+  "sp": 1.29,
+  "gaps": [
+   0.23
+  ],
+  "worst": -0.5370934009552002,
+  "asr": "You go with her, light olla.",
+  "lp": -0.5227355360984802,
+  "wer": 0.0,
+  "alts": [
+   [
+    21.77,
+    "/home/claude/work/takes/70e3836d437af0.wav"
+   ],
+   [
+    22.02,
+    "/home/claude/work/takes/3ba90526f5cfd4.wav"
+   ],
+   [
+    22.02,
+    "/home/claude/work/takes/b2b14564cf2ed9.wav"
+   ],
+   [
+    26.43,
+    "/home/claude/work/takes/5eb2788e065caf.wav"
+   ],
+   [
+    26.43,
+    "/home/claude/work/takes/6bc889f6eede56.wav"
+   ]
+  ],
+  "ntakes": 40,
+  "pinned": true
+ },
+ "s02b04.0": {
+  "file": "/home/claude/work/takes/a10185bc8438d4.wav",
+  "text": "Not damn likely!",
+  "rate": 1.08,
+  "cost": 4.51,
+  "f0": 123.75308476044971,
+  "rng": 14.027150818908481,
+  "wps": 2.830188679245283,
+  "sp": 1.06,
+  "gaps": [],
+  "worst": -4.258828639984131,
+  "asr": "Not damn likely",
+  "lp": -0.1896881436308225,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.66,
+    "/home/claude/work/takes/8228095f5e0240.wav"
+   ],
+   [
+    6.66,
+    "/home/claude/work/takes/dd487aa799717d.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s02b05.0": {
+  "file": "/home/claude/work/takes/c8e821f20b315a.wav",
+  "text": "He never called it courage. Just an impulse.",
+  "rate": 1.1,
+  "cost": 1.86,
+  "f0": 95.74905385230014,
+  "rng": 14.125958702995554,
+  "wps": 3.1128404669260696,
+  "sp": 2.5700000000000003,
+  "gaps": [
+   0.13
+  ],
+  "worst": -0.5017635822296143,
+  "asr": "He never called it courage, just an impulse.",
+  "lp": -0.24503063238584077,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.99,
+    "/home/claude/work/takes/66857b9fe02b23.wav"
+   ],
+   [
+    2.4,
+    "/home/claude/work/takes/e8f9be63811efc.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s02b06.0": {
+  "file": "/home/claude/work/takes/76045185d6c60a.wav",
+  "text": "The last boats are tied to a roof.",
+  "rate": 1.18,
+  "cost": 4.18,
+  "f0": 93.99171371608564,
+  "rng": 10.971933151951177,
+  "wps": 3.6529680365296806,
+  "sp": 2.19,
+  "gaps": [],
+  "worst": -0.01771235466003418,
+  "asr": "The last boats are tied to a roof.",
+  "lp": -0.2861119583249092,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.21,
+    "/home/claude/work/takes/f60731ed503438.wav"
+   ],
+   [
+    4.61,
+    "/home/claude/work/takes/41f283f6d93c8d.wav"
+   ]
+  ],
+  "ntakes": 14
+ },
+ "s02b06.1": {
+  "file": "/home/claude/work/takes/be355dc6025424.wav",
+  "text": "They push one off.",
+  "rate": 1.12,
+  "cost": 4.08,
+  "f0": 115.26207649003949,
+  "rng": 13.319172475988736,
+  "wps": 2.836879432624113,
+  "sp": 1.4100000000000001,
+  "gaps": [
+   0.12
+  ],
+  "worst": -1.6966720819473267,
+  "asr": "They push one off.",
+  "lp": -0.47416748851537704,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.58,
+    "/home/claude/work/takes/4c46f3ec589ce8.wav"
+   ],
+   [
+    4.58,
+    "/home/claude/work/takes/7c258e43911a99.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s02b07.0": {
+  "file": "/home/claude/work/takes/043f31229bb56f.wav",
+  "text": "Then the sea comes over the bridge, and he dives.",
+  "rate": 1.1,
+  "cost": 1.17,
+  "f0": 104.32656615276134,
+  "rng": 17.637989749985266,
+  "wps": 3.64963503649635,
+  "sp": 2.74,
+  "gaps": [
+   0.17
+  ],
+  "worst": -0.931156575679779,
+  "asr": "Then the sea comes over the bridge and he dives.",
+  "lp": -0.28609876547540936,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.66,
+    "/home/claude/work/takes/45b03ff555a8c2.wav"
+   ],
+   [
+    1.66,
+    "/home/claude/work/takes/83aaac84da36ef.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s03b01.0": {
+  "file": "/home/claude/work/takes/2f5359ad8acb2a.wav",
+  "text": "The water... is below freezing.",
+  "rate": 1.1,
+  "cost": 0.89,
+  "f0": 106.7401549241486,
+  "rng": 13.81629587081385,
+  "wps": 3.0674846625766867,
+  "sp": 1.6300000000000001,
+  "gaps": [],
+  "worst": -0.03376483917236328,
+  "asr": "The water is below freezing.",
+  "lp": -0.31149061520894367,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.72,
+    "/home/claude/work/takes/67e081a8a87f9b.wav"
+   ],
+   [
+    1.72,
+    "/home/claude/work/takes/82636cb6689940.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s03b01.1": {
+  "file": "/home/claude/work/takes/a169fbd4623235.wav",
+  "text": "He says it felt... like a thousand knives.",
+  "rate": 0.94,
+  "cost": 2.84,
+  "f0": 106.5408476594624,
+  "rng": 17.472696628636665,
+  "wps": 2.8571428571428568,
+  "sp": 2.8000000000000003,
+  "gaps": [],
+  "worst": -2.2219886779785156,
+  "asr": "He says it felt like a thousand knives.",
+  "lp": -0.20613796015580496,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.87,
+    "/home/claude/work/takes/f6409952033ea5.wav"
+   ],
+   [
+    2.98,
+    "/home/claude/work/takes/13b924729a2cde.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s03b02.0": {
+  "file": "/home/claude/work/takes/184a2f84279eb8.wav",
+  "text": "Then, the ship breathes in.",
+  "rate": 1.0,
+  "cost": 2.28,
+  "f0": 99.8364607668493,
+  "rng": 19.68487209758557,
+  "wps": 2.4630541871921183,
+  "sp": 2.03,
+  "gaps": [
+   0.18
+  ],
+  "worst": -0.9192838668823242,
+  "asr": "Then, the ship breathes in.",
+  "lp": -0.43669475750489667,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.28,
+    "/home/claude/work/takes/3a6c455bbbcc01.wav"
+   ],
+   [
+    7.28,
+    "/home/claude/work/takes/4d8eb66509b1a5.wav"
+   ]
+  ],
+  "ntakes": 36
+ },
+ "s03b02.1": {
+  "file": "/home/claude/work/takes/4c3722ede28f51.wav",
+  "text": "The sea is pouring down an air shaft, and it takes him along.",
+  "rate": 1.04,
+  "cost": 0.81,
+  "f0": 106.13938656972635,
+  "rng": 13.137388060624527,
+  "wps": 3.661971830985915,
+  "sp": 3.5500000000000003,
+  "gaps": [],
+  "worst": -0.15281136333942413,
+  "asr": "The sea is pouring down an air shaft, and it takes him along.",
+  "lp": -0.22231547286113104,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.19,
+    "/home/claude/work/takes/41e8c61df41785.wav"
+   ],
+   [
+    1.38,
+    "/home/claude/work/takes/eea27369a6e3b6.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b03.0": {
+  "file": "/home/claude/work/takes/1aa66254909101.wav",
+  "text": "Under him, the shaft drops almost a hundred feet. All that's holding him is a sheet of wire.",
+  "rate": 1.1,
+  "cost": 0.67,
+  "f0": 104.4517171565644,
+  "rng": 15.53049390739449,
+  "wps": 3.6734693877551026,
+  "sp": 4.8999999999999995,
+  "gaps": [
+   0.12,
+   0.12
+  ],
+  "worst": -0.18589432537555695,
+  "asr": "Under him, the shaft drops almost a hundred feet. All that's holding him is a sheet of wire.",
+  "lp": -0.2131423376224659,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.74,
+    "/home/claude/work/takes/15b2ee57743274.wav"
+   ],
+   [
+    2.87,
+    "/home/claude/work/takes/8144d45a622ce2.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s03b04.0": {
+  "file": "/home/claude/work/takes/4c9ee42e63f5f7.wav",
+  "text": "It was against this grating, that I was sucked by the water... and held there.",
+  "rate": 0.96,
+  "cost": 3.4,
+  "f0": 111.57266342029493,
+  "rng": 14.695895194311996,
+  "wps": 3.7406483790523684,
+  "sp": 4.010000000000001,
+  "gaps": [
+   0.29,
+   0.22
+  ],
+  "worst": -2.939800262451172,
+  "asr": "It was against this grating that I was sucked by the water and held there.",
+  "lp": -0.2175094872713089,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.81,
+    "/home/claude/work/takes/75521674eb4c32.wav"
+   ],
+   [
+    4.81,
+    "/home/claude/work/takes/fa0caf04df274e.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s03b05.0": {
+  "file": "/home/claude/work/takes/017de4b3e837a2.wav",
+  "text": "Then... somewhere deep in the ship... the air lets go.",
+  "rate": 1.0,
+  "cost": 6.56,
+  "f0": 107.14856275155418,
+  "rng": 9.18694757377906,
+  "wps": 2.6246719160104988,
+  "sp": 3.81,
+  "gaps": [
+   0.21,
+   0.24,
+   0.12
+  ],
+  "worst": -5.344724655151367,
+  "asr": "Then, somewhere deep in the ship, the air lets go.",
+  "lp": -0.27930364944040775,
+  "wer": 0.0,
+  "alts": [
+   [
+    9.19,
+    "/home/claude/work/takes/65b92857a0dc6c.wav"
+   ],
+   [
+    9.19,
+    "/home/claude/work/takes/bb5ae878dd7b2f.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s03b07.0": {
+  "file": "/home/claude/work/takes/ede381715f1914.wav",
+  "text": "He comes up beside a boat. The one he pushed off the roof.",
+  "rate": 1.04,
+  "cost": 2.58,
+  "f0": 98.76716499219279,
+  "rng": 12.896653087954856,
+  "wps": 3.9877300613496933,
+  "sp": 3.26,
+  "gaps": [
+   0.34,
+   0.13
+  ],
+  "worst": -0.1843421459197998,
+  "asr": "He comes up beside a boat, the one he pushed off the roof.",
+  "lp": -0.24652671813964844,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.6,
+    "/home/claude/work/takes/20cbf27cca08a3.wav"
+   ],
+   [
+    4.96,
+    "/home/claude/work/takes/37d99298f47fa8.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s03b08.0": {
+  "file": "/home/claude/work/takes/f15645568526cf.wav",
+  "text": "Then a funnel falls. It misses him by inches.",
+  "rate": 1.16,
+  "cost": 3.91,
+  "f0": 119.34674290501523,
+  "rng": 19.11603743953387,
+  "wps": 3.614457831325301,
+  "sp": 2.49,
+  "gaps": [
+   0.12,
+   0.18,
+   0.31,
+   0.16,
+   0.59
+  ],
+  "worst": -2.526055335998535,
+  "asr": "Then a funnel falls. It misses him by inches.",
+  "lp": -0.3261142037808895,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.12,
+    "/home/claude/work/takes/968f897ce8dcc9.wav"
+   ],
+   [
+    6.22,
+    "/home/claude/work/takes/6fe85e3d8d061a.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b08.1": {
+  "file": "/home/claude/work/takes/1b020cdde8f3d7.wav",
+  "text": "The wave throws the boat clear of the ship.",
+  "rate": 1.1,
+  "cost": 1.74,
+  "f0": 119.12325057481385,
+  "rng": 13.771741047062541,
+  "wps": 4.0358744394618835,
+  "sp": 2.23,
+  "gaps": [],
+  "worst": -0.14367008209228516,
+  "asr": "the wave throws the boat clear of the ship.",
+  "lp": -0.27900222631601185,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.04,
+    "/home/claude/work/takes/1c5f6481440450.wav"
+   ],
+   [
+    3.04,
+    "/home/claude/work/takes/3ce5c7b9450840.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s03b10.0": {
+  "file": "/home/claude/work/takes/7e8a6d48f9e6f0.wav",
+  "text": "She's gone.",
+  "rate": 0.8,
+  "cost": 7.0,
+  "f0": 120.63884180832473,
+  "rng": 23.422032749487965,
+  "wps": 2.380952380952381,
+  "sp": 0.84,
+  "gaps": [],
+  "worst": -4.629953861236572,
+  "asr": "She's gone.",
+  "lp": -0.4386828967503139,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.0,
+    "/home/claude/work/takes/e5859d29671440.wav"
+   ],
+   [
+    7.79,
+    "/home/claude/work/takes/6d43d9e7ab8fc9.wav"
+   ],
+   [
+    7.79,
+    "/home/claude/work/takes/bcb2c37e42f02b.wav"
+   ],
+   [
+    8.73,
+    "/home/claude/work/takes/059b60b7453aa4.wav"
+   ],
+   [
+    8.73,
+    "/home/claude/work/takes/4e83630718e22a.wav"
+   ]
+  ],
+  "ntakes": 40
+ },
+ "s04b01.0": {
+  "file": "/home/claude/work/takes/448e2ab2b666eb.wav",
+  "text": "About thirty men... are crowded onto the bottom of an upturned boat.",
+  "rate": 0.94,
+  "cost": 2.44,
+  "f0": 92.39244528693884,
+  "rng": 15.99822497926086,
+  "wps": 3.468208092485549,
+  "sp": 3.46,
+  "gaps": [],
+  "worst": -0.17598605155944824,
+  "asr": "About 30 men are crowded onto the bottom of an upturned boat.",
+  "lp": -0.18164553361780503,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.49,
+    "/home/claude/work/takes/35138e33c953a5.wav"
+   ],
+   [
+    2.62,
+    "/home/claude/work/takes/bc63aeaea32f41.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s04b01.1": {
+  "file": "/home/claude/work/takes/6deda40891f81e.wav",
+  "text": "It's flat... it's wet... and it's slowly sinking under them.",
+  "rate": 1.0,
+  "cost": 1.37,
+  "f0": 100.98924076588848,
+  "rng": 13.280246967229132,
+  "wps": 2.7472527472527473,
+  "sp": 3.64,
+  "gaps": [
+   0.14,
+   0.19
+  ],
+  "worst": -1.2406350374221802,
+  "asr": "It's flat, it's wet, and it's slowly sinking under them.",
+  "lp": -0.20543285890629417,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.74,
+    "/home/claude/work/takes/1cdf9aebd0b18e.wav"
+   ],
+   [
+    5.91,
+    "/home/claude/work/takes/3d6a24f93bd0a7.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s04b02.0": {
+  "file": "/home/claude/work/takes/9bb401dbe38d48.wav",
+  "text": "Nobody's in charge. Then somebody recognises his voice.",
+  "rate": 1.0,
+  "cost": 5.1,
+  "f0": 107.18854035988187,
+  "rng": 18.078072959414627,
+  "wps": 2.2598870056497176,
+  "sp": 3.54,
+  "gaps": [],
+  "worst": -3.271069049835205,
+  "asr": "Nobody's in charge, then somebody recognizes his voice.",
+  "lp": -0.3494545327765601,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.38,
+    "/home/claude/work/takes/a6df1c826441f4.wav"
+   ],
+   [
+    8.55,
+    "/home/claude/work/takes/8c6c6fe6191d0e.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s04b03.0": {
+  "file": "/home/claude/work/takes/282a1289875181.wav",
+  "text": "We will all obey what the officer orders.",
+  "rate": 0.98,
+  "cost": 1.79,
+  "f0": 132.67879309752004,
+  "rng": 17.036712916273398,
+  "wps": 3.2388663967611335,
+  "sp": 2.47,
+  "gaps": [],
+  "worst": -0.07452499866485596,
+  "asr": "We will all obey what the officer orders.",
+  "lp": -0.24335369964440665,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.79,
+    "/home/claude/work/takes/5b7aa7e85c6822.wav"
+   ],
+   [
+    4.66,
+    "/home/claude/work/takes/e5877cd966d408.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s04b04.0": {
+  "file": "/home/claude/work/takes/f33dc373a50db2.wav",
+  "text": "How many are there of us... on this boat?",
+  "rate": 0.92,
+  "cost": 0.47,
+  "f0": 114.35465369832227,
+  "rng": 11.683121599665242,
+  "wps": 3.8461538461538463,
+  "sp": 2.34,
+  "gaps": [
+   0.72
+  ],
+  "worst": -0.17542441189289093,
+  "asr": "How many are there of us on this boat?",
+  "lp": -0.3627752890953651,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.39,
+    "/home/claude/work/takes/ad21aecc87c09a.wav"
+   ],
+   [
+    3.4,
+    "/home/claude/work/takes/edd886f1c33c4d.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s04b05.0": {
+  "file": "/home/claude/work/takes/1cc78400638c0d.wav",
+  "text": "Thirty, sir.",
+  "rate": 0.95,
+  "cost": 6.09,
+  "f0": 113.83502944831261,
+  "rng": 17.613963991163317,
+  "wps": 2.6315789473684212,
+  "sp": 0.76,
+  "gaps": [],
+  "worst": -0.06150510534644127,
+  "asr": "30, sir.",
+  "lp": -0.6756373132978167,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.09,
+    "/home/claude/work/takes/45f7f670732021.wav"
+   ],
+   [
+    6.09,
+    "/home/claude/work/takes/6961d66521940c.wav"
+   ],
+   [
+    6.29,
+    "/home/claude/work/takes/45adac2ac0bcf4.wav"
+   ],
+   [
+    7.56,
+    "/home/claude/work/takes/2f76a2d0471e50.wav"
+   ],
+   [
+    7.56,
+    "/home/claude/work/takes/3047f432df32de.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s04b06.0": {
+  "file": "/home/claude/work/takes/010b3e27fc90d8.wav",
+  "text": "A swell... is coming.",
+  "rate": 0.94,
+  "cost": 3.25,
+  "f0": 91.2634447496819,
+  "rng": 17.247649574493245,
+  "wps": 2.3952095808383236,
+  "sp": 1.67,
+  "gaps": [],
+  "worst": -0.07140884548425674,
+  "asr": "A swell is coming.",
+  "lp": -0.3590070903301239,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.3,
+    "/home/claude/work/takes/4c8e9a08c45b1e.wav"
+   ],
+   [
+    4.93,
+    "/home/claude/work/takes/030ef6aad725a8.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s04b06.1": {
+  "file": "/home/claude/work/takes/807df58223a482.wav",
+  "text": "One wave, from the side... and they all go in.",
+  "rate": 0.9,
+  "cost": 1.57,
+  "f0": 105.56591373843399,
+  "rng": 14.824134661531797,
+  "wps": 3.115264797507788,
+  "sp": 3.21,
+  "gaps": [
+   0.28
+  ],
+  "worst": -0.08651883155107498,
+  "asr": "One wave from the side, and they all go in.",
+  "lp": -0.2704143444697062,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.92,
+    "/home/claude/work/takes/0ec9120bcaeac9.wav"
+   ],
+   [
+    1.92,
+    "/home/claude/work/takes/696f9d26ae9057.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s04b07.0": {
+  "file": "/home/claude/work/takes/f37a730181763a.wav",
+  "text": "Stand up. Two by two. Face the bow.",
+  "rate": 0.9,
+  "cost": 3.27,
+  "f0": 113.89572555078222,
+  "rng": 18.67154616113702,
+  "wps": 3.2921810699588483,
+  "sp": 2.4299999999999997,
+  "gaps": [
+   0.52,
+   0.47000000000000003
+  ],
+  "worst": -0.3908047676086426,
+  "asr": "Stand up, two by two, face the bow.",
+  "lp": -0.4685699726854052,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.75,
+    "/home/claude/work/takes/3790a8852b56ba.wav"
+   ],
+   [
+    3.75,
+    "/home/claude/work/takes/f08675dcaf577d.wav"
+   ],
+   [
+    9.9,
+    "/home/claude/work/takes/7fa07509874c0f.wav"
+   ],
+   [
+    13.15,
+    "/home/claude/work/takes/471dd1244e4e38.wav"
+   ],
+   [
+    16.99,
+    "/home/claude/work/takes/58e2d569e489e0.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s04b08.0": {
+  "file": "/home/claude/work/takes/91c0af81f3de2d.wav",
+  "text": "Lean... to the right.",
+  "rate": 0.86,
+  "cost": 3.34,
+  "f0": 119.56743787628847,
+  "rng": 15.428099787156363,
+  "wps": 3.2,
+  "sp": 1.25,
+  "gaps": [
+   0.6
+  ],
+  "worst": -0.1640172004699707,
+  "asr": "Lean to the right.",
+  "lp": -0.6709729880094528,
+  "wer": 0.0,
+  "alts": [
+   [
+    14.88,
+    "/home/claude/work/takes/12f441c4cbe8ca.wav"
+   ],
+   [
+    15.05,
+    "/home/claude/work/takes/ae7f59ec7fa388.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s04b09.0": {
+  "file": "/home/claude/work/takes/76a262f4cb0642.wav",
+  "text": "Stand upright.",
+  "rate": 0.84,
+  "cost": 3.56,
+  "f0": 104.96438360471537,
+  "rng": 11.97801042176686,
+  "wps": 1.7391304347826084,
+  "sp": 1.1500000000000001,
+  "gaps": [],
+  "worst": -1.6046497821807861,
+  "asr": "Stand upright.",
+  "lp": -0.5886460343996683,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.75,
+    "/home/claude/work/takes/5eeb27fce3350a.wav"
+   ],
+   [
+    4.75,
+    "/home/claude/work/takes/c266d936e6b018.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s04b10.0": {
+  "file": "/home/claude/work/takes/271acfe3e4fbfc.wav",
+  "text": "Lean... to the left.",
+  "rate": 0.86,
+  "cost": 2.96,
+  "f0": 126.8313443009382,
+  "rng": 9.942311029317592,
+  "wps": 3.007518796992481,
+  "sp": 1.33,
+  "gaps": [
+   0.39
+  ],
+  "worst": -0.031046390533447266,
+  "asr": "Lean to the left.",
+  "lp": -0.48454635590314865,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.09,
+    "/home/claude/work/takes/7c78824619102d.wav"
+   ],
+   [
+    3.85,
+    "/home/claude/work/takes/1c5782f42f5d20.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s04b11.0": {
+  "file": "/home/claude/work/takes/efee57a31234cc.wav",
+  "text": "Thirty men... moving like one. In the dark. For hours.",
+  "rate": 0.9,
+  "cost": 2.18,
+  "f0": 96.5596588642661,
+  "rng": 20.13617900242054,
+  "wps": 2.2675736961451247,
+  "sp": 4.41,
+  "gaps": [
+   0.12,
+   0.14,
+   0.21,
+   0.15,
+   0.16,
+   0.19
+  ],
+  "worst": -0.06318855285644531,
+  "asr": "30 men, moving like one, in the dark, for hours.",
+  "lp": -0.26595255907844095,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.76,
+    "/home/claude/work/takes/69c014de622942.wav"
+   ],
+   [
+    3.06,
+    "/home/claude/work/takes/5d2d4f43edc7a5.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s04b12.0": {
+  "file": "/home/claude/work/takes/8df544be57d1a6.wav",
+  "text": "Not all of them last the night.",
+  "rate": 0.84,
+  "cost": 3.83,
+  "f0": 92.66615677956713,
+  "rng": 19.119193829200185,
+  "wps": 3.7837837837837838,
+  "sp": 1.85,
+  "gaps": [],
+  "worst": -0.010525385849177837,
+  "asr": "Not all of them last the night.",
+  "lp": -0.21286805922334845,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.99,
+    "/home/claude/work/takes/1e2689f2c97ec5.wav"
+   ],
+   [
+    4.02,
+    "/home/claude/work/takes/9061ea86e2f955.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s04b12.1": {
+  "file": "/home/claude/work/takes/9fe83f570b2792.wav",
+  "text": "The rest close the gap, and keep leaning.",
+  "rate": 0.9,
+  "cost": 1.79,
+  "f0": 97.32487847083311,
+  "rng": 15.65836834508989,
+  "wps": 2.787456445993031,
+  "sp": 2.87,
+  "gaps": [],
+  "worst": -0.22005987167358398,
+  "asr": "The rest close the gap, and keep leaning.",
+  "lp": -0.3960780363816481,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.77,
+    "/home/claude/work/takes/039daa9e8bc171.wav"
+   ],
+   [
+    5.95,
+    "/home/claude/work/takes/efe98643f8908f.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s04b13.0": {
+  "file": "/home/claude/work/takes/02254eb8566426.wav",
+  "text": "At dawn, he remembers the whistle in his pocket.",
+  "rate": 1.1,
+  "cost": 1.16,
+  "f0": 101.93982655619055,
+  "rng": 13.746975143759673,
+  "wps": 3.2608695652173916,
+  "sp": 2.76,
+  "gaps": [
+   0.16,
+   0.14
+  ],
+  "worst": -0.040874164551496506,
+  "asr": "At dawn, he remembers the whistle in his pocket.",
+  "lp": -0.1837007999420166,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.69,
+    "/home/claude/work/takes/8c2ea45b11d595.wav"
+   ],
+   [
+    2.16,
+    "/home/claude/work/takes/bb1c76d259f54f.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s04b15.0": {
+  "file": "/home/claude/work/takes/d90ca03d3e0f88.wav",
+  "text": "Come over, and take us off!!",
+  "rate": 0.95,
+  "cost": 2.39,
+  "f0": 142.8416401862147,
+  "rng": 12.13875996696838,
+  "wps": 4.411764705882352,
+  "sp": 1.36,
+  "gaps": [],
+  "worst": -0.06928539276123047,
+  "asr": "Come over and take us off.",
+  "lp": -0.38488854467868805,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.72,
+    "/home/claude/work/takes/0584877a8ce5a9.wav"
+   ],
+   [
+    2.72,
+    "/home/claude/work/takes/ea638819f7fcae.wav"
+   ]
+  ],
+  "ntakes": 42
+ },
+ "s04b16.0": {
+  "file": "/home/claude/work/takes/a21d6450bdab43.wav",
+  "text": "Lightoller... is the last man to step off.",
+  "rate": 1.0,
+  "cost": 1.79,
+  "f0": 106.1017447366676,
+  "rng": 12.483848032122655,
+  "wps": 2.7491408934707904,
+  "sp": 2.91,
+  "gaps": [],
+  "worst": -0.3925415575504303,
+  "asr": "Lightoller is the last man to step off.",
+  "lp": -0.37988291336939883,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.85,
+    "/home/claude/work/takes/4ef25d027d51c4.wav"
+   ],
+   [
+    10.59,
+    "/home/claude/work/takes/6c93b02c601806.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s05b01.0": {
+  "file": "/home/claude/work/takes/1aaaeb760f2171.wav",
+  "text": "About fifteen hundred people... died.",
+  "rate": 0.94,
+  "cost": 6.43,
+  "f0": 103.51658169642465,
+  "rng": 17.4728696553748,
+  "wps": 2.2123893805309733,
+  "sp": 2.2600000000000002,
+  "gaps": [],
+  "worst": -3.569584846496582,
+  "asr": "About 1,500 people died.",
+  "lp": -0.4011201739311218,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.43,
+    "/home/claude/work/takes/5d0e491e23dc71.wav"
+   ],
+   [
+    7.36,
+    "/home/claude/work/takes/f96cabafe99cec.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s05b01.1": {
+  "file": "/home/claude/work/takes/0eb65469916b48.wav",
+  "text": "Lightoller is the most senior officer still alive, so he's the one who has to answer.",
+  "rate": 1.16,
+  "cost": 0.84,
+  "f0": 105.70661621700373,
+  "rng": 15.661188171007105,
+  "wps": 4.060913705583756,
+  "sp": 3.94,
+  "gaps": [],
+  "worst": -1.074853539466858,
+  "asr": "Lightholler is the most senior officer still alive, so he's the one who has to answer.",
+  "lp": -0.18545657582581043,
+  "wer": 0.0,
+  "alts": [
+   [
+    0.84,
+    "/home/claude/work/takes/a9bd6f8aefa1f7.wav"
+   ],
+   [
+    1.46,
+    "/home/claude/work/takes/fa43fd72b29a85.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s05b02.0": {
+  "file": "/home/claude/work/takes/390f98823fe6d4.wav",
+  "text": "Women and children first. Was that the captain's order, or the rule of the sea?",
+  "rate": 1.06,
+  "cost": 1.48,
+  "f0": 137.13021982637753,
+  "rng": 12.854599521083127,
+  "wps": 4.225352112676056,
+  "sp": 3.5500000000000003,
+  "gaps": [
+   0.5700000000000001,
+   0.24
+  ],
+  "worst": -0.1613149642944336,
+  "asr": "women and children first. Was that the captain's order, or the rule of the sea?",
+  "lp": -0.2922942191362381,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.37,
+    "/home/claude/work/takes/c246b6f1287536.wav"
+   ],
+   [
+    2.37,
+    "/home/claude/work/takes/df0b542de89786.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s05b03.0": {
+  "file": "/home/claude/work/takes/06d0c9d1d5ae4e.wav",
+  "text": "The rule of human nature.",
+  "rate": 0.9,
+  "cost": 4.09,
+  "f0": 119.78182446732808,
+  "rng": 10.55081808105161,
+  "wps": 3.3333333333333335,
+  "sp": 1.5,
+  "gaps": [],
+  "worst": -2.824521780014038,
+  "asr": "the rule of human nature.",
+  "lp": -0.4635557068718804,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.09,
+    "/home/claude/work/takes/b95893090e5536.wav"
+   ],
+   [
+    14.43,
+    "/home/claude/work/takes/f17b26782c847b.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s05b04.0": {
+  "file": "/home/claude/work/takes/35de944e7f5579.wav",
+  "text": "He commands warships in the First World War.",
+  "rate": 1.18,
+  "cost": 0.69,
+  "f0": 107.866433497646,
+  "rng": 18.038512676682547,
+  "wps": 4.301075268817204,
+  "sp": 1.86,
+  "gaps": [],
+  "worst": -0.734584629535675,
+  "asr": "He commands warships in the First World War.",
+  "lp": -0.2360736777385076,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.07,
+    "/home/claude/work/takes/88a13fc52b55a1.wav"
+   ],
+   [
+    1.07,
+    "/home/claude/work/takes/8a140b3a010e85.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s05b04.1": {
+  "file": "/home/claude/work/takes/263514e0e416bc.wav",
+  "text": "He's decorated twice.",
+  "rate": 1.18,
+  "cost": 6.69,
+  "f0": 124.00678978702682,
+  "rng": 13.744894506816188,
+  "wps": 2.3255813953488373,
+  "sp": 1.29,
+  "gaps": [
+   0.13
+  ],
+  "worst": -3.5434937477111816,
+  "asr": "He's decorated twice.",
+  "lp": -0.30231622233986855,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.6,
+    "/home/claude/work/takes/0e00577975e8da.wav"
+   ],
+   [
+    8.02,
+    "/home/claude/work/takes/95fe7bfa3a4a75.wav"
+   ]
+  ],
+  "ntakes": 16
+ },
+ "s05b05.0": {
+  "file": "/home/claude/work/takes/993e3cc9060abc.wav",
+  "text": "So he and his wife, Sylvia, buy one.",
+  "rate": 1.1,
+  "cost": 2.38,
+  "f0": 122.35786390557377,
+  "rng": 13.514136793931751,
+  "wps": 3.6363636363636362,
+  "sp": 2.2,
+  "gaps": [],
+  "worst": -0.6769161224365234,
+  "asr": "So he and his wife, Sylvia, buy one.",
+  "lp": -0.39289691405636923,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.3,
+    "/home/claude/work/takes/7ee5b73bf94b6a.wav"
+   ],
+   [
+    3.34,
+    "/home/claude/work/takes/8e1dd17e26e845.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s05b05.1": {
+  "file": "/home/claude/work/takes/6c5297204367b2.wav",
+  "text": "An old navy hull, lying in the mud. About forty pounds.",
+  "rate": 1.16,
+  "cost": 1.42,
+  "f0": 111.55429361621873,
+  "rng": 18.213259017075536,
+  "wps": 3.2069970845481053,
+  "sp": 3.4299999999999997,
+  "gaps": [
+   0.19,
+   0.38
+  ],
+  "worst": -0.46410489082336426,
+  "asr": "an old navy hull lying in the mud, about 40 pounds.",
+  "lp": -0.39116576313972473,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.66,
+    "/home/claude/work/takes/30c51e2d677da9.wav"
+   ],
+   [
+    10.93,
+    "/home/claude/work/takes/a56869d398f219.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s05b06.0": {
+  "file": "/home/claude/work/takes/5581a7840ffd17.wav",
+  "text": "They call her Sundowner. Australian slang for a tramp.",
+  "rate": 1.04,
+  "cost": 2.25,
+  "f0": 112.29363299151227,
+  "rng": 21.766983256530786,
+  "wps": 2.5568181818181817,
+  "sp": 3.52,
+  "gaps": [],
+  "worst": -0.21854376792907715,
+  "asr": "They call her Sundowner, Australian slang for a tramp.",
+  "lp": -0.2838585712015629,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.25,
+    "/home/claude/work/takes/c47a352b009cfe.wav"
+   ],
+   [
+    3.96,
+    "/home/claude/work/takes/55d61740efd9a9.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s06b01.0": {
+  "file": "/home/claude/work/takes/31df474fa706bd.wav",
+  "text": "Their youngest son, Brian, joins the Air Force.",
+  "rate": 1.1,
+  "cost": 1.26,
+  "f0": 104.5279010690402,
+  "rng": 15.534916685350609,
+  "wps": 3.0303030303030303,
+  "sp": 2.64,
+  "gaps": [],
+  "worst": -0.5435376167297363,
+  "asr": "Their youngest son, Brian, joins the Air Force.",
+  "lp": -0.26204942379678997,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.8,
+    "/home/claude/work/takes/145eda2a4fd556.wav"
+   ],
+   [
+    3.8,
+    "/home/claude/work/takes/b8835bf07aab3f.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s06b01.1": {
+  "file": "/home/claude/work/takes/9985c65120f511.wav",
+  "text": "On visits home, he teaches his father how a fighter kills.",
+  "rate": 1.04,
+  "cost": 3.23,
+  "f0": 115.33143160596283,
+  "rng": 20.401078562909234,
+  "wps": 2.9023746701846966,
+  "sp": 3.79,
+  "gaps": [
+   0.17
+  ],
+  "worst": -0.08745718002319336,
+  "asr": "On visits home, he teaches his father how a fighter kills.",
+  "lp": -0.27477722615003586,
+  "wer": 0.0,
+  "alts": [
+   [
+    11.03,
+    "/home/claude/work/takes/a6b600224097f3.wav"
+   ],
+   [
+    14.43,
+    "/home/claude/work/takes/5ac863f787ceb0.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s06b02.0": {
+  "file": "/home/claude/work/takes/081798d8493d7a.wav",
+  "text": "He can't hit you, until his nose comes up.",
+  "rate": 1.04,
+  "cost": 1.67,
+  "f0": 128.96725758148767,
+  "rng": 11.215797999057084,
+  "wps": 4.5,
+  "sp": 2.0,
+  "gaps": [
+   0.77
+  ],
+  "worst": -0.1047048568725586,
+  "asr": "He can't hit you until his nose comes up.",
+  "lp": -0.3079602335180555,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.67,
+    "/home/claude/work/takes/1e8c15cd4650ac.wav"
+   ],
+   [
+    7.71,
+    "/home/claude/work/takes/f5f4429e60a236.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s06b02.1": {
+  "file": "/home/claude/work/takes/0395e665f2d547.wav",
+  "text": "So... you wait for that. Then, you turn.",
+  "rate": 1.02,
+  "cost": 1.94,
+  "f0": 133.05739847288797,
+  "rng": 19.751387727620447,
+  "wps": 3.846153846153846,
+  "sp": 2.08,
+  "gaps": [
+   0.24,
+   0.12,
+   0.32,
+   0.18
+  ],
+  "worst": -0.01666240766644478,
+  "asr": "So, you wait for that. Then, you turn.",
+  "lp": -0.2915283958117167,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.94,
+    "/home/claude/work/takes/4e5c38948ab302.wav"
+   ],
+   [
+    2.18,
+    "/home/claude/work/takes/6c3d006224ba1f.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s06b03.0": {
+  "file": "/home/claude/work/takes/8e67d96d2fe0a4.wav",
+  "text": "And... if I turn too soon?",
+  "rate": 0.98,
+  "cost": 5.08,
+  "f0": 141.54911275298966,
+  "rng": 12.833754391703753,
+  "wps": 3.571428571428571,
+  "sp": 1.6800000000000002,
+  "gaps": [
+   0.62
+  ],
+  "worst": -2.846482992172241,
+  "asr": "And, if I turn too soon?",
+  "lp": -0.5447847734798085,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.67,
+    "/home/claude/work/takes/290f5e2b90e6bc.wav"
+   ],
+   [
+    7.71,
+    "/home/claude/work/takes/29149a1ffb00ad.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s06b04.0": {
+  "file": "/home/claude/work/takes/ee6b41256f61b1.wav",
+  "text": "Then he follows you, Dad.",
+  "rate": 0.96,
+  "cost": 2.83,
+  "f0": 139.97811688649585,
+  "rng": 14.105409540043407,
+  "wps": 4.310344827586207,
+  "sp": 1.16,
+  "gaps": [],
+  "worst": -0.14032714068889618,
+  "asr": "Then he follows you dad.",
+  "lp": -0.4562305874294705,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.55,
+    "/home/claude/work/takes/4507233420718c.wav"
+   ],
+   [
+    7.18,
+    "/home/claude/work/takes/8f7f2ebdaa020d.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s06b05.0": {
+  "file": "/home/claude/work/takes/3b3f34902557e7.wav",
+  "text": "In September nineteen thirty nine, Britain goes to war.",
+  "rate": 1.1,
+  "cost": 1.21,
+  "f0": 100.81195983958945,
+  "rng": 16.738463000988748,
+  "wps": 3.1141868512110724,
+  "sp": 2.89,
+  "gaps": [],
+  "worst": -0.15840975940227509,
+  "asr": "In September 1939, Britain goes to war.",
+  "lp": -0.24802843729654947,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.21,
+    "/home/claude/work/takes/4b97dc7320a683.wav"
+   ],
+   [
+    1.21,
+    "/home/claude/work/takes/965d0129b36600.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s06b05.1": {
+  "file": "/home/claude/work/takes/4e580a7ec35049.wav",
+  "text": "The next day, Brian is killed on a bombing raid.",
+  "rate": 0.95,
+  "cost": 2.06,
+  "f0": 94.36256860397205,
+  "rng": 13.001376974410814,
+  "wps": 3.03951367781155,
+  "sp": 3.29,
+  "gaps": [
+   0.17,
+   0.14
+  ],
+  "worst": -2.2624905109405518,
+  "asr": "The next day, Brian is killed on a bombing raid.",
+  "lp": -0.2972756624221802,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.24,
+    "/home/claude/work/takes/e87f407738aa51.wav"
+   ],
+   [
+    2.51,
+    "/home/claude/work/takes/703f08ff1f0d8e.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s06b06.0": {
+  "file": "/home/claude/work/takes/16877797415b65.wav",
+  "text": "Nine months later, the telephone rings.",
+  "rate": 1.1,
+  "cost": 3.64,
+  "f0": 122.30436625778,
+  "rng": 21.730639294555473,
+  "wps": 3.076923076923077,
+  "sp": 1.95,
+  "gaps": [],
+  "worst": -0.12099242210388184,
+  "asr": "Nine months later, the telephone rings.",
+  "lp": -0.2559832551262595,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.64,
+    "/home/claude/work/takes/b524b21cfdbb50.wav"
+   ],
+   [
+    3.98,
+    "/home/claude/work/takes/1477d2164800a8.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s06b06.1": {
+  "file": "/home/claude/work/takes/2d380474dfad11.wav",
+  "text": "An army is trapped on the beaches of Dunkirk.",
+  "rate": 1.1,
+  "cost": 1.18,
+  "f0": 102.78668062041694,
+  "rng": 14.903592825657242,
+  "wps": 3.1141868512110724,
+  "sp": 2.89,
+  "gaps": [],
+  "worst": -0.08365163952112198,
+  "asr": "An army is trapped on the beaches of Dunkirk.",
+  "lp": -0.22430466009037836,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.16,
+    "/home/claude/work/takes/e86d026fee913c.wav"
+   ],
+   [
+    2.16,
+    "/home/claude/work/takes/ee38b3c368a717.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s06b06.2": {
+  "file": "/home/claude/work/takes/e0c6ab992b4982.wav",
+  "text": "The Navy wants his boat, and its own men to sail her.",
+  "rate": 1.04,
+  "cost": 5.14,
+  "f0": 115.71925702046902,
+  "rng": 16.99717281655758,
+  "wps": 3.8095238095238093,
+  "sp": 3.1500000000000004,
+  "gaps": [
+   0.13
+  ],
+  "worst": -4.095961093902588,
+  "asr": "The Navy wants his boat and its own men to sail her.",
+  "lp": -0.21697372198104858,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.21,
+    "/home/claude/work/takes/372b09a40fa13e.wav"
+   ],
+   [
+    5.21,
+    "/home/claude/work/takes/fc8c5b7f3b4bae.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s06b07.0": {
+  "file": "/home/claude/work/takes/72a04230215f59.wav",
+  "text": "If anybody's going to take her over... my eldest son and I are.",
+  "rate": 0.98,
+  "cost": 5.13,
+  "f0": 122.577751324958,
+  "rng": 15.715754461273722,
+  "wps": 4.012345679012346,
+  "sp": 3.24,
+  "gaps": [
+   0.28
+  ],
+  "worst": -4.396553039550781,
+  "asr": "If anybody's going to take her over, my eldest son and I are.",
+  "lp": -0.3259516672084206,
+  "wer": 0.0,
+  "alts": [
+   [
+    11.9,
+    "/home/claude/work/takes/43e4f79713af3d.wav"
+   ],
+   [
+    12.66,
+    "/home/claude/work/takes/8924f53b46df9a.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s07b01.0": {
+  "file": "/home/claude/work/takes/91d23d7762ec16.wav",
+  "text": "June first, nineteen forty. Lightoller is sixty six.",
+  "rate": 1.1,
+  "cost": 2.22,
+  "f0": 107.58299575410848,
+  "rng": 15.756327638155545,
+  "wps": 2.531645569620253,
+  "sp": 3.16,
+  "gaps": [],
+  "worst": -1.956669569015503,
+  "asr": "June 1st, 1940, Lightholler is 66.",
+  "lp": -0.49686806996663413,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.36,
+    "/home/claude/work/takes/220c343ad95f8b.wav"
+   ],
+   [
+    2.75,
+    "/home/claude/work/takes/321f0618e19f6d.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s07b01.1": {
+  "file": "/home/claude/work/takes/eb04276e8eb158.wav",
+  "text": "His crew is his son Roger, and a Sea Scout named Gerald. Eighteen years old.",
+  "rate": 1.16,
+  "cost": 1.93,
+  "f0": 101.77870843511748,
+  "rng": 15.003974578495068,
+  "wps": 3.614457831325301,
+  "sp": 4.15,
+  "gaps": [
+   0.13
+  ],
+  "worst": -1.660306453704834,
+  "asr": "His crew is his son Roger, and a sea scout named Gerald, 18 years old.",
+  "lp": -0.31679454303923105,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.93,
+    "/home/claude/work/takes/f1886f781c55bd.wav"
+   ],
+   [
+    2.38,
+    "/home/claude/work/takes/805740fd5a2570.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s07b02.0": {
+  "file": "/home/claude/work/takes/ad8303f10f1ce4.wav",
+  "text": "Have we got... a gun, sir?",
+  "rate": 0.98,
+  "cost": 6.33,
+  "f0": 140.46818083579325,
+  "rng": 9.421790763858858,
+  "wps": 4.0,
+  "sp": 1.5,
+  "gaps": [
+   0.63
+  ],
+  "worst": -5.857693195343018,
+  "asr": "Have we got a gun, sir?",
+  "lp": -0.3877145593816584,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.37,
+    "/home/claude/work/takes/59fdcb599475f8.wav"
+   ],
+   [
+    9.96,
+    "/home/claude/work/takes/5b4f5916d3e8ab.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s07b03.0": {
+  "file": "/home/claude/work/takes/7f5d9c00df0f92.wav",
+  "text": "Not even... a tin hat.",
+  "rate": 0.94,
+  "cost": 1.33,
+  "f0": 112.45406038135714,
+  "rng": 11.386766233442039,
+  "wps": 3.1645569620253164,
+  "sp": 1.58,
+  "gaps": [
+   0.23
+  ],
+  "worst": -0.07529914379119873,
+  "asr": "Not even a tin hat.",
+  "lp": -0.44255489773220485,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.33,
+    "/home/claude/work/takes/ed28c5b37d4c54.wav"
+   ],
+   [
+    3.39,
+    "/home/claude/work/takes/b79e5a500f2b15.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s07b04.0": {
+  "file": "/home/claude/work/takes/a0d18c0c15edd0.wav",
+  "text": "Halfway across, a motor cruiser is on fire. Lightoller goes right alongside and takes off five men.",
+  "rate": 1.16,
+  "cost": 0.85,
+  "f0": 108.63719955648565,
+  "rng": 18.9889347270367,
+  "wps": 3.231939163498099,
+  "sp": 5.26,
+  "gaps": [
+   0.16
+  ],
+  "worst": -0.24630524218082428,
+  "asr": "Halfway across, a motor cruiser is on fire. Lightholler goes right alongside and takes off five men.",
+  "lp": -0.3161554251398359,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.45,
+    "/home/claude/work/takes/89a30b56dcb1c9.wav"
+   ],
+   [
+    2.15,
+    "/home/claude/work/takes/3d58f7f37109e8.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s07b05.0": {
+  "file": "/home/claude/work/takes/51c4df9f32c3ed.wav",
+  "text": "They've just escaped from Dunkirk.",
+  "rate": 1.04,
+  "cost": 2.21,
+  "f0": 108.30608332223773,
+  "rng": 12.114726871887001,
+  "wps": 3.731343283582089,
+  "sp": 1.34,
+  "gaps": [],
+  "worst": -0.45237287878990173,
+  "asr": "They've just escaped from Dunkirk.",
+  "lp": -0.2691576697609641,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.3,
+    "/home/claude/work/takes/9fc05f88d0d80e.wav"
+   ],
+   [
+    8.09,
+    "/home/claude/work/takes/4e3c6746f1f1da.wav"
+   ]
+  ],
+  "ntakes": 6
+ },
+ "s07b05.1": {
+  "file": "/home/claude/work/takes/00ab235c5e9074.wav",
+  "text": "He has to tell them... where he's going.",
+  "rate": 0.94,
+  "cost": 1.84,
+  "f0": 96.52424098320728,
+  "rng": 14.513086351086628,
+  "wps": 3.3057851239669422,
+  "sp": 2.42,
+  "gaps": [],
+  "worst": -0.11658644676208496,
+  "asr": "He has to tell them where he's going.",
+  "lp": -0.24089342814225417,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.84,
+    "/home/claude/work/takes/2b29fa23a7e83e.wav"
+   ],
+   [
+    3.13,
+    "/home/claude/work/takes/db25a733b26c82.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s07b06.0": {
+  "file": "/home/claude/work/takes/1173a0b8dac250.wav",
+  "text": "The harbour, he says... is continuous, unmitigated, hell.",
+  "rate": 1.0,
+  "cost": 3.44,
+  "f0": 108.53723388498665,
+  "rng": 16.994823593416264,
+  "wps": 1.9851116625310172,
+  "sp": 4.03,
+  "gaps": [],
+  "worst": -0.4171115756034851,
+  "asr": "The harbor, he says, is continuous, unmitigated hell.",
+  "lp": -0.27378329108743105,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.44,
+    "/home/claude/work/takes/dcdbead975668a.wav"
+   ],
+   [
+    3.44,
+    "/home/claude/work/takes/f6d7a112e37a4b.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s08b01.0": {
+  "file": "/home/claude/work/takes/28197b49b1eadc.wav",
+  "text": "How many can you take?",
+  "rate": 1.06,
+  "cost": 5.59,
+  "f0": 178.7553429631903,
+  "rng": 7.388345146190502,
+  "wps": 5.376344086021505,
+  "sp": 0.93,
+  "gaps": [],
+  "worst": -0.03447990491986275,
+  "asr": "How many can you take?",
+  "lp": -0.305034875869751,
+  "wer": 0.0,
+  "alts": [
+   [
+    9.18,
+    "/home/claude/work/takes/207f626830a222.wav"
+   ],
+   [
+    9.41,
+    "/home/claude/work/takes/ba4ebdbb1f3515.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s08b02.0": {
+  "file": "/home/claude/work/takes/707f21f3be2f1c.wav",
+  "text": "Oh... about a hundred.",
+  "rate": 0.92,
+  "cost": 2.92,
+  "f0": 107.56687644266913,
+  "rng": 11.891618033247163,
+  "wps": 3.007518796992481,
+  "sp": 1.33,
+  "gaps": [],
+  "worst": -0.38990518450737,
+  "asr": "Oh, about a hundred.",
+  "lp": -0.592845598856608,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.92,
+    "/home/claude/work/takes/f2eca0514b3634.wav"
+   ],
+   [
+    4.11,
+    "/home/claude/work/takes/7afdb60fc7afe4.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s08b03.0": {
+  "file": "/home/claude/work/takes/b6bf04a69839db.wav",
+  "text": "I once had twenty one on board.",
+  "rate": 0.96,
+  "cost": 6.2,
+  "f0": 129.2802291510263,
+  "rng": 16.677842221620857,
+  "wps": 3.846153846153846,
+  "sp": 1.82,
+  "gaps": [],
+  "worst": -3.672703742980957,
+  "asr": "I once had 21 on board.",
+  "lp": -0.35596872568130494,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.67,
+    "/home/claude/work/takes/aa690aff2e890a.wav"
+   ],
+   [
+    6.67,
+    "/home/claude/work/takes/e57ac5c608250b.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s08b03.1": {
+  "file": "/home/claude/work/takes/6b5f5ead8e9ecf.wav",
+  "text": "I didn't tell him... that.",
+  "rate": 0.96,
+  "cost": 2.26,
+  "f0": 111.4998678947083,
+  "rng": 16.761350274779197,
+  "wps": 3.703703703703704,
+  "sp": 1.3499999999999999,
+  "gaps": [
+   0.35000000000000003
+  ],
+  "worst": -0.10410003364086151,
+  "asr": "I didn't tell him, that.",
+  "lp": -0.44897810979322955,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.35,
+    "/home/claude/work/takes/23472dd81486f7.wav"
+   ],
+   [
+    3.35,
+    "/home/claude/work/takes/f994fe328a3ae9.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s08b04.0": {
+  "file": "/home/claude/work/takes/a2e22717711070.wav",
+  "text": "Roger packs them in below. On the bunks. On the floor. In the bath.",
+  "rate": 1.1,
+  "cost": 1.52,
+  "f0": 114.69153591072173,
+  "rng": 13.185384576532282,
+  "wps": 2.966101694915254,
+  "sp": 4.720000000000001,
+  "gaps": [
+   0.26,
+   0.26,
+   0.14,
+   0.23,
+   0.17,
+   0.16
+  ],
+  "worst": -1.4242310523986816,
+  "asr": "Roger packs them in below. On the bunks. On the floor. In the bath.",
+  "lp": -0.26366839770759853,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.93,
+    "/home/claude/work/takes/5cd37c19435e38.wav"
+   ],
+   [
+    1.93,
+    "/home/claude/work/takes/e32f7ad6b71b43.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s08b05.0": {
+  "file": "/home/claude/work/takes/23cb33c0b9e6fc.wav",
+  "text": "How are you getting on?",
+  "rate": 0.88,
+  "cost": 1.32,
+  "f0": 125.92576256422566,
+  "rng": 17.8379451245666,
+  "wps": 3.875968992248062,
+  "sp": 1.29,
+  "gaps": [],
+  "worst": -0.06243133544921875,
+  "asr": "How are you getting on?",
+  "lp": -0.27856167157491046,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.32,
+    "/home/claude/work/takes/3040cbeb583b7d.wav"
+   ],
+   [
+    1.32,
+    "/home/claude/work/takes/c2be57a4c283f4.wav"
+   ]
+  ],
+  "ntakes": 48
+ },
+ "s08b06.0": {
+  "file": "/home/claude/work/takes/06e43e402a6f9c.wav",
+  "text": "Oh, plenty of room yet!",
+  "rate": 1.0,
+  "cost": 4.47,
+  "f0": 160.54540667348212,
+  "rng": 13.061355688615684,
+  "wps": 3.571428571428571,
+  "sp": 1.4000000000000001,
+  "gaps": [],
+  "worst": -3.9955172538757324,
+  "asr": "Oh, plenty of room yet.",
+  "lp": -0.37766656279563904,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.47,
+    "/home/claude/work/takes/71c8ab3360bf99.wav"
+   ],
+   [
+    4.8,
+    "/home/claude/work/takes/c329aa0468c639.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s08b07.0": {
+  "file": "/home/claude/work/takes/ed729f8322f2f0.wav",
+  "text": "At seventy five, there isn't. So the rest have to lie on deck.",
+  "rate": 1.1,
+  "cost": 1.49,
+  "f0": 114.84490768944471,
+  "rng": 15.302459457607538,
+  "wps": 3.3678756476683933,
+  "sp": 3.8600000000000003,
+  "gaps": [
+   0.31,
+   0.28
+  ],
+  "worst": -0.13360285758972168,
+  "asr": "At 75, there isn't. So the rest have to lie on deck.",
+  "lp": -0.23342852081571305,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.08,
+    "/home/claude/work/takes/57c798000c907d.wav"
+   ],
+   [
+    2.42,
+    "/home/claude/work/takes/30883d5457508d.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s08b08.0": {
+  "file": "/home/claude/work/takes/0698fd21c90c73.wav",
+  "text": "Lie down, and stay down.",
+  "rate": 0.94,
+  "cost": 1.53,
+  "f0": 120.97213858948783,
+  "rng": 16.91974378163588,
+  "wps": 2.8735632183908044,
+  "sp": 1.7400000000000002,
+  "gaps": [
+   0.4
+  ],
+  "worst": -0.12182922661304474,
+  "asr": "Lie down and stay down.",
+  "lp": -0.360195795694987,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.61,
+    "/home/claude/work/takes/e9adbcbbe037aa.wav"
+   ],
+   [
+    5.74,
+    "/home/claude/work/takes/f1be8c4c450bb8.wav"
+   ]
+  ],
+  "ntakes": 12
+ },
+ "s08b08.1": {
+  "file": "/home/claude/work/takes/a49470af895958.wav",
+  "text": "Nobody moves.",
+  "rate": 0.94,
+  "cost": 3.02,
+  "f0": 121.75307437231724,
+  "rng": 9.415408015081345,
+  "wps": 2.0,
+  "sp": 1.0,
+  "gaps": [],
+  "worst": -0.15551048517227173,
+  "asr": "Nobody moves.",
+  "lp": -0.6761020918687185,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.02,
+    "/home/claude/work/takes/f7458c0d144a91.wav"
+   ],
+   [
+    3.18,
+    "/home/claude/work/takes/e7802e5d06325a.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s08b09.0": {
+  "file": "/home/claude/work/takes/475c310a33979e.wav",
+  "text": "With every man, she takes longer to come back upright.",
+  "rate": 1.0,
+  "cost": 3.84,
+  "f0": 117.21268498729535,
+  "rng": 16.748629105748684,
+  "wps": 2.8089887640449436,
+  "sp": 3.56,
+  "gaps": [
+   0.19,
+   0.12
+  ],
+  "worst": -1.0890132188796997,
+  "asr": "With every man, she takes longer to come back upright.",
+  "lp": -0.226501860221227,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.29,
+    "/home/claude/work/takes/97b4627d5096eb.wav"
+   ],
+   [
+    4.29,
+    "/home/claude/work/takes/c308fec276366f.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s08b09.1": {
+  "file": "/home/claude/work/takes/d7ceca2a360d9f.wav",
+  "text": "He has felt that... before.",
+  "rate": 0.96,
+  "cost": 2.25,
+  "f0": 95.39635304806907,
+  "rng": 17.119248161810134,
+  "wps": 2.923976608187134,
+  "sp": 1.7100000000000002,
+  "gaps": [
+   0.2,
+   0.37
+  ],
+  "worst": -0.024475369602441788,
+  "asr": "He has felt that before.",
+  "lp": -0.39075422286987305,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.99,
+    "/home/claude/work/takes/83c9b5d9f4396d.wav"
+   ],
+   [
+    3.92,
+    "/home/claude/work/takes/4fab62d7b86fa1.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s08b10.0": {
+  "file": "/home/claude/work/takes/2c7cc40ff3ad19.wav",
+  "text": "At a hundred and thirty, he lets go of the rope.",
+  "rate": 1.1,
+  "cost": 2.38,
+  "f0": 107.93064702577857,
+  "rng": 15.33480637115888,
+  "wps": 4.741379310344828,
+  "sp": 2.32,
+  "gaps": [],
+  "worst": -1.0413366556167603,
+  "asr": "At 130 he lets go of the rope.",
+  "lp": -0.30864619463682175,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.38,
+    "/home/claude/work/takes/47648c1ae55e6d.wav"
+   ],
+   [
+    2.43,
+    "/home/claude/work/takes/7e3288a569891d.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s09b01.0": {
+  "file": "/home/claude/work/takes/19dd2c3e59560b.wav",
+  "text": "LOOK OUT for this bloke, Skipper!",
+  "rate": 1.1,
+  "cost": 2.0,
+  "f0": 132.62648227594414,
+  "rng": 13.43743099209886,
+  "wps": 4.511278195488722,
+  "sp": 1.33,
+  "gaps": [],
+  "worst": -0.5669736862182617,
+  "asr": "Look out for this bloke skipper.",
+  "lp": -0.377772718667984,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.0,
+    "/home/claude/work/takes/92ad3acdb00305.wav"
+   ],
+   [
+    2.0,
+    "/home/claude/work/takes/99d82731abf74e.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s09b02.0": {
+  "file": "/home/claude/work/takes/b52f68fd110307.wav",
+  "text": "A fighter, diving on them from behind.",
+  "rate": 1.1,
+  "cost": 3.96,
+  "f0": 122.78453812328527,
+  "rng": 21.829513752870348,
+  "wps": 2.9411764705882355,
+  "sp": 2.38,
+  "gaps": [],
+  "worst": -2.096811056137085,
+  "asr": "a fighter, diving on them from behind.",
+  "lp": -0.3123439848423004,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.27,
+    "/home/claude/work/takes/341e941f909698.wav"
+   ],
+   [
+    4.27,
+    "/home/claude/work/takes/e902cd068ec8ad.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s09b02.1": {
+  "file": "/home/claude/work/takes/c5395c6915f69f.wav",
+  "text": "They have no gun, and they can't outrun it.",
+  "rate": 1.1,
+  "cost": 2.92,
+  "f0": 112.32826078635064,
+  "rng": 14.27565362193965,
+  "wps": 4.7368421052631575,
+  "sp": 1.9000000000000001,
+  "gaps": [],
+  "worst": -2.1999435424804688,
+  "asr": "They have no gun, and they can't outrun it.",
+  "lp": -0.24393380619585514,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.89,
+    "/home/claude/work/takes/58acae06068e0f.wav"
+   ],
+   [
+    7.62,
+    "/home/claude/work/takes/607118cffea19a.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s09b03.0": {
+  "file": "/home/claude/work/takes/27164f0f7e3ddc.wav",
+  "text": "Dad!?",
+  "rate": 1.0,
+  "cost": 6.54,
+  "f0": 169.99108911229098,
+  "rng": 11.24413372119733,
+  "wps": 2.6315789473684212,
+  "sp": 0.38,
+  "gaps": [],
+  "worst": -3.6611061096191406,
+  "asr": "Dad",
+  "lp": -0.3697691783308983,
+  "wer": 0.0,
+  "alts": [
+   [
+    11.16,
+    "/home/claude/work/takes/607222f8659e06.wav"
+   ],
+   [
+    11.16,
+    "/home/claude/work/takes/c765ca80a6f3fa.wav"
+   ]
+  ],
+  "ntakes": 54
+ },
+ "s09b04.0": {
+  "file": "/home/claude/work/takes/19c8e31575ce64.wav",
+  "text": "Wait...",
+  "rate": 0.84,
+  "cost": 2.38,
+  "f0": 110.96528245907307,
+  "rng": 6.984362637943271,
+  "wps": 2.0833333333333335,
+  "sp": 0.48,
+  "gaps": [],
+  "worst": -0.6449559926986694,
+  "asr": "Wait.",
+  "lp": -0.7659905910491943,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.38,
+    "/home/claude/work/takes/9216cad0bbd0a1.wav"
+   ],
+   [
+    4.9,
+    "/home/claude/work/takes/d115a0c0977612.wav"
+   ]
+  ],
+  "ntakes": 54
+ },
+ "s09b05.0": {
+  "file": "/home/claude/work/takes/91d0ecba5da9a9.wav",
+  "text": "He can't hit you, until his nose comes up.",
+  "rate": 0.96,
+  "cost": 1.92,
+  "f0": 135.11457232247693,
+  "rng": 13.744296083895772,
+  "wps": 3.658536585365854,
+  "sp": 2.46,
+  "gaps": [
+   0.39
+  ],
+  "worst": -0.5447497367858887,
+  "asr": "He can't hit you until his nose comes up.",
+  "lp": -0.29797676631382536,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.27,
+    "/home/claude/work/takes/49db51d20c4912.wav"
+   ],
+   [
+    2.27,
+    "/home/claude/work/takes/e2a5e586e2f7aa.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s09b06.0": {
+  "file": "/home/claude/work/takes/16108b3bbe8678.wav",
+  "text": "Stand by.",
+  "rate": 0.95,
+  "cost": 3.04,
+  "f0": 116.476037975151,
+  "rng": 12.767066754755236,
+  "wps": 2.380952380952381,
+  "sp": 0.84,
+  "gaps": [],
+  "worst": -0.9471405148506165,
+  "asr": "Stand by.",
+  "lp": -0.9142563740412394,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.04,
+    "/home/claude/work/takes/f9f552e7c8da94.wav"
+   ],
+   [
+    3.8,
+    "/home/claude/work/takes/e700485543d4c0.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s09b07.0": {
+  "file": "/home/claude/work/takes/7f90695eff0a8d.wav",
+  "text": "Hard aport!",
+  "rate": 1.06,
+  "cost": 17.71,
+  "f0": 138.51864011048835,
+  "rng": 12.871510763486992,
+  "wps": 2.7777777777777777,
+  "sp": 0.72,
+  "gaps": [],
+  "worst": -1.3172428607940674,
+  "asr": "Harder port",
+  "lp": -1.2872203191121419,
+  "wer": 0.0,
+  "alts": [
+   [
+    17.71,
+    "/home/claude/work/takes/e29e669ca5073d.wav"
+   ],
+   [
+    18.32,
+    "/home/claude/work/takes/fb264dcfc39736.wav"
+   ],
+   [
+    27.42,
+    "/home/claude/work/takes/7fb796612922dc.wav"
+   ],
+   [
+    27.66,
+    "/home/claude/work/takes/7f90695eff0a8d.wav"
+   ],
+   [
+    35.3,
+    "/home/claude/work/takes/1e48d3102766c6.wav"
+   ]
+  ],
+  "ntakes": 72,
+  "pinned": true
+ },
+ "s09b09.0": {
+  "file": "/home/claude/work/takes/3936c223026ba2.wav",
+  "text": "It misses. It comes around again.",
+  "rate": 1.1,
+  "cost": 2.65,
+  "f0": 109.79654506079262,
+  "rng": 16.93914640605572,
+  "wps": 3.1578947368421053,
+  "sp": 1.9,
+  "gaps": [
+   0.15
+  ],
+  "worst": -2.8710312843322754,
+  "asr": "It misses. It comes around again.",
+  "lp": -0.3525311838496815,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.65,
+    "/home/claude/work/takes/d77d8399826fe3.wav"
+   ],
+   [
+    2.85,
+    "/home/claude/work/takes/d1033cd6cd4a77.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s09b10.0": {
+  "file": "/home/claude/work/takes/6ced06b0ae12eb.wav",
+  "text": "Hard, a-starboard!",
+  "rate": 0.98,
+  "cost": 25.89,
+  "f0": 133.34371542094806,
+  "rng": 10.542057094120379,
+  "wps": 1.574803149606299,
+  "sp": 1.27,
+  "gaps": [],
+  "worst": -0.13097336888313293,
+  "asr": "Hard, a starboard.",
+  "lp": -0.6748511526319716,
+  "wer": 0.0,
+  "alts": [
+   [
+    26.69,
+    "/home/claude/work/takes/5522e3070e5291.wav"
+   ],
+   [
+    26.69,
+    "/home/claude/work/takes/7250f7a21fb732.wav"
+   ],
+   [
+    27.89,
+    "/home/claude/work/takes/4f03f8bf466463.wav"
+   ],
+   [
+    34.84,
+    "/home/claude/work/takes/440ac8f2614d33.wav"
+   ],
+   [
+    34.84,
+    "/home/claude/work/takes/f30d4cca078c84.wav"
+   ]
+  ],
+  "ntakes": 72,
+  "pinned": true
+ },
+ "s09b11.0": {
+  "file": "/home/claude/work/takes/4aa1530408257e.wav",
+  "text": "Three times. Then the pilot gives up.",
+  "rate": 1.04,
+  "cost": 1.91,
+  "f0": 99.64593882915855,
+  "rng": 15.222002006557702,
+  "wps": 3.255813953488372,
+  "sp": 2.15,
+  "gaps": [],
+  "worst": -0.08522660285234451,
+  "asr": "three times, then the pilot gives up.",
+  "lp": -0.27841608971357346,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.54,
+    "/home/claude/work/takes/084013a9f7247c.wav"
+   ],
+   [
+    2.66,
+    "/home/claude/work/takes/44a49cf96b3947.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s09b12.0": {
+  "file": "/home/claude/work/takes/59f7df800b9a96.wav",
+  "text": "Lightoller says they got across without losing a man,",
+  "rate": 1.04,
+  "cost": 4.26,
+  "f0": 99.79954233320126,
+  "rng": 13.10427488501653,
+  "wps": 2.8301886792452833,
+  "sp": 3.1799999999999997,
+  "gaps": [
+   0.24
+  ],
+  "worst": -2.1620311737060547,
+  "asr": "Lightoller says they got across without losing a man.",
+  "lp": -0.47464764543942045,
+  "wer": 0.0,
+  "alts": [
+   [
+    12.98,
+    "/home/claude/work/takes/73981760174c12.wav"
+   ],
+   [
+    12.98,
+    "/home/claude/work/takes/f8b73401689d0d.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s09b12.1": {
+  "file": "/home/claude/work/takes/e008a5b36da6e3.wav",
+  "text": "thanks to what Brian had taught him.",
+  "rate": 0.94,
+  "cost": 2.02,
+  "f0": 99.12059026745177,
+  "rng": 15.964944071453726,
+  "wps": 3.846153846153846,
+  "sp": 1.82,
+  "gaps": [],
+  "worst": -0.20055389404296875,
+  "asr": "thanks to what Brian had taught him.",
+  "lp": -0.30014720830050384,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.19,
+    "/home/claude/work/takes/7d57d39940c902.wav"
+   ],
+   [
+    2.19,
+    "/home/claude/work/takes/97074c0399c8d0.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s09b13.0": {
+  "file": "/home/claude/work/takes/731fc4afc4a23c.wav",
+  "text": "One son... was at the wheel.",
+  "rate": 1.0,
+  "cost": 2.81,
+  "f0": 90.64319546742459,
+  "rng": 11.174521963648212,
+  "wps": 3.6585365853658534,
+  "sp": 1.6400000000000001,
+  "gaps": [],
+  "worst": -0.18977420032024384,
+  "asr": "One son was at the wheel.",
+  "lp": -0.33006193935871125,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.81,
+    "/home/claude/work/takes/9b2fdcc1e2be46.wav"
+   ],
+   [
+    2.86,
+    "/home/claude/work/takes/88092ec98568d3.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s09b13.1": {
+  "file": "/home/claude/work/takes/c3bde2acdf0988.wav",
+  "text": "The other... had told him when to turn.",
+  "rate": 0.95,
+  "cost": 1.95,
+  "f0": 92.1593731318163,
+  "rng": 11.570284865191732,
+  "wps": 3.1746031746031744,
+  "sp": 2.52,
+  "gaps": [
+   0.19
+  ],
+  "worst": -2.134080648422241,
+  "asr": "The other had told him when to turn.",
+  "lp": -0.32337993135054904,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.51,
+    "/home/claude/work/takes/414518c20a9357.wav"
+   ],
+   [
+    5.51,
+    "/home/claude/work/takes/9fca417066b8ce.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s10b01.0": {
+  "file": "/home/claude/work/takes/133986ab5910d9.wav",
+  "text": "Then, England. The men on deck see the harbour at Ramsgate.",
+  "rate": 1.04,
+  "cost": 1.18,
+  "f0": 116.55560638215735,
+  "rng": 16.778355589684487,
+  "wps": 3.0386740331491713,
+  "sp": 3.62,
+  "gaps": [],
+  "worst": -0.0894055888056755,
+  "asr": "Then England, the men on deck see the harbor at Ramsgate.",
+  "lp": -0.2328199639039881,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.64,
+    "/home/claude/work/takes/6af7aaa3e1109f.wav"
+   ],
+   [
+    1.86,
+    "/home/claude/work/takes/0ec01dbbcd8168.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s10b01.1": {
+  "file": "/home/claude/work/takes/ca0bc01a9d4df5.wav",
+  "text": "And they do what anybody would do.",
+  "rate": 1.0,
+  "cost": 5.51,
+  "f0": 105.00210050827519,
+  "rng": 20.167156474962,
+  "wps": 3.4653465346534653,
+  "sp": 2.02,
+  "gaps": [
+   0.15
+  ],
+  "worst": -4.672862529754639,
+  "asr": "And they do what anybody would do.",
+  "lp": -0.36904752254486084,
+  "wer": 0.0,
+  "alts": [
+   [
+    6.8,
+    "/home/claude/work/takes/cb05b9b730aefd.wav"
+   ],
+   [
+    9.42,
+    "/home/claude/work/takes/c219aeb45603fa.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s10b02.0": {
+  "file": "/home/claude/work/takes/b31028f988cd73.wav",
+  "text": "They stand up.",
+  "rate": 0.86,
+  "cost": 3.57,
+  "f0": 103.32710346673491,
+  "rng": 19.632893485853618,
+  "wps": 2.205882352941176,
+  "sp": 1.36,
+  "gaps": [
+   0.17,
+   0.12,
+   0.16
+  ],
+  "worst": -0.06582873314619064,
+  "asr": "They stand up.",
+  "lp": -0.4924169438225882,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.57,
+    "/home/claude/work/takes/c9396d9edde3f3.wav"
+   ],
+   [
+    4.16,
+    "/home/claude/work/takes/29b0fa2d5cf31b.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s10b04.0": {
+  "file": "/home/claude/work/takes/2aa200bace370b.wav",
+  "text": "A hundred and thirty people. And she starts to go over.",
+  "rate": 1.1,
+  "cost": 1.7,
+  "f0": 105.40784116978297,
+  "rng": 21.024326007499575,
+  "wps": 3.333333333333333,
+  "sp": 3.3000000000000003,
+  "gaps": [],
+  "worst": -0.16157467663288116,
+  "asr": "130 people, and she starts to go over.",
+  "lp": -0.3434913341815655,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.99,
+    "/home/claude/work/takes/37457b3cad97f3.wav"
+   ],
+   [
+    6.02,
+    "/home/claude/work/takes/6575617e087444.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s10b05.0": {
+  "file": "/home/claude/work/takes/76a262f4cb0642.wav",
+  "text": "Stand upright.",
+  "rate": 0.84,
+  "cost": 3.56,
+  "f0": 104.96438360471537,
+  "rng": 11.97801042176686,
+  "wps": 1.7391304347826084,
+  "sp": 1.1500000000000001,
+  "gaps": [],
+  "worst": -1.6046497821807861,
+  "asr": "Stand upright.",
+  "lp": -0.5886460343996683,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.75,
+    "/home/claude/work/takes/5eeb27fce3350a.wav"
+   ],
+   [
+    4.75,
+    "/home/claude/work/takes/c266d936e6b018.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s10b05.1": {
+  "file": "/home/claude/work/takes/271acfe3e4fbfc.wav",
+  "text": "Lean... to the left.",
+  "rate": 0.86,
+  "cost": 2.96,
+  "f0": 126.8313443009382,
+  "rng": 9.942311029317592,
+  "wps": 3.007518796992481,
+  "sp": 1.33,
+  "gaps": [
+   0.39
+  ],
+  "worst": -0.031046390533447266,
+  "asr": "Lean to the left.",
+  "lp": -0.48454635590314865,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.09,
+    "/home/claude/work/takes/7c78824619102d.wav"
+   ],
+   [
+    3.85,
+    "/home/claude/work/takes/1c5782f42f5d20.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s10b06.0": {
+  "file": "/home/claude/work/takes/32771ac2eb35c6.wav",
+  "text": "Get DOWN!!",
+  "rate": 1.15,
+  "cost": 2.14,
+  "f0": 188.77047497917988,
+  "rng": 16.202529454278285,
+  "wps": 3.0769230769230766,
+  "sp": 0.65,
+  "gaps": [],
+  "worst": -0.12418055534362793,
+  "asr": "Get down!",
+  "lp": -0.5263178547223409,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.14,
+    "/home/claude/work/takes/c9eca13aeb3cdc.wav"
+   ],
+   [
+    2.14,
+    "/home/claude/work/takes/d9b5ecd834a230.wav"
+   ]
+  ],
+  "ntakes": 60
+ },
+ "s10b06.1": {
+  "file": "/home/claude/work/takes/95334035709e46.wav",
+  "text": "Lie DOWN, all of you!!",
+  "rate": 1.08,
+  "cost": 0.86,
+  "f0": 187.146495905104,
+  "rng": 15.474729151780075,
+  "wps": 4.201680672268908,
+  "sp": 1.19,
+  "gaps": [],
+  "worst": -0.03994137793779373,
+  "asr": "Lie down all of you",
+  "lp": -0.22989767044782639,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.92,
+    "/home/claude/work/takes/c47ef5af4dabc0.wav"
+   ],
+   [
+    1.92,
+    "/home/claude/work/takes/d95b4b2add68bf.wav"
+   ]
+  ],
+  "ntakes": 48
+ },
+ "s10b07.0": {
+  "file": "/home/claude/work/takes/1c48fb4d6a1d70.wav",
+  "text": "They drop.",
+  "rate": 0.94,
+  "cost": 5.82,
+  "f0": 93.12889573085343,
+  "rng": 7.626843994730381,
+  "wps": 1.492537313432836,
+  "sp": 1.3399999999999999,
+  "gaps": [
+   0.13
+  ],
+  "worst": -0.009562301449477673,
+  "asr": "They drop.",
+  "lp": -0.7887731989224752,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.82,
+    "/home/claude/work/takes/7f1ecc0c388615.wav"
+   ],
+   [
+    10.24,
+    "/home/claude/work/takes/6258488d89bbf0.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s10b07.1": {
+  "file": "/home/claude/work/takes/17524156e06713.wav",
+  "text": "She... hangs there.",
+  "rate": 0.9,
+  "cost": 5.47,
+  "f0": 96.56614664272684,
+  "rng": 17.203872682826315,
+  "wps": 1.6853932584269662,
+  "sp": 1.78,
+  "gaps": [],
+  "worst": -3.353273391723633,
+  "asr": "She hangs there.",
+  "lp": -0.4729838030678885,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.47,
+    "/home/claude/work/takes/a39ad0e7d71d63.wav"
+   ],
+   [
+    5.47,
+    "/home/claude/work/takes/e24e351b5afd37.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s10b08.0": {
+  "file": "/home/claude/work/takes/ffdb7dbef8fc53.wav",
+  "text": "And slowly... she comes back.",
+  "rate": 0.9,
+  "cost": 3.98,
+  "f0": 86.46700879892593,
+  "rng": 15.211695619888467,
+  "wps": 2.3584905660377355,
+  "sp": 2.12,
+  "gaps": [
+   0.15
+  ],
+  "worst": -0.044792015105485916,
+  "asr": "and slowly, she comes back.",
+  "lp": -0.36721726655960085,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.45,
+    "/home/claude/work/takes/92a03eee50f32d.wav"
+   ],
+   [
+    4.54,
+    "/home/claude/work/takes/39bec15a868f53.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s11b01.0": {
+  "file": "/home/claude/work/takes/83fc2ad46fd2fb.wav",
+  "text": "At the quay, a petty officer helps them off.",
+  "rate": 1.1,
+  "cost": 1.18,
+  "f0": 112.12659617708651,
+  "rng": 16.92736691400323,
+  "wps": 3.321033210332103,
+  "sp": 2.71,
+  "gaps": [],
+  "worst": -0.3127884864807129,
+  "asr": "At the quay, a petty officer helps them off.",
+  "lp": -0.30726134379704795,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.81,
+    "/home/claude/work/takes/1177c607941f6d.wav"
+   ],
+   [
+    10.62,
+    "/home/claude/work/takes/1ad387c6de200f.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b01.1": {
+  "file": "/home/claude/work/takes/00a642353e813f.wav",
+  "text": "Ten. Fifty. A hundred. They keep coming.",
+  "rate": 1.04,
+  "cost": 4.88,
+  "f0": 123.2633140299254,
+  "rng": 21.2704162266462,
+  "wps": 1.9337016574585635,
+  "sp": 3.62,
+  "gaps": [
+   0.13,
+   0.13
+  ],
+  "worst": -0.3061629831790924,
+  "asr": "10. 50. 100. They keep coming.",
+  "lp": -0.4260428226911105,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.88,
+    "/home/claude/work/takes/519ce6c6f7be84.wav"
+   ],
+   [
+    4.98,
+    "/home/claude/work/takes/d8062b51a65a61.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s11b02.0": {
+  "file": "/home/claude/work/takes/f0104ac34741b3.wav",
+  "text": "God's truth, mate! Where DID you put them?",
+  "rate": 1.0,
+  "cost": 1.97,
+  "f0": 192.51752059187058,
+  "rng": 21.772249605199658,
+  "wps": 3.9603960396039604,
+  "sp": 2.02,
+  "gaps": [
+   0.14
+  ],
+  "worst": -0.8084209561347961,
+  "asr": "God's truth mate, where did you put them?",
+  "lp": -0.2903219759464264,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.5,
+    "/home/claude/work/takes/6f9a58890feffb.wav"
+   ],
+   [
+    2.81,
+    "/home/claude/work/takes/e7f73342675265.wav"
+   ]
+  ],
+  "ntakes": 32
+ },
+ "s11b03.0": {
+  "file": "/home/claude/work/takes/40c08293709b1f.wav",
+  "text": "A hundred and twenty seven, brought home.",
+  "rate": 1.04,
+  "cost": 2.87,
+  "f0": 105.64165735225794,
+  "rng": 21.44715639975642,
+  "wps": 3.664921465968586,
+  "sp": 1.9100000000000001,
+  "gaps": [],
+  "worst": -1.7071129083633423,
+  "asr": "127 brought home.",
+  "lp": -0.42008563450404574,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.68,
+    "/home/claude/work/takes/02be971dd976ad.wav"
+   ],
+   [
+    5.68,
+    "/home/claude/work/takes/dfd94918bc177c.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b03.1": {
+  "file": "/home/claude/work/takes/1d2a55fd924232.wav",
+  "text": "He asks to go back for more. They tell him his boat is too slow.",
+  "rate": 1.1,
+  "cost": 1.47,
+  "f0": 111.85089284005261,
+  "rng": 15.05514219201108,
+  "wps": 4.0540540540540535,
+  "sp": 3.7,
+  "gaps": [],
+  "worst": -0.10192283242940903,
+  "asr": "He asks to go back for more. They tell him his boat is too slow.",
+  "lp": -0.2292593853040175,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.47,
+    "/home/claude/work/takes/4f978b410ab701.wav"
+   ],
+   [
+    1.72,
+    "/home/claude/work/takes/797059d33b01af.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b04.0": {
+  "file": "/home/claude/work/takes/655954b5bd50e6.wav",
+  "text": "People like to say he was making up for the Titanic. There's no record that he ever said so.",
+  "rate": 1.04,
+  "cost": 7.7,
+  "f0": 97.67831895767604,
+  "rng": 14.74792223236479,
+  "wps": 4.810126582278482,
+  "sp": 3.9499999999999997,
+  "gaps": [
+   0.18
+  ],
+  "worst": -1.6142323017120361,
+  "asr": "People like to say he was making up for the Titanic. There's no record that he ever said so.",
+  "lp": -0.23731373416052925,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.98,
+    "/home/claude/work/takes/6852347fa495d6.wav"
+   ],
+   [
+    8.18,
+    "/home/claude/work/takes/be09234b2e655e.wav"
+   ],
+   [
+    8.63,
+    "/home/claude/work/takes/8f0af37796db20.wav"
+   ],
+   [
+    8.68,
+    "/home/claude/work/takes/9c29d369a0bf15.wav"
+   ],
+   [
+    14.4,
+    "/home/claude/work/takes/0dc1ee29096258.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b05.0": {
+  "file": "/home/claude/work/takes/46ebd024799cfe.wav",
+  "text": "What we do know is that he'd been on a boat like that before.",
+  "rate": 1.04,
+  "cost": 2.21,
+  "f0": 96.53043488139699,
+  "rng": 16.25544692898398,
+  "wps": 4.62046204620462,
+  "sp": 3.0300000000000002,
+  "gaps": [],
+  "worst": -0.07928244024515152,
+  "asr": "What we do know is that he'd been on a boat like that before",
+  "lp": -0.19807028273741403,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.39,
+    "/home/claude/work/takes/44d421587553b6.wav"
+   ],
+   [
+    4.39,
+    "/home/claude/work/takes/45a5e23084c62e.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b05.1": {
+  "file": "/home/claude/work/takes/388cd3a6117a3e.wav",
+  "text": "And he knew... what to tell them.",
+  "rate": 0.9,
+  "cost": 3.3,
+  "f0": 83.18032217448837,
+  "rng": 10.840346339092655,
+  "wps": 3.626943005181347,
+  "sp": 1.93,
+  "gaps": [
+   0.2
+  ],
+  "worst": -0.16361363232135773,
+  "asr": "and he knew, what to tell them.",
+  "lp": -0.23597191522518793,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.59,
+    "/home/claude/work/takes/1ed5cd9f7d0b64.wav"
+   ],
+   [
+    3.59,
+    "/home/claude/work/takes/be6831df663a24.wav"
+   ]
+  ],
+  "ntakes": 24
+ },
+ "s11b06.0": {
+  "file": "/home/claude/work/takes/db1a382151da46.wav",
+  "text": "Charles Lightoller died in nineteen fifty two.",
+  "rate": 1.1,
+  "cost": 7.17,
+  "f0": 99.97069277057612,
+  "rng": 13.214226303915115,
+  "wps": 3.6458333333333335,
+  "sp": 1.92,
+  "gaps": [],
+  "worst": -4.2575860023498535,
+  "asr": "Charles Lytolar died in 1952.",
+  "lp": -0.5858130346645009,
+  "wer": 0.0,
+  "alts": [
+   [
+    12.29,
+    "/home/claude/work/takes/fa1344fce0408e.wav"
+   ],
+   [
+    12.44,
+    "/home/claude/work/takes/345c998b5adfe8.wav"
+   ],
+   [
+    12.44,
+    "/home/claude/work/takes/69c0f5f772dbbc.wav"
+   ],
+   [
+    12.44,
+    "/home/claude/work/takes/876360c99ea951.wav"
+   ],
+   [
+    16.17,
+    "/home/claude/work/takes/656e463d2d5bd4.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b06.1": {
+  "file": "/home/claude/work/takes/c1c9088941cb8f.wav",
+  "text": "Thirteen years later, his widow, Sylvia, took Sundowner back to Dunkirk.",
+  "rate": 1.1,
+  "cost": 0.85,
+  "f0": 106.95918730024424,
+  "rng": 18.04158227997803,
+  "wps": 2.75,
+  "sp": 4.0,
+  "gaps": [],
+  "worst": -1.271976351737976,
+  "asr": "Thirteen years later, his widow, Sylvia, took Sundowner back to Dunkirk.",
+  "lp": -0.22228334631238664,
+  "wer": 0.0,
+  "alts": [
+   [
+    0.85,
+    "/home/claude/work/takes/df24e20f3fd5f6.wav"
+   ],
+   [
+    15.69,
+    "/home/claude/work/takes/b54e293d3718bd.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s11b06.2": {
+  "file": "/home/claude/work/takes/1589b48bd3df78.wav",
+  "text": "The boat is still here.",
+  "rate": 1.0,
+  "cost": 1.42,
+  "f0": 102.8752980472133,
+  "rng": 15.27895616843053,
+  "wps": 3.225806451612903,
+  "sp": 1.55,
+  "gaps": [],
+  "worst": -0.029702821746468544,
+  "asr": "The boat is still here.",
+  "lp": -0.38388967514038086,
+  "wer": 0.0,
+  "alts": [
+   [
+    1.51,
+    "/home/claude/work/takes/b6b4ac141f403d.wav"
+   ],
+   [
+    1.51,
+    "/home/claude/work/takes/cf5e0a7a1886b4.wav"
+   ]
+  ],
+  "ntakes": 10
+ },
+ "s11b07.0": {
+  "file": "/home/claude/work/takes/0ae13d2c442301.wav",
+  "text": "If you'd been on that deck, and you saw home...",
+  "rate": 1.0,
+  "cost": 2.1,
+  "f0": 100.33207847339347,
+  "rng": 14.204110372724088,
+  "wps": 3.597122302158273,
+  "sp": 2.7800000000000002,
+  "gaps": [],
+  "worst": -0.041556358337402344,
+  "asr": "if you'd been on that deck and you saw home.",
+  "lp": -0.31556816498438517,
+  "wer": 0.0,
+  "alts": [
+   [
+    2.1,
+    "/home/claude/work/takes/ab95ed5ed4ca36.wav"
+   ],
+   [
+    11.43,
+    "/home/claude/work/takes/78ac7aba4dd944.wav"
+   ],
+   [
+    11.43,
+    "/home/claude/work/takes/c2af67ccc0ed07.wav"
+   ],
+   [
+    14.78,
+    "/home/claude/work/takes/5b19d8cb399b23.wav"
+   ],
+   [
+    14.78,
+    "/home/claude/work/takes/601677227384ce.wav"
+   ]
+  ],
+  "ntakes": 20
+ },
+ "s11b07.1": {
+  "file": "/home/claude/work/takes/82553bece9b8ab.wav",
+  "text": "would you have stayed down?",
+  "rate": 0.92,
+  "cost": 2.98,
+  "f0": 102.96326831803914,
+  "rng": 15.957296132476953,
+  "wps": 4.065040650406504,
+  "sp": 1.23,
+  "gaps": [],
+  "worst": -0.02139759063720703,
+  "asr": "would you have stayed down?",
+  "lp": -0.4208639727698432,
+  "wer": 0.0,
+  "alts": [
+   [
+    3.48,
+    "/home/claude/work/takes/2c48fda5b951e4.wav"
+   ],
+   [
+    3.48,
+    "/home/claude/work/takes/f592b75f6b2b6e.wav"
+   ]
+  ],
+  "ntakes": 28
+ },
+ "s09b06.1": {
+  "file": "/home/claude/work/takes/62b097a5be95e5.wav",
+  "text": "Stand by.",
+  "rate": 0.93,
+  "cost": 4.66,
+  "f0": 113.33496461671635,
+  "rng": 12.463463238765959,
+  "wps": 2.3255813953488373,
+  "sp": 0.86,
+  "gaps": [],
+  "worst": -0.8756342530250549,
+  "asr": "Stand by.",
+  "lp": -0.9105666478474935,
+  "wer": 0.0,
+  "alts": [
+   [
+    4.66,
+    "/home/claude/work/takes/9a23f7582532b4.wav"
+   ],
+   [
+    5.37,
+    "/home/claude/work/takes/8bd97b81a83b89.wav"
+   ],
+   [
+    14.8,
+    "/home/claude/work/takes/863d62d3b325a5.wav"
+   ],
+   [
+    14.8,
+    "/home/claude/work/takes/e07037dc6e33d2.wav"
+   ],
+   [
+    17.7,
+    "/home/claude/work/takes/059ea6b7607896.wav"
+   ]
+  ],
+  "ntakes": 48
+ },
+ "s05b04.2": {
+  "file": "/home/claude/work/takes/26b9127ba6c65a.wav",
+  "text": "And the company still never gives him a ship of his own.",
+  "rate": 1.16,
+  "cost": 2.85,
+  "f0": 107.83846266708542,
+  "rng": 20.20889417723431,
+  "wps": 5.286343612334802,
+  "sp": 2.27,
+  "gaps": [],
+  "worst": -0.10115642845630646,
+  "asr": "And the company still never gives him a ship of his own.",
+  "lp": -0.23265149910002947,
+  "wer": 0.0,
+  "alts": [
+   [
+    7.22,
+    "/home/claude/work/takes/4404abb42f12b9.wav"
+   ],
+   [
+    10.39,
+    "/home/claude/work/takes/650320c57830a1.wav"
+   ]
+  ],
+  "ntakes": 8
+ },
+ "s02b06.2": {
+  "file": "/home/claude/work/takes/8c3425e3439171.wav",
+  "text": "It lands upside down.",
+  "rate": 1.04,
+  "cost": 5.39,
+  "f0": 95.39350092149864,
+  "rng": 18.66152428161542,
+  "wps": 2.5974025974025974,
+  "sp": 1.54,
+  "gaps": [],
+  "worst": -3.1225335597991943,
+  "asr": "It lands upside down.",
+  "lp": -0.49650705605745316,
+  "wer": 0.0,
+  "alts": [
+   [
+    5.39,
+    "/home/claude/work/takes/b61539f074d0ac.wav"
+   ],
+   [
+    6.17,
+    "/home/claude/work/takes/4975a32e0707dd.wav"
+   ]
+  ],
+  "ntakes": 12
+ }
+}

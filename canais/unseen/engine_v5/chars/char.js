@@ -1,5 +1,5 @@
 // Character runtime. Everything is a pure function of time: call c.update(t) in any order, from any process.
-import * as T from 'three';import{GLTFLoader}from'three/examples/jsm/loaders/GLTFLoader.js';import{makeMaterial,LOOK,furDepth}from'./materials.js';export{LOOK};import{POSES2,pairHug}from'./poses.js';import*as CT from'./contacts.js';
+import * as T from 'three';import{GLTFLoader}from'three/examples/jsm/loaders/GLTFLoader.js';import{makeMaterial,LOOK,furDepth}from'./materials.js';export{LOOK};import{POSES2,pairHug,SHAPE_OF,climbY}from'./poses.js';import*as CT from'./contacts.js';
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),Q=()=>new T.Quaternion(),PI=Math.PI,D2=PI/180;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a||1e-9));return x*x*(3-2*x)},mix=(a,b,u)=>a+(b-a)*u,sin=Math.sin,cos=Math.cos;
 const h1=n=>{const s=sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)},n1=(s,t)=>{const i=Math.floor(t),f=t-i,u=f*f*(3-2*f);return(mix(h1(i+s*57.3),h1(i+1+s*57.3),u)-.5)*2};
@@ -30,7 +30,7 @@ export const POSES={
  write:(t,c,o)=>{const l=(t*.35+c.seed)%1,ln=l<.88?l/.88:1-(l-.88)/.12,s=l<.88?1:0,tb=(o.table??.76);const y=(tb-c.shY(o.seat??.46)+.035)/c.arm;return{hip:[0,(o.seat??.46)-c.hipRest+.085,-.02],abs:1,sp:[.27,-.06,.03],hd:[.20,.06,.06],hR:[-.16+.20*(1-ln)-.0,y+s*.004*sin(t*31),.60+.010*sin(t*23)*s],hL:[.02,y,.58],eR:.55,eL:.6,wR:[-.05+.06*sin(t*23)*s,-.35,.05*sin(t*17)*s],wL:[-.1,-.3,0],cR:.62,iR:.45,tR:.7,cL:.14,shf:[.2,.2],st:[.13,.38,.34,.12,-.12],kn:.14,sway:.2,locked:1}},
  kneel:()=>({hip:[0,-.42,-.02],sp:[.10,0,0],st:[.10,.28,-.30,.05,-.05],hL:[.05,-.72,.42],hR:[.17,-.90,.1]}),
 };
-Object.assign(POSES,POSES2);export{pairHug};export*from'./contacts.js';
+Object.assign(POSES,POSES2);export{pairHug,climbY};export*from'./contacts.js';
 /* ---------------- emotions: face morph weights + body tint ---------------- */
 export const EMO={// weight 1 = small and true, 1.5 = broad
  neutral:{m:{}},
@@ -71,9 +71,9 @@ const cache={};
 export async function loadChar(id,o={}){const url=(o.base??'out/')+id+'.glb'+(o.bust?'?'+Math.random():'');if(!cache[url])cache[url]=fetch(url).then(r=>r.arrayBuffer());
  const g=await new GLTFLoader().parseAsync((await cache[url]).slice(0),'');return new Char(id,g,o)}
 export async function loadRaw(url){const g=await new GLTFLoader().loadAsync(url);prep(g);return g}
-function prep(g){g.scene.traverse(o=>{if(o.isMesh){o.material=makeMaterial(o.material);if(['cloth','hair','hoodUp','hoodDown','fur','hat'].includes(o.name))furDepth(o);o.castShadow=o.receiveShadow=true;o.frustumCulled=false;if(o.name=='eyes'||o.name=='mouth')o.castShadow=false;if(['hat','hoodUp','mittens'].includes(o.name))o.visible=false}})}
+function prep(g){g.scene.traverse(o=>{if(o.isMesh){o.material=makeMaterial(o.material);if(['cloth','hair','hoodUp','hoodDown','fur','hat'].includes(o.name))furDepth(o);o.castShadow=o.receiveShadow=true;o.frustumCulled=false;if(o.name=='eyes'||o.name=='mouth')o.castShadow=false;if(['hat','hoodUp','mittens','lifebelt','webbing'].includes(o.name))o.visible=false}})}
 export class Char{
- constructor(id,g,o){prep(g);this.id=id;this.group=g.scene;this.seed=o.seed??[...id].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7)%97;this.scale=o.scale??1;g.scene.scale.setScalar(this.scale);
+ constructor(id,g,o){prep(g);this.id=id;this.group=g.scene;this.seed=o.seed??([...id].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7)%97+97)%97;this.scale=o.scale??1;g.scene.scale.setScalar(this.scale);
   const m=this.meta=g.scene.userData.kind!==undefined?g.scene.userData:g.asset.extras;this.B={};this.J={};this.M=[];
   g.scene.updateMatrixWorld(true);g.scene.traverse(b=>{if(b.isBone||b.name=='Root'||(!b.isMesh&&b.parent&&this.B[b.parent.name])){this.B[b.name]=b}if(b.morphTargetInfluences)this.M.push(b);if(b.isMesh)this[b.name+'Mesh']=b});
   for(const k in this.B){this.J[k]=V().setFromMatrixPosition(this.B[k].matrixWorld).divideScalar(this.scale)}
@@ -83,20 +83,23 @@ export class Char{
    for(const F of['index','middle','ring','pinky','thumb'])for(let i=1;i<4;i++){const j=J[`${F}_0${i}_${s}`],nx=i<3?J[`${F}_0${i+1}_${s}`]:null,d=nx?nx.clone().sub(j):j.clone().sub(J[`${F}_0${i-1}_${s}`]);const p=F=='thumb'?pn.clone().multiplyScalar(.55).add(J['pinky_01_'+s].clone().sub(J['index_01_'+s]).normalize().multiplyScalar(.8)):pn;this.rest[s][F+i]=d.clone().cross(p).normalize()}
    {const md=J['middle_02_'+s].clone().sub(J['middle_01_'+s]).normalize(),pj=v=>v.clone().addScaledVector(pn,-v.dot(pn)).normalize(),m0=pj(md);for(const F of['index','ring','pinky']){const d=pj(J[`${F}_02_${s}`].clone().sub(J[`${F}_01_${s}`]));this.rest[s][F+'S']=[d.clone().cross(m0).normalize(),Math.acos(cl(d.dot(m0),-1,1))]}const td=J['thumb_02_'+s].clone().sub(J['thumb_01_'+s]).normalize();this.rest[s].thumbS=td.clone().cross(md).normalize()}}
   this.arm=this.rest.l.lu+this.rest.l.lf;this.hW=this.J.thigh_l.x;this.legK=(this.rest.l.ltu+this.rest.l.ltf)/this.k/.86;
-  this.sock={};for(const s of['l','r']){const q=new T.Object3D(),f=J['middle_01_'+s].clone().sub(J['hand_'+s]);q.position.copy(f).multiplyScalar(.98).addScaledVector(this.rest[s].palm,.030*this.k);const y=J['index_01_'+s].clone().sub(J['pinky_01_'+s]).normalize(),z=this.rest[s].palm.clone().addScaledVector(y,-this.rest[s].palm.dot(y)).normalize(),x=y.clone().cross(z);q.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(x,y,z));this.B['hand_'+s].add(q);this.sock[s=='l'?'L':'R']=q;const pi=new T.Object3D(),tb=V(...m.tips['index_03_'+s]);pi.position.copy(tb).multiplyScalar(.75).addScaledVector(this.rest[s].palm,.007*this.k);pi.quaternion.copy(q.quaternion);this.B['index_03_'+s].add(pi);this.sock[s=='l'?'Lp':'Rp']=pi}{const q=new T.Object3D();q.position.copy(this.face('eyes'));this.B.head.add(q);this.sock.face=q}for(const s of['l','r']){const q=new T.Object3D();this.B['hand_'+s].add(q);this.sock[s=='l'?'Lc':'Rc']=q}
+  this.sock={};for(const s of['l','r']){const q=new T.Object3D(),f=J['middle_01_'+s].clone().sub(J['hand_'+s]);q.position.copy(f).multiplyScalar(.98).addScaledVector(this.rest[s].palm,.030*this.k);const y=J['index_01_'+s].clone().sub(J['pinky_01_'+s]).normalize(),z=this.rest[s].palm.clone().addScaledVector(y,-this.rest[s].palm.dot(y)).normalize(),x=y.clone().cross(z);q.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(x,y,z));this.B['hand_'+s].add(q);this.sock[s=='l'?'L':'R']=q;const pi=new T.Object3D(),tb=V(...m.tips['index_03_'+s]);pi.position.copy(tb).multiplyScalar(.75).addScaledVector(this.rest[s].palm,.007*this.k);pi.quaternion.copy(q.quaternion);this.B['index_03_'+s].add(pi);this.sock[s=='l'?'Lp':'Rp']=pi}{const q=new T.Object3D();q.position.copy(this.face('eyes'));this.B.head.add(q);this.sock.face=q}{const q=new T.Object3D(),L=this.J.eyeL,R=this.J.eyeR,e=L.x-R.x;q.position.copy(this.face('mouth')).add(V(0,-.06*e,.02*e));this.B.head.add(q);this.sock.mouth=q}for(const s of['l','r']){const q=new T.Object3D();this.B['hand_'+s].add(q);this.sock[s=='l'?'Lc':'Rc']=q}
   this.tr={pose:[{t:-1e9,name:'idle',o:{},blend:1}],emo:[{t:-1e9,name:'neutral',w:0,blend:1}],look:[{t:-1e9,at:null,blend:1}]};this.vis=[];this.path([{t:0,x:0,z:0,yaw:0}]);this.W={}}
  /* ---- directing API (declare once, any order) ---- */
  _k(n,k){this.tr[n].push(k);this.tr[n].sort((a,b)=>a.t-b.t);return this}
- pose(name,o={}){return this._k('pose',{t:o.t??-1e8,name,o,blend:o.blend??.7})}
+ pose(name,o={}){const A=SHAPE_OF[name]?.(o)||{};for(const S of['L','R']){if(A[S]){this.shape(S,A[S],{t:o.t,blend:(o.blend??.7)*.8});this.shp[S].forEach(k=>{if(k.t==(o.t??-1e8))k.auto=1});(this._as??={})[S]=1}else if(this._as?.[S])this.shape(S,null,{t:o.t,blend:(o.blend??.7)*.6})}return this._k('pose',{t:o.t??-1e8,name,o,blend:o.blend??.7})}
  emotion(name,w=1,o={}){return this._k('emo',{t:o.t??-1e8,name,w,blend:o.blend??.45})}
  setEmotion(name,w=1){this.tr.emo=[this.tr.emo[0]];return this.emotion(name,w)}
- setPose(name,o={}){this.tr.pose=[this.tr.pose[0]];return this.pose(name,o)}
+ setPose(name,o={}){this.tr.pose=[this.tr.pose[0]];for(const S in this._as||{})this.shp[S]=[];this._as=null;return this.pose(name,o)}
  look(at,o={}){return this._k('look',{t:o.t??-1e8,at,blend:o.blend??.5,w:o.w??1})}
  speak(list,o={}){const t0=o.t0??o.t??0;this.vis.push(...list.map(v=>({t:v.t+t0,v:VIS[v.viseme]??v.viseme,w:v.weight??1})));this.vis.sort((a,b)=>a.t-b.t);return this}
  hat(on=true){if(this.hatMesh)this.hatMesh.visible=on;this.hatOn=on;return this}
  /* bennett_small: the toe that shows through the hole in the slipper; false = torn off slipper stays closed and dark */
  toe(on=true){if(this.toeMesh)this.toeMesh.visible=on;return this}
  hood(on=true){for(const[n,v]of[['hoodUpMesh',on],['hoodDownMesh',!on],['braidsMesh',!on]])if(this[n])this[n].visible=v;this.hooded=on&&!!this.hoodUpMesh;return this}
+ /* cork lifebelt (light12, crew*) and web belt with pouches (soldier*): plain switches */
+ lifebelt(on=true){if(this.lifebeltMesh)this.lifebeltMesh.visible=on;return this}
+ webbing(on=true){if(this.webbingMesh)this.webbingMesh.visible=on;return this}
  mittens(on=true){if(this.mittensMesh)this.mittensMesh.visible=on;this.mittOn=on;return this}
  /* tight grips (optional). grip('R','cup'|'rifle'|'tool'|'needle'|'pencil'|'book'|'flap'|{r}|null,{t,blend}): fingers close until they touch an object of that size.
     hold(side,obj,{grip:'cup'}) also seats the object against the palm. Keyed like pose(); null opens the hand again */
@@ -232,7 +235,7 @@ export class Char{
   for(const S of['L','R']){const s=S=='L'?'l':'r',o=this.sock[S+'c'];if(!o.children.length)continue;const A=this._fshape(S,t,D,X)||{f:SHAPES.pinch.f,th:SHAPES.pinch.th},q=this._tip(s,0,A.f[0]).add(this._tip(s,4,A.th)).multiplyScalar(.5),y=this._pax(s,q),z=this.rest[s].palm.clone().addScaledVector(y,-this.rest[s].palm.dot(y)).normalize(),x=y.clone().cross(z);o.position.copy(q);o.quaternion.setFromRotationMatrix(new T.Matrix4().makeBasis(x,y,z))}
   // skirt / coat tails
   if(B.sk0a){const ip=D.pelvis.clone().invert(),Lb=J.sk0a.y-J.sk0b.y,lagX=-cl(r.a*.05,-.12,.12);const K=['l','r'].map(s=>{const a=X['calf_'+s].clone().sub(X['thigh_'+s]).applyQuaternion(ip),b=X['foot_'+s].clone().sub(X['calf_'+s]).applyQuaternion(ip),R=R_[s];return{ay:a.y/R.ltu,by:b.y/R.ltf,a:[a.x-R.tu.x*.6,a.z-R.tu.z],b:[b.x-R.tf.x,b.z-R.tf.z],lt:R.ltu,lf:R.ltf}});
-   const SA=[],SB=[],SC=[];for(let i=0;i<8;i++){const f=i/8*2*PI,dx=sin(f),dz=cos(f);const zf=sm(.05,.55,Math.abs(dz)),sh_=(this.meta.hem??0)>this.hipRest*.80?.42*(1-lg)+.001:1;let hx=0,hz=0,gx=0,gz=0,uy=0,ug=0,lfm=0;for(let j=0;j<2;j++){const q=K[j],sd=j?-1:1,ax=q.a[0]/q.lt,az=q.a[1]/q.lt,lf=az>0?sm(.9,1.5,Math.acos(cl(-q.ay,-1,1)))*(dz>-.2?1:0):0,lfm_=(lfm=Math.max(lfm,lf)),w=mix(.60+.40*cl(dx*sd*1.8,-1,1),1,lf),bx=q.b[0]/q.lf,bz=q.b[1]/q.lf;if(ax*dx>0&&Math.abs(ax*dx*w)>Math.abs(hx))hx=ax*Math.abs(dx)*w;if((az*dz>0||lf>0)&&Math.abs(az*w)>Math.abs(hz)){hz=az*mix(zf,1,lf)*w;uy=(q.ay)*lf}if(bx*dx>0&&Math.abs(bx*dx*w)>Math.abs(gx))gx=bx*Math.abs(dx)*w;if(bz*dz>0&&Math.abs(bz*w)>Math.abs(gz))gz=bz*mix(zf,1,lf)*w}
+   const SA=[],SB=[],SC=[];for(let i=0;i<8;i++){const f=i/8*2*PI,dx=sin(f),dz=cos(f);const zf=sm(.05,.55,Math.abs(dz)),sh_=(this.meta.hem??0)>this.hipRest*.80?(this.hemK??.80)*(1-lg)+.001:1;let hx=0,hz=0,gx=0,gz=0,uy=0,ug=0,lfm=0;for(let j=0;j<2;j++){const q=K[j],sd=j?-1:1,ax=q.a[0]/q.lt,az=q.a[1]/q.lt,lf=az>0?sm(.9,1.5,Math.acos(cl(-q.ay,-1,1)))*(dz>-.2?1:0):0,lfm_=(lfm=Math.max(lfm,lf)),w=mix(.60+.40*cl(dx*sd*1.8,-1,1),1,lf),bx=q.b[0]/q.lf,bz=q.b[1]/q.lf;if(ax*dx>0&&Math.abs(ax*dx*w)>Math.abs(hx))hx=ax*Math.abs(dx)*w;if((az*dz>0||lf>0)&&Math.abs(az*w)>Math.abs(hz)){hz=az*mix(zf,1,lf)*w;uy=(q.ay)*lf}if(bx*dx>0&&Math.abs(bx*dx*w)>Math.abs(gx))gx=bx*Math.abs(dx)*w;if(bz*dz>0&&Math.abs(bz*w)>Math.abs(gz))gz=bz*mix(zf,1,lf)*w}
      {const fz=Math.max(Math.abs(K[0].a[1])/K[0].lt*(dx>0?1:.3),Math.abs(K[1].a[1])/K[1].lt*(dx<0?1:.3));hx+=dx*fz*.20*(1-p.abs)}const wv=amp*.045*sin(2*PI*ph-1.1+f),ez=(1-p.abs)*(dz>-.4?.04:.015);hx=hx*1.1+dx*(ez+wv*.6);hz=hz*1.12+dz*(ez+wv*.6)+lagX*.8+.008*sin(t*.8);gx=gx*.8+dx*(wv*1.4+.01);gz=gz*(uy?1:.8)+dz*(wv*1.4+.01)+lagX*1.5;if(sh_<1){hx*=sh_;hz*=sh_;gx*=sh_;gz*=sh_;if(uy>0)uy=0}
      let af=1-lfm*mix(.24,.04,p.abs)*(1-Math.pow(cl(dz),1.3))*(1-lg);
      const tilt=(x,z,up,min)=>{let m=Math.hypot(x,z);if(m<1e-4&&!(min>0))return[[0,0],0];let g=up>-.35&&up!=0?Math.atan2(m,-up)+.20*p.abs*sm(.02,.34,up):Math.asin(cl(m,0,.99));if(min>g){const f_=sm(0,1,(min-g)/.4);x=mix(x/(m||1),dx,f_);z=mix(z/(m||1),dz,f_);m=Math.hypot(x,z)||1;g=min}return[[x/m*g*af,z/m*g*af],g*af]};
@@ -246,14 +249,14 @@ export class Char{
   B.pelvis.position.copy(X.pelvis);
   // eyes: gaze direction in head space
   const sac=i=>{const T_=.9+h1(s0)*.4,q=t/T_,k0=Math.floor(q),f=q-k0,e=sm(0,.06,f);return mix(h1(k0*7.7+i*31+s0)-.5,h1((k0+1)*7.7+i*31+s0)-.5,0)*0+mix(h1((k0-1)*7.7+i*31+s0),h1(k0*7.7+i*31+s0),e)*2-1};
-  const hq=D.head.clone().invert(),G=V(0,0,1).applyQuaternion(eul(eP,eY,0).premultiply(this._B0||Q())).applyQuaternion(hq);let gy=cl(Math.atan2(G.x,G.z)+em.gaze[0]+sac(1)*.018,-.60,.60),gp=cl(-Math.asin(cl(G.y,-1,1))+em.gaze[1]+sac(2)*.010,-.36,.46);
+  const hq=D.head.clone().invert(),G=V(0,0,1).applyQuaternion(eul(eP,eY,0).premultiply(this._B0||Q())).applyQuaternion(hq);let gy=cl(Math.atan2(G.x,G.z)+em.gaze[0]+sac(1)*.018,-.60,.60),gp=cl(-Math.asin(cl(G.y,-1,1))+em.gaze[1]+sac(2)*.010,-.36,.46);{let lk=null;for(const q of this.tr.look)if(q.t<=t)lk=q.at;if(!lk)gp=mix(gp,em.gaze[1]+.03,Math.max(.9*lg,.6*L))}/* nothing to look at: bent or lying heads look straight ahead of the face */
   // both eyes converge on one point in space
   {const L=J.eyeL,R=J.eyeR,md=L.clone().add(R).multiplyScalar(.5),P=V(0,0,1).applyQuaternion(eul(gp,gy,0)).multiplyScalar(Math.max(.28,eD)).add(md);for(const[n,e]of[['eyeL',L],['eyeR',R]]){const d=P.clone().sub(e);B[n].quaternion.copy(eul(-Math.atan2(d.y,Math.hypot(d.x,d.z))+(this.gaze??this.meta.gaze??.06),Math.atan2(d.x,d.z)+(n=='eyeL'?1:-1)*(this.meta.gazeX??0),0))}}
   // face
   const m={},A=(n,w)=>{if(w)m[n]=(m[n]||0)+w};const mouthDamp=1-.55*spk;for(const n in em.m)if(n!='lid')A(n,em.m[n]*(/smile|frown|MM|AA|EE|stretch|sneer/.test(n)?(n=='AA'||n=='MM'||n=='EE'?1-spk:mouthDamp):1));for(const n in sp.w)A(n,sp.w[n]*({AA:.66,OO:.68,L:.85}[n]??1));
   A('browUpL',spk*.16*Math.max(0,n1(s0+21,t*1.4)));A('browUpR',spk*.16*Math.max(0,n1(s0+22,t*1.4)));A('browUpL',cl(-gp*.6,0,.3));A('browUpR',cl(-gp*.6,0,.3));
   if(fx.cough)A('AA',fx.cough*.8);if(fx.laugh){A('smile',fx.laugh);A('AA',fx.laugh*.30*(.6+.4*sin(t*29)));A('squint',fx.laugh*.5)}if(fx.cry){A('browSad',fx.cry*.26);A('frown',fx.cry*.14);A('squint',fx.cry*.10)}
-  let bl=cl(this.lid??this.meta.lid??.10)+(em.m.lid||0)+cl(gp*.62,-.16,.30)-.10*(em.m.wide||0);const bk=this._blink(t);for(const s of['L','R']){const b=cl(Math.max(mix(bl,1,bk),fx.eyes));m['blink'+s]=b;m['mid'+s]=4*b*(1-b)}A('wide',cl(-gp*1.6-.1,0,.5));if(m.wide)m.wide*=1-bk;if(m.squint)m.squint*=1-bk;if(this.hatOn)m.hat=1;if(this.wearV)m.wear=this.wearV;if(this.override)Object.assign(m,this.override);
+  let bl=cl(this.lid??this.meta.lid??.10)+(em.m.lid||0)+cl(gp*.62,-.16,.30)-.10*(em.m.wide||0);const bk=this._blink(t);for(const s of['L','R']){const b=cl(Math.max(mix(bl,1,bk),fx.eyes));m['blink'+s]=b;m['mid'+s]=4*b*(1-b)}A('wide',cl(-gp*1.6-.1,0,.5));if(m.wide)m.wide*=1-bk;if(m.squint)m.squint*=1-bk;if(bk>.01){if(m.browSad)m.browSad*=1-.6*bk;if(m.browUpL)m.browUpL*=1-.6*bk;if(m.browUpR)m.browUpR*=1-.6*bk}if(this.hatOn)m.hat=1;if(this.wearV)m.wear=this.wearV;if(this.override)Object.assign(m,this.override);
   this._tears(t,fx,D,X);
   for(const M of this.M){const d=M.morphTargetDictionary,I=M.morphTargetInfluences;for(const n in d)I[d[n]]=cl(m[n]||0,0,1.5)}
   this.D=D;this.X=X;this.group.updateMatrixWorld(true);this._ut=t;if(this.capo)CT._cap(this,t);return this}

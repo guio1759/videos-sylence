@@ -1,0 +1,892 @@
+{
+ "title": "He Survived the Titanic. Then He Sailed Into Dunkirk.",
+ "end_card": "Based on Charles Lightoller's testimony (1912), memoir (1935) and talks (1942, 1950). Dialogue adapted; some lines and gestures dramatised. AI voices.",
+ "scenes": [
+  {
+   "id": "s01",
+   "set": "deep",
+   "state": "pinned",
+   "desc": "COLD OPEN. Underwater, blue-black, the last ship lights still glow. Terror, then a promise.",
+   "beats": [
+    {
+     "id": "s01b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Charles Lightoller is underwater, pinned to the sinking Titanic.",
+     "action": "First frame: his face, eyes open, bubbles, his back flat against a steel grating, water rushing past him into the shaft.",
+     "hold": 0.35
+    },
+    {
+     "id": "s01b02",
+     "kind": "silent",
+     "speaker": null,
+     "text": null,
+     "action": "He pushes with both arms. Nothing. Hair, sweater and lifebelt stream toward the grating. Lights flicker.",
+     "hold": 2.2
+    },
+    {
+     "id": "s01b03",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "If he gets loose, thirty men will live or die tonight by what he tells them to do.",
+     "action": "Close on eyes; a stream of silver bubbles climbs past his cheek.",
+     "hold": 0.35
+    },
+    {
+     "id": "s01b04",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "And twenty eight years later, he'll do it again. In a war. On his own small yacht, with a hundred and thirty people aboard.",
+     "action": "Hard cut to 1940 day: the packed deck of Sundowner from above, helmets everywhere, the old Lightoller at the wheelhouse.",
+     "hold": 0.3,
+     "set_override": "yacht",
+     "state_override": "channel_home"
+    },
+    {
+     "id": "s01b05",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Two boats. The same danger. If the men move, everybody drowns.",
+     "action": "Match cut: 1912 hull with standing men / 1940 deck heeling. Then black, small title.",
+     "hold": 1.6
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "set": "boatdeck",
+   "state": "night",
+   "desc": "Titanic boat deck, about 2 a.m., list and slope growing. Brisk, cold light from portholes and lamps.",
+   "beats": [
+    {
+     "id": "s02b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Twenty minutes earlier. Lightoller is thirty eight, the Titanic's second officer, loading lifeboats in a sweater he pulled on over his pyjamas.",
+     "action": "He hands a woman (seen from behind) over the gap; whistle in his teeth; pyjama collar visible.",
+     "hold": 0.3
+    },
+    {
+     "id": "s02b02",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "His rule is women and children only. He holds to it, even when seats go down empty.",
+     "action": "The boat goes down on its falls; we see empty benches; he sees them too.",
+     "hold": 0.5
+    },
+    {
+     "id": "s02b03",
+     "kind": "line",
+     "speaker": "wilde",
+     "text": "You go with her, Lightoller.",
+     "action": "Chief Officer Wilde, greatcoat and cap, hand on his shoulder, nods at the last boat.",
+     "hold": 0.4
+    },
+    {
+     "id": "s02b04",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "Not damn likely.",
+     "action": "He has one foot in the boat. He jumps back on deck. Half a smile, gone at once.",
+     "hold": 0.6
+    },
+    {
+     "id": "s02b05",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "He never called it courage. Just an impulse.",
+     "action": "He is already looking up at the roof.",
+     "hold": 0.3
+    },
+    {
+     "id": "s02b06",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "The last boats are tied to a roof. They push one off. It lands upside down.",
+     "action": "Two men shove Collapsible B off the officers' quarters; it slides and slaps over.",
+     "hold": 0.7
+    },
+    {
+     "id": "s02b07",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Then the sea comes over the bridge, and he dives.",
+     "action": "Green water climbs the deck to his shoes. He looks at the sea, breathes in, dives.",
+     "hold": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "set": "deep",
+   "state": "pinned",
+   "desc": "Return to the cold open, now we know where he is.",
+   "beats": [
+    {
+     "id": "s03b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "The water is below freezing. He says it felt like a thousand knives.",
+     "action": "Impact, white bubbles, his face tightens.",
+     "hold": 0.4
+    },
+    {
+     "id": "s03b02",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Then the ship breathes in. The sea is pouring down an air shaft, and it takes him along.",
+     "action": "The current turns him and slams him on the grating.",
+     "hold": 0.4
+    },
+    {
+     "id": "s03b03",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Under him, the shaft drops almost a hundred feet. All that's holding him is a sheet of wire.",
+     "action": "Camera inside the shaft looking up: his silhouette on the mesh, the black drop below. The wire bends.",
+     "hold": 0.7
+    },
+    {
+     "id": "s03b04",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "It was against this grating that I was sucked by the water, and held there.",
+     "action": "Voice over, sworn testimony. His hand lets go of the wire: he is close to giving up.",
+     "hold": 0.5,
+     "offscreen": true
+    },
+    {
+     "id": "s03b05",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Then, somewhere deep in the ship, the air lets go.",
+     "action": "A glow and a rumble rise in the shaft.",
+     "hold": 0.3
+    },
+    {
+     "id": "s03b06",
+     "kind": "silent",
+     "speaker": null,
+     "text": null,
+     "action": "A wall of bubbles hits him from below and throws him up through the dark.",
+     "hold": 2.4
+    },
+    {
+     "id": "s03b07",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "He comes up beside a boat. The one he pushed off the roof.",
+     "action": "He breaks the surface, gasps, hand slaps wet planks.",
+     "hold": 0.5,
+     "set_override": "nightsea",
+     "state_override": "sinking"
+    },
+    {
+     "id": "s03b08",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Then a funnel falls. It misses him by inches. The wave throws the boat clear of the ship.",
+     "action": "The huge funnel leans, sparks, comes down; the wave lifts hull and men.",
+     "hold": 0.8,
+     "set_override": "nightsea",
+     "state_override": "sinking"
+    },
+    {
+     "id": "s03b09",
+     "kind": "silent",
+     "speaker": null,
+     "text": null,
+     "action": "The lights go out. The stern stands against the stars and slides down. Silence.",
+     "hold": 3.6,
+     "set_override": "nightsea",
+     "state_override": "lights_out"
+    },
+    {
+     "id": "s03b10",
+     "kind": "line",
+     "speaker": "crew1",
+     "text": "She's gone.",
+     "action": "Barely a whisper, a stoker's face lit by stars.",
+     "hold": 1.2,
+     "set_override": "nightsea",
+     "state_override": "lights_out"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "set": "nightsea",
+   "state": "starlight",
+   "desc": "The upturned boat. Sea like glass, no moon, thousands of stars and their reflections. The centre of the film.",
+   "beats": [
+    {
+     "id": "s04b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "About thirty men are crowded onto the bottom of an upturned boat. It's flat, it's wet, and it's slowly sinking under them.",
+     "action": "High shot: a tiny dark raft of men in a sky of stars. Then feet on planks, water over the soles.",
+     "hold": 0.5
+    },
+    {
+     "id": "s04b02",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Nobody's in charge. Then somebody recognises his voice.",
+     "action": "Faces turn toward Lightoller, who is climbing to the front.",
+     "hold": 0.3
+    },
+    {
+     "id": "s04b03",
+     "kind": "line",
+     "speaker": "crew1",
+     "text": "We will all obey what the officer orders.",
+     "action": "A stoker, teeth chattering, to the others.",
+     "hold": 0.4
+    },
+    {
+     "id": "s04b04",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "How many are there of us on this boat?",
+     "action": "Quiet, practical.",
+     "hold": 0.3
+    },
+    {
+     "id": "s04b05",
+     "kind": "line",
+     "speaker": "crew2",
+     "text": "Thirty, sir.",
+     "action": "From the back.",
+     "hold": 0.6
+    },
+    {
+     "id": "s04b06",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "A swell is coming. One wave from the side, and they all go in.",
+     "action": "He feels it through his feet before he sees the stars bend in the water.",
+     "hold": 0.4
+    },
+    {
+     "id": "s04b07",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "Stand up. Two by two. Face the bow.",
+     "action": "They get up, holding each other's shoulders.",
+     "hold": 0.5
+    },
+    {
+     "id": "s04b08",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "Lean to the right.",
+     "action": "The hull tilts left; thirty bodies lean right together.",
+     "hold": 1.3
+    },
+    {
+     "id": "s04b09",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "Stand upright.",
+     "action": "They come back.",
+     "hold": 1.1
+    },
+    {
+     "id": "s04b10",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "Lean to the left.",
+     "action": "Again. It works. He breathes out.",
+     "hold": 1.4
+    },
+    {
+     "id": "s04b11",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Thirty men, moving like one. In the dark. For hours.",
+     "action": "Wide, slow orbit; stars turn; the lean repeats like breathing.",
+     "hold": 0.6
+    },
+    {
+     "id": "s04b12",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Not all of them last the night. The rest close the gap, and keep leaning.",
+     "action": "A place in the line is empty. A man steps forward into it and takes the next shoulder.",
+     "hold": 1.0
+    },
+    {
+     "id": "s04b13",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "At dawn, he remembers the whistle in his pocket.",
+     "action": "Pink light on frost in his hair. Stiff fingers find the whistle.",
+     "hold": 0.4,
+     "state_override": "dawn"
+    },
+    {
+     "id": "s04b14",
+     "kind": "silent",
+     "speaker": null,
+     "text": null,
+     "action": "He blows. Far away, a lifeboat turns.",
+     "hold": 1.8,
+     "state_override": "dawn"
+    },
+    {
+     "id": "s04b15",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "Come over and take us off!",
+     "action": "Hoarse shout.",
+     "hold": 0.5,
+     "state_override": "dawn"
+    },
+    {
+     "id": "s04b16",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Lightoller is the last man to step off.",
+     "action": "He makes sure the hull is empty, looks at it once, steps across.",
+     "hold": 1.0,
+     "state_override": "dawn"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "set": "desk",
+   "state": "photos1912",
+   "desc": "A desk: real photographs and papers, hands, lamp. Time passes. Dry humour.",
+   "beats": [
+    {
+     "id": "s05b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "About fifteen hundred people died. Lightoller is the most senior officer still alive, so he's the one who has to answer.",
+     "action": "Real photo of Lightoller 1912 slides in, then a real Titanic photo.",
+     "hold": 0.4
+    },
+    {
+     "id": "s05b02",
+     "kind": "line",
+     "speaker": "senator",
+     "text": "Women and children first. Was that the captain's order, or the rule of the sea?",
+     "action": "Over the witness table (or over the photograph).",
+     "hold": 0.4,
+     "offscreen": true
+    },
+    {
+     "id": "s05b03",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "The rule of human nature.",
+     "action": "Witness Lightoller in a dark suit, tired, exact.",
+     "hold": 0.8,
+     "set_override": "home",
+     "state_override": "inquiry"
+    },
+    {
+     "id": "s05b04",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "He commands warships in the First World War. He's decorated twice. And the company still never gives him a ship of his own.",
+     "action": "Two medals laid on the table beside a White Star envelope.",
+     "hold": 0.4
+    },
+    {
+     "id": "s05b05",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "So he and his wife, Sylvia, buy one. An old navy hull, lying in the mud. About forty pounds.",
+     "action": "Yacht as a wreck on the mud: Sylvia knocks on the wood, looks at him: 'this one'.",
+     "hold": 0.5,
+     "set_override": "yacht",
+     "state_override": "mud"
+    },
+    {
+     "id": "s05b06",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "They call her Sundowner. Australian slang for a tramp.",
+     "action": "Same frame dissolves: painted, afloat, evening sun, both on deck.",
+     "hold": 0.9,
+     "set_override": "yacht",
+     "state_override": "evening"
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "set": "yacht",
+   "state": "evening",
+   "desc": "Family, warm; then the empty chair; then the telephone.",
+   "beats": [
+    {
+     "id": "s06b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Their youngest son, Brian, joins the Air Force. On visits home, he teaches his father how a fighter kills.",
+     "action": "On deck, tea mugs. Brian, 21, RAF tunic open, uses his flat hand as an aeroplane, a mug as the boat.",
+     "hold": 0.4
+    },
+    {
+     "id": "s06b02",
+     "kind": "line",
+     "speaker": "brian",
+     "text": "He can't hit you until his nose comes up. So you wait for that. Then you turn.",
+     "action": "The hand dives at the mug, tips up at the last moment.",
+     "hold": 0.4
+    },
+    {
+     "id": "s06b03",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "And if I turn too soon?",
+     "action": "Amused, but he is listening.",
+     "hold": 0.3
+    },
+    {
+     "id": "s06b04",
+     "kind": "line",
+     "speaker": "brian",
+     "text": "Then he follows you, Dad.",
+     "action": "He grins, taps the mug aside with one finger.",
+     "hold": 0.8
+    },
+    {
+     "id": "s06b05",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "In September 1939, Britain goes to war. The next day, Brian is killed on a bombing raid.",
+     "action": "Same table, same light gone grey. One mug. Lightoller sets the second mug down where it was.",
+     "hold": 1.4,
+     "state_override": "grey"
+    },
+    {
+     "id": "s06b06",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Nine months later, the telephone rings. An army is trapped on the beaches of Dunkirk. The Navy wants his boat, and its own men to sail her.",
+     "action": "Hall at home, telephone, Brian's framed photograph beside it. He listens.",
+     "hold": 0.4,
+     "set_override": "home",
+     "state_override": "telephone"
+    },
+    {
+     "id": "s06b07",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "If anybody's going to take her over, my eldest son and I are.",
+     "action": "Into the phone, flat, final. He hangs up. Looks at the photograph.",
+     "hold": 0.9,
+     "set_override": "home",
+     "state_override": "telephone"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "set": "yacht",
+   "state": "channel_out",
+   "desc": "The Channel, hazy bright morning, black smoke on the horizon ahead. Light touch, growing dread.",
+   "beats": [
+    {
+     "id": "s07b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "June first, 1940. Lightoller is sixty six. His crew is his son Roger, and a Sea Scout named Gerald. Eighteen years old.",
+     "action": "Roger at the wheel; Gerald coils a rope badly; Lightoller fills his pipe.",
+     "hold": 0.4
+    },
+    {
+     "id": "s07b02",
+     "kind": "line",
+     "speaker": "gerald",
+     "text": "Have we got a gun, sir?",
+     "action": "Looks at the empty deck.",
+     "hold": 0.4
+    },
+    {
+     "id": "s07b03",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "Not even a tin hat.",
+     "action": "Lights his pipe.",
+     "hold": 0.7
+    },
+    {
+     "id": "s07b04",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Halfway across, a motor cruiser is on fire. Lightoller goes right alongside and takes off five men.",
+     "action": "Burning cruiser, heat shimmer, a hand reaches across the gap.",
+     "hold": 0.4
+    },
+    {
+     "id": "s07b05",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "They've just escaped from Dunkirk. He has to tell them where he's going.",
+     "action": "Five men wrapped in relief. Lightoller points with the pipe: the smoke. Their faces.",
+     "hold": 1.3
+    },
+    {
+     "id": "s07b06",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "The harbour, he says, is continuous, unmitigated hell.",
+     "action": "Through smoke: wrecks, a pier far overhead, a grey destroyer.",
+     "hold": 0.8,
+     "state_override": "harbour"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "set": "yacht",
+   "state": "harbour",
+   "desc": "Alongside the destroyer HMS Worcester: a grey steel wall, soldiers climbing down. Suspense by counting. Comedy inside dread.",
+   "beats": [
+    {
+     "id": "s08b01",
+     "kind": "line",
+     "speaker": "navy",
+     "text": "How many can you take?",
+     "action": "Naval officer leans over the destroyer's rail, megaphone voice.",
+     "hold": 0.3
+    },
+    {
+     "id": "s08b02",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "Oh... about a hundred.",
+     "action": "He says it a little too easily. Gerald turns and stares at him.",
+     "hold": 0.5
+    },
+    {
+     "id": "s08b03",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "I once had twenty one on board. I didn't tell him that.",
+     "action": "Low, to Gerald (documented remark, 1950).",
+     "hold": 0.8
+    },
+    {
+     "id": "s08b04",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Roger packs them in below. On the bunks. On the floor. In the bath.",
+     "action": "Cutaway of the hull: the cabin fills man by man, helmets, knees, a soldier sitting in the bathtub.",
+     "hold": 0.4,
+     "set_override": "cabin",
+     "state_override": "filling"
+    },
+    {
+     "id": "s08b05",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "How are you getting on?",
+     "action": "Down the hatch. Label: 50.",
+     "hold": 0.3
+    },
+    {
+     "id": "s08b06",
+     "kind": "line",
+     "speaker": "roger",
+     "text": "Oh, plenty of room yet!",
+     "action": "Squeezed flat between two soldiers.",
+     "hold": 0.7,
+     "set_override": "cabin",
+     "state_override": "full"
+    },
+    {
+     "id": "s08b07",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "At seventy five, there isn't. So the rest have to lie on deck.",
+     "action": "Legs, boots, helmets; Gerald steps between them.",
+     "hold": 0.3
+    },
+    {
+     "id": "s08b08",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "Lie down, and stay down. Nobody moves.",
+     "action": "Now he isn't joking.",
+     "hold": 0.5
+    },
+    {
+     "id": "s08b09",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "With every man, she takes longer to come back upright. He has felt that before.",
+     "action": "Close: his shoes feel the deck roll. Flash: wet planks, bare stars, 1912.",
+     "hold": 0.9
+    },
+    {
+     "id": "s08b10",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "At a hundred and thirty, he lets go of the rope.",
+     "action": "The rope drops in the water. The packed boat slides out from the shadow of the steel wall.",
+     "hold": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "set": "yacht",
+   "state": "channel_home",
+   "desc": "The climax. One plane, one boat, one lesson. Every second readable.",
+   "beats": [
+    {
+     "id": "s09b01",
+     "kind": "line",
+     "speaker": "soldier1",
+     "text": "Look out for this bloke, Skipper!",
+     "action": "A soldier on his back points straight up.",
+     "hold": 0.3
+    },
+    {
+     "id": "s09b02",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "A fighter, diving on them from behind. They have no gun, and they can't outrun it.",
+     "action": "The dot in the sun grows wings.",
+     "hold": 0.3
+    },
+    {
+     "id": "s09b03",
+     "kind": "line",
+     "speaker": "roger",
+     "text": "Dad?",
+     "action": "Hands white on the wheel, wants to turn.",
+     "hold": 0.3
+    },
+    {
+     "id": "s09b04",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "Wait.",
+     "action": "He watches the nose of the plane, nothing else.",
+     "hold": 1.2
+    },
+    {
+     "id": "s09b05",
+     "kind": "line",
+     "speaker": "brian",
+     "text": "He can't hit you until his nose comes up.",
+     "action": "Voice only, quiet, like at the table. Lightoller's flat hand moves unconsciously like Brian's.",
+     "hold": 0.4,
+     "offscreen": true
+    },
+    {
+     "id": "s09b06",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "Stand by... stand by...",
+     "action": "The plane fills the wheelhouse window frame.",
+     "hold": 1.0
+    },
+    {
+     "id": "s09b07",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "Hard a-port!",
+     "action": "The nose lifts.",
+     "hold": 0.2
+    },
+    {
+     "id": "s09b08",
+     "kind": "silent",
+     "speaker": null,
+     "text": null,
+     "action": "Roger spins the wheel. The boat heels, bullets stitch a white line of water exactly where she was. The plane roars over the wheelhouse.",
+     "hold": 3.4
+    },
+    {
+     "id": "s09b09",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "It misses. It comes around again.",
+     "action": "Everyone looks up; hands over helmets.",
+     "hold": 0.3
+    },
+    {
+     "id": "s09b10",
+     "kind": "line",
+     "speaker": "light40",
+     "text": "Hard a-starboard!",
+     "action": "Other way. Second white line.",
+     "hold": 1.8
+    },
+    {
+     "id": "s09b11",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Three times. Then the pilot gives up.",
+     "action": "The plane shrinks. Nobody cheers. Somebody laughs, half crying.",
+     "hold": 1.0
+    },
+    {
+     "id": "s09b12",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Lightoller says they got across without losing a man, thanks to what Brian had taught him.",
+     "action": "He looks at Roger's back at the wheel, then at the empty place beside him.",
+     "hold": 0.7
+    },
+    {
+     "id": "s09b13",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "One son was at the wheel. The other had told him when to turn.",
+     "action": "He lays his flat hand on the wheelhouse roof, palm down, like a landed plane.",
+     "hold": 2.0
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "set": "yacht",
+   "state": "ramsgate",
+   "desc": "Mirror of scene 4. Evening gold, home in sight. The danger is joy.",
+   "beats": [
+    {
+     "id": "s10b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Then, England. The men on deck see the harbour at Ramsgate. And they do what anybody would do.",
+     "action": "Faces lift one by one, helmets tilt back, gold light on dirty cheeks.",
+     "hold": 0.5
+    },
+    {
+     "id": "s10b02",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "They stand up.",
+     "action": "All at once, laughing, waving.",
+     "hold": 0.9
+    },
+    {
+     "id": "s10b03",
+     "kind": "silent",
+     "speaker": null,
+     "text": null,
+     "action": "The deck tilts. Mugs slide. The rail goes under. Lightoller feels it in his feet: the same roll.",
+     "hold": 2.4
+    },
+    {
+     "id": "s10b04",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "A hundred and thirty people. And she starts to go over.",
+     "action": "The horizon tips. Match cut to the 1912 hull.",
+     "hold": 0.3
+    },
+    {
+     "id": "s10b05",
+     "kind": "line",
+     "speaker": "light12",
+     "text": "Stand upright. Lean to the left.",
+     "action": "Echo from 1912, two seconds of starlight.",
+     "hold": 0.3,
+     "set_override": "nightsea",
+     "state_override": "starlight",
+     "offscreen": true
+    },
+    {
+     "id": "s10b06",
+     "kind": "line",
+     "speaker": "roger",
+     "text": "Get down! Lie down, all of you!",
+     "action": "A roar out of the wheelhouse.",
+     "hold": 0.4
+    },
+    {
+     "id": "s10b07",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "They drop. She hangs there...",
+     "action": "Everybody flat. The boat stays on her side. Water along the rail. Nobody breathes.",
+     "hold": 1.8
+    },
+    {
+     "id": "s10b08",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "...and slowly, she comes back.",
+     "action": "The horizon levels. Lightoller breathes out exactly as in 1912.",
+     "hold": 1.3
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "set": "yacht",
+   "state": "quay",
+   "desc": "Release, joke, then the quiet truth and the real photographs.",
+   "beats": [
+    {
+     "id": "s11b01",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "At the quay, a petty officer helps them off. Ten. Fifty. A hundred. They keep coming.",
+     "action": "Men climb out of the hatch, one more, one more. The petty officer's face.",
+     "hold": 0.5
+    },
+    {
+     "id": "s11b02",
+     "kind": "line",
+     "speaker": "petty",
+     "text": "God's truth, mate! Where did you put them?",
+     "action": "Cap pushed back.",
+     "hold": 1.2
+    },
+    {
+     "id": "s11b03",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "A hundred and twenty seven, brought home. He asks to go back for more. They tell him his boat is too slow.",
+     "action": "He is already coiling the rope to go. The look when he hears no.",
+     "hold": 0.6
+    },
+    {
+     "id": "s11b04",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "People like to say he was making up for the Titanic. There's no record that he ever said so.",
+     "action": "He sits alone on the hatch, empty deck, takes out an old whistle, or just his hands.",
+     "hold": 0.8
+    },
+    {
+     "id": "s11b05",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "What we do know is that he'd been on a boat like that before. And he knew what to tell them.",
+     "action": "Slow dissolve 1940 deck to 1912 hull, same framing, same man.",
+     "hold": 1.0
+    },
+    {
+     "id": "s11b06",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "Charles Lightoller died in 1952. Thirteen years later, his widow, Sylvia, took Sundowner back to Dunkirk. The boat is still here.",
+     "action": "Real photographs: Lightoller; Sundowner today.",
+     "hold": 0.9,
+     "set_override": "desk",
+     "state_override": "photos1940"
+    },
+    {
+     "id": "s11b07",
+     "kind": "narration",
+     "speaker": "narrator",
+     "text": "If you'd been on that deck, and you saw home... would you have stayed down?",
+     "action": "Return to the soldier on his back, looking at us, starting to lift his head. Then end card.",
+     "hold": 3.5
+    }
+   ]
+  }
+ ]
+}

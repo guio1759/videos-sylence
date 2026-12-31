@@ -45,9 +45,9 @@ def build(cid,face=False):
         import outfit;cloth=outfit.dress(o,HP,HT);addnails(o,cloth,cfg);log('outfit tris',len(cloth['T']))
     bf=F[FG=='body'];card=HA<.9;parts=dict(skin=(V,bf),hair=(HP,HT[~card[HT].any(1)]))
     if cloth:parts['cloth']=(cloth['P'],cloth['T'])
-    A=blend.ao(parts,dist=.09,samples=40 if '--fast' in sys.argv else 128);log('ao');A['hair']=np.where(card,.95,A['hair'])
+    A=blend.ao(parts,dist=.09,samples=40 if '--fast' in sys.argv else 72);blend.reset();log('ao');A['hair']=np.where(card,.95,A['hair'])
     for q in range(9):A['skin']=A['skin']*.5+.5*(AD@np.r_[A['skin'],np.ones(len(V0)-len(A['skin']))])[:len(A['skin'])] if len(A['skin'])<len(V0) else A['skin']*.5+.5*(AD@A['skin'])
-    col,nor,orm=bd.skin_texture(o,vi,uv,t,A['skin'][vi],1024 if '--fast' in sys.argv else 2048);log('skin tex')
+    col,nor,orm=bd.skin_texture(o,vi,uv,t,A['skin'][vi],1024 if '--fast' in sys.argv or cfg.get('lod') else 2048);log('skin tex')
     if cfg.get('skinTris',6800 if cfg.get('lod') else 15200):
         import qem;c=bd.C[vi];imp=1+24*np.exp(-(((np.abs(c[:,0]))/.052)**4+((c[:,1]-.722)/.062)**4))*(c[:,2]>.085)*(1-(bd.INM[vi]>.5)*.93)+2*(bd.EARS[vi]>.3);imp=np.where((c[:,1]>.6)&(bd.scalp(c,cfg)>.006)&(cfg['hair'].get('style')!='balding'),.12,imp);hnd=np.maximum(bd.handw('l'),bd.handw('r'))[vi];imp=np.where(np.abs(c[:,0])>.3,.9,imp);imp=np.where(hnd>.5,4. if cfg.get('lod') else 1e4,imp)
         ey_=np.min([np.linalg.norm((c-e)*[1,1,.8],axis=1) for e in bd.EYC],0);imp=np.where(ey_<.0235,1e5,imp)

@@ -1,0 +1,3 @@
+#!/bin/bash
+# heavy CMD... : runs CMD when one of 2 machine slots is free (shared by all agents)
+while :; do for i in 1 2; do exec {fd}>/tmp/heavy.$i; if flock -n $fd; then nice "$@" {fd}>&-; r=$?; exec {fd}>&-; exit $r; fi; exec {fd}>&-; done; sleep 2; done

@@ -1,0 +1,1 @@
+cd /home/claude/filme/chars; rm -f bl.done; for k in ${IDS:-light40 light12 roger soldier1 wilde light12_suit brian gerald sylvia petty crew1 soldier2 soldier3 soldier4 crew2 crew3 crew4}; do date +%T; nice python3 build_char.py $k $@ 2>&1 | grep -v "eyecal\|meas\|cull" ; ls -la out/$k.glb; done > bl.log 2>&1; touch bl.done
