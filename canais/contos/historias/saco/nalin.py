@@ -1,0 +1,15 @@
+import json,re,unicodedata,difflib,librosa
+nz=lambda s:re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode())
+NT=["Sua mãe já falou que o Homem do Saco ia te levar? Ele não leva qualquer criança. Ele só leva quem foi dado.","A Bia jurou que não deu. Mas a rua inteira ouviu. Então cuidado com o que você grita pela janela… ele tá ouvindo.","A Bia deu o irmão pro Homem do Saco. Da boca pra fora, só de raiva. E aí… ele bateu na porta.","Enquanto o velho batia na porta da frente… o saco entrou pela janela do quarto. Então, antes de puxar o cobertor, chama pelo nome. Se ninguém responder… não puxa.","Uma hora depois, ele não parava de apitar. A Bia perdeu a paciência, e deu o irmão pro Homem do Saco. E o Téo sumiu.","Ela seguiu o apito até a estação velha.","Ela tirou ele de lá. Porque promessa de irmã é assim: se você se perder… eu te acho.","Esse é o Homem do Saco. E ele não carrega aquele saco porque quer.","Quem dá uma criança pro Homem do Saco… tem que carregar o saco. E a Bia tinha dado o próprio irmão.","Regra é regra. O saco teve que engolir ele mesmo. E todo mundo que tava lá dentro… saiu.","A Bia só achou um jeito de acabar com o saco: ela deu o saco… pra ele mesmo.","Quem dá, carrega. Agora, quando uma mãe grita na janela… quem vem buscar… é ela.","O Homem do Saco levou o irmão da Bia. E ela só tinha uma pista: o apito dele.","Ele não tava fugindo. Ele tava levando ela. Porque quem ele queria… nunca foi o Téo. Era a Bia.","O Homem do Saco existe nos livros. Só que com outro nome.","Papa-Figo. É assim que ele aparece nos livros do Câmara Cascudo: um velho maltrapilho, que surge no fim da tarde, perto da saída da escola.","No Brasil inteiro, a família usava essa lenda pra uma coisa só: ensinar a criança a não falar com estranho.","Na nossa história, ele tem uma regra a mais: ele só leva quem foi dado em voz alta. Então, se alguém da sua casa disser: o Homem do Saco vai te levar… responde rápido: ninguém me deu, não!"]
+from faster_whisper import WhisperModel; m=WhisperModel('small',compute_type='int8',cpu_threads=2); a=librosa.load('voz/n48.wav',sr=16000)[0]; W=[]
+for s in m.transcribe(a,language='pt',word_timestamps=True,condition_on_previous_text=False,initial_prompt='Bia, Téo, Homem do Saco, Papa-Figo, Câmara Cascudo, apito.')[0]: W+=[(nz(w.word),w.start,w.end) for w in s.words if nz(w.word)]
+al=[(w,i) for i,t in enumerate(NT) for w in t.split() if nz(w)]; sm=difflib.SequenceMatcher(None,[nz(x[0]) for x in al],[w[0] for w in W],autojunk=False); mp={}
+for b in sm.get_matching_blocks():
+    for k in range(b.size): mp[b.a+k]=b.b+k
+T=[[al[k][0],W[mp[k]][1],W[mp[k]][2]] if k in mp else [al[k][0],None,None] for k in range(len(al))]
+for k,x in enumerate(T):
+    if x[1] is None:
+        p=T[k-1][2] if k else 0; n=next((y[1] for y in T[k+1:] if y[1] is not None),p+.3); x[1]=p; x[2]=min(max(p+.15,n),p+.5); print('falta',al[k])
+O=[[ [x[0],round(float(x[1]),2),round(float(x[2]),2)] for x,(w,i) in zip(T,al) if i==j] for j in range(len(NT))]
+json.dump(O,open('voz/n.json','w'),ensure_ascii=False)
+for j,o in enumerate(O): print(j+1,o[0][1],o[-1][2],round(o[-1][2]-o[0][1],1))

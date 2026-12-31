@@ -1,0 +1,1 @@
+cd /home/claude/saco/src && cat cabeca.txt corpo1.txt corpo2.txt corpo3.txt enq.txt corpo4.txt corpo5.txt > filme.js && cp ../tempo.json . && cd .. && npx esbuild src/filme.js --bundle --minify-whitespace --outfile=pub/f.js --log-level=warning && ls -la pub/f.js

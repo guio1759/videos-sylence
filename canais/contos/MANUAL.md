@@ -299,6 +299,7 @@ Testar 2–3 cenas e mandar prévia antes de renderizar tudo.
 - Toda legenda termina com pergunta A/B ("Você obedeceria a regra? A sim / B não 👇").
 
 ## Lendas já usadas (NÃO repetir)
+- **Homem do Saco / Velho do Saco / Papa-Figo** (quinta 31/12/2026, LENDA). Próxima quinta (07/01) = CASO REAL.
 - **Mula sem cabeça / padre sem cabeça** (segunda 28/12/2026, 1º filme 3D em peças). Próxima segunda (04/01) = CRENÇA; quinta 31/12 = LENDA/FOLCLORE (outra criatura).
 - **Colares / Operação Prato / chupa-chupa** (quinta 24/12/2026, 1º CASO REAL do formato novo). Próxima quinta (31/12) = LENDA/FOLCLORE.
 - **Espelho coberto na tempestade** (segunda 21/12/2026, 1ª CRENÇA do formato novo).
@@ -492,6 +493,20 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   5 qui 24/12 12:00 "NUNCA Encoste no Espelho na Hora do Raio" (-7369135618908992574)
   6 qui 19:00 "Se a Sua Vó Não Te Ouvir de Manhã… PROCURA O VIDRO" (-4468848403596621538)
 - Próxima quinta (24/12) = CASO REAL.
+
+## O HOMEM DO SACO — FEITO em 30–31/12/2026 (tarefa de quarta; longo de quinta 31/12 + 8 shorts; tipo da semana: LENDA). Rascunhos no Metricool aguardando "aprovado"
+- História em 3 frases: (1) em 1998, a Bia (12) perde a paciência com o apito do irmão Téo (6) e grita na janela "Homem do Saco, pode vir buscar o meu irmão, eu tô dando!"; (2) ele vem, porque só leva quem foi DADO: o saco leva o Téo, ela segue o apito até a estação velha e descobre que o velho também deu o próprio irmão, e que quem dá, carrega o saco; (3) ela dá o saco pra ele mesmo, ele se engole e solta todo mundo, mas ela "deu" o saco: na noite seguinte acorda no meio da rua com a corda no pulso.
+- Regra única: ele só leva quem foi dado. Consequência preparada pelo velho: "Quem dá, carrega". Objeto-guia: o apito vermelho ("se eu me perder, eu apito e você me acha").
+- Identificação: "Homem do Saco" é ameaça que toda mãe brasileira já fez. Títulos testados: "Ela Deu o Irmão pro HOMEM DO SACO… E ELE VEIO" (escolhido: nome da lenda + família + situação) · "Nunca Diga que o HOMEM DO SACO Pode Levar Seu Irmão" · "O HOMEM DO SACO Só Leva Quem Você DEU" · "Sua Mãe Disse que o HOMEM DO SACO Ia Te Pegar?" · "Não Grite o Nome do HOMEM DO SACO na Janela". Thumb: "ELE OUVIU!".
+- Fonte da tela final: Toda Matéria (Papa-Figo, citando Câmara Cascudo, Geografia dos Mitos Brasileiros). Não repetir: homem do saco, velho do saco, papa-figo.
+- Código: canais/contos/historias/saco (partes em src/: cabeca, corpo1 a corpo5, enq → faz.sh monta filme.js). Peças novas reaproveitáveis: `saco.js` (pano vivo recalculado por quadro, mãos por dentro, boca com olhos, vira do avesso; Corda e Laco), `lugar.js` (rua de bairro dos anos 90 com casa de verdade por dentro, estação abandonada, céu verde), cabelos novos em gente.js (maria, curto), `perto()` = câmera em volta do rosto, `teoAp()` = apito na boca.
+- Vozes: Brian (narrador), Aline (Bia; Téo com pitch +10%), Karine (mãe e vizinha), Igor com pitch −12% (o velho). Custo total US$ 0,82; saldo do Speko depois: US$ 19,36.
+- Sustos usados: susto_2, susto_5, susto_3. Trilhas em musicas_usadas.txt. Som: loudnorm de uma passada achatava tudo (LRA 3,6); agora é ganho fixo + limitador.
+- Aprendizados: (a) grade de janela não pode ter barra na altura do rosto (deixar o vão do meio livre); (b) coluna da estação em x=±2, z=1,55 tapava a cena: conferir o que fica entre a câmera e o ator; (c) para a tela em pé, `enquadra()` agora abre até 96° e alguns planos têm câmera própria com `VERT`.
+- Longo: LONGOINFO
+- Shorts (contos/2026-12/Saco_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
+SHORTSINFO
+- Próxima segunda (04/01) = CRENÇA; próxima quinta (07/01) = **CASO REAL** (rodízio lenda ↔ caso real).
 
 ## A MULA SEM CABEÇA — FEITO em 26/12/2026 no chat, a pedido do usuário (longo de segunda 28/12 + 6 shorts)
 - Crendice: "quem namora padre vira mula"; esconder olhos, dentes e unhas porque ela vai no que brilha; arrancar o freio de ferro quebra o encanto. Virada real do folclore: em versões da lenda quem perde a cabeça é o padre (Wikipedia "Headless Mule", citando Câmara Cascudo, Dicionário do Folclore Brasileiro; Portal São Francisco: o choro/soluço de gente, quinta para sexta).

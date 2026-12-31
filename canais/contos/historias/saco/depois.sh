@@ -1,0 +1,1 @@
+cd /home/claude/saco; while ! grep -q FIM rend.log; do sleep 5; done; rm -f seg/00480.mkv seg/01680.mkv seg/02400.mkv seg/02640.mkv seg/02880.mkv seg/03120.mkv seg/03840.mkv seg/04080.mkv; : > rend.log; bash rend.sh; touch seg.ok; bash rshort.sh; touch sseg.ok

@@ -1,0 +1,1 @@
+cd /home/claude/saco; while [ ! -f mix.ok ] || [ ! -f pat.ok ]; do sleep 3; done; for i in 2 1 5 6 3 4 7 8; do n=$(python3 -c "import json;print(len(json.load(open('short$i.json'))['q'])-47)"); k=$(( (n+119)/120 )); while [ $(ls sseg/s${i}_*.mkv 2>/dev/null | grep -vc tmp) -lt $k ]; do sleep 8; done; python3 fshort.py junta $i >> auto.log 2>&1 && echo ok > sh$i.ok; done
