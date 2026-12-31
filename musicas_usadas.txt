@@ -436,3 +436,7 @@
 2027-01-03 19:00 [Contos] Some Amount of Evil (O Homem do Saco, short 6)
 2027-01-04 12:00 [Contos] Nerves (O Homem do Saco, short 7)
 2027-01-04 19:00 [Contos] Moorland (O Homem do Saco, short 8)
+2027-01-01 12:30 [Sylence] Ice Flow (iceberg #5 futebol em 2027, níveis)
+2027-01-01 12:30 [Sylence] Despair and Triumph (iceberg #5, subida e final)
+2027-01-01 19:30 [Sylence] Covert Affair (dossiê Rei da América)
+2027-01-01 19:30 [Sylence] Heroic Age (dossiê Rei da América, a soma)

@@ -524,3 +524,10 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
   4. Dizer o que o personagem PENSA antes da virada ("achou que a luz tinha ido embora junto") para a revelação valer.
   5. Última frase = resposta à primeira conversa.
 - Saldo do Speko em 30/12 depois do #6 v3: US$ 0,18 (cada episódio custa ~US$ 0,16; o Contos usa o mesmo saldo).
+
+## 35. ICEBERG #5 + DOSSIÊ "VOTAÇÃO" (feitos em 31/12/2026 para sex 01/01/2027; aguardando o aprovado do usuário)
+- **ICEBERG #5 "O FUTEBOL EM 2027"** = shorts_src/sex01_iceberg5_2027 (mundo OCEANO CONGELANTE com réveillon: fogos atrás do iceberg, "2027" de ouro, amanhecer no fim). Peças novas em cena.js: fogos(), colunas() de gelo, gringos() (rostos em círculo), tabela() que reordena quando um time perde pontos, dias(). ~0,6 s por quadro (67 s = ~10 min). Já usados no iceberg: Grêmio x Palmeiras, Mamelodi, Papa, Abel, futebol em 2027.
+- **DOSSIÊ, edição VOTAÇÃO** = shorts_src/sex01_1930_rei_america: feltro verde, cédulas, envelope lacrado que abre, pilhas em que cada tira é 1 voto, coroa(), seleção no campinho. ~0,1 s por quadro. Serve para qualquer prêmio ou eleição.
+- Prêmio do El País (Rei da América) sai em 31/12 perto das 06h de Brasília: procurar o resultado, não só os finalistas. As notícias falavam em "finalistas" sem citar o Abel; ele estava na lista e venceu. Conferir antes de escrever "ficou de fora".
+- User-Agent dos downloads: genérico ("SylenceFC-video/1.0"), sem e-mail.
+- YouTube do FLACO (30/12 19:30) deu "Quota exceeded": rascunho só de YouTube recriado para 31/12 16:00, esperando o aprovado.
