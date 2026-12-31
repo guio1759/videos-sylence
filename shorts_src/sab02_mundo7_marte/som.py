@@ -1,0 +1,20 @@
+"""python3 som.py [Musica] — narração + trilha leve de comédia (some na borda, no gol e no silêncio do telescópio) + efeitos do diretor_som. Saída /home/claude/m7/mix.wav"""
+import sys, json, os, subprocess, numpy as np; from scipy.io import wavfile
+H = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = ["/home/claude/videos-sylence/toolkit/common", H + "/../ter22c_inocente_explicado"]
+from diretor_som import Diretor; import sfx_encaixe as SE, unicodedata
+d = json.load(open(H + "/src/dados.json")); s = d["segs"]; SR = 44100; T = d["total"] + 3.5; N = int(T * SR); M = sys.argv[1]; AF = "anull" if "usuario" in M else "silenceremove=start_periods=1:start_threshold=-45dB,dynaudnorm=f=400:g=15:p=.6:m=25"; D = "/home/claude/m7/"
+n = lambda x: "".join(c for c in unicodedata.normalize("NFKD", x.lower()).encode("ascii", "ignore").decode() if c.isalnum())
+def e(i, w, k=0): return [q["t0"] for q in d["words"] if q["s"] == i and n(q["raw"]).startswith(w)][k]
+v = wavfile.read(D + "narr.wav")[1].astype(np.float32) / 32768; v = v.mean(1) if v.ndim > 1 else v; vo = np.zeros(N, np.float32); vo[:min(N, len(v))] = v[:N]; k = wavfile.read(D + "clip.wav")[1].astype(np.float32) / 32768; vo[:min(N, len(k))] += k[:N]
+subprocess.run(f'ffmpeg -loglevel error -y -stream_loop 6 -t {T+1} -i /home/claude/musica/{M}.mp3 -af "{AF}" -ac 1 -ar {SR} {D}m.wav', shell=True, check=True); m = wavfile.read(D + "m.wav")[1].astype(np.float32)[:N] / 32768
+R = Diretor(vo, T, longo=False)
+C = d["clips"]; ev = [("whoosh_2", .35, 1), ("buzzer", e(0, "perde") - .1, 1), ("ding", e(0, "cem"), 1), ("tambor_impacto", e(1, "marte") - .1, 4), ("ding", e(2, "voltou"), 1), ("pop_1", e(3, "vizinho") - .2, 1), ("pop_1", e(3, "nivel"), 1), ("glitch_1", e(4, "tv") + .15, 2), ("ding", e(5, "meio"), 3), ("tambor_impacto", e(6, "acreditou") - .05, 3), ("buzzer", e(7, "perdeu") - .1, 2), ("buzzer", e(7, "perdeu", 1) - .1, 1), ("whoosh_3", e(8, "curva") - .2, 0), ("bass_hit", e(9, "borda"), 3), ("tambor_impacto", e(11, "perdeu") - .05, 4), ("whoosh_boom", e(12, "cima"), 4), ("bass_hit", e(12, "lua") - .15, 2), ("swish_1", e(13, "abriu"), 2), ("whoosh_boom", e(13, "terra"), 2), ("swish_1", e(14, "limpou"), 3), ("swish_1", e(14, "limpou") + .5, 2), ("whoosh_2", s[15][0], 1), ("bass_hit", e(15, "marte") - .15, 2), ("ding", e(17, "vinte"), 1), ("apito_curto", s[19][0], 1), ("chute_bola_1", s[20][0] - .15, 3), ("pop_1", e(21, "passo") + .55, 3), ("ding", e(22, "vitorias") + .1, 2), ("coracao_batida", e(24, "ficou"), 2), ("coracao_batida", e(24, "calado"), 2), ("pop_1", e(25, "lente") - .4, 1), ("tambor_impacto", e(25, "torta"), 4), ("whoosh_2", d["total"] + .55, 1)]
+for a, t, p in ev: R.add(a, max(0, t - SE.pico(a)), prio=p)
+R.add("torcida_comemora", s[20][0] + .1, clima=True)
+fx = R.render(); mu = R.musica(m, -15)
+# curva da trilha: some no "perdeu de novo", volta no "mais perto", cheia no estádio e no fim
+q = lambda k, v: [(C[k][0] - .2, 1), (C[k][0], v), (C[k][0] + C[k][1], v), (C[k][0] + C[k][1] + .25, 1)]
+P = [(0, 1.1)] + q("A", .35) + q("B", .35) + [(s[10][1], 1.3), (s[11][0], .25), (e(11, "perdeu"), .05), (s[12][0], 1.4), (s[13][0], .9), (C["C"][0] - .2, .7), (C["C"][0], .3), (s[14][0], .4), (e(14, "limpou"), .9), (s[18][1], 1.1), (s[19][0], .6), (s[20][0] - .1, .15), (s[20][0], 1.8), (s[21][1], 1.4), (s[22][0], .9), (s[23][1], .9), (e(24, "olhou"), .6), (e(24, "ficou"), .12), (e(25, "torta"), .05), (d["total"] + .1, .1), (d["total"] + .5, 2.6), (T - 1, 2.8), (T, 0)]
+g = np.interp(np.arange(N) / SR, [p[0] for p in P], [p[1] for p in P]); x = vo + mu[:N] * g + fx; x /= max(1, np.abs(x).max() / .98); wavfile.write(D + "x.wav", SR, (x * 32767).astype(np.int16)); print(R.relatorio())
+import re; LU = float(re.findall(r"I:\s+(-[\d.]+) LUFS", subprocess.run(f"ffmpeg -i {D}x.wav -af ebur128 -f null -", shell=True, capture_output=True, text=True).stderr)[-1])
+subprocess.run(f"ffmpeg -loglevel error -y -i {D}x.wav -af volume={-13.8 - LU}dB,alimiter=limit=.84:level=false -ar {SR} {D}mix.wav", shell=True, check=True)
