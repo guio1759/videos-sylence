@@ -141,3 +141,6 @@ All recordings: Creative Commons 0 (public domain), Freesound clips distributed 
 | nose_in | 219176 "female_inhale_through_nose.MP3" (psnflute1984) CC0 |  |
 | carriage | 53488 "horse_arches.wav" (giddykipper) CC0 |  |
 | whistle_man | synthesis |  |
+
+## Lightoller film
+Made by build_lib_l.py: synthesis only (numpy/scipy) for deep_rumble, bubble_stream, shaft_suck, steam_far, engine_*, guns_far, destroyer_hum, fire_boat, wake, air_sea, steel_*, wire_strain, plank_creak*, splash_big, splash_mid, slap_wet, dive_under, air_blast, surface_break, ship_down, heel_water, swell_pass, funnel_fall, plane_*, mg_burst, bullets_water, officer_whistle, telephone*, wheel_spin, match, helmet_knock, bodies_down. Crowds (voices_deck, voices_cabin, voices_quay, men_cheer) are layered from our own Google Chirp 3 HD takes. Everything else is from the CC0 list above.
