@@ -494,7 +494,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
   6 qui 19:00 "Se a Sua Vó Não Te Ouvir de Manhã… PROCURA O VIDRO" (-4468848403596621538)
 - Próxima quinta (24/12) = CASO REAL.
 
-## O HOMEM DO SACO — FEITO em 30–31/12/2026 (tarefa de quarta; longo de quinta 31/12 + 8 shorts; tipo da semana: LENDA). Rascunhos no Metricool aguardando "aprovado"
+## O HOMEM DO SACO — FEITO em 30–31/12/2026 (tarefa de quarta; longo de quinta 31/12 + 8 shorts; tipo da semana: LENDA). APROVADO pelo usuário em 31/12 e agendado
 - História em 3 frases: (1) em 1998, a Bia (12) perde a paciência com o apito do irmão Téo (6) e grita na janela "Homem do Saco, pode vir buscar o meu irmão, eu tô dando!"; (2) ele vem, porque só leva quem foi DADO: o saco leva o Téo, ela segue o apito até a estação velha e descobre que o velho também deu o próprio irmão, e que quem dá, carrega o saco; (3) ela dá o saco pra ele mesmo, ele se engole e solta todo mundo, mas ela "deu" o saco: na noite seguinte acorda no meio da rua com a corda no pulso.
 - Regra única: ele só leva quem foi dado. Consequência preparada pelo velho: "Quem dá, carrega". Objeto-guia: o apito vermelho ("se eu me perder, eu apito e você me acha").
 - Identificação: "Homem do Saco" é ameaça que toda mãe brasileira já fez. Títulos testados: "Ela Deu o Irmão pro HOMEM DO SACO… E ELE VEIO" (escolhido: nome da lenda + família + situação) · "Nunca Diga que o HOMEM DO SACO Pode Levar Seu Irmão" · "O HOMEM DO SACO Só Leva Quem Você DEU" · "Sua Mãe Disse que o HOMEM DO SACO Ia Te Pegar?" · "Não Grite o Nome do HOMEM DO SACO na Janela". Thumb: "ELE OUVIU!".
@@ -503,7 +503,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - Vozes: Brian (narrador), Aline (Bia; Téo com pitch +10%), Karine (mãe e vizinha), Igor com pitch −12% (o velho). Custo total US$ 0,82; saldo do Speko depois: US$ 19,36.
 - Sustos usados: susto_2, susto_5, susto_3. Trilhas em musicas_usadas.txt. Som: loudnorm de uma passada achatava tudo (LRA 3,6); agora é ganho fixo + limitador.
 - Aprendizados: (a) grade de janela não pode ter barra na altura do rosto (deixar o vão do meio livre); (b) coluna da estação em x=±2, z=1,55 tapava a cena: conferir o que fica entre a câmera e o ator; (c) para a tela em pé, `enquadra()` agora abre até 96° e alguns planos têm câmera própria com `VERT`.
-- Longo: "Ela Deu o Irmão pro HOMEM DO SACO… E ELE VEIO", 8:14, qui 31/12 21:00, uuid -2944459483566421512 (contos/2026-12/Saco_LONGO.mp4 + _thumb.jpg).
+- Longo: "Ela Deu o Irmão pro HOMEM DO SACO… E ELE VEIO", 8:14, qui 31/12 21:00, uuid -2944459483566421512 (contos/2026-12/Saco_LONGO.mp4). Thumb usada = Saco_LONGO_thumb_v2.jpg, ENVIADA PELO USUÁRIO no lugar da nossa: saco aberto com olhos + velho estendendo a mão na direção da câmera + rosto da Bia apavorado GRANDE à direita, mãos no rosto, "ELE OUVIU!" em duas linhas (branco e amarelo) com contorno preto.
 - Shorts (contos/2026-12/Saco_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
   1 sex 01/01 12:00 "Ela Deu o Irmão pro HOMEM DO SACO… E Ele Ouviu" (-4216392019780615869)
   2 sex 19:00 "Se o Cobertor Estiver RESPIRANDO… NÃO PUXE" (-1069951617744089291)
