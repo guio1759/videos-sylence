@@ -43,6 +43,12 @@ Pesquisa feita em 17/12 (YouTube, canais Modern MBA, How Money Works, MagnatesMe
 - Intriga: abrir com o RESULTADO na tela (cena), o documento oficial lido pela 2ª voz, e uma pergunta ("BUT WHY?") antes do primeiro número da decisão. Re-gancho a cada 2–3 min com clarão + respiro de música.
 - Cenas novas obrigatórias por longo: pelo menos 2 "scene" (foto/cena em tela cheia), 1 "doc" e 3 tipos de transição diferentes por capítulo. Conferir folha de contato pegando frames NO MEIO das transições.
 
+## VÍDEO APROVADO QUE NÃO SUBIU = REAGENDAR NA HORA (usuário, 31/12/2026: "reagenda ne, nunca mais faça isso pfv")
+- O longo do refrigerante (qua 30/12 21:00) e 2 shorts deram "Quota exceeded… Video Uploads per day" e ficaram parados quase um dia. Isso não pode se repetir.
+- Regra: post JÁ APROVADO que der ERROR de cota = remarcar com updateScheduledPost (draft false, mesmo conteúdo) para a próxima manhã às 11:00 (a cota zera por volta das 5:00; short às 17:00) e avisar o usuário no mesmo dia. Não perguntar antes.
+- Ao agendar um longo aprovado, criar com send_later uma conferência 20 min depois do horário. No começo de TODA execução, olhar também os últimos 4 dias no getScheduledPosts e tratar o que estiver em ERROR.
+- Reagendados em 31/12: longo do refrigerante → sex 01/01 11:00 (id 496936872); short "A $4 Soda Pack Is Now $7" → sex 01/01 17:00 (id 496936883). A pipoca (23/12) continua sem publicar: falta o ok do usuário.
+
 ## Grade (CANAIS.md)
 Longos qua e sáb 21:00 (America/Sao_Paulo; 19:00 em Nova York). Shorts 14:00 e 22:00 todo dia, CORTADOS do longo: longo de qua → 6 shorts (qua 22:00 … sáb 14:00); longo de sáb → 8 shorts (sáb 22:00 … qua 14:00).
 
