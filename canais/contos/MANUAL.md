@@ -503,9 +503,18 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - Vozes: Brian (narrador), Aline (Bia; Téo com pitch +10%), Karine (mãe e vizinha), Igor com pitch −12% (o velho). Custo total US$ 0,82; saldo do Speko depois: US$ 19,36.
 - Sustos usados: susto_2, susto_5, susto_3. Trilhas em musicas_usadas.txt. Som: loudnorm de uma passada achatava tudo (LRA 3,6); agora é ganho fixo + limitador.
 - Aprendizados: (a) grade de janela não pode ter barra na altura do rosto (deixar o vão do meio livre); (b) coluna da estação em x=±2, z=1,55 tapava a cena: conferir o que fica entre a câmera e o ator; (c) para a tela em pé, `enquadra()` agora abre até 96° e alguns planos têm câmera própria com `VERT`.
-- Longo: LONGOINFO
+- Longo: "Ela Deu o Irmão pro HOMEM DO SACO… E ELE VEIO", 8:14, qui 31/12 21:00, uuid -2944459483566421512 (contos/2026-12/Saco_LONGO.mp4 + _thumb.jpg).
 - Shorts (contos/2026-12/Saco_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
-SHORTSINFO
+  1 sex 01/01 12:00 "Ela Deu o Irmão pro HOMEM DO SACO… E Ele Ouviu" (-4216392019780615869)
+  2 sex 19:00 "Se o Cobertor Estiver RESPIRANDO… NÃO PUXE" (-1069951617744089291)
+  3 sáb 02/01 12:00 "Ele Só Apitava Pra Irmã ACHAR ELE" (5094350069564788718)
+  4 sáb 19:00 "O Segredo do HOMEM DO SACO: Ele DEU o Próprio Irmão" (-1027450302578277341)
+  5 dom 03/01 12:00 "Se uma Corda For ATRÁS DO SEU PULSO… NÃO CORRA" (-2414233838000649774)
+  6 dom 19:00 "Ela Se Livrou do Homem do Saco… E ACORDOU COM A CORDA" (7332024791848731256)
+  7 seg 04/01 12:00 "Se o Apito Parar de Repente… NÃO OLHE PRA TRÁS" (-5385887925555019642)
+  8 seg 19:00 "O HOMEM DO SACO Existe nos Livros… COM OUTRO NOME" (4536934110915806354)
+- Conferência independente (3 voltas): história 8,5; visual 6,5 → 7,5 → 8; som 7 → 8; retenção 7,5 → 8; título/thumb 8. Shorts na 3ª volta: 8, 8, 7,5, 7, 8, 8, 7, 7,5. Os shorts 4 e 7 foram remontados DEPOIS da nota (4 ganhou a frase de como o irmão saiu do saco; 7 abre explicando e fecha com "Quem dá, carrega"), sem nova nota.
+- Aprendizados da conferência: (d) o whisper pulou a palavra "Papa-Figo" e o corte automático tirou ela da narração: transcrever o som FINAL e comparar com o roteiro; (e) short com cena do meio do filme precisa de 1 frase de contexto no começo e de como a coisa se resolveu; todo short abre com 1 s da criatura; (f) dois personagens com a mesma peça de roupa marcante confundem (suspensório); (g) lembrança fora de ordem = cinza; (h) cena nova depois do filme pronto: filmar no fim do tempo.json (EXTRA), `inser.py` encaixa som e imagem, `cola.py` troca só os quadros refeitos.
 - Próxima segunda (04/01) = CRENÇA; próxima quinta (07/01) = **CASO REAL** (rodízio lenda ↔ caso real).
 
 ## A MULA SEM CABEÇA — FEITO em 26/12/2026 no chat, a pedido do usuário (longo de segunda 28/12 + 6 shorts)
