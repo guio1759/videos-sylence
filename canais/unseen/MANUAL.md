@@ -4,6 +4,17 @@ Metricool: marca 8152680 (aparece como "Sylencefc", mas é o The Unseen Story). 
 Grade (03/12/2026): longos ter e sex 20:00 (só YouTube); shorts 13:00 e 21:00 cortados do longo (ver CANAIS.md).
 Tudo vai como RASCUNHO no Metricool (`"draft": true`) até o "aprovado" do usuário.
 
+## FILME DE SEX 01/01/2027: Charles Lightoller, Titanic 1912 e Dunkirk 1940 (motor v5)
+- Título: "He Survived the Titanic. Then He Sailed Into Dunkirk." · 8:01 · thumb "NOT AGAIN" (rosto de 1912 com o Titanic atrás, rosto de 1940 com o caça atrás). Pesquisa com os 3 candidatos: pesquisas/2026-12-31.md (Lightoller 30, Linda Morgan/Andrea Doria 29, Robert Smalls 25). **Linda Morgan é a reserva mais forte; pode estar viva: cuidado com privacidade.**
+- Ideia: a mesma cena duas vezes. 1912: 30 homens num bote virado, "Lean to the right". 1940: 130 pessoas no iate, "Get down!". O que salva do caça é o que o filho Brian, morto, ensinou.
+- Código em engine_v5/films/lightoller (roteiro, fatos, cenas, som, shorts, thumb, conferência); comuns atualizados em engine_v5/{chars,sets,shots}; peças pesadas no branch motor3d-assets (elenco: light12, light12_suit, light40, wilde, roger, gerald, brian, sylvia, soldier1-4, crew1-4, petty; cenários: deep, boatdeck, nightsea, home, desk, yacht, cabin; multidão: chars/crowd.js).
+- Tempo real: ~12 h da pesquisa aos rascunhos, com equipe de agentes (personagens, 2 de cenário, som, 4 animadores, shorts, conferência); render final do longo ~3–5 h com os shorts em paralelo. **Dá para fazer um filme v5 novo em meio dia**, desde que comece logo.
+- Conferência independente (antes dos últimos retoques): história 8,5 · fatos 8 · imagem 7,5 · som 8 (medido, ninguém ouviu) · retenção 8 · título/thumb 8 · shorts 7,5. Os defeitos apontados foram corrigidos, mas não houve 3ª nota.
+- Aprendido: (1) ordem de "direita/esquerda" só se entende com a câmera ATRÁS das pessoas; (2) título sobre a imagem, nunca em tela preta depois do gancho; (3) conferir continuidade de acessórios (colete, cachimbo); (4) `ffmpeg` precisa do caminho /usr/bin/ffmpeg para 2 passadas; (5) limitar a 2 processos pesados com o script `heavy`; (6) freeze.py make antes do render; (7) figurantes que ficam na borda do barco caem para fora quando ele inclina.
+- Cuidados de fato: ele era o oficial sobrevivente MAIS GRADUADO, não o único; "130 people aboard" ou "127 brought home", nunca "130 soldiers"; não afirmar que foi a Dunkirk por culpa; havia 2 botes desmontáveis no teto.
+- RASCUNHOS no Metricool esperando "aprovado" (buscar com getScheduledPosts, o id muda): longo @@LONGO@@; shorts 496445074 (sex 21h, fighter), 496445137 (sáb 13h, bote virado), 496445208 (sáb 21h, grade), 496445304 (dom 13h, 130 pessoas), 496445413 (dom 21h, levantaram), 496445605 (seg 13h, 3 palavras), 496445820 (seg 21h, 66 anos), 496446046 (ter 05/01 13h, 5 homens).
+- Música: longo Deep Haze, Nerves, Carpe Diem, Moorland, Eternal Hope; shorts Malicious, Myst on the Moor, Some Amount of Evil, Hidden Agenda, Despair and Triumph, Private Reflection, Lost Frontier, Dark Walk.
+
 ## FILME DE TER 29/12/2026: "The Seamstress" (Ada Blackjack), motor v5
 Feito no chat com o usuário em 26–28/12. Rascunhos no Metricool esperando o "aprovado" dele: longo 489741157; shorts 489677796, 489677849, 489677920, 489677990, 489678061, 489678120 (o id muda a cada atualização; buscar com getScheduledPosts). A tarefa de SEG 28/12 não produz.
 
@@ -29,6 +40,7 @@ Feito no chat com o usuário em 26–28/12. Rascunhos no Metricool esperando o "
 - **Expedição do balão de Andrée, 1897** (Strindberg, Anna Charlier, filme revelado em 1930) — longo ter 22/12/2026 20:00 + 6 shorts ter 21:00 → sex 25/12 13:00
 - **Faroleiros das Ilhas Flannan, 1900** (Ducat, Marshall, MacArthur; Hesperus no Boxing Day; casaco que ficou no gancho; log falso) — longo sex 25/12/2026 20:00 + 8 shorts sex 21:00 → ter 29/12 13:00
 - **Ada Blackjack, ilha Wrangel, 1921–23** (Knight, o mastro, o rifle, ursos, gata Vic) — longo ter 29/12/2026 20:00 + 6 shorts ter 21:00 → sex 01/01 13:00
+- **Charles Lightoller** (Titanic, Collapsible B, iate Sundowner em Dunkirk) — longo sex 01/01/2027 20:00 + 8 shorts sex 21:00 → ter 05/01 13:00
 - **Operation Magpie / espiões nazistas em Maine (U-1230, Colepaugh e Gimpel, 1944) + naufrágio do SS Cornwallis achado em 2026** (longo ter 08/12/2026 20:00 + 6 shorts ter 21:00 → sex 11/12 13:00). Gancho atual: Nomad Exploration Team achou o Cornwallis (11/07/2026, anunciado out–nov/2026).
 
 ## DECISÃO DO USUÁRIO (24/12/2026) — PESQUISA PROFUNDA ANTES DE TODO TEMA
