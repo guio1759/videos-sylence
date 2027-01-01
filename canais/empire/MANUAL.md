@@ -47,6 +47,7 @@ Pesquisa feita em 17/12 (YouTube, canais Modern MBA, How Money Works, MagnatesMe
 - O longo do refrigerante (qua 30/12 21:00) e 2 shorts deram "Quota exceeded… Video Uploads per day" e ficaram parados quase um dia. Isso não pode se repetir.
 - Regra: post JÁ APROVADO que der ERROR de cota = remarcar com updateScheduledPost (draft false, mesmo conteúdo) para a próxima manhã às 11:00 (a cota zera por volta das 5:00; short às 17:00) e avisar o usuário no mesmo dia. Não perguntar antes.
 - Ao agendar um longo aprovado, criar com send_later uma conferência 20 min depois do horário. No começo de TODA execução, olhar também os últimos 4 dias no getScheduledPosts e tratar o que estiver em ERROR.
+- Também reagendados em 31/12: "Why a Coke Cost 5 Cents for 70 Years" (falhou 31/12 22:00) → sáb 02/01 17:00; "Toys R Us: $457M on Interest" (falhou 29/12 22:00) → dom 03/01 17:00.
 - Reagendados em 31/12: longo do refrigerante → sex 01/01 11:00 (id 496936872); short "A $4 Soda Pack Is Now $7" → sex 01/01 17:00 (id 496936883). A pipoca (23/12) continua sem publicar: o usuário aprovou em 31/12: agendada para dom 03/01 11:00 (id 496999506).
 
 ## Grade (CANAIS.md)
