@@ -1,0 +1,23 @@
+E se o campeão e o vice do Brasileirão jogassem a Premier League, os dois no mesmo campeonato? Rodei a temporada 2026/27 dez mil vezes no computador, com o FLAMENGO na vaga (e na tabela) do Coventry e o PALMEIRAS na do Hull. E escolhi uma temporada, a mais dramática de todas, pra contar do começo ao fim. 😳
+
+👉 Sem computador, na sua opinião: quem cairia primeiro, FLAMENGO, PALMEIRAS ou NENHUM DOS DOIS? Comenta junto com o seu time.
+
+⏱️ CAPÍTULOS
+0:00 A bola no ar
+0:40 As regras da simulação
+1:37 Ato 1: a chegada na Inglaterra
+2:42 Ato 1: cada um pra um lado
+4:11 Ato 2: o chão some
+5:04 Ato 3: o reencontro
+6:02 A última rodada
+7:14 E nas outras 9.999?
+
+📊 COMO FOI FEITO
+Simulação própria, não é previsão. A força de cada time vem da nota do Opta Power Rankings de 31/07/2026 (Flamengo 90,4 e Palmeiras 90,4; as de Sunderland e Newcastle são aproximadas). O peso da nota e a variação de forma de cada time foram calculados com 180 jogos reais da Premier League 2026/27 (football-data.org). Tabela oficial da Premier League 2026/27. Distâncias em linha reta. Minutos dos gols, lances, torcedores e o seu Wanderley são ficção.
+Fontes: Lance! (ranking da Opta), Premier League (estádios), The Esk (pagamentos da liga em 2025/26), ESPN (classificação do Hull em 29/12/2026).
+
+📷 CRÉDITOS
+Fotos (Wikimedia Commons): MKM Stadium, por NONONSENSEDEFENDING, CC BY-SA 4.0; cabine telefônica de Hull, por Tim Green, CC BY 2.0; estátua de Lady Godiva em Coventry, por Flightofbird, CC BY-SA 4.0; Allianz Parque, por Leonef, CC BY-SA 4.0. Na capa: Pedro, por Jester77aa08, CC BY-SA 4.0; Gustavo Gómez, por NullReason, CC BY-SA 4.0 (fotos recortadas).
+Escudos pertencem aos clubes. Cenários desenhados e fotos dos estádios do começo e da capa gerados por IA.
+
+#flamengo #palmeiras #premierleague

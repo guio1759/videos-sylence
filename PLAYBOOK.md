@@ -568,3 +568,16 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - FLUX: a frase "empty floor in the lower third" põe um chão bege em mar e rio; tirar do prompt nesses casos.
 - **Render que quebra no meio gera vídeo curto sem avisar:** bk(0) dá tamanho −0,000…; roundRect com raio negativo derruba o Chromium. Objeto que nasce com bk(): sair se w < 4. render_mundo.sh agora para com "RENDER QUEBROU"; sempre conferir a duração final (total + 4,5 s).
 - Já usados, não repetir: + promessa/fitinha, idade que muda, chuva de quem perde, memória/álbum.
+
+## 40. FILME 2 "FLAMENGO E PALMEIRAS NA PREMIER LEAGUE" (feito em 01/01/2027 para dom 03/01/2027 12:00; aguardando o aprovado do usuário)
+- Código: toolkit/ese_filme/premier_filme. Título "Coloquei FLAMENGO e PALMEIRAS na PREMIER LEAGUE" (vidIQ 91; "quem cai?" 89; "Simulei… 10.000 vezes" 87). Outlier que inspirou: "I Put Barcelona and Real Madrid in the Premier League for 100 Years" (Aaron Data, 83 mil, 2,4x). Ângulo nosso: a rivalidade e UMA temporada contada como filme.
+- **VISUAL NOVO DO "E SE…?": bonecos do NESSE MUNDO em 16:9 + cenários pintados (FLUX grátis, bg.py), no lugar do 3D escuro do filme do Real** (261 views e 40 s médios; o NESSE MUNDO em boneco fez 377 mil). Sem three.js: ~0,08 s por quadro, 8:30 de vídeo em ~13 min de render com 2 processos. Trocar o motor é decisão desta sessão: se o usuário não gostar, voltar ao 3D.
+- **base.js = KIT 16:9 reutilizável**: palco() com câmera e tom de luz, campo com torcida, trave com rede que estufa, costas() (jogador de costas), placar, chip, carimbo, foto impressa, chuva/neve/confete. **cena.js** tem gol() em 4 encenações (v 0 a 3), goleada(), ficha() (jogos + torcedor reagindo), torre() (tabela viva), gps(), bus() (ônibus metade a metade), gangorra, vivo() (pub com 2 TVs e tabela ao vivo), cubos() (10.000 temporadas em perspectiva).
+- Ordem: sim.py → busca.py (procura a temporada mais dramática) → tabela.py → roteiro.py → voz_run.py → build.sh → previa.sh (folhas de contato) → mix.py → render.sh → junta.sh. Rodar render.sh e junta.sh com setsid nohup.
+- Simulação melhor que a do Real: nota Opta de antes da temporada + peso do ponto aprendido em 180 jogos reais (Poisson) + variação de forma por time.
+- Gancho: um chute que rebaixa um OU outro, com conta verdadeira. Objeto que conta tudo: o GPS do seu Wanderley.
+- RESULTADO (não pôr em título, thumb, capítulos ou comentário): temporada 8867, Palmeiras 17º com 41, Flamengo 19º com 38.
+- Dados divergentes ficaram fora: prêmio do Brasileirão (R$ 48 mi na ESPN, R$ 54 mi em outros).
+- np.convolve com janela de 1 s em áudio longo trava o mix: usar soma acumulada (já corrigido em mix.py).
+- Conferência (2 rodadas): História 9, Visual 8, Som 8, Retenção 8, Título/capa 8,5. Ponto mais fraco: as regras (0:40 a 1:37); no próximo, diluir a explicação dentro do Ato 1. Os marcadores do canto só mostram um clube se a rodada dele estiver em dia com a do outro.
+- Já usados no "E SE…?": Real Madrid no Brasileirão, Flamengo e Palmeiras na Premier League. Prometidos no fim deste: Brasileirão em mata-mata ou a Seleção de 2002 no Brasileirão.
