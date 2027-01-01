@@ -470,3 +470,7 @@
 2027-01-06 14:00 [Empire] Street of love (Subway short s8)
 2027-01-01 18:00 [Rankeado] Carefree (quiz que bicho mora em cada nota, low-poly)
 2027-01-01 18:00 [Rankeado] Hyperfun (quiz que bicho mora em cada nota, 2ª metade)
+2027-01-02 15:00 [Rankeado] Apero Hour (quiz Qual veio primeiro, abertura, fase 1 e fim)
+2027-01-02 15:00 [Rankeado] Jazz Brunch (quiz Qual veio primeiro, fase 2)
+2027-01-02 15:00 [Rankeado] Leopard Print Elevator (quiz Qual veio primeiro, fase 3)
+2027-01-02 15:00 [Rankeado] George Street Shuffle (quiz Qual veio primeiro, bônus)

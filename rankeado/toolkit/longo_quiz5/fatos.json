@@ -1,0 +1,1140 @@
+[
+ {
+  "k": "radio_tv",
+  "A": {
+   "nome": "Rádio",
+   "ano_tela": "c. 1895",
+   "ano_num": 1895,
+   "o_que": "Primeiras transmissões de Marconi",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Televisão",
+   "ano_tela": "1926",
+   "ano_num": 1926,
+   "o_que": "Demonstração pública de Baird",
+   "ano_conferido": false
+  },
+  "primeiro": "A",
+  "diferenca": "c. 30 anos",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): os dois lados. A página da Britannica falhou ao abrir.",
+  "fontes": [],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "aviao_carro",
+  "A": {
+   "nome": "Avião",
+   "ano_tela": "1903",
+   "ano_num": 1903,
+   "o_que": "Voo dos irmãos Wright; o 14-Bis é de 1906",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Carro",
+   "ano_tela": "1886",
+   "ano_num": 1886,
+   "o_que": "Patente do automóvel de Benz",
+   "ano_conferido": false
+  },
+  "primeiro": "B",
+  "diferenca": "17 anos (20 se usar o 14-Bis)",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): os dois lados. No Brasil, escolher Wright ou 14-Bis gera briga; a resposta é a mesma.",
+  "fontes": [],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "coliseu_piramides",
+  "A": {
+   "nome": "Coliseu",
+   "ano_tela": "80 d.C.",
+   "ano_num": 80,
+   "o_que": "Inauguração, com os jogos do ano 80",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Pirâmides de Gizé",
+   "ano_tela": "c. 2560 a.C.",
+   "ano_num": -2560,
+   "o_que": "Construção da Grande Pirâmide (a página lida dá a faixa 2600-2500 a.C.)",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "cerca de 2.600 anos",
+  "curiosidade": "Quando o Coliseu abriu, as pirâmides já tinham mais de 2.500 anos.",
+  "ressalva": "Dizer 'inaugurado': um dos títulos vistos afirma que o Coliseu não estava pronto em 80. O ano 80 só foi visto em título. 2560 é ponto dentro da faixa lida: usar 'cerca de'.",
+  "fontes": [
+   {
+    "titulo": "IFLScience: Cleopatra x pyramids",
+    "url": "https://www.iflscience.com/cleopatra-lived-closer-in-time-to-the-artemis-ii-launch-than-to-the-construction-of-the-pyramids-83380",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Today I Found Out: Colosseum wasn't finished, 80 AD games",
+    "url": "https://www.todayifoundout.com/index.php/2013/10/colosseum-wasnt-finished-80-ad-games-held-circus-maximus/",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "parcial",
+  "reserva": false
+ },
+ {
+  "k": "coca_guarana",
+  "A": {
+   "nome": "Coca-Cola",
+   "ano_tela": "1886",
+   "ano_num": 1886,
+   "o_que": "Criação da bebida",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Guaraná Antarctica",
+   "ano_tela": "1921",
+   "ano_num": 1921,
+   "o_que": "Início das vendas, anúncio de 18/08/1921",
+   "ano_conferido": true
+  },
+  "primeiro": "A",
+  "diferenca": "35 anos",
+  "curiosidade": "O Guaraná Antarctica nasceu com outro nome: Guaraná Champagne.",
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): o ano da Coca-Cola.",
+  "fontes": [
+   {
+    "titulo": "Correio Braziliense: Guaraná Antarctica, 1921",
+    "url": "https://www.correiobraziliense.com.br/cbradar/lancado-em-1921-o-guarana-antarctica-chegou-as-prateleiras-com-outro-nome-guarana-champagne/",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "maracana_copa",
+  "A": {
+   "nome": "Maracanã",
+   "ano_tela": "1950",
+   "ano_num": 1950,
+   "o_que": "Inauguração em 16/06/1950",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "1ª Copa do Mundo",
+   "ano_tela": "1930",
+   "ano_num": 1930,
+   "o_que": "Copa do Uruguai",
+   "ano_conferido": false
+  },
+  "primeiro": "B",
+  "diferenca": "20 anos",
+  "curiosidade": "O Maracanã foi construído justamente para receber uma Copa do Mundo.",
+  "ressalva": "Ordem sustentada: em 1950 o Uruguai foi BIcampeão, logo já havia Copa antes. O número 1930 em si não foi conferido. Dizer 'primeira Copa'.",
+  "fontes": [
+   {
+    "titulo": "Gazeta SP: Maracanã",
+    "url": "https://www.gazetasp.com.br/esportes/um-templo-do-futebol-no-brasil-conheca-seus-momentos-historicos-e/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "InfoMoney: Maracanã faz 75 anos",
+    "url": "https://www.infomoney.com.br/?p=2910695",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "DN: 1950, Uruguai bicampeão",
+    "url": "https://www.dn.pt/desporto/histria-dos-mundiais-em-1950-maracanazo-silenciou-o-brasil-e-deu-ao-uruguai-o-bicampeonato",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "parcial",
+  "reserva": false
+ },
+ {
+  "k": "cristo_brasilia",
+  "A": {
+   "nome": "Cristo Redentor",
+   "ano_tela": "1931",
+   "ano_num": 1931,
+   "o_que": "Inauguração em 12/10/1931",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Brasília",
+   "ano_tela": "1960",
+   "ano_num": 1960,
+   "o_que": "Inauguração em 21/04/1960",
+   "ano_conferido": false
+  },
+  "primeiro": "A",
+  "diferenca": "cerca de 28 anos e meio",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): a data de Brasília. A do Cristo foi vista só em títulos.",
+  "fontes": [
+   {
+    "titulo": "VOI: October 12, 1931",
+    "url": "https://voi.id/ar/amp/319027",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "O Povo (2026): 95 anos do Cristo Redentor",
+    "url": "https://mais.opovo.com.br/colunistas/opovo-e-historia/2026/10/18/maravilha-do-mundo-95-anos-do-cristo-redentor.html",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "whatsapp_youtube",
+  "A": {
+   "nome": "WhatsApp",
+   "ano_tela": "2009",
+   "ano_num": 2009,
+   "o_que": "Fundação / lançamento",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "YouTube",
+   "ano_tela": "2005",
+   "ano_num": 2005,
+   "o_que": "Fundação em 14/02/2005",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "4 anos",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): o ano do WhatsApp. O do YouTube foi visto só em título.",
+  "fontes": [
+   {
+    "titulo": "Tubefilter (2025): 20th anniversary of YouTube's founding",
+    "url": "https://www.tubefilter.com/2025/02/11/youtube-founded-20-years-ago-february-2005/",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "dino_flor",
+  "A": {
+   "nome": "Dinossauros",
+   "ano_tela": "c. 230 milhões de anos atrás",
+   "ano_num": -230000000,
+   "o_que": "Dinossauros mais antigos conhecidos",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Flores",
+   "ano_tela": "c. 132 milhões de anos atrás",
+   "ano_num": -132000000,
+   "o_que": "Evidência fóssil mais convincente de flores",
+   "ano_conferido": true
+  },
+  "primeiro": "A",
+  "diferenca": "cerca de 100 milhões de anos",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): a idade dos dinossauros. MUDA A REDAÇÃO: há controvérsia. A própria página lida se chama 'flores podem ser mais antigas que os dinossauros'; estimativas moleculares dão Jurássico ou Triássico. Dizer 'pelos fósseis conhecidos'.",
+  "fontes": [
+   {
+    "titulo": "The Conversation: Flowers may be more ancient than dinosaurs",
+    "url": "https://theconversation.com/flowers-may-be-more-ancient-than-dinosaurs-but-scientists-cant-agree-on-when-they-evolved-209183",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "basquete_futebol",
+  "A": {
+   "nome": "Basquete",
+   "ano_tela": "1891",
+   "ano_num": 1891,
+   "o_que": "Criado por James Naismith",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Futebol",
+   "ano_tela": "1863",
+   "ano_num": 1863,
+   "o_que": "Regras da Football Association",
+   "ano_conferido": false
+  },
+  "primeiro": "B",
+  "diferenca": "28 anos",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): o ano do futebol. Dizer 'futebol moderno, com regras'. O do basquete foi visto só em títulos.",
+  "fontes": [
+   {
+    "titulo": "Wikipedia: 1891 in basketball",
+    "url": "https://www.wikipedia.org/wiki/1891_in_basketball",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "Ynet: basketball was born 135 years ago",
+    "url": "https://www.ynetnews.com/sport/article/r1wqzluzxl",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "abridor_lata",
+  "A": {
+   "nome": "Abridor de latas",
+   "ano_tela": "1855",
+   "ano_num": 1855,
+   "o_que": "Primeiro abridor de garra (Robert Yeates); patente de Ezra Warner nos EUA em 1858",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Lata de conserva",
+   "ano_tela": "1810",
+   "ano_num": 1810,
+   "o_que": "Patente de Peter Durand",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "45 anos (48 pela patente de 1858)",
+  "curiosidade": "Antes do abridor, as latas eram abertas com martelo e talhadeira.",
+  "ressalva": "A Smithsonian usa 1858 como primeiro abridor e a Wikipedia usa 1855: dizer 'mais de 40 anos'. A Wikipedia cita comida enlatada na marinha holandesa desde pelo menos 1772, o que só reforça a resposta. 1810 veio de uma página só.",
+  "fontes": [
+   {
+    "titulo": "Smithsonian: can opener",
+    "url": "https://www.smithsonianmag.com:443/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Wikipedia: Can opener",
+    "url": "https://en.wikipedia.org/wiki/Can_opener",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "nasa_samsung",
+  "A": {
+   "nome": "NASA",
+   "ano_tela": "1958",
+   "ano_num": 1958,
+   "o_que": "Criação da agência",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Samsung",
+   "ano_tela": "1938",
+   "ano_num": 1938,
+   "o_que": "Fundação como empresa de comércio",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "20 anos",
+  "curiosidade": "A Samsung começou vendendo produtos agrícolas e fazendo macarrão.",
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): o ano da NASA. Deixar claro que é a empresa Samsung, não celulares.",
+  "fontes": [
+   {
+    "titulo": "Android Authority: Samsung facts",
+    "url": "https://androidauthority.com/samsung-facts-677550",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "fusca_havaianas",
+  "A": {
+   "nome": "Fusca",
+   "ano_tela": "1938",
+   "ano_num": 1938,
+   "o_que": "Início do modelo na Alemanha; produção no Brasil em 1959",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Havaianas",
+   "ano_tela": "1962",
+   "ano_num": 1962,
+   "o_que": "Criação pela Alpargatas",
+   "ano_conferido": true
+  },
+  "primeiro": "A",
+  "diferenca": "24 anos (3 se contar a produção brasileira)",
+  "curiosidade": "As Havaianas teriam sido inspiradas em sandálias japonesas de palha de arroz.",
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): os anos do Fusca. Pelos dois marcos a resposta seria a mesma.",
+  "fontes": [
+   {
+    "titulo": "História do Mundo: Havaianas",
+    "url": "https://www.historiadomundo.com.br/idade-contemporanea/historia-das-havaianas.htm",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "arvore_tubarao",
+  "A": {
+   "nome": "Árvores",
+   "ano_tela": "c. 385 milhões de anos atrás",
+   "ano_num": -385000000,
+   "o_que": "Primeiras árvores, Devoniano Médio (faixa lida: 380 a 393 milhões)",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Tubarões",
+   "ano_tela": "c. 450 milhões de anos atrás",
+   "ano_num": -450000000,
+   "o_que": "Escamas fósseis atribuídas a tubarões ou parentes",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "cerca de 65 milhões de anos",
+  "curiosidade": "As primeiras árvores pareciam samambaias gigantes, com uns oito metros de altura.",
+  "ressalva": "MUDA A REDAÇÃO: 450 milhões se baseia em poucas escamas; esqueletos do tipo tubarão têm c. 400 milhões e ainda ganham. Tubarões MODERNOS só têm c. 195 milhões. Dizer 'os primeiros tubarões' ou 'a linhagem dos tubarões'.",
+  "fontes": [
+   {
+    "titulo": "Live Science: Are sharks older than trees?",
+    "url": "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Discover Wildlife: Are sharks older than trees?",
+    "url": "https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "bb_independencia",
+  "A": {
+   "nome": "Banco do Brasil",
+   "ano_tela": "1808",
+   "ano_num": 1808,
+   "o_que": "Alvará de 12/10/1808",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Independência do Brasil",
+   "ano_tela": "1822",
+   "ano_num": 1822,
+   "o_que": "7 de setembro de 1822",
+   "ano_conferido": false
+  },
+  "primeiro": "A",
+  "diferenca": "cerca de 14 anos",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): a data da Independência. 1808 foi visto em títulos. O primeiro banco funcionou de 1808 a 1829 (título da SciELO): dizer 'o primeiro Banco do Brasil'.",
+  "fontes": [
+   {
+    "titulo": "Câmara: Alvará de 12/10/1808",
+    "url": "https://www2.camara.leg.br/legin/fed/alvara/anterioresa1824/alvara-40256-12-outubro-1808-572428-anexo-pe.pdf",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "SciELO: Bank of Brazil (1808-1829)",
+    "url": "https://www.scielo.br/j/rbh/a/JJgTM6Q3Fkv7dGB8dtTr7Vj/?lang=en",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "titanic_corinthians",
+  "A": {
+   "nome": "Naufrágio do Titanic",
+   "ano_tela": "1912",
+   "ano_num": 1912,
+   "o_que": "Afundou na madrugada de 15/04/1912",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Corinthians",
+   "ano_tela": "1910",
+   "ano_num": 1910,
+   "o_que": "Fundação em 01/09/1910",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "cerca de 1 ano e 7 meses",
+  "curiosidade": null,
+  "ressalva": "1910 vem de títulos (centenário noticiado em 01/09/2010).",
+  "fontes": [
+   {
+    "titulo": "Wikipedia: History of Santos FC (1912-1935)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Santos_FC_(1912%E2%80%931935)",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Vermelho (01/09/2010): Corinthians festeja centenário",
+    "url": "https://vermelho.org.br/2010/09/01/criado-para-durar-um-ano-corinthians-festeja-centenario/",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "Exame: Corinthians, 1º de setembro",
+    "url": "https://exame.com/esporte/corinthians-112-anos-conheca-a-trajetoria-e-a-origem-do-clube-neste-1-de-setembro/",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "parcial",
+  "reserva": false
+ },
+ {
+  "k": "mala_lua",
+  "A": {
+   "nome": "Mala de rodinhas",
+   "ano_tela": "1972",
+   "ano_num": 1972,
+   "o_que": "Patente de Bernard Sadow: pedida em 16/02/1970, concedida em 04/04/1972",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Homem na Lua",
+   "ano_tela": "1969",
+   "ano_num": 1969,
+   "o_que": "Pouso em 20/07/1969",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "menos de 3 anos até a concessão (cerca de 7 meses até o pedido)",
+  "curiosidade": "A mala de rodinhas só chegou às lojas em outubro de 1970.",
+  "ressalva": "MUDA A REDAÇÃO: dizer 'a PATENTE da mala de rodinhas', nunca 'a invenção'. Já existia patente de 1962 de rolete para bagagem, e a busca trouxe um possível precursor (D. Dudley Bloom) que não abri.",
+  "fontes": [
+   {
+    "titulo": "WorldAtlas: Moon before wheels on suitcases",
+    "url": "https://worldatlas.com/articles/did-you-know-that-we-went-to-the-moon-before-we-put-wheels-on-suitcases.html",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Google Patents US3653474",
+    "url": "https://patents.google.com/patent/US3653474",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "google_playstation",
+  "A": {
+   "nome": "Google",
+   "ano_tela": "1998",
+   "ano_num": 1998,
+   "o_que": "Fundação da empresa em setembro de 1998",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "PlayStation",
+   "ano_tela": "1994",
+   "ano_num": 1994,
+   "o_que": "Lançamento no Japão",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "cerca de 4 anos",
+  "curiosidade": null,
+  "ressalva": "Os dois anos foram vistos só em títulos ou links. Dizer 'lançado no Japão'.",
+  "fontes": [
+   {
+    "titulo": "PlayStation: 1994 PS one",
+    "url": "https://www.playstation.com/en-bg/playstation-history/1994-ps-one/",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "Tech.co: 20th anniversary of PlayStation, 1994",
+    "url": "https://tech.co/?p=120763",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "Fortune (04/09/2018): Google 20th anniversary",
+    "url": "https://fortune.com/2018/09/04/google-20th-anniversary-history/",
+    "lido": "vi no resultado da busca"
+   },
+   {
+    "titulo": "Sigmalive: Google Inc. is founded (1998)",
+    "url": "https://en.sigmalive.com/?p=31663",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "parcial",
+  "reserva": false
+ },
+ {
+  "k": "humano_fogo",
+  "A": {
+   "nome": "Homo sapiens",
+   "ano_tela": "c. 300 mil anos atrás",
+   "ano_num": -300000,
+   "o_que": "Fósseis mais antigos conhecidos, Jebel Irhoud (Marrocos)",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Uso do fogo",
+   "ano_tela": "c. 1 milhão de anos atrás",
+   "ano_num": -1000000,
+   "o_que": "Vestígios na caverna Wonderwerk, África do Sul",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "cerca de 700 mil anos",
+  "curiosidade": "O fogo da caverna Wonderwerk deixou ossos queimados há um milhão de anos.",
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): a idade do Homo sapiens (a busca achou NHM e Nature, mas não abri). Dizer 'USO do fogo', não 'invenção'. Há alegações de 1,5 milhão de anos, contestadas.",
+  "fontes": [
+   {
+    "titulo": "Smithsonian: Earliest example of hominid fire",
+    "url": "https://www.smithsonianmag.com/science-nature/the-earliest-example-of-hominid-fire-171693652/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Univ. of Toronto: humans used fire million years ago",
+    "url": "https://utoronto.ca/news/humans-used-fire-million-years-ago",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "telefone_fax",
+  "A": {
+   "nome": "Telefone",
+   "ano_tela": "1876",
+   "ano_num": 1876,
+   "o_que": "Patente de Graham Bell",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Fax",
+   "ano_tela": "1843",
+   "ano_num": 1843,
+   "o_que": "Patente de Alexander Bain, 27/05/1843",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "33 anos",
+  "curiosidade": "Por volta de 1865, já se mandava fax entre Paris e Lyon.",
+  "ressalva": "Ordem confirmada (a página diz que o fax veio décadas antes da patente do telefone), mas o número 1876 não foi conferido. Dizer 'patente do fax': o fax comercial da Xerox é de 1964.",
+  "fontes": [
+   {
+    "titulo": "HowStuffWorks: history of fax",
+    "url": "https://electronics.howstuffworks.com/gadgets/fax/history-of-fax.htm",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "ITPro: Fax machine patented",
+    "url": "https://www.itpro.com/611017/today-in-history-fax-machine-patented",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": true,
+  "status": "parcial",
+  "reserva": false
+ },
+ {
+  "k": "asteca_oxford",
+  "A": {
+   "nome": "Tenochtitlán",
+   "ano_tela": "1325",
+   "ano_num": 1325,
+   "o_que": "Fundação da capital asteca",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Oxford",
+   "ano_tela": "1096",
+   "ano_num": 1096,
+   "o_que": "Registro mais antigo de ensino em Oxford",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "229 anos",
+  "curiosidade": "A aliança que criou o Império Asteca só surgiu em 1428.",
+  "ressalva": "Oxford não tem data de fundação conhecida: dizer 'já havia aulas em Oxford em 1096', não 'fundada'.",
+  "fontes": [
+   {
+    "titulo": "Smithsonian: Oxford older than the Aztecs",
+    "url": "https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Wikipedia: University of Oxford",
+    "url": "https://en.wikipedia.org/wiki/University_of_Oxford",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "SpaceDaily: Oxford 1096, Tenochtitlan 1325",
+    "url": "https://spacedaily.com/d-oxford-university-is-older-than-the-aztec-empire-teaching-at-oxford-began-in-1096-while-the-aztec-capital-tenochtitlan-was-founded-in-1325-which-means-oxford-was-already-more-than-two-cent/",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "isqueiro_fosforo",
+  "A": {
+   "nome": "Isqueiro",
+   "ano_tela": "1823",
+   "ano_num": 1823,
+   "o_que": "Lâmpada de Döbereiner",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Fósforo de riscar",
+   "ano_tela": "1826",
+   "ano_num": 1826,
+   "o_que": "Fósforo de fricção de John Walker (1826 ou 1827)",
+   "ano_conferido": true
+  },
+  "primeiro": "A",
+  "diferenca": "3 a 4 anos",
+  "curiosidade": "O primeiro isqueiro funcionava com gás hidrogênio e platina.",
+  "ressalva": "MUDA A REDAÇÃO: dizer sempre 'fósforo de RISCAR'. Fósforos químicos de mergulhar (Chancel) são anteriores a Walker. Na tela, '1826' ou '1826-27'.",
+  "fontes": [
+   {
+    "titulo": "Today I Found Out: lighters before the match",
+    "url": "https://www.todayifoundout.com/index.php/2011/10/lighters-were-invented-before-the-match/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Wikipedia: John Walker",
+    "url": "https://en.wikipedia.org/wiki/John_Walker_(inventor)",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Science Museum: Döbereiner's Lamp, 1823-1889",
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8076929/german-dobereiners-lamp-1823-1889",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "tetra_real",
+  "A": {
+   "nome": "Tetra do Brasil",
+   "ano_tela": "17/07/1994",
+   "ano_num": 1994,
+   "o_que": "Final da Copa de 1994",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Real (moeda)",
+   "ano_tela": "01/07/1994",
+   "ano_num": 1994,
+   "o_que": "Entrada em circulação",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "16 dias",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): a data do tetra. A do real está confirmada.",
+  "fontes": [
+   {
+    "titulo": "Agência Brasil: Plano Real 25 anos",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2019-06/plano-real-que-segurou-inflacao-completa-25-anos",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "pix_nota200",
+  "A": {
+   "nome": "Pix",
+   "ano_tela": "16/11/2020",
+   "ano_num": 2020,
+   "o_que": "Lançamento para o público",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Nota de R$ 200",
+   "ano_tela": "02/09/2020",
+   "ano_num": 2020,
+   "o_que": "Lançamento pelo Banco Central",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "75 dias",
+  "curiosidade": "A nota de duzentos reais traz o lobo-guará.",
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): a data do Pix. Dizer 'lançamento completo': houve fase de testes e cadastro de chaves antes (também não conferido).",
+  "fontes": [
+   {
+    "titulo": "InfoMoney: nota de R$ 200",
+    "url": "https://www.infomoney.com.br/?p=2890924",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Banco Central: discurso de 2/9/20",
+    "url": "https://www.bcb.gov.br/conteudo/home-ptbr/TextosApresentacoes/Discurso_RCN_NovaCedula_2.9.20.pdf",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "gravidade_harvard",
+  "A": {
+   "nome": "Lei da gravidade de Newton",
+   "ano_tela": "1687",
+   "ano_num": 1687,
+   "o_que": "Publicação do Principia",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Harvard",
+   "ano_tela": "1636",
+   "ano_num": 1636,
+   "o_que": "Fundação em 28/10/1636",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "51 anos",
+  "curiosidade": "John Harvard não fundou Harvard: ele foi o primeiro grande doador.",
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): o ano do Principia (a página da APS falhou). Dizer 'a LEI da gravidade publicada', não 'a gravidade'.",
+  "fontes": [
+   {
+    "titulo": "Harvard: history",
+    "url": "https://www.harvard.edu/about/history",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": false
+ },
+ {
+  "k": "nintendo_eiffel",
+  "A": {
+   "nome": "Nintendo",
+   "ano_tela": "23/09/1889",
+   "ano_num": 1889,
+   "o_que": "Data oficial de fundação",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Torre Eiffel",
+   "ano_tela": "31/03/1889",
+   "ano_num": 1889,
+   "o_que": "Inauguração",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "cerca de 6 meses (176 dias)",
+  "curiosidade": "A Torre Eiffel quase foi demolida; a antena de rádio a salvou.",
+  "ressalva": "Um artigo do TechRadar aponta diretórios antigos com a fundação da Nintendo em 1892: a resposta continua Eiffel. O mesmo texto levanta, sem prova definitiva, raízes anteriores. Dizer 'data oficial'.",
+  "fontes": [
+   {
+    "titulo": "History.com: Eiffel Tower opens",
+    "url": "https://history.com/this-day-in-history/eiffel-tower-opens",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "TechRadar: Nintendo might be younger",
+    "url": "https://www.techradar.com/news/nintendo-might-be-younger-than-it-claims-to-be-or-much-older",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "mamute_piramide",
+  "A": {
+   "nome": "Extinção dos mamutes",
+   "ano_tela": "c. 2000 a.C.",
+   "ano_num": -2000,
+   "o_que": "Últimos mamutes, ilha Wrangel (fontes: 4.000 anos atrás ou c. 1650 a.C.)",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Pirâmide de Gizé pronta",
+   "ano_tela": "c. 2560 a.C.",
+   "ano_num": -2560,
+   "o_que": "Construção da Grande Pirâmide (a página lida dá a faixa 2600-2500 a.C.)",
+   "ano_conferido": true
+  },
+  "primeiro": "B",
+  "diferenca": "de cerca de 500 a 900 anos",
+  "curiosidade": "A última população de mamutes pode ter começado com só oito animais.",
+  "ressalva": "As fontes variam na extinção, mas em todas vem depois da pirâmide. Dizer 'os ÚLTIMOS mamutes, numa ilha do Ártico' e 'séculos depois', sem número exato.",
+  "fontes": [
+   {
+    "titulo": "WorldAtlas: mammoths and pyramids",
+    "url": "https://worldatlas.com/articles/did-woolly-mammoths-still-roam-parts-of-earth-when-the-great-pyramids-were-built.html",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "EarthSky: woolly mammoths",
+    "url": "https://earthsky.org/earth/woolly-mammoths-extinction-not-inbreeding",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "IFLScience: Cleopatra x pyramids",
+    "url": "https://www.iflscience.com/cleopatra-lived-closer-in-time-to-the-artemis-ii-launch-than-to-the-construction-of-the-pyramids-83380",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "cleopatra",
+  "A": {
+   "nome": "Pirâmide de Gizé",
+   "ano_tela": "c. 2560 a.C.",
+   "ano_num": -2560,
+   "o_que": "Construção da Grande Pirâmide (a página lida dá a faixa 2600-2500 a.C.)",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "iPhone",
+   "ano_tela": "2007",
+   "ano_num": 2007,
+   "o_que": "Lançamento do iPhone",
+   "ano_conferido": false
+  },
+  "primeiro": "B",
+  "diferenca": "cerca de 2.500 anos da pirâmide até Cleópatra; cerca de 2.040 dela até o iPhone",
+  "curiosidade": "Cleópatra viveu mais perto de nós do que da construção da pirâmide.",
+  "ressalva": "Aqui 'primeiro' = qual está MAIS PERTO de Cleópatra (c. 70 a 30 a.C.). Conclusão firme: a Smithsonian diz que ela está mais perto até de 2024. Só o ano 2007 do iPhone não foi conferido.",
+  "fontes": [
+   {
+    "titulo": "IFLScience: Cleopatra x pyramids",
+    "url": "https://www.iflscience.com/cleopatra-lived-closer-in-time-to-the-artemis-ii-launch-than-to-the-construction-of-the-pyramids-83380",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Smithsonian: Oxford older than the Aztecs",
+    "url": "https://www.smithsonianmag.com/smart-news/oxford-university-is-older-than-the-aztecs-1529607/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Catraca Livre: Cleópatra, iPhone e pirâmides",
+    "url": "https://catracalivre.com.br/noticias/poucos-sabem-que-a-cleopatra-viveu-mais-perto-do-lancamento-do-iphone-do-que-das-piramides/",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "parcial",
+  "reserva": false
+ },
+ {
+  "k": "santos_titanic",
+  "A": {
+   "nome": "Santos FC",
+   "ano_tela": "14/04/1912, 14h",
+   "ano_num": 1912,
+   "o_que": "Reunião de fundação no Clube Concórdia, marcada para as 14h",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Titanic",
+   "ano_tela": "14/04/1912, c. 23h40",
+   "ano_num": 1912,
+   "o_que": "Batida no iceberg (hora do navio); afundou às 2h20 de 15/04",
+   "ano_conferido": true
+  },
+  "primeiro": "A",
+  "diferenca": "cerca de 10 horas antes da batida; mais de 12 horas antes de afundar",
+  "curiosidade": "O Santos nasceu doze horas e vinte minutos antes de o Titanic afundar.",
+  "ressalva": "Fuso, conta minha: Santos pela hora solar fica c. 3h05 atrás de Greenwich, logo 14h = c. 17h05 GMT. O navio estava de c. 2h58 (valor usual, não aberto) a 3h27 (artigo lido) atrás de GMT, logo batida entre c. 2h38 e 3h13 GMT de 15/04. Diferença de 9h30 a 10h10. 23h40 é o horário usual, não visto em página aberta; o artigo lido cita 23h43 a 23h46. As 14h são o horário MARCADO da reunião. 12h20 é o número da Wikipedia; minha conta dá de 12h13 a 12h42: mais seguro falar 'umas doze horas'.",
+  "fontes": [
+   {
+    "titulo": "Wikipedia: History of Santos FC (1912-1935)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Santos_FC_(1912%E2%80%931935)",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Gazeta SP: Santos 111 anos",
+    "url": "https://www.gazetasp.com.br/esportes/santos-fc-completa-111-anos-de-historia-e-conquistas/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Encyclopedia Titanica: Titanic time enigma",
+    "url": "https://encyclopedia-titanica.org/titanic-time-enigma.html",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "ovo_galinha",
+  "A": {
+   "nome": "Ovo",
+   "ano_tela": "c. 340 milhões de anos atrás",
+   "ano_num": -340000000,
+   "o_que": "Ovos dos primeiros amniotas, muito antes das aves",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Galinha",
+   "ano_tela": "há milhares de anos",
+   "ano_num": -10000,
+   "o_que": "Domesticação da galinha (a página lida fala em c. 10 mil anos)",
+   "ano_conferido": true
+  },
+  "primeiro": "A",
+  "diferenca": "mais de 300 milhões de anos",
+  "curiosidade": "Já existiam ovos centenas de milhões de anos antes da primeira galinha.",
+  "ressalva": "MUDA A REDAÇÃO: vale para 'ovo' em geral, não 'ovo de galinha'. Há o argumento de 2010 da proteína OC-17 a favor da galinha, sem consenso. Não pôr 10 mil anos na tela: data discutida e de uma fonte só.",
+  "fontes": [
+   {
+    "titulo": "Canaltech: ovo ou galinha",
+    "url": "https://canaltech.com.br/ciencia/quem-veio-primeiro-o-ovo-ou-a-galinha-189435/",
+    "lido": "abri a página"
+   },
+   {
+    "titulo": "Xataka Brasil: debate do ovo ou da galinha",
+    "url": "https://www.xataka.com.br/diversos/debate-do-ovo-ou-da-galinha-ja-nao-e-filosofico-a-biologia-molecular-acaba-encerra-para-sempre",
+    "lido": "vi no resultado da busca"
+   }
+  ],
+  "ok": true,
+  "status": "confirmada",
+  "reserva": false
+ },
+ {
+  "k": "descarga_eua",
+  "A": {
+   "nome": "Descarga",
+   "ano_tela": "1596",
+   "ano_num": 1596,
+   "o_que": "Vaso com descarga de John Harington",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Independência dos EUA",
+   "ano_tela": "1776",
+   "ano_num": 1776,
+   "o_que": "4 de julho de 1776",
+   "ano_conferido": false
+  },
+  "primeiro": "A",
+  "diferenca": "180 anos",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): os dois lados; sem chamadas restantes.",
+  "fontes": [],
+  "ok": false,
+  "status": "pendente",
+  "reserva": true
+ },
+ {
+  "k": "lego_barbie",
+  "A": {
+   "nome": "Lego",
+   "ano_tela": "1932 (empresa) / 1958 (bloco atual)",
+   "ano_num": 1932,
+   "o_que": "Fundação da empresa ou patente do bloco",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Barbie",
+   "ano_tela": "1959",
+   "ano_num": 1959,
+   "o_que": "Lançamento da boneca",
+   "ano_conferido": false
+  },
+  "primeiro": "A",
+  "diferenca": "27 anos pela empresa; 1 ano pelo bloco",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): os dois lados. Definir empresa ou bloco antes de usar.",
+  "fontes": [],
+  "ok": false,
+  "status": "pendente",
+  "reserva": true
+ },
+ {
+  "k": "guilhotina_starwars",
+  "A": {
+   "nome": "Última guilhotina na França",
+   "ano_tela": "10/09/1977",
+   "ano_num": 1977,
+   "o_que": "Execução de Hamida Djandoubi",
+   "ano_conferido": true
+  },
+  "B": {
+   "nome": "Star Wars",
+   "ano_tela": "25/05/1977",
+   "ano_num": 1977,
+   "o_que": "Estreia nos EUA",
+   "ano_conferido": false
+  },
+  "primeiro": "B",
+  "diferenca": "108 dias",
+  "curiosidade": "O último guilhotinado na França morreu um dia antes da estreia francesa de Star Wars.",
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): a estreia nos EUA. CUIDADO: na França Star Wars estreou em 11/09/1977, um dia DEPOIS da guilhotina, e a resposta se inverte. Só usar com 'estreia nos EUA'.",
+  "fontes": [
+   {
+    "titulo": "Mental Floss: guillotine and Star Wars",
+    "url": "https://www.mentalfloss.com/history/france-stopped-using-guillotine-star-wars-premiered",
+    "lido": "abri a página"
+   }
+  ],
+  "ok": false,
+  "status": "pendente",
+  "reserva": true
+ },
+ {
+  "k": "cachorro_gato",
+  "A": {
+   "nome": "Cachorro",
+   "ano_tela": "c. 15 mil anos atrás ou mais",
+   "ano_num": -15000,
+   "o_que": "Domesticação",
+   "ano_conferido": false
+  },
+  "B": {
+   "nome": "Gato",
+   "ano_tela": "c. 10 mil anos atrás",
+   "ano_num": -10000,
+   "o_que": "Domesticação",
+   "ano_conferido": false
+  },
+  "primeiro": "A",
+  "diferenca": "milhares de anos",
+  "curiosidade": null,
+  "ressalva": "NÃO CONFERIDO na web nesta rodada (ano de memória): os dois lados; datas variam muito entre estudos.",
+  "fontes": [],
+  "ok": false,
+  "status": "pendente",
+  "reserva": true
+ }
+]

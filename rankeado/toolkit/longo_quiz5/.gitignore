@@ -1,0 +1,10 @@
+v/
+sc/
+thumbs/
+*.wav
+final*.mp4
+midia/*.mp4
+midia/*.jpg
+list.txt
+*.log
+ffmpeg2pass*
