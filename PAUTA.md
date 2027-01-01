@@ -12,7 +12,7 @@ Formato: `- [PENDENTE] <canal> · <data hora> · <tipo> — <o que foi decidido>
 
 ## Itens
 - [FEITO 26/12/2026, APROVADO pelo usuário em 27/12 e AGENDADO] Contos Sombrosos · seg 28/12/2026 21:00 · LONGO "A MULA SEM CABEÇA" (filme 3D em peças) + 6 shorts (ter 29/12 12:00 a qui 31/12 19:00). A tarefa automática de DOMINGO 27/12 NÃO deve criar longo nem shorts para esses horários: termine sem notificar.
-- [FEITO 31/12/2026 — rascunho no Metricool, aguardando "aprovado"] Contos Sombrosos · qui 31/12/2026 21:00 · LONGO "O HOMEM DO SACO" + 8 shorts (sex 01/01 12:00 a seg 04/01 19:00), no padrão 3D em peças.
+- [FEITO 31/12/2026 — APROVADO; falhou às 21:00 por cota, reagendado para sex 01/01/2027 11:00] Contos Sombrosos · qui 31/12/2026 21:00 · LONGO "O HOMEM DO SACO" + 8 shorts (sex 01/01 12:00 a seg 04/01 19:00), no padrão 3D em peças.
 - [PENDENTE, regra permanente] Contos Sombrosos · todos os próximos · usar o PADRÃO 3D EM PEÇAS (canais/contos/MANUAL.md, seção no topo; modelo canais/contos/historias/mula/). Lenda conhecida no Brasil inteiro, criatura nova.
 - [FEITO 04/12/2026 — agendado no Metricool] Contos Sombrosos · seg 07/12/2026 21:00 · LONGO "O Caderno da Vó · Página 1" + 6 shorts (ter 08 a qui 10, 12:00 e 19:00). A tarefa automática do Contos NÃO deve criar outro longo/shorts para a semana de 07–10/12; próximo longo = qui 10/12 21:00 (Página 2, mesmo motor: canais/contos/caderno/longo1). → Página 2 FEITA em 09/12 (rascunho no Metricool, aguardando "aprovado"; ver MANUAL do Contos).
 - [FEITO 04/12/2026 — rascunho no Metricool, aguardando "aprovado"] Sylence FC · dom 06/12/2026 12:00 · LONGO (YouTube) — "Como foi o Brasileirão 2026", pedido do usuário em 03/12:

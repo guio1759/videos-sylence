@@ -14,7 +14,7 @@ Decisão do usuário (03/12/2026): organizar tudo num chat central, onde ele fal
 |---|---|---|---|
 | Sylence FC (futebol pt-BR) | 8387173 | 2/dia 12:30 e 19:30, **independentes dos longos** (quadros da seção 0.3 do PLAYBOOK; NESSE MUNDO ter 19:30, qui 19:30 e sáb 12:30, seção 29) | qua 19:00 e dom 12:00 |
 | The Unseen Story (histórias reais, INGLÊS) | 8152680 | 2/dia 13:00 e 21:00, **cortados do longo** | ter 20:00 e sex 20:00 |
-| Contos Sombrosos (terror/folclore pt-BR) | 8387429 | 2/dia 12:00 e 19:00, **cortados do longo** | seg 21:00 e qui 21:00 |
+| Contos Sombrosos (terror/folclore pt-BR) | 8387429 | 2/dia 12:00 e 19:00, **cortados do longo** | seg 17:00 e qui 17:00 (era 21:00; mudou em 31/12/2026 por falha de cota do YouTube à noite) |
 | Rankeado BR (rankings pt-BR) | 8387550 (+ Buffer) | 1/dia 18:00, alternando TOP 10 e QUIZ no formato animado novo; robô Lorota só em alguns (decisão 25/12) | sáb 15:00 e dom 18:00 |
 | Empire Math (negócios + economia, INGLÊS; canal criado em 03/12) | 8551352 (SÓ YouTube) | 2/dia 14:00 e 22:00 no YouTube, cortados do longo (qua → 6, sáb → 8) | qua e sáb 21:00 |
 

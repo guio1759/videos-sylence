@@ -95,7 +95,7 @@ Cada vídeo tem que ser uma história ou conto diferente: 1 vez sobre crenças b
 - Página 3 (Romãozinho) já está agendada até qui 17/12 e fica. A partir da quinta 17/12 21:00 vale este formato.
 
 ## Grade (decidida em 03/12/2026)
-- Longos 16:9 (só YouTube): **seg e qui 21:00**.
+- Longos 16:9 (só YouTube): **seg e qui 17:00** (decisão do usuário em 31/12/2026; antes era 21:00, e o YouTube recusou o envio por cota em 28/12 e 31/12. Vale sobre o "21:00" do prompt da tarefa). Shorts seguem 12:00 e 19:00.
 - Shorts 9:16 (Instagram REEL + TikTok + YouTube short): **12:00 e 19:00 todo dia**, feitos do longo, mas cada um COMPLETO (uma regra, desde 04/12; não mais capítulos).
   - Longo de seg → 6 capítulos (ter 12:00 … qui 19:00). Longo de qui → 8 capítulos (sex 12:00 … seg 19:00).
 - Tudo entra no Metricool como rascunho (`"draft": true`) e só publica depois do "aprovado".
@@ -503,7 +503,7 @@ render.py = vídeo 9:16/16:9 + interface de celular; mix.py = som; thumb.py). Pa
 - Vozes: Brian (narrador), Aline (Bia; Téo com pitch +10%), Karine (mãe e vizinha), Igor com pitch −12% (o velho). Custo total US$ 0,82; saldo do Speko depois: US$ 19,36.
 - Sustos usados: susto_2, susto_5, susto_3. Trilhas em musicas_usadas.txt. Som: loudnorm de uma passada achatava tudo (LRA 3,6); agora é ganho fixo + limitador.
 - Aprendizados: (a) grade de janela não pode ter barra na altura do rosto (deixar o vão do meio livre); (b) coluna da estação em x=±2, z=1,55 tapava a cena: conferir o que fica entre a câmera e o ator; (c) para a tela em pé, `enquadra()` agora abre até 96° e alguns planos têm câmera própria com `VERT`.
-- Longo: "Ela Deu o Irmão pro HOMEM DO SACO… E ELE VEIO", 8:14, qui 31/12 21:00, uuid -2944459483566421512 (contos/2026-12/Saco_LONGO.mp4). Thumb usada = Saco_LONGO_thumb_v2.jpg, ENVIADA PELO USUÁRIO no lugar da nossa: saco aberto com olhos + velho estendendo a mão na direção da câmera + rosto da Bia apavorado GRANDE à direita, mãos no rosto, "ELE OUVIU!" em duas linhas (branco e amarelo) com contorno preto.
+- Longo: "Ela Deu o Irmão pro HOMEM DO SACO… E ELE VEIO", 8:14, NÃO saiu em qui 31/12 21:00 (cota do YouTube), reagendado com o ok do usuário para sex 01/01 11:00, uuid -2944459483566421512 (contos/2026-12/Saco_LONGO.mp4). Thumb usada = Saco_LONGO_thumb_v2.jpg, ENVIADA PELO USUÁRIO no lugar da nossa: saco aberto com olhos + velho estendendo a mão na direção da câmera + rosto da Bia apavorado GRANDE à direita, mãos no rosto, "ELE OUVIU!" em duas linhas (branco e amarelo) com contorno preto.
 - Shorts (contos/2026-12/Saco_shortN.mp4), IG Reel + TikTok + YT Short, rascunho:
   1 sex 01/01 12:00 "Ela Deu o Irmão pro HOMEM DO SACO… E Ele Ouviu" (-4216392019780615869)
   2 sex 19:00 "Se o Cobertor Estiver RESPIRANDO… NÃO PUXE" (-1069951617744089291)
