@@ -4,13 +4,13 @@ E se o campeão e o vice do Brasileirão jogassem a Premier League, os dois no m
 
 ⏱️ CAPÍTULOS
 0:00 A bola no ar
-0:40 As regras da simulação
-1:37 Ato 1: a chegada na Inglaterra
-2:42 Ato 1: cada um pra um lado
-4:11 Ato 2: o chão some
-5:04 Ato 3: o reencontro
-6:02 A última rodada
-7:14 E nas outras 9.999?
+0:23 E se…? As regras da simulação
+1:25 Ato 1: a chegada na Inglaterra
+2:30 Ato 1: cada um pra um lado
+3:59 Ato 2: o chão some
+4:51 Ato 3: o reencontro
+5:49 A última rodada
+7:02 E nas outras 9.999?
 
 📊 COMO FOI FEITO
 Simulação própria, não é previsão. A força de cada time vem da nota do Opta Power Rankings de 31/07/2026 (Flamengo 90,4 e Palmeiras 90,4; as de Sunderland e Newcastle são aproximadas). O peso da nota e a variação de forma de cada time foram calculados com 180 jogos reais da Premier League 2026/27 (football-data.org). Tabela oficial da Premier League 2026/27. Distâncias em linha reta. Minutos dos gols, lances, torcedores e o seu Wanderley são ficção.
@@ -18,6 +18,6 @@ Fontes: Lance! (ranking da Opta), Premier League (estádios), The Esk (pagamento
 
 📷 CRÉDITOS
 Fotos (Wikimedia Commons): MKM Stadium, por NONONSENSEDEFENDING, CC BY-SA 4.0; cabine telefônica de Hull, por Tim Green, CC BY 2.0; estátua de Lady Godiva em Coventry, por Flightofbird, CC BY-SA 4.0; Allianz Parque, por Leonef, CC BY-SA 4.0. Na capa: Pedro, por Jester77aa08, CC BY-SA 4.0; Gustavo Gómez, por NullReason, CC BY-SA 4.0 (fotos recortadas).
-Escudos pertencem aos clubes. Cenários desenhados e fotos dos estádios do começo e da capa gerados por IA.
+Escudos pertencem aos clubes. Cenários desenhados e estádios da capa gerados por IA.
 
 #flamengo #palmeiras #premierleague
