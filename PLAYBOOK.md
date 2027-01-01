@@ -555,3 +555,14 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - ~0,13 s por quadro: 108 s de vídeo em ~8 min com 2 processos. Voz: US$ 0,15.
 - **MÚSICA (usuário, 01/01/2027): "usa a mesma"** = Viral_Historia_usuario.mp3. A "outra" que ele mandou não está guardada em lugar nenhum; se ele mandar arquivo novo, salvar em assets/musicas.
 - Já usados, não repetir: + camisa grudada, pai e filho brigados.
+
+## 39. NESSE MUNDO EM SÉRIE: 4 EPISÓDIOS NUM DIA (feitos em 01/01/2027; pedido "as 4 ficaram muito boas, faz as 4 e vamo postar uma a cada dia"; aguardando o aprovado do usuário)
+- sex 01/01 16:00 "A promessa" (sex01_mundo_promessa) · seg 04/01 19:30 "O casal que não envelhecia junto" (seg04_mundo_casal) · ter 05/01 19:30 "A cidade que torcia pra perder" (ter05_mundo_pedraseca) · qua 06/01 19:30 "O álbum da vó" (qua06_mundo_album). Saem SEM número (chip "NESSE MUNDO").
+- **KIT PRONTO em toolkit/boneco (usar sempre):** palco.js (cenário, câmera, abraço, chuva, placar, camisa, porta, roda() e fecha()), build_mundo.py (voz c0..c3 → narr.wav + dados.json), build_mundo.sh (bundle), render_mundo.sh (`M=` = segundo do corte entre os 2 processos, metade do vídeo), som_mundo.py (`Som(H).mix(eventos, curva, chuva=)`, sai em −13,8 LUFS). Cada episódio = scripts.py + bg.py + src/cena.js + som.py.
+- **Ordem:** ideias com a ÚLTIMA FRASE escrita → ele escolhe → voz → cenários → cena.js → folha de quadros → som → render. ~10 min de render por vídeo.
+- **Receita de história:** 1 regra + 1 OBJETO visível que conta tudo (fitinha, número da idade, balde, figurinha) → 4 piadas de torcida usando o objeto → 1 personagem → sacrifício → o objeto muda no clímax → piada pós-crédito → pergunta de torcedor.
+- Pedido dele no casal: limite de idade na regra (mínimo 25, aos 100 acaba) e o homem troca de time por ela. Casal é SEMPRE adulto.
+- Peças novas: id()/rugas()/selo() (envelhecer boneco), nuca() (de costas no banco e no espelho), ergue() (braço comprido para segurar algo ACIMA da cabeça sem tapar o rosto), balde(), nuvem()+cai() (chuva só numa pessoa), barco(), fig()/album(), colo() (cafuné), vocolo() (bebê no colo), fita()/pulso().
+- Armadilhas: selo ou objeto em cima da cabeça briga com o título quando a câmera dá zoom (esconder ou baixar cam.y); brilho() dentro de chars vira mancha cinza (usar `luz`); em(i,'e',k) casa com "ela/ele" também; cama: lençol até o chão; figura central com ano embaixo: centro em y ~1000 por causa da legenda.
+- FLUX: a frase "empty floor in the lower third" põe um chão bege em mar e rio; tirar do prompt nesses casos.
+- Já usados, não repetir: + promessa/fitinha, idade que muda, chuva de quem perde, memória/álbum.
