@@ -1,0 +1,6 @@
+v/
+*.wav
+*.mp4
+*.log
+l.txt
+__pycache__/
