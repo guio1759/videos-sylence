@@ -1,0 +1,5 @@
+import base64, subprocess, sys; from playwright.sync_api import sync_playwright
+subprocess.run("NODE_PATH=/home/claude/q28/node_modules /home/claude/q28/node_modules/.bin/esbuild prova.js --bundle --format=iife --outfile=/home/claude/q28/prova.js --log-level=error", shell=True, check=True); b64 = lambda f: base64.b64encode(open(f, "rb").read()).decode()
+with sync_playwright() as p:
+    b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]); pg = b.new_page(); pg.on("pageerror", lambda e: print("ERRO", str(e)[:900])); pg.on("console", lambda m: print(m.text[:300]) if m.type == "error" else None)
+    pg.set_content("<body></body>"); pg.evaluate("d=>{window.DADOS=d}", dict(fontes={"Bungee": b64("Bungee.woff2"), "Mono": b64("SpaceMono-Bold.woff2")})); pg.add_script_tag(content=open("/home/claude/q28/prova.js").read()); open(sys.argv[1], "wb").write(base64.b64decode(pg.evaluate("iniciar()").split(",")[1])); b.close()
