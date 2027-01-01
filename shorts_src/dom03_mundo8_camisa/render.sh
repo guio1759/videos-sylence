@@ -1,0 +1,3 @@
+A=/home/claude/m8; P=/home/claude/pub_dom03_mundo8_camisa; cd /home/claude/e3d; rm -f $A/done; T=$(node -e "console.log(JSON.parse(require('fs').readFileSync('/home/claude/videos-sylence/shorts_src/dom03_mundo8_camisa/src/dados.json')).total+4.5)"); M=54
+node captura.js $P video 0 $M $A/p1.mp4 > $A/r1.log 2>&1 & node captura.js $P video $M $T $A/p2.mp4 > $A/r2.log 2>&1 & wait
+printf "file p1.mp4\nfile p2.mp4\n" > $A/l.txt; ffmpeg -loglevel error -y -f concat -safe 0 -i $A/l.txt -i $A/mix.wav -map 0:v -map 1:a -vf hqdn3d=1.5:1.5:5:5 -c:v libx264 -preset medium -crf 19 -maxrate 6500k -bufsize 13M -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart $A/final.mp4; echo FIM > $A/done

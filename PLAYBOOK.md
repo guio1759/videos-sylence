@@ -545,3 +545,13 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Regra de equilíbrio: mostrar os dois lados com nome e fonte (áudio do VAR x ex-árbitros) e nunca dar o veredito. Sem posição exata na fonte, escrever "POSIÇÕES APROXIMADAS".
 - voz: depois de alinha.py, a pausa do replay entra com monta.py (guarda o original em orig.wav).
 - Sessão nova começa no branch main: `git fetch --depth 1 origin videos` e checkout. O musicas.py "baixar todas" travou no incompetech; as 120 faixas já ficam prontas antes disso, dá para interromper.
+
+## 38. NESSE MUNDO #8 "COM QUALQUER CAMISA" (feito em 01/01/2027 para dom 03/01 19:30; aguardando o aprovado do usuário)
+- Pedido dele: "muito mais bem produzido, forçar comentário de flamenguista puto, corinthiano puto, piada com eles e uma história muito emocionante". Regra: seu time perde → a camisa de quem ganhou GRUDA em você e só sai com o abraço de um torcedor dele.
+- **Receita de comentário:** 4 piadas rápidas, uma por torcida, com fato real (Flamengo 2021, estádio do Corinthians, Vasco, Palmeiras x Chelsea: o palmeirense também apanha) → história séria de um só personagem → piada pós-crédito devolvendo a provocação ("continua de pijama") → pergunta que TODO torcedor sabe responder ("qual foi o último time que ganhou do seu?").
+- **Emoção:** uma frase cruel plantada na briga ("com essa camisa, você não entra mais na minha casa") volta como pergunta e é respondida na porta ("com qualquer camisa, meu filho").
+- **Produção nova = modelo** shorts_src/dom03_mundo8_camisa: `palco()` (fundo com paralaxe e desfoque, personagem em camada própria tingido pela luz do cenário), `bon()` (posições no espaço da câmera: sem isso boné e objeto flutuam com zoom), `camisa()` tecido que voa, `estica()`, `abraco()`, `porta()` que abre, `retrato()`, chuva no som. Cenários no FLUX.2 dev com prompt de luz de cinema (bg.py). rig.js ganhou `raiva`, `dor` e `soBraco()`.
+- Regra de câmera: topo da cabeça na tela abaixo de ~560 px quando houver título de 2 linhas.
+- ~0,13 s por quadro: 108 s de vídeo em ~8 min com 2 processos. Voz: US$ 0,15.
+- **MÚSICA (usuário, 01/01/2027): "usa a mesma"** = Viral_Historia_usuario.mp3. A "outra" que ele mandou não está guardada em lugar nenhum; se ele mandar arquivo novo, salvar em assets/musicas.
+- Já usados, não repetir: + camisa grudada, pai e filho brigados.
