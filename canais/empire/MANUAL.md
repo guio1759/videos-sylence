@@ -51,7 +51,7 @@ Pesquisa feita em 17/12 (YouTube, canais Modern MBA, How Money Works, MagnatesMe
 - Reagendados em 31/12: longo do refrigerante → sex 01/01 11:00 (id 496936872) — PUBLICADO, conferido 11:20: https://www.youtube.com/watch?v=hgrMbsYNXR4; short "A $4 Soda Pack Is Now $7" → sex 01/01 17:00 (id 496936883). A pipoca (23/12) continua sem publicar: o usuário aprovou em 31/12: agendada para dom 03/01 11:00 (id 496999506).
 
 ## Grade (CANAIS.md)
-Longos qua e sáb 21:00 (America/Sao_Paulo; 19:00 em Nova York). Shorts 14:00 e 22:00 todo dia, CORTADOS do longo: longo de qua → 6 shorts (qua 22:00 … sáb 14:00); longo de sáb → 8 shorts (sáb 22:00 … qua 14:00).
+**Mudada em 01/01/2027 com o ok do usuário** (envios entre 19:30 e 22:00 falham pela cota do YouTube no Metricool). Longos qua e sáb **11:00** (America/Sao_Paulo; 9:00 em Nova York). Shorts **14:00 e 19:00** todo dia, CORTADOS do longo: longo de qua → 6 shorts (qua 19:00 … sáb 14:00); longo de sáb → 8 shorts (sáb 19:00 … qua 14:00). Não agendar nada depois das 19:00. Como o longo de quarta é feito na terça à noite, ele precisa do "aprovado" antes das 11:00 de quarta; se passar, próximo horário livre até as 19:00.
 
 ## Roteiro (padrão dos líderes do nicho: ColdFusion, MagnatesMedia, How Money Works, Modern MBA)
 - 1.400–1.800 palavras para 10–11 min. Frases curtas, tom de conversa inteligente.
@@ -202,4 +202,4 @@ O doc_final do Sylence é todo de futebol; o Empire Math usa um motor enxuto pr�
 - CRF 20 passou de 130 MB (muito detalhe): usar enc2.sh, 2 passes a 1360k + AAC 192k = 98 MB para 8:18.
 - Shorts: remix.py refaz só o som, sem renderizar o vídeo de novo (sem whoosh de corte, 16–20 efeitos/min).
 - Foto do Commons: `thumb.php?f=<arquivo>&w=1280` respondeu 200 de primeira. Nunca pôr e-mail no User-Agent.
-- Falhas de cota do YouTube concentradas entre 19:30 e 22:00: sugerido ao usuário passar os longos para de manhã; a grade só muda com o ok dele.
+- Falhas de cota do YouTube concentradas entre 19:30 e 22:00: grade mudada em 01/01/2027 para longos 11:00 e shorts 14:00/19:00.
