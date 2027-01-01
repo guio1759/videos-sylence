@@ -20,6 +20,9 @@
 | 2020: 2 por $10, encerrado ~2 semanas depois | The Hustle | Restaurant Business abr/2026 |
 | Venda média/loja: 481 mil (2012) → ~420 mil (2019) → 490 mil (2024, recorde nominal; 2012 corrigido = 668 mil) | Restaurant Business abr/2025 e jun/2021 | The Hustle (482→417) |
 | Jersey Mike's: 3.227 lojas, ~US$ 1,37 mi por loja; Subway 490 mil | Restaurant Business abr/2026 | QSR 50 2026 (1,36 mi; 490 mil) |
+| Lojas novas nos EUA 2007–2014: ~6.300 (+30%) → no texto "thousands" | Finitial (cita NRN) | The Hustle (~5 mil lojas novas) |
+| Receita da matriz 2023: US$ 972 mi; custos implícitos 957 → 236 mi (cálculo nosso) | Restaurant Business 05/05/2026 | Fox Business (lucros) |
+| Jersey Mike's +238 lojas em 2025 | Restaurant Business 13/04/2026 | QSR 50 2026 |
 | Roark compra: acordo 2023, fechado 30/04/2024, US$ 9,6 bi | Restaurant Business | Wikipedia |
 | CPI: mar/2008 213,528 → nov/2026 336,040; $5 → $7,87 (cálculo nosso) | FRED CPIAUCNS | — oficial |
 | Footlong de peru US$ 12,99 (out/2026; faixa 8,69–17,39) | CaterCow 06/10/2026 | Daily Dot 2024 (~$12) |
