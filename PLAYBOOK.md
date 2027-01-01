@@ -538,7 +538,7 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Mão no rosto do boneco adulto: aL [-150, 100], aR [150, -100].
 - Já usados, não repetir: + borda da Terra, Lua, Marte, terraplanista.
 
-## 37. "ESSE GOL VALEU?" — TRIBUNAL DO LANCE EM 3D (feito em 01/01/2027 para sáb 02/01 19:30; aguardando o aprovado do usuário)
+## 37. "ESSE GOL VALEU?" — TRIBUNAL DO LANCE EM 3D (feito em 01/01/2027 para sáb 02/01 19:30; APROVADO e agendado no mesmo dia)
 - Modelo: shorts_src/sab02_1930_menino_supercopa (lance recriado em 3D, seção 25, com debate no fim). Estrutura: gol no frame 0 + "ESSE GOL VALEU?" → contexto → gols → lance → replay → jogador em impedimento → o que o VAR disse → quem discordou → voto VALEU / NÃO VALEU. Serve para qualquer gol polêmico.
 - Peças novas em cena.js: gol43/gol21/gol33 (jogadas por quadros-chave), impede() (linha + zona vermelha no gramado; precisa de renderOrder 4 e não pode cair em cima da linha da pequena área), alvo() (anel no jogador), monitor() (a tela do VAR mostra o próprio lance renderizado de outro ângulo), gigante() + escs() (placar 3D com escudos).
 - Câmera do gancho: de frente, perto do gol. De trás do gol a bola some.
