@@ -1,0 +1,4 @@
+import sys, json, os; H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H + "/../ter22c_inocente_explicado"); from som import mixa, em
+d = json.load(open(H + "/dados.json")); s = d["segs"]; e = lambda i, w: em(d, i, w); R0, R1 = d["meta"]["replay"]; ent = e(5, "entra") + .05
+ev = [("bass_hit", .72, 2), ("ding", e(0, "decide"), 1), ("chute_bola_1", e(2, "fora"), 3), ("carimbo", e(2, "angulo"), 2), ("carimbo", e(3, "calcanhar"), 2), ("chute_bola_2", e(5, "pega") + .15, 3), ("stinger_3", ent, 3), ("whoosh_2", R0, 1), ("tambor_impacto", e(6, "mayke"), 2), ("ding", e(7, "seguir"), 2), ("carimbo", e(8, "irregular"), 2), ("carimbo", e(9, "arquivado"), 2), ("bass_hit", e(10, "24"), 2)] + [("whoosh_2", s[i][0] - .05, 0) for i in (1, 3, 6, 7, 8, 9, 10, 11)]
+mixa("/home/claude/sup/a/narr_k.wav", d, sys.argv[1], 0, ev, [], [("torcida_comemora", e(5, "entra") + .1)], nome="mix_sup.wav")

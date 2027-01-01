@@ -537,3 +537,11 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - **Participação de pessoa real = só o vídeo que ela liberou, com o áudio original, um trecho por vez.** build.py encaixa clipes entre as frases da narração (dados.json ganha `clips`) e deixa a voz do clipe no mesmo nível da narração.
 - Mão no rosto do boneco adulto: aL [-150, 100], aR [150, -100].
 - Já usados, não repetir: + borda da Terra, Lua, Marte, terraplanista.
+
+## 37. "ESSE GOL VALEU?" — TRIBUNAL DO LANCE EM 3D (feito em 01/01/2027 para sáb 02/01 19:30; aguardando o aprovado do usuário)
+- Modelo: shorts_src/sab02_1930_menino_supercopa (lance recriado em 3D, seção 25, com debate no fim). Estrutura: gol no frame 0 + "ESSE GOL VALEU?" → contexto → gols → lance → replay → jogador em impedimento → o que o VAR disse → quem discordou → voto VALEU / NÃO VALEU. Serve para qualquer gol polêmico.
+- Peças novas em cena.js: gol43/gol21/gol33 (jogadas por quadros-chave), impede() (linha + zona vermelha no gramado; precisa de renderOrder 4 e não pode cair em cima da linha da pequena área), alvo() (anel no jogador), monitor() (a tela do VAR mostra o próprio lance renderizado de outro ângulo), gigante() + escs() (placar 3D com escudos).
+- Câmera do gancho: de frente, perto do gol. De trás do gol a bola some.
+- Regra de equilíbrio: mostrar os dois lados com nome e fonte (áudio do VAR x ex-árbitros) e nunca dar o veredito. Sem posição exata na fonte, escrever "POSIÇÕES APROXIMADAS".
+- voz: depois de alinha.py, a pausa do replay entra com monta.py (guarda o original em orig.wav).
+- Sessão nova começa no branch main: `git fetch --depth 1 origin videos` e checkout. O musicas.py "baixar todas" travou no incompetech; as 120 faixas já ficam prontas antes disso, dá para interromper.
