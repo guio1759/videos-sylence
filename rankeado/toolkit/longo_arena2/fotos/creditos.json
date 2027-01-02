@@ -1,0 +1,116 @@
+{
+ "sao_paulo": {
+  "autor": "andersonfrancispb",
+  "pagina": "https://pixabay.com/pt/photos/avenida-paulista-urbano-cidade-4775226/",
+  "local": "Avenida Paulista, São Paulo (SP)",
+  "ilustrativa": false
+ },
+ "rio": {
+  "autor": "12019",
+  "pagina": "https://pixabay.com/pt/photos/rio-de-janeiro-brasil-cidade-urbano-1963744/",
+  "local": "Pão de Açúcar e Enseada de Botafogo, Rio de Janeiro (RJ)",
+  "ilustrativa": false
+ },
+ "salvador": {
+  "autor": "victtin96",
+  "pagina": "https://pixabay.com/pt/photos/salvador-bahia-brasil-turismo-4133397/",
+  "local": "Elevador Lacerda e Baía de Todos-os-Santos, Salvador (BA)",
+  "ilustrativa": false
+ },
+ "belo_horizonte": {
+  "autor": "wjgomes",
+  "pagina": "https://pixabay.com/pt/photos/pampulha-belo-arquitetura-igreja-646438/",
+  "local": "Igreja da Pampulha, Belo Horizonte (MG)",
+  "ilustrativa": false
+ },
+ "brasilia": {
+  "autor": "renatolaky",
+  "pagina": "https://pixabay.com/pt/photos/congresso-nacional-bras%C3%ADlia-5991196/",
+  "local": "Congresso Nacional, Brasília (DF)",
+  "ilustrativa": false
+ },
+ "curitiba": {
+  "autor": "SutekhDF",
+  "pagina": "https://pixabay.com/pt/photos/flor-relvado-gramado-campo-planta-3263622/",
+  "local": "Jardim Botânico, Curitiba (PR)",
+  "ilustrativa": false
+ },
+ "fortaleza": {
+  "autor": "lhenrique20",
+  "pagina": "https://pixabay.com/pt/photos/est%C3%A1tua-iracema-fortaleza-cear%C3%A1-1956758/",
+  "local": "Estátua de Iracema, Lagoa de Messejana, Fortaleza (CE)",
+  "ilustrativa": false
+ },
+ "manaus": {
+  "autor": "Biron",
+  "pagina": "https://pixabay.com/pt/photos/manaus-brasil-teatro-da-borracha-328850/",
+  "local": "Teatro Amazonas, Manaus (AM)",
+  "ilustrativa": false
+ },
+ "florianopolis": {
+  "autor": "Fotos-GE",
+  "pagina": "https://pixabay.com/pt/photos/brasil-cidade-ponte-p%C3%B4r-do-sol-6292082/",
+  "local": "Ponte Hercílio Luz, Florianópolis (SC)",
+  "ilustrativa": false
+ },
+ "recife": {
+  "autor": "Fabricio_Macedo_Photo",
+  "pagina": "https://pixabay.com/pt/photos/marco-zero-recife-pernambuco-2014135/",
+  "local": "Marco Zero, Recife (PE)",
+  "ilustrativa": false
+ },
+ "porto_alegre": {
+  "autor": "lukascaraffini2012",
+  "pagina": "https://pixabay.com/pt/photos/porto-alegre-capital-brasil-5378463/",
+  "local": "Orla do Guaíba e cais, Porto Alegre (RS)",
+  "ilustrativa": false
+ },
+ "belem": {
+  "autor": "TNeto",
+  "pagina": "https://pixabay.com/pt/photos/parque-park-bel%C3%A9m-bel%C3%A9m-do-par%C3%A1-4769324/",
+  "local": "Parque em Belém (PA), segundo a página da foto",
+  "ilustrativa": false
+ },
+ "palmas": {
+  "autor": "leonardomaximiano",
+  "pagina": "https://pixabay.com/photos/lake-landscape-nature-harmony-1945975/",
+  "local": "Lago em Palmas (TO), segundo as tags da foto; não é cartão-postal",
+  "ilustrativa": false
+ },
+ "joinville": {
+  "autor": "emerfb121",
+  "pagina": "https://pixabay.com/pt/photos/joinville-nuvem-c%C3%A9u-paisagem-2780723/",
+  "local": "Vista de Joinville (SC) do alto, segundo a página da foto",
+  "ilustrativa": false
+ },
+ "petrolina": {
+  "autor": "caroolcaminha",
+  "pagina": "https://pixabay.com/pt/photos/petrolina-nordeste-parreiral-uvas-2402975/",
+  "local": "Parreiral em Petrolina (PE), segundo a página da foto",
+  "ilustrativa": false
+ },
+ "abacaxi": {
+  "autor": "pineapplesupplyco",
+  "pagina": "https://pixabay.com/pt/photos/abacaxi-relva-campo-prado-pastagem-867245/",
+  "local": "Abacaxi (fruta), ilustrativa",
+  "ilustrativa": true
+ },
+ "uva_parreiral": {
+  "autor": "Gutife",
+  "pagina": "https://pixabay.com/pt/photos/videiras-viticultura-fileira-uva-7423700/",
+  "local": "Parreiral genérico, ilustrativa",
+  "ilustrativa": true
+ },
+ "bicicleta_ciclovia": {
+  "autor": "652234",
+  "pagina": "https://pixabay.com/pt/photos/bicicleta-personagem-ciclovia-1778717/",
+  "local": "Símbolo de ciclovia, ilustrativa",
+  "ilustrativa": true
+ },
+ "manga": {
+  "autor": "Shutterbug26",
+  "pagina": "https://pixabay.com/pt/photos/manga-fruta-colorido-comida-fresco-1239347/",
+  "local": "Manga (fruta), ilustrativa",
+  "ilustrativa": true
+ }
+}

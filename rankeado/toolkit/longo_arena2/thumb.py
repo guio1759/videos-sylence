@@ -1,0 +1,13 @@
+from gente import *
+su = skia.Surface(1280, 720); c = su.getCanvas(); c.save(); c.scale(1280 / 1920, 720 / 1080)
+c.drawRect(skia.Rect.MakeWH(W, H), pt("#FFC629")); raio(c, 1180, 640, 1800, "#FF7A1A", 150, 16, .1)
+p = path([(0, 0), (900, 0), (700, H), (0, H)])
+rn = random.Random(5); ns = [n for n in N if n not in ("São Paulo", "Tarauacá", "Petrolina")]; rn.shuffle(ns)
+for i in range(30): boneco(c, ns[i], 60 + (i % 15) * 130 + (i // 15 % 2) * 60, 960 + (i // 15) * 120, 130, i, ["feliz", "bravo", "uau", "festa"][i % 4], som=False, hat=False)
+c.drawRect(skia.Rect.MakeWH(W, H), pt("#FF7A1A", 40))
+boneco(c, "São Paulo", 1510, 905, 560, .5, "uau", (-1, .2), br=(70, 70), rot=14)
+c.save(); c.translate(1560, 520); c.restore()
+def big(s, x, y, sz, col, rot=0): c.save(); c.translate(x, y); c.rotate(rot); text(c, s, 8, 14, "b", sz, INK, out=INK, ow=26); text(c, s, 0, 0, "b", sz, col, out=INK, ow=24); c.restore()
+big("100", 560, 205, 350, "#FFFFFF", -4); rr(c, 200, 410, 840, 120, 20, INK); big("CIDADES", 620, 465, 195, YEL, -4); big("SÓ 1 SAI", 640, 690, 205, RED, -4)
+rua(c, "São Paulo", 1480, 985, 92, col=BLUE)
+c.restore(); open("thumb.jpg", "wb").write(bytes(su.makeImageSnapshot().encodeToData(skia.kJPEG, 92)))
