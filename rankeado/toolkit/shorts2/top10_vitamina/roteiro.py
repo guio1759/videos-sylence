@@ -1,0 +1,16 @@
+S = [
+ ("ini", "Que fruta tem mais vitamina C? Eu, a laranja! Ué... tô FORA do top dez?! Vou subir, do décimo ao primeiro, e ver quem me passou!", 1.38, .2),
+ ("p10", "Décimo: a carambola! Sessenta e um miligramas. Me ganhou por pouquinho!", 1.34, .55),
+ ("p9", "Nono: o morango! Sessenta e quatro. Semente do lado de fora, que moda é essa?", 1.34, .25),
+ ("p8", "Oitavo: a manga! Sessenta e seis, com fiapo e tudo!", 1.3, .25),
+ ("p7", "Sétimo: o kiwi! Setenta e um, e nem fez a barba!", 1.3, .25),
+ ("p6", "Sexto: o mamão! Oitenta e dois, com a creche inteira!", 1.3, .25),
+ ("p5", "Quinto: a goiaba! Noventa e nove, e ainda aluga quarto pro bicho!", 1.34, .25),
+ ("p4", "Quarto: a MEXERICA?! Cento e doze! Minha própria prima!", 1.28, .3),
+ ("p3", "Terceiro: o caju! Duzentos e dezenove, de cabeça pra baixo!", 1.3, .25),
+ ("p2", "Segundo: a acerola! Novecentos e quarenta e um! Desse tamanhinho?!", 1.3, .3),
+ ("chu", "E a campeã, lá na cobertura? Chuta aí!", 1.28, 2.9),
+ ("p1", "É o camu-camu, da Amazônia! Passa de dois mil miligramas!", 1.26, .25),
+ ("vir", "Um punhadinho dele vale três quilos e meio de mim!", 1.28, .75),
+ ("fim", "E você, já provou camu-camu? Comenta: sim, ou nunca vi!", 1.26, 1.1),
+]
