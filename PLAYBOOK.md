@@ -584,7 +584,7 @@ Pedido dele: 1x por semana um longo SIMULANDO algo ("e se o Real Madrid jogasse 
 - Conferência (2 rodadas): História 9, Visual 8, Som 8, Retenção 8, Título/capa 8,5. Ponto mais fraco: as regras (0:40 a 1:37); no próximo, diluir a explicação dentro do Ato 1. Os marcadores do canto só mostram um clube se a rodada dele estiver em dia com a do outro.
 - Já usados no "E SE…?": Real Madrid no Brasileirão, Flamengo e Palmeiras na Premier League. Prometidos no fim deste: Brasileirão em mata-mata ou a Seleção de 2002 no Brasileirão.
 
-## 41. ARQUIVO VIVO, EDIÇÃO CARTÓRIO (feito em 02/01/2027 para dom 03/01 12:30; rascunho, aguardando o aprovado do usuário)
+## 41. ARQUIVO VIVO, EDIÇÃO CARTÓRIO (feito em 02/01/2027 para dom 03/01 12:30; APROVADO e agendado em 02/01)
 - Modelo: shorts_src/dom03_flaflu_1912 ("O futebol do Flamengo nasceu dentro do Fluminense"). Objeto central = CERTIDÃO DE NASCIMENTO que abre o vídeo, rasga na "briga" e volta no fim com o campo PAI em aberto (SIM/NÃO). Rolo de filme agora na horizontal. 2D, ~0,1 s por quadro (67 s em ~4 min com 2 processos).
 - Peças novas em cena.js: homem() (busto de 1912; camisas flu, remo, pipa, meio a meio; `oco` = contorno de quem foi embora), barco(), camisao(), pipa, porta que abre, jogo() (placar de madeira, torcida de chapéu, lista GOLS), PTS() (cada ponto = 1 pessoa, zoom de 800 para 194 mil em escala).
 - Fotos do Commons em domínio público: assets do short em fotos/ (remadores de 1896 e time de 1912, com o Borgerth sentado à direita). Pedir as larguras padrão (330, 500, 960, 1280), com 40 s de pausa; o 429 passa depois de algumas tentativas.
